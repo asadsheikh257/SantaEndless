@@ -1,0 +1,4669 @@
+{
+  "failure": null,
+  "checks": [
+    {
+      "label": "Double jump enters existing second-jump state",
+      "passed": true,
+      "detail": {
+        "first": 1.09942448,
+        "second": 3.87601,
+        "state": 2010229048
+      }
+    },
+    {
+      "label": "Double jump lands with Santa still visible",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Board jump uses the original board state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Board roll uses the original board state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Board roll returns to running",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "events": [],
+  "samples": [
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.4905062Z",
+      "frame": 4207,
+      "time": 69.3000641,
+      "realtime": 219.366333,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.0
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": false
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.0,
+        "speed": 7.0,
+        "pause": true,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5075972Z",
+      "frame": 4208,
+      "time": 69.3209,
+      "realtime": 219.38353,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.2917061
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.145853415,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5250536Z",
+      "frame": 4209,
+      "time": 69.33936,
+      "realtime": 219.400955,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.4209671
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.275114715,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5451546Z",
+      "frame": 4210,
+      "time": 69.3592148,
+      "realtime": 219.421143,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.5599174
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.414063275,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5645786Z",
+      "frame": 4211,
+      "time": 69.37864,
+      "realtime": 219.440445,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.69588
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.5500278,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5836984Z",
+      "frame": 4212,
+      "time": 69.39784,
+      "realtime": 219.459717,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.8303
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.684445262,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.5988473Z",
+      "frame": 4213,
+      "time": 69.4132,
+      "realtime": 219.475113,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.9378357
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.7919835,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.6182913Z",
+      "frame": 4214,
+      "time": 69.43237,
+      "realtime": 219.494324,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.072
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.926145434,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.6422485Z",
+      "frame": 4215,
+      "time": 69.45633,
+      "realtime": 219.518066,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.23974
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.09388435,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.6565267Z",
+      "frame": 4216,
+      "time": 69.47043,
+      "realtime": 219.532318,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.3384
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.19255006,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.6710457Z",
+      "frame": 4217,
+      "time": 69.4851151,
+      "realtime": 219.547058,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.44122
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.29536748,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.6913032Z",
+      "frame": 4218,
+      "time": 69.50491,
+      "realtime": 219.566956,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.1805535,
+          "z": 33.5798149
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.43396187,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7073336Z",
+      "frame": 4219,
+      "time": 69.52141,
+      "realtime": 219.583237,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.30050534,
+          "z": 33.6952438
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.54939187,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7259899Z",
+      "frame": 4220,
+      "time": 69.54048,
+      "realtime": 219.602325,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.4319806,
+          "z": 33.8287659
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.6829133,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7396904Z",
+      "frame": 4221,
+      "time": 69.55489,
+      "realtime": 219.616058,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.5271822,
+          "z": 33.9296722
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.78381693,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7632959Z",
+      "frame": 4222,
+      "time": 69.57779,
+      "realtime": 219.6395,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.667930365,
+          "z": 34.0899658
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.94411063,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7779824Z",
+      "frame": 4223,
+      "time": 69.592,
+      "realtime": 219.653763,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.7512524,
+          "z": 34.1894569
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.043605,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.7921318Z",
+      "frame": 4224,
+      "time": 69.6063156,
+      "realtime": 219.668152,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.8310541,
+          "z": 34.2896423
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.14378762,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8187557Z",
+      "frame": 4225,
+      "time": 69.63282,
+      "realtime": 219.694534,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 0.9647846,
+          "z": 34.4751625
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.32930779,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8337246Z",
+      "frame": 4226,
+      "time": 69.6477,
+      "realtime": 219.70961,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.03541028,
+          "z": 34.579277
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.43342233,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8481350Z",
+      "frame": 4227,
+      "time": 69.66204,
+      "realtime": 219.723877,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.09942448,
+          "z": 34.6797142
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.53386045,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8622475Z",
+      "frame": 4228,
+      "time": 69.67668,
+      "realtime": 219.737885,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.16043949,
+          "z": 34.78217
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.63631535,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8768640Z",
+      "frame": 4229,
+      "time": 69.69094,
+      "realtime": 219.7531,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.21581566,
+          "z": 34.8819847
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.73612976,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.8914411Z",
+      "frame": 4230,
+      "time": 69.7061,
+      "realtime": 219.767853,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.2701056,
+          "z": 34.98813
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.84227562,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9145209Z",
+      "frame": 4231,
+      "time": 69.72859,
+      "realtime": 219.7903,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.340506,
+          "z": 35.14555
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.99969578,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9296057Z",
+      "frame": 4232,
+      "time": 69.74391,
+      "realtime": 219.805664,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.38376522,
+          "z": 35.2527733
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.10691953,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9431385Z",
+      "frame": 4233,
+      "time": 69.75807,
+      "realtime": 219.81926,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.41975462,
+          "z": 35.3519249
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.20606971,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9586619Z",
+      "frame": 4234,
+      "time": 69.7733154,
+      "realtime": 219.8351,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.45383024,
+          "z": 35.4585953
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.31274343,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9805902Z",
+      "frame": 4235,
+      "time": 69.7947159,
+      "realtime": 219.856445,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.76648259,
+          "z": 35.6084175
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.462563,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:27.9940348Z",
+      "frame": 4236,
+      "time": 69.80848,
+      "realtime": 219.870209,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 1.96381617,
+          "z": 35.704792
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.5589397,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0078670Z",
+      "frame": 4237,
+      "time": 69.82211,
+      "realtime": 219.884018,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 2.15541458,
+          "z": 35.8001823
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.6543293,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0296589Z",
+      "frame": 4238,
+      "time": 69.84459,
+      "realtime": 219.906235,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 2.46132874,
+          "z": 35.9575157
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.81166267,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0431254Z",
+      "frame": 4239,
+      "time": 69.8581161,
+      "realtime": 219.9193,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 2.64179516,
+          "z": 36.0522156
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 3.90636015,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0576603Z",
+      "frame": 4240,
+      "time": 69.8717346,
+      "realtime": 219.9335,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 2.819793,
+          "z": 36.1475639
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 4.00170946,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0772430Z",
+      "frame": 4241,
+      "time": 69.89188,
+      "realtime": 219.95372,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 3.074879,
+          "z": 36.28855
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 4.14269924,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.0927824Z",
+      "frame": 4242,
+      "time": 69.90751,
+      "realtime": 219.969284,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 3.26795769,
+          "z": 36.3979721
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 4.25211763,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.1089712Z",
+      "frame": 4243,
+      "time": 69.92303,
+      "realtime": 219.984879,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 3.45480466,
+          "z": 36.506588
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 4.360733,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:28.1267256Z",
+      "frame": 4244,
+      "time": 69.94034,
+      "realtime": 220.002533,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "69722:24832",
+        "position": {
+          "x": 0.0,
+          "y": 3.65733624,
+          "z": 36.6278076
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 4.48195267,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "114370:2816",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.1182109Z",
+      "frame": 4426,
+      "time": 73.38921,
+      "realtime": 223.994461,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.0
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": false
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.0,
+        "speed": 7.0,
+        "pause": true,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.1328378Z",
+      "frame": 4427,
+      "time": 73.40273,
+      "realtime": 224.008865,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.1893349
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.0946673155,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.1480586Z",
+      "frame": 4428,
+      "time": 73.4182,
+      "realtime": 224.023865,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.2975922
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.202926546,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.1680987Z",
+      "frame": 4429,
+      "time": 73.43755,
+      "realtime": 224.043991,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.4330673
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.338398218,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.1892912Z",
+      "frame": 4430,
+      "time": 73.45808,
+      "realtime": 224.06517,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.57673
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.4820613,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.2171761Z",
+      "frame": 4431,
+      "time": 73.4870148,
+      "realtime": 224.093384,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.77931
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.6846392,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.2327181Z",
+      "frame": 4432,
+      "time": 73.50301,
+      "realtime": 224.108963,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.8913
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.7966322,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.2523079Z",
+      "frame": 4433,
+      "time": 73.52235,
+      "realtime": 224.12825,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.0266266
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 0.9319576,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.2756570Z",
+      "frame": 4434,
+      "time": 73.54573,
+      "realtime": 224.151489,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.1903
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.095633,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.2894721Z",
+      "frame": 4435,
+      "time": 73.5600357,
+      "realtime": 224.165833,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 33.2904549
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.19578826,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.3690061Z",
+      "frame": 4439,
+      "time": 73.6396,
+      "realtime": 224.245438,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.8473969
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.75273144,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.3850496Z",
+      "frame": 4440,
+      "time": 73.65509,
+      "realtime": 224.260986,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.1491102,
+          "z": 33.95582
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.861151,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.3990062Z",
+      "frame": 4441,
+      "time": 73.6695862,
+      "realtime": 224.275345,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.2564121,
+          "z": 34.0573158
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 1.96264958,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4136794Z",
+      "frame": 4442,
+      "time": 73.68378,
+      "realtime": 224.289612,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.357370377,
+          "z": 34.1566238
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.061955,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4278917Z",
+      "frame": 4443,
+      "time": 73.6986542,
+      "realtime": 224.303864,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.458808959,
+          "z": 34.2607536
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.1660862,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4420900Z",
+      "frame": 4444,
+      "time": 73.7124557,
+      "realtime": 224.3183,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.5491253,
+          "z": 34.35738
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.262712,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4652588Z",
+      "frame": 4445,
+      "time": 73.73533,
+      "realtime": 224.34111,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.6883309,
+          "z": 34.5175056
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.42283916,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4799806Z",
+      "frame": 4446,
+      "time": 73.74905,
+      "realtime": 224.355774,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.7680329,
+          "z": 34.6135139
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.5188477,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.4935836Z",
+      "frame": 4447,
+      "time": 73.76413,
+      "realtime": 224.369888,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.8511547,
+          "z": 34.7191277
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.62445951,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.5074426Z",
+      "frame": 4448,
+      "time": 73.777916,
+      "realtime": 224.383148,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.923304439,
+          "z": 34.8156281
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.72096014,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:32.5303501Z",
+      "frame": 4449,
+      "time": 73.80003,
+      "realtime": 224.406158,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 1.0292691,
+          "z": 34.97044
+        },
+        "grounded": false,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 2.87577224,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.2649025Z",
+      "frame": 4485,
+      "time": 74.4227,
+      "realtime": 225.140808,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 39.32906
+        },
+        "grounded": true,
+        "roll": false,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.23439455,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.2781095Z",
+      "frame": 4486,
+      "time": 74.43691,
+      "realtime": 225.154465,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 39.42858
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.33391476,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3006548Z",
+      "frame": 4487,
+      "time": 74.45849,
+      "realtime": 225.176422,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 39.5796242
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.4849596,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3150607Z",
+      "frame": 4488,
+      "time": 74.4727,
+      "realtime": 225.190765,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 39.6790848
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.58441925,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3295877Z",
+      "frame": 4489,
+      "time": 74.48723,
+      "realtime": 225.205261,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 39.7808037
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.68613958,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3506330Z",
+      "frame": 4490,
+      "time": 74.50924,
+      "realtime": 225.2272,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 39.93487
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.84020758,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3654819Z",
+      "frame": 4491,
+      "time": 74.5231552,
+      "realtime": 225.241241,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 40.03228
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 7.93761539,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.3780970Z",
+      "frame": 4492,
+      "time": 74.53708,
+      "realtime": 225.2545,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 40.1297455
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 8.035081,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.4005000Z",
+      "frame": 4493,
+      "time": 74.5581741,
+      "realtime": 225.276138,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 40.27742
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 8.18275452,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    },
+    {
+      "label": "sample",
+      "utc": "2026-12-10T10:50:33.4137958Z",
+      "frame": 4494,
+      "time": 74.57221,
+      "realtime": 225.2902,
+      "scene": "GameSceneinfintyRunner",
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "id": "58387:28416",
+        "position": {
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 40.37568
+        },
+        "grounded": true,
+        "roll": true,
+        "immortal": false,
+        "immortalityTime": 0.0,
+        "magnet": 0.0,
+        "control": true,
+        "autoRun": true
+      },
+      "game": {
+        "life": 1.0,
+        "saveLives": 8,
+        "coin": 0.0,
+        "totalCoin": 116.0,
+        "distance": 8.281015,
+        "speed": 7.0,
+        "pause": false,
+        "isPlaying": true
+      },
+      "manager": {
+        "id": "74532:23808",
+        "speedMax": 18.0,
+        "speedSteps": 0,
+        "add": 0.5,
+        "every": 300.0
+      },
+      "ui": {
+        "inGame": true,
+        "pause": false,
+        "gameOver": false,
+        "win": false,
+        "bestScore": false
+      },
+      "pattern": {
+        "ready": true,
+        "normalPatterns": 9,
+        "floorRoots": [
+          32.0,
+          64.0,
+          96.0,
+          128.0,
+          160.0,
+          192.0,
+          224.0,
+          256.0
+        ]
+      }
+    }
+  ],
+  "shots": [
+    {
+      "label": "variant_double_jump",
+      "path": "D:\\Projects\\SheruKiAseiTesi\\docs/SantaConversion\\Evidence/Screenshots\\after_variant_double_jump.png",
+      "frame": 4245,
+      "width": 720,
+      "height": 1280,
+      "colorSpace": "Gamma",
+      "position": {
+        "x": 0.0,
+        "y": 3.87601,
+        "z": 36.7631645
+      },
+      "cameraPosition": {
+        "x": 0.0,
+        "y": 4.211574,
+        "z": 32.4278069
+      },
+      "cameraDistance": -4.2,
+      "cameraHeight": 2.2,
+      "cameraAngle": 20.0,
+      "fieldOfView": 60.0,
+      "visibleChaserRenderers": 4,
+      "animState": 2010229048,
+      "normalizedTime": 0.145627081,
+      "snapshot": {
+        "label": "variant_double_jump",
+        "utc": "2026-12-10T10:50:28.2475789Z",
+        "frame": 4245,
+        "time": 69.95968,
+        "realtime": 220.124115,
+        "scene": "GameSceneinfintyRunner",
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "id": "69722:24832",
+          "position": {
+            "x": 0.0,
+            "y": 3.87601,
+            "z": 36.7631645
+          },
+          "grounded": false,
+          "roll": false,
+          "immortal": false,
+          "immortalityTime": 0.0,
+          "magnet": 0.0,
+          "control": true,
+          "autoRun": true
+        },
+        "game": {
+          "life": 1.0,
+          "saveLives": 8,
+          "coin": 0.0,
+          "totalCoin": 116.0,
+          "distance": 4.61730957,
+          "speed": 7.0,
+          "pause": false,
+          "isPlaying": true
+        },
+        "manager": {
+          "id": "114370:2816",
+          "speedMax": 18.0,
+          "speedSteps": 0,
+          "add": 0.5,
+          "every": 300.0
+        },
+        "ui": {
+          "inGame": true,
+          "pause": false,
+          "gameOver": false,
+          "win": false,
+          "bestScore": false
+        },
+        "pattern": {
+          "ready": true,
+          "normalPatterns": 9,
+          "floorRoots": [
+            32.0,
+            64.0,
+            96.0,
+            128.0,
+            160.0,
+            192.0,
+            224.0,
+            256.0
+          ]
+        }
+      },
+      "lighting": {
+        "mode": "Trilight",
+        "sky": "RGBA(0.62000, 0.65000, 0.72000, 1.00000)",
+        "equator": "RGBA(0.52000, 0.55000, 0.62000, 1.00000)",
+        "ground": "RGBA(0.35000, 0.38000, 0.46000, 1.00000)"
+      }
+    },
+    {
+      "label": "variant_board_jump",
+      "path": "D:\\Projects\\SheruKiAseiTesi\\docs/SantaConversion\\Evidence/Screenshots\\after_variant_board_jump.png",
+      "frame": 4450,
+      "width": 720,
+      "height": 1280,
+      "colorSpace": "Gamma",
+      "position": {
+        "x": 0.0,
+        "y": 1.095118,
+        "z": 35.0729027
+      },
+      "cameraPosition": {
+        "x": 0.0,
+        "y": 2.55847645,
+        "z": 30.77044
+      },
+      "cameraDistance": -4.2,
+      "cameraHeight": 2.2,
+      "cameraAngle": 20.0,
+      "fieldOfView": 60.0,
+      "visibleChaserRenderers": 0,
+      "animState": 1248002324,
+      "normalizedTime": 0.14494583,
+      "snapshot": {
+        "label": "variant_board_jump",
+        "utc": "2026-12-10T10:50:32.6543601Z",
+        "frame": 4450,
+        "time": 73.8146744,
+        "realtime": 224.530487,
+        "scene": "GameSceneinfintyRunner",
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "id": "58387:28416",
+          "position": {
+            "x": 0.0,
+            "y": 1.095118,
+            "z": 35.0729027
+          },
+          "grounded": false,
+          "roll": false,
+          "immortal": false,
+          "immortalityTime": 0.0,
+          "magnet": 0.0,
+          "control": true,
+          "autoRun": true
+        },
+        "game": {
+          "life": 1.0,
+          "saveLives": 8,
+          "coin": 0.0,
+          "totalCoin": 116.0,
+          "distance": 2.978237,
+          "speed": 7.0,
+          "pause": false,
+          "isPlaying": true
+        },
+        "manager": {
+          "id": "74532:23808",
+          "speedMax": 18.0,
+          "speedSteps": 0,
+          "add": 0.5,
+          "every": 300.0
+        },
+        "ui": {
+          "inGame": true,
+          "pause": false,
+          "gameOver": false,
+          "win": false,
+          "bestScore": false
+        },
+        "pattern": {
+          "ready": true,
+          "normalPatterns": 9,
+          "floorRoots": [
+            32.0,
+            64.0,
+            96.0,
+            128.0,
+            160.0,
+            192.0,
+            224.0,
+            256.0
+          ]
+        }
+      },
+      "lighting": {
+        "mode": "Trilight",
+        "sky": "RGBA(0.62000, 0.65000, 0.72000, 1.00000)",
+        "equator": "RGBA(0.52000, 0.55000, 0.62000, 1.00000)",
+        "ground": "RGBA(0.35000, 0.38000, 0.46000, 1.00000)"
+      }
+    },
+    {
+      "label": "variant_board_roll",
+      "path": "D:\\Projects\\SheruKiAseiTesi\\docs/SantaConversion\\Evidence/Screenshots\\after_variant_board_roll.png",
+      "frame": 4495,
+      "width": 720,
+      "height": 1280,
+      "colorSpace": "Gamma",
+      "position": {
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 40.5281219
+      },
+      "cameraPosition": {
+        "x": 0.0,
+        "y": 2.0,
+        "z": 36.17568
+      },
+      "cameraDistance": -4.2,
+      "cameraHeight": 2.2,
+      "cameraAngle": 20.0,
+      "fieldOfView": 60.0,
+      "visibleChaserRenderers": 4,
+      "animState": 1095050354,
+      "normalizedTime": 0.162359968,
+      "snapshot": {
+        "label": "variant_board_roll",
+        "utc": "2026-12-10T10:50:33.5368396Z",
+        "frame": 4495,
+        "time": 74.59399,
+        "realtime": 225.412964,
+        "scene": "GameSceneinfintyRunner",
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "id": "58387:28416",
+          "position": {
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 40.5281219
+          },
+          "grounded": true,
+          "roll": true,
+          "immortal": false,
+          "immortalityTime": 0.0,
+          "magnet": 0.0,
+          "control": true,
+          "autoRun": true
+        },
+        "game": {
+          "life": 1.0,
+          "saveLives": 8,
+          "coin": 0.0,
+          "totalCoin": 116.0,
+          "distance": 8.433457,
+          "speed": 7.0,
+          "pause": false,
+          "isPlaying": true
+        },
+        "manager": {
+          "id": "74532:23808",
+          "speedMax": 18.0,
+          "speedSteps": 0,
+          "add": 0.5,
+          "every": 300.0
+        },
+        "ui": {
+          "inGame": true,
+          "pause": false,
+          "gameOver": false,
+          "win": false,
+          "bestScore": false
+        },
+        "pattern": {
+          "ready": true,
+          "normalPatterns": 9,
+          "floorRoots": [
+            32.0,
+            64.0,
+            96.0,
+            128.0,
+            160.0,
+            192.0,
+            224.0,
+            256.0
+          ]
+        }
+      },
+      "lighting": {
+        "mode": "Trilight",
+        "sky": "RGBA(0.62000, 0.65000, 0.72000, 1.00000)",
+        "equator": "RGBA(0.52000, 0.55000, 0.62000, 1.00000)",
+        "ground": "RGBA(0.35000, 0.38000, 0.46000, 1.00000)"
+      }
+    }
+  ],
+  "fixture": "Existing JumpDouble and ActivateHoverboard methods; real keyboard transitions. No source animation sampling."
+}

@@ -1,0 +1,3320 @@
+{
+  "baselineRevision": "a0f9e5e48e253cb5a3ee3c9e9c9773579b330a73",
+  "editorOnly": true,
+  "assertionCounts": {
+    "passed": 95,
+    "failed": 0,
+    "blocked": 0
+  },
+  "suites": [
+    {
+      "area": "Core gameplay",
+      "passed": 32,
+      "failed": 0,
+      "evidence": "Evidence/Santa_after_Scenario.json"
+    },
+    {
+      "area": "Nonzero progress",
+      "passed": 4,
+      "failed": 0,
+      "evidence": "Evidence/Nonzero_Progress_Verification.json"
+    },
+    {
+      "area": "Equipment and expiry",
+      "passed": 24,
+      "failed": 0,
+      "evidence": "Evidence/Extended_Feature_Results.json"
+    },
+    {
+      "area": "Variant transitions",
+      "passed": 5,
+      "failed": 0,
+      "evidence": "Evidence/Variant_Transition_Results.json"
+    },
+    {
+      "area": "Temporal run evidence",
+      "passed": 2,
+      "failed": 0,
+      "evidence": "Evidence/Motion_Frame_Results.json"
+    },
+    {
+      "area": "Navigation",
+      "passed": 20,
+      "failed": 0,
+      "evidence": "Evidence/Navigation_Results.json"
+    },
+    {
+      "area": "Save compatibility",
+      "passed": 6,
+      "failed": 0,
+      "evidence": "Evidence/Save_Compatibility_Tests.json"
+    },
+    {
+      "area": "Front and side inspection",
+      "passed": 2,
+      "failed": 0,
+      "evidence": "Evidence/Santa_Visual_Probe.json"
+    }
+  ],
+  "tests": [
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Ready remains distance zero",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "distance": 0.0,
+        "autoRun": false,
+        "prompt": true
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/0",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Ready player does not advance",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/1",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Running hides the start prompt",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/2",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Intended maximum speed remains playable",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "speed": 18.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/3",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Ordinary chaser visuals hidden without disabling catch or physics",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "visibleRenderers": 0,
+        "catchEligible": false,
+        "separation": 5.08838654
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/4",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Running camera restored after intro",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/5",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Paused running holds distance, coins and position",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "distance": 39.8737335,
+        "pausedFrames": 88
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/6",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Resume continues progress without resetting",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/7",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Revive preserves score and run coins",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "deathDistance": 43.3699532,
+        "after": 45.6991425,
+        "deathCoins": 0.0,
+        "afterCoins": 0.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/8",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Revive restores protected running and consumes one stored life",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "livesBefore": 9,
+        "livesAfter": 8
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/9",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Jump and landing retain the original capsule",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "peak": 1.55640984
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/10",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Roll recovers with unchanged capsule",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/11",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Lane left",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/12",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Lane centre",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/13",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Lane right",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/14",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Lane return",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/15",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "restart creates fresh gameplay instances",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "oldId": "62461:22784",
+        "newId": "110077:5376",
+        "scene": "GameSceneinfintyRunner"
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/16",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Restart 1 returns to zero-distance Ready",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "iteration": 1,
+        "distance": 0.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/17",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "restart creates fresh gameplay instances",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "oldId": "110077:5376",
+        "newId": "114398:2816",
+        "scene": "GameSceneinfintyRunner"
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/18",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Restart 2 returns to zero-distance Ready",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": {
+        "iteration": 2,
+        "distance": 0.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/19",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Paused Ready and its resume remain at zero",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/20",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Chaser still pursues while visually hidden",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/21",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Stumble restores the chaser presentation",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/22",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Stumble presentation returns to the same running camera",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/23",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Original pursuit contact still catches the player",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/24",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Shield behaviour and mount retained",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/25",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Coin pickup behaviour retained",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/26",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Magnet behaviour and RightHand mount retained",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/27",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Selected board remains fitted and active",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/28",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Sprint bike keeps its original behaviour",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/29",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Jetpack remains attached and active",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/30",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Core gameplay",
+      "stateOrTransition": "Santa mesh, own Avatar and controller integrated",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Keyboard/pointer input, original pickup/obstacle fixtures and production handlers",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_after_Scenario.json#/checks/31",
+      "script": "Tools/CharacterScenario.cs"
+    },
+    {
+      "area": "Nonzero progress",
+      "stateOrTransition": "Nonzero score and coin remain fixed while paused",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Positive distance and collected coin across pause/resume and failure/revive",
+      "observation": {
+        "distance": 13.0018225,
+        "coin": 1.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Nonzero_Progress_Verification.json#/checks/0",
+      "script": "Tools/VerifyNonzeroProgress.cs"
+    },
+    {
+      "area": "Nonzero progress",
+      "stateOrTransition": "Resume keeps nonzero progress",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Positive distance and collected coin across pause/resume and failure/revive",
+      "observation": {
+        "distance": 14.4761667,
+        "coin": 1.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Nonzero_Progress_Verification.json#/checks/1",
+      "script": "Tools/VerifyNonzeroProgress.cs"
+    },
+    {
+      "area": "Nonzero progress",
+      "stateOrTransition": "Revive retains positive score and coin count",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Positive distance and collected coin across pause/resume and failure/revive",
+      "observation": {
+        "deathDistance": 16.2584381,
+        "deathCoins": 1.0,
+        "afterDistance": 18.45903,
+        "afterCoins": 1.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Nonzero_Progress_Verification.json#/checks/2",
+      "script": "Tools/VerifyNonzeroProgress.cs"
+    },
+    {
+      "area": "Nonzero progress",
+      "stateOrTransition": "Revive protection, stored-life charge and prompt stay correct",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Positive distance and collected coin across pause/resume and failure/revive",
+      "observation": {
+        "beforeLives": 3,
+        "afterLives": 2
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Nonzero_Progress_Verification.json#/checks/3",
+      "script": "Tools/VerifyNonzeroProgress.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Jump activates through pickup",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/0",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Jump expires through original timer",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/1",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Multiply activates through pickup",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/2",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Multiply expires through original timer",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/3",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Magnet activates through pickup",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/4",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Magnet expires through original timer",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/5",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Shield activates through pickup",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/6",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Item_Shield expires through original timer",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/7",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 0 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/8",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 1 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 1
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/9",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 2 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 2
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/10",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 3 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 3
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/11",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 4 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 4
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/12",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 5 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 5
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/13",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 6 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 6
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/14",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 7 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 7
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/15",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 8 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 8
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/16",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Board variant 9 activates exactly once",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "index": 9
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/17",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Bike mount active during sprint",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/18",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Bike expiry returns Santa to normal ground running",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": {
+        "speed": 7.5
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/19",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Jetpack enters actual bonus route",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/20",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Bonus expiry returns Santa and original equipment to normal route",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/21",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Paused UI does not leak lane/jump input",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/22",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Equipment and expiry",
+      "stateOrTransition": "Pause resumes current Santa instance",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Original item prefab collisions; temporary instance durations shortened for timer expiry",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Extended_Feature_Results.json#/checks/23",
+      "script": "Tools/ExtendedFeatures.cs"
+    },
+    {
+      "area": "Variant transitions",
+      "stateOrTransition": "Double jump enters existing second-jump state",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real W/S keyboard transitions after existing JumpDouble/ActivateHoverboard methods",
+      "observation": {
+        "first": 1.09942448,
+        "second": 3.87601,
+        "state": 2010229048
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Variant_Transition_Results.json#/checks/0",
+      "script": "Tools/VerifyVariantTransitions.cs"
+    },
+    {
+      "area": "Variant transitions",
+      "stateOrTransition": "Double jump lands with Santa still visible",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real W/S keyboard transitions after existing JumpDouble/ActivateHoverboard methods",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Variant_Transition_Results.json#/checks/1",
+      "script": "Tools/VerifyVariantTransitions.cs"
+    },
+    {
+      "area": "Variant transitions",
+      "stateOrTransition": "Board jump uses the original board state",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real W/S keyboard transitions after existing JumpDouble/ActivateHoverboard methods",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Variant_Transition_Results.json#/checks/2",
+      "script": "Tools/VerifyVariantTransitions.cs"
+    },
+    {
+      "area": "Variant transitions",
+      "stateOrTransition": "Board roll uses the original board state",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real W/S keyboard transitions after existing JumpDouble/ActivateHoverboard methods",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Variant_Transition_Results.json#/checks/3",
+      "script": "Tools/VerifyVariantTransitions.cs"
+    },
+    {
+      "area": "Variant transitions",
+      "stateOrTransition": "Board roll returns to running",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real W/S keyboard transitions after existing JumpDouble/ActivateHoverboard methods",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Variant_Transition_Results.json#/checks/4",
+      "script": "Tools/VerifyVariantTransitions.cs"
+    },
+    {
+      "area": "Temporal run evidence",
+      "stateOrTransition": "normal actual running cycles visible",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real Space/A input; advancing frames at speed 7 and 18",
+      "observation": {
+        "firstFrame": 6962,
+        "lastFrame": 7143,
+        "elapsedGameTime": 3.11055374,
+        "framesCaptured": 29,
+        "speed": 7.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Motion_Frame_Results.json#/checks/0",
+      "script": "Tools/RecordMotion.cs"
+    },
+    {
+      "area": "Temporal run evidence",
+      "stateOrTransition": "maximum actual running cycles visible",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real Space/A input; advancing frames at speed 7 and 18",
+      "observation": {
+        "firstFrame": 7251,
+        "lastFrame": 7427,
+        "elapsedGameTime": 3.11174,
+        "framesCaptured": 28,
+        "speed": 18.0
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Motion_Frame_Results.json#/checks/1",
+      "script": "Tools/RecordMotion.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner default preview uses Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/0",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner actual hero preview renders Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/1",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner generated shop card displays Santa portrait",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": {
+        "scrollFixture": "Existing horizontal scroll moved to first card for capture; no layout source change"
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/2",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner selection portrait is Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/3",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner launches one Santa gameplay controller",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/4",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleInfintyRunner returns through existing pause exit",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/5",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy default preview uses Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/6",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy actual hero preview renders Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/7",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy generated shop card displays Santa portrait",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": {
+        "scrollFixture": "Existing horizontal scroll moved to first card for capture; no layout source change"
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/8",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy selection portrait is Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/9",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy launches one Santa gameplay controller",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/10",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleNoEnemy returns through existing pause exit",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/11",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene default preview uses Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/12",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene actual hero preview renders Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/13",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene generated shop card displays Santa portrait",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": {
+        "scrollFixture": "Existing horizontal scroll moved to first card for capture; no layout source change"
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/14",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene selection portrait is Santa",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/15",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene launches one Santa gameplay controller",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/16",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "TitleScene returns through existing pause exit",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/17",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "Existing best-score panel uses Santa result preview",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/18",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Navigation",
+      "stateOrTransition": "Existing win/best-score flow displays Santa preview",
+      "status": "passed",
+      "scenes": [
+        "GamePlayCurvedVariant1",
+        "GameSceneNoEnemy",
+        "GameSceneinfintyRunner",
+        "Menu",
+        "TitleInfintyRunner",
+        "TitleNoEnemy",
+        "TitleScene"
+      ],
+      "trigger": "Actual pointer/raycast clicks through three routes; first shop card scrolled into view; controlled level-win threshold fixture",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Navigation_Results.json#/checks/19",
+      "script": "Tools/VerifyNavigation.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Legacy ID-0 ownership migrates",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/0",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Invalid selection maps to Santa ID 0",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/1",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Migration is idempotent",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/2",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Existing destination ownership is preserved",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/3",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Valid alternative roster selection is preserved",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/4",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Save compatibility",
+      "stateOrTransition": "Economy and best score are untouched",
+      "status": "passed",
+      "scenes": [
+        "Stopped Editor"
+      ],
+      "trigger": "Temporary ownership/selection keys, restored in finally",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": null,
+      "evidence": "Evidence/Save_Compatibility_Tests.json#/checks/5",
+      "script": "Tools/VerifySaveCompatibility.cs"
+    },
+    {
+      "area": "Front and side inspection",
+      "stateOrTransition": "Live Santa human scale matches runner",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real running pose; temporary inspection camera positions restored",
+      "observation": {
+        "humanScale": 0.6922584
+      },
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_Visual_Probe.json#/checks/0",
+      "script": "Tools/VisualProbe.cs"
+    },
+    {
+      "area": "Front and side inspection",
+      "stateOrTransition": "Santa skin is visible",
+      "status": "passed",
+      "scenes": [
+        "GameSceneinfintyRunner"
+      ],
+      "trigger": "Real running pose; temporary inspection camera positions restored",
+      "observation": "Named condition in the linked test script evaluated true.",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "evidence": "Evidence/Santa_Visual_Probe.json#/checks/1",
+      "script": "Tools/VisualProbe.cs"
+    }
+  ],
+  "observedCapturedStates": [
+    {
+      "suite": "Core gameplay",
+      "label": "ready",
+      "frame": 1026,
+      "state": "Idle",
+      "shortNameHash": 2081823275,
+      "normalizedTime": 0.6273816,
+      "evidence": "Evidence/Screenshots/after_ready.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "normal_run",
+      "frame": 1208,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.6150546,
+      "evidence": "Evidence/Screenshots/after_normal_run.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "maximum_speed",
+      "frame": 1267,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.7870892,
+      "evidence": "Evidence/Screenshots/after_maximum_speed.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "failure",
+      "frame": 1504,
+      "state": "IsCatch",
+      "shortNameHash": 62993350,
+      "normalizedTime": 0.165820628,
+      "evidence": "Evidence/Screenshots/after_failure.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "revived",
+      "frame": 1546,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.496537149,
+      "evidence": "Evidence/Screenshots/after_revived.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "jump_airborne",
+      "frame": 1555,
+      "state": "Jump",
+      "shortNameHash": 125937960,
+      "normalizedTime": 0.129642874,
+      "evidence": "Evidence/Screenshots/after_jump_airborne.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "slide",
+      "frame": 1602,
+      "state": "Sliding",
+      "shortNameHash": -1078995872,
+      "normalizedTime": 0.178237766,
+      "evidence": "Evidence/Screenshots/after_slide.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "restart_1_ready",
+      "frame": 2131,
+      "state": "Idle",
+      "shortNameHash": 2081823275,
+      "normalizedTime": 0.4574143,
+      "evidence": "Evidence/Screenshots/after_restart_1_ready.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "restart_2_ready",
+      "frame": 2556,
+      "state": "Idle",
+      "shortNameHash": 2081823275,
+      "normalizedTime": 0.459412277,
+      "evidence": "Evidence/Screenshots/after_restart_2_ready.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "stumble",
+      "frame": 2822,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.90645957,
+      "evidence": "Evidence/Screenshots/after_stumble.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "catch",
+      "frame": 2994,
+      "state": "IsCatch",
+      "shortNameHash": 62993350,
+      "normalizedTime": 0.0346948765,
+      "evidence": "Evidence/Screenshots/after_catch.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "shield_magnet",
+      "frame": 3147,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.877917,
+      "evidence": "Evidence/Screenshots/after_shield_magnet.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "board",
+      "frame": 3302,
+      "state": "HoverBoardRum",
+      "shortNameHash": -1577330694,
+      "normalizedTime": 0.302375734,
+      "evidence": "Evidence/Screenshots/after_board.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "sprint",
+      "frame": 3439,
+      "state": "HoverLoop",
+      "shortNameHash": -30236099,
+      "normalizedTime": 0.373350322,
+      "evidence": "Evidence/Screenshots/after_sprint.png"
+    },
+    {
+      "suite": "Core gameplay",
+      "label": "jetpack",
+      "frame": 3674,
+      "state": "IsSpecialRum",
+      "shortNameHash": -987735143,
+      "normalizedTime": 1.48853374,
+      "evidence": "Evidence/Screenshots/after_jetpack.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_Item_Jump",
+      "frame": 3320,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.658786952,
+      "evidence": "Evidence/Screenshots/after_extra_Item_Jump.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_Item_Multiply",
+      "frame": 3532,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.673383832,
+      "evidence": "Evidence/Screenshots/after_extra_Item_Multiply.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_Item_Magnet",
+      "frame": 3745,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.68002224,
+      "evidence": "Evidence/Screenshots/after_extra_Item_Magnet.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_Item_Shield",
+      "frame": 3958,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.711328149,
+      "evidence": "Evidence/Screenshots/after_extra_Item_Shield.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_board_0",
+      "frame": 4159,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.400626361,
+      "evidence": "Evidence/Screenshots/after_extra_board_0.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_board_5",
+      "frame": 4200,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.206798136,
+      "evidence": "Evidence/Screenshots/after_extra_board_5.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_board_9",
+      "frame": 4231,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.430354953,
+      "evidence": "Evidence/Screenshots/after_extra_board_9.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_bike",
+      "frame": 4449,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.0,
+      "evidence": "Evidence/Screenshots/after_extra_bike.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_bike_return",
+      "frame": 4634,
+      "state": "Floating",
+      "shortNameHash": 281388118,
+      "normalizedTime": 0.8658641,
+      "evidence": "Evidence/Screenshots/after_extra_bike_return.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_bonus_enter",
+      "frame": 4818,
+      "state": "GetItemSpecial",
+      "shortNameHash": -799515336,
+      "normalizedTime": 0.496942967,
+      "evidence": "Evidence/Screenshots/after_extra_bonus_enter.png"
+    },
+    {
+      "suite": "Equipment and expiry",
+      "label": "extra_bonus_return",
+      "frame": 5131,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.523631454,
+      "evidence": "Evidence/Screenshots/after_extra_bonus_return.png"
+    },
+    {
+      "suite": "Variant transitions",
+      "label": "variant_double_jump",
+      "frame": 4245,
+      "state": "JumpSecond",
+      "shortNameHash": 2010229048,
+      "normalizedTime": 0.145627081,
+      "evidence": "Evidence/Screenshots/after_variant_double_jump.png"
+    },
+    {
+      "suite": "Variant transitions",
+      "label": "variant_board_jump",
+      "frame": 4450,
+      "state": "HoverBoardJump",
+      "shortNameHash": 1248002324,
+      "normalizedTime": 0.14494583,
+      "evidence": "Evidence/Screenshots/after_variant_board_jump.png"
+    },
+    {
+      "suite": "Variant transitions",
+      "label": "variant_board_roll",
+      "frame": 4495,
+      "state": "HoverBoardScroll",
+      "shortNameHash": 1095050354,
+      "normalizedTime": 0.162359968,
+      "evidence": "Evidence/Screenshots/after_variant_board_roll.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_000",
+      "frame": 6962,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.227100164,
+      "evidence": "Evidence/Screenshots/after_motion_normal_000.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_001",
+      "frame": 6969,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.4302333,
+      "evidence": "Evidence/Screenshots/after_motion_normal_001.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_002",
+      "frame": 6976,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.628676534,
+      "evidence": "Evidence/Screenshots/after_motion_normal_002.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_003",
+      "frame": 6983,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.8131816,
+      "evidence": "Evidence/Screenshots/after_motion_normal_003.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_004",
+      "frame": 6989,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.998342156,
+      "evidence": "Evidence/Screenshots/after_motion_normal_004.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_005",
+      "frame": 6995,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.429256678,
+      "evidence": "Evidence/Screenshots/after_motion_normal_005.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_006",
+      "frame": 7002,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.620696664,
+      "evidence": "Evidence/Screenshots/after_motion_normal_006.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_007",
+      "frame": 7007,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.7938311,
+      "evidence": "Evidence/Screenshots/after_motion_normal_007.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_008",
+      "frame": 7013,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.96869874,
+      "evidence": "Evidence/Screenshots/after_motion_normal_008.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_009",
+      "frame": 7020,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.15534627,
+      "evidence": "Evidence/Screenshots/after_motion_normal_009.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_010",
+      "frame": 7027,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.6047339,
+      "evidence": "Evidence/Screenshots/after_motion_normal_010.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_011",
+      "frame": 7033,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.762498,
+      "evidence": "Evidence/Screenshots/after_motion_normal_011.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_012",
+      "frame": 7039,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.943293869,
+      "evidence": "Evidence/Screenshots/after_motion_normal_012.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_013",
+      "frame": 7046,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.12685275,
+      "evidence": "Evidence/Screenshots/after_motion_normal_013.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_014",
+      "frame": 7053,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5952052,
+      "evidence": "Evidence/Screenshots/after_motion_normal_014.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_015",
+      "frame": 7060,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.790670753,
+      "evidence": "Evidence/Screenshots/after_motion_normal_015.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_016",
+      "frame": 7067,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.9951967,
+      "evidence": "Evidence/Screenshots/after_motion_normal_016.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_017",
+      "frame": 7072,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.419500917,
+      "evidence": "Evidence/Screenshots/after_motion_normal_017.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_018",
+      "frame": 7078,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.588984132,
+      "evidence": "Evidence/Screenshots/after_motion_normal_018.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_019",
+      "frame": 7085,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.788318336,
+      "evidence": "Evidence/Screenshots/after_motion_normal_019.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_020",
+      "frame": 7091,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.9567445,
+      "evidence": "Evidence/Screenshots/after_motion_normal_020.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_021",
+      "frame": 7097,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.11478484,
+      "evidence": "Evidence/Screenshots/after_motion_normal_021.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_022",
+      "frame": 7103,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5449138,
+      "evidence": "Evidence/Screenshots/after_motion_normal_022.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_023",
+      "frame": 7109,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.719684839,
+      "evidence": "Evidence/Screenshots/after_motion_normal_023.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_024",
+      "frame": 7116,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.92052567,
+      "evidence": "Evidence/Screenshots/after_motion_normal_024.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_025",
+      "frame": 7122,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.09643018,
+      "evidence": "Evidence/Screenshots/after_motion_normal_025.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_026",
+      "frame": 7128,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5107215,
+      "evidence": "Evidence/Screenshots/after_motion_normal_026.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_027",
+      "frame": 7135,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.6922557,
+      "evidence": "Evidence/Screenshots/after_motion_normal_027.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_normal_028",
+      "frame": 7141,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.861977458,
+      "evidence": "Evidence/Screenshots/after_motion_normal_028.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_000",
+      "frame": 7251,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.2505495,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_000.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_001",
+      "frame": 7257,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.422749162,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_001.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_002",
+      "frame": 7263,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5826402,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_002.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_003",
+      "frame": 7270,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.779880345,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_003.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_004",
+      "frame": 7277,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.9716449,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_004.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_005",
+      "frame": 7284,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.16486073,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_005.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_006",
+      "frame": 7291,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.6062306,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_006.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_007",
+      "frame": 7297,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.775989,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_007.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_008",
+      "frame": 7303,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.956206,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_008.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_009",
+      "frame": 7309,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.12432611,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_009.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_010",
+      "frame": 7315,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5520195,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_010.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_011",
+      "frame": 7321,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.7309904,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_011.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_012",
+      "frame": 7328,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.926349,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_012.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_013",
+      "frame": 7334,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.11283469,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_013.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_014",
+      "frame": 7340,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5264067,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_014.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_015",
+      "frame": 7346,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.702103257,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_015.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_016",
+      "frame": 7351,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.8706236,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_016.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_017",
+      "frame": 7355,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.04249072,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_017.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_018",
+      "frame": 7361,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.455696136,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_018.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_019",
+      "frame": 7374,
+      "state": "Left",
+      "shortNameHash": -631945130,
+      "normalizedTime": 0.296719939,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_019.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_020",
+      "frame": 7380,
+      "state": "Left",
+      "shortNameHash": -631945130,
+      "normalizedTime": 0.52102226,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_020.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_021",
+      "frame": 7386,
+      "state": "Left",
+      "shortNameHash": -631945130,
+      "normalizedTime": 0.736801565,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_021.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_022",
+      "frame": 7391,
+      "state": "Left",
+      "shortNameHash": -631945130,
+      "normalizedTime": 0.939469755,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_022.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_023",
+      "frame": 7397,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.5440832,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_023.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_024",
+      "frame": 7404,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.7311568,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_024.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_025",
+      "frame": 7411,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.92160517,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_025.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_026",
+      "frame": 7417,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 1.10080135,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_026.png"
+    },
+    {
+      "suite": "Temporal run evidence",
+      "label": "motion_maximum_027",
+      "frame": 7424,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.550751269,
+      "evidence": "Evidence/Screenshots/after_motion_maximum_027.png"
+    },
+    {
+      "suite": "Front and side inspection",
+      "label": "ready",
+      "frame": 7585,
+      "state": "Idle",
+      "shortNameHash": 2081823275,
+      "normalizedTime": 0.162998632,
+      "evidence": "Evidence/Screenshots/after_ready.png"
+    },
+    {
+      "suite": "Front and side inspection",
+      "label": "normal_run",
+      "frame": 7771,
+      "state": "Rum",
+      "shortNameHash": -248335462,
+      "normalizedTime": 0.6587961,
+      "evidence": "Evidence/Screenshots/after_normal_run.png"
+    }
+  ],
+  "temporalFrames": [
+    {
+      "mode": "normal",
+      "index": 0,
+      "frame": 6962,
+      "time": 42.4068871,
+      "state": 1470200291,
+      "normalizedTime": 0.227100164,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 33.4953)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-0.0004, 0.5251, 33.4747)",
+      "leftHand": "(-0.3007, 0.8875, 33.5036)",
+      "rightHand": "(0.1626, 0.6014, 33.7762)"
+    },
+    {
+      "mode": "normal",
+      "index": 1,
+      "frame": 6969,
+      "time": 42.5286064,
+      "state": 1470200291,
+      "normalizedTime": 0.4302333,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 34.3473)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0055, 0.5484, 34.3154)",
+      "leftHand": "(-0.2751, 0.9094, 34.1720)",
+      "rightHand": "(-0.0094, 0.6554, 34.7098)"
+    },
+    {
+      "mode": "normal",
+      "index": 2,
+      "frame": 6976,
+      "time": 42.63898,
+      "state": 1470200291,
+      "normalizedTime": 0.628676534,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 35.1200)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0203, 0.5350, 35.0973)",
+      "leftHand": "(-0.1917, 0.6390, 35.1683)",
+      "rightHand": "(0.1985, 0.6173, 35.3045)"
+    },
+    {
+      "mode": "normal",
+      "index": 3,
+      "frame": 6983,
+      "time": 42.7567749,
+      "state": 1470200291,
+      "normalizedTime": 0.8131816,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 35.9445)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0323, 0.5374, 35.9219)",
+      "leftHand": "(-0.0863, 0.6407, 36.2524)",
+      "rightHand": "(0.3549, 0.7527, 35.8991)"
+    },
+    {
+      "mode": "normal",
+      "index": 4,
+      "frame": 6989,
+      "time": 42.8619728,
+      "state": 1470200291,
+      "normalizedTime": 0.998342156,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 36.6809)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0139, 0.5525, 36.6589)",
+      "leftHand": "(-0.2848, 0.7834, 36.8544)",
+      "rightHand": "(0.2949, 0.6043, 36.8249)"
+    },
+    {
+      "mode": "normal",
+      "index": 5,
+      "frame": 6995,
+      "time": 42.9766045,
+      "state": 1470200291,
+      "normalizedTime": 0.429256678,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 37.4833)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0054, 0.5483, 37.4514)",
+      "leftHand": "(-0.2754, 0.9099, 37.3086)",
+      "rightHand": "(-0.0089, 0.6555, 37.8459)"
+    },
+    {
+      "mode": "normal",
+      "index": 6,
+      "frame": 7002,
+      "time": 43.09248,
+      "state": 1470200291,
+      "normalizedTime": 0.620696664,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 38.2945)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0195, 0.5365, 38.2714)",
+      "leftHand": "(-0.1972, 0.6477, 38.3206)",
+      "rightHand": "(0.1820, 0.6120, 38.4953)"
+    },
+    {
+      "mode": "normal",
+      "index": 7,
+      "frame": 7007,
+      "time": 43.1927834,
+      "state": 1470200291,
+      "normalizedTime": 0.7938311,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 38.9966)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0323, 0.5333, 38.9748)",
+      "leftHand": "(-0.0843, 0.6375, 39.3006)",
+      "rightHand": "(0.3514, 0.7583, 38.9585)"
+    },
+    {
+      "mode": "normal",
+      "index": 8,
+      "frame": 7013,
+      "time": 43.2960434,
+      "state": 1470200291,
+      "normalizedTime": 0.96869874,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 39.7194)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0175, 0.5521, 39.6979)",
+      "leftHand": "(-0.2525, 0.7452, 39.9340)",
+      "rightHand": "(0.3168, 0.6130, 39.8112)"
+    },
+    {
+      "mode": "normal",
+      "index": 9,
+      "frame": 7020,
+      "time": 43.4139824,
+      "state": 1470200291,
+      "normalizedTime": 1.15534627,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 40.5450)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0034, 0.5455, 40.5142)",
+      "leftHand": "(-0.2850, 0.9188, 40.3899)",
+      "rightHand": "(0.0127, 0.6545, 40.9076)"
+    },
+    {
+      "mode": "normal",
+      "index": 10,
+      "frame": 7027,
+      "time": 43.5253372,
+      "state": 1470200291,
+      "normalizedTime": 0.6047339,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 41.3245)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0180, 0.5396, 41.3009)",
+      "leftHand": "(-0.2091, 0.6686, 41.3088)",
+      "rightHand": "(0.1491, 0.6055, 41.5564)"
+    },
+    {
+      "mode": "normal",
+      "index": 11,
+      "frame": 7033,
+      "time": 43.62722,
+      "state": 1470200291,
+      "normalizedTime": 0.762498,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 42.0377)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0314, 0.5265, 42.0170)",
+      "leftHand": "(-0.0903, 0.6293, 42.3241)",
+      "rightHand": "(0.3391, 0.7501, 42.0216)"
+    },
+    {
+      "mode": "normal",
+      "index": 12,
+      "frame": 7039,
+      "time": 43.7279129,
+      "state": 1470200291,
+      "normalizedTime": 0.943293869,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 42.7425)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0211, 0.5525, 42.7208)",
+      "leftHand": "(-0.2196, 0.7136, 42.9875)",
+      "rightHand": "(0.3337, 0.6312, 42.7921)"
+    },
+    {
+      "mode": "normal",
+      "index": 13,
+      "frame": 7046,
+      "time": 43.847374,
+      "state": 1470200291,
+      "normalizedTime": 1.12685275,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 43.5787)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0021, 0.5428, 43.5500)",
+      "leftHand": "(-0.3002, 0.9151, 43.4633)",
+      "rightHand": "(0.0562, 0.6451, 43.9318)"
+    },
+    {
+      "mode": "normal",
+      "index": 14,
+      "frame": 7053,
+      "time": 43.98018,
+      "state": 1470200291,
+      "normalizedTime": 0.5952052,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 44.5084)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0172, 0.5417, 44.4846)",
+      "leftHand": "(-0.2181, 0.6835, 44.4701)",
+      "rightHand": "(0.1306, 0.6042, 44.7582)"
+    },
+    {
+      "mode": "normal",
+      "index": 15,
+      "frame": 7060,
+      "time": 44.096447,
+      "state": 1470200291,
+      "normalizedTime": 0.790670753,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 45.3222)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0323, 0.5325, 45.3007)",
+      "leftHand": "(-0.0842, 0.6368, 45.6254)",
+      "rightHand": "(0.3505, 0.7587, 45.2857)"
+    },
+    {
+      "mode": "normal",
+      "index": 16,
+      "frame": 7067,
+      "time": 44.2095375,
+      "state": 1470200291,
+      "normalizedTime": 0.9951967,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 46.1139)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0143, 0.5525, 46.0919)",
+      "leftHand": "(-0.2817, 0.7792, 46.2922)",
+      "rightHand": "(0.2976, 0.6049, 46.2521)"
+    },
+    {
+      "mode": "normal",
+      "index": 17,
+      "frame": 7072,
+      "time": 44.314846,
+      "state": 1470200291,
+      "normalizedTime": 0.419500917,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 46.8510)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0045, 0.5472, 46.8194)",
+      "leftHand": "(-0.2781, 0.9148, 46.6814)",
+      "rightHand": "(-0.0035, 0.6560, 47.2144)"
+    },
+    {
+      "mode": "normal",
+      "index": 18,
+      "frame": 7078,
+      "time": 44.4258652,
+      "state": 1470200291,
+      "normalizedTime": 0.588984132,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 47.6282)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0167, 0.5429, 47.6042)",
+      "leftHand": "(-0.2232, 0.6941, 47.5752)",
+      "rightHand": "(0.1181, 0.6041, 47.8891)"
+    },
+    {
+      "mode": "normal",
+      "index": 19,
+      "frame": 7085,
+      "time": 44.53499,
+      "state": 1470200291,
+      "normalizedTime": 0.788318336,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 48.3920)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0323, 0.5319, 48.3706)",
+      "leftHand": "(-0.0842, 0.6363, 48.6945)",
+      "rightHand": "(0.3498, 0.7589, 48.3566)"
+    },
+    {
+      "mode": "normal",
+      "index": 20,
+      "frame": 7091,
+      "time": 44.6379967,
+      "state": 1470200291,
+      "normalizedTime": 0.9567445,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 49.1131)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0192, 0.5524, 49.0915)",
+      "leftHand": "(-0.2373, 0.7296, 49.3430)",
+      "rightHand": "(0.3255, 0.6210, 49.1841)"
+    },
+    {
+      "mode": "normal",
+      "index": 21,
+      "frame": 7097,
+      "time": 44.73721,
+      "state": 1470200291,
+      "normalizedTime": 1.11478484,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 49.8076)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0020, 0.5419, 49.7798)",
+      "leftHand": "(-0.3059, 0.9087, 49.7124)",
+      "rightHand": "(0.0773, 0.6388, 50.1525)"
+    },
+    {
+      "mode": "normal",
+      "index": 22,
+      "frame": 7103,
+      "time": 44.8385162,
+      "state": 1470200291,
+      "normalizedTime": 0.5449138,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 50.5167)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0138, 0.5494, 50.4877)",
+      "leftHand": "(-0.2433, 0.7780, 50.3743)",
+      "rightHand": "(0.0343, 0.6172, 50.8346)"
+    },
+    {
+      "mode": "normal",
+      "index": 23,
+      "frame": 7109,
+      "time": 44.95227,
+      "state": 1470200291,
+      "normalizedTime": 0.719684839,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 51.3130)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0288, 0.5218, 51.2932)",
+      "leftHand": "(-0.1075, 0.6173, 51.5603)",
+      "rightHand": "(0.3138, 0.7172, 51.3336)"
+    },
+    {
+      "mode": "normal",
+      "index": 24,
+      "frame": 7116,
+      "time": 45.0636139,
+      "state": 1470200291,
+      "normalizedTime": 0.92052567,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 52.0924)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0238, 0.5512, 52.0705)",
+      "leftHand": "(-0.1888, 0.6892, 52.3583)",
+      "rightHand": "(0.3411, 0.6499, 52.1088)"
+    },
+    {
+      "mode": "normal",
+      "index": 25,
+      "frame": 7122,
+      "time": 45.16917,
+      "state": 1470200291,
+      "normalizedTime": 1.09643018,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 52.8313)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0022, 0.5411, 52.8051)",
+      "leftHand": "(-0.3133, 0.8972, 52.7695)",
+      "rightHand": "(0.1100, 0.6286, 53.1608)"
+    },
+    {
+      "mode": "normal",
+      "index": 26,
+      "frame": 7128,
+      "time": 45.2686577,
+      "state": 1470200291,
+      "normalizedTime": 0.5107215,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 53.5277)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0117, 0.5514, 53.4966)",
+      "leftHand": "(-0.2551, 0.8342, 53.3518)",
+      "rightHand": "(-0.0042, 0.6338, 53.8691)"
+    },
+    {
+      "mode": "normal",
+      "index": 27,
+      "frame": 7135,
+      "time": 45.3848839,
+      "state": 1470200291,
+      "normalizedTime": 0.6922557,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 54.3413)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0263, 0.5244, 54.3210)",
+      "leftHand": "(-0.1327, 0.6129, 54.5405)",
+      "rightHand": "(0.2911, 0.6830, 54.4044)"
+    },
+    {
+      "mode": "normal",
+      "index": 28,
+      "frame": 7141,
+      "time": 45.48638,
+      "state": 1470200291,
+      "normalizedTime": 0.861977458,
+      "speed": 7.0,
+      "position": "(0.0000, 0.0300, 55.0518)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0301, 0.5457, 55.0284)",
+      "leftHand": "(-0.1158, 0.6513, 55.3535)",
+      "rightHand": "(0.3523, 0.7127, 55.0105)"
+    },
+    {
+      "mode": "maximum",
+      "index": 0,
+      "frame": 7251,
+      "time": 47.749424,
+      "state": 1470200291,
+      "normalizedTime": 0.2505495,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 33.3328)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-0.0016, 0.5261, 33.3112)",
+      "leftHand": "(-0.3019, 0.9025, 33.3140)",
+      "rightHand": "(0.1430, 0.6120, 33.6352)"
+    },
+    {
+      "mode": "maximum",
+      "index": 1,
+      "frame": 7257,
+      "time": 47.8530922,
+      "state": 1470200291,
+      "normalizedTime": 0.422749162,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 35.1989)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0048, 0.5475, 35.1672)",
+      "leftHand": "(-0.2772, 0.9132, 35.0275)",
+      "rightHand": "(-0.0053, 0.6558, 35.5620)"
+    },
+    {
+      "mode": "maximum",
+      "index": 2,
+      "frame": 7263,
+      "time": 47.9554825,
+      "state": 1470200291,
+      "normalizedTime": 0.5826402,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 37.0419)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0163, 0.5441, 37.0171)",
+      "leftHand": "(-0.2276, 0.7056, 36.9735)",
+      "rightHand": "(0.1051, 0.6045, 37.3131)"
+    },
+    {
+      "mode": "maximum",
+      "index": 3,
+      "frame": 7270,
+      "time": 48.073925,
+      "state": 1470200291,
+      "normalizedTime": 0.779880345,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 39.1739)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0321, 0.5297, 39.1528)",
+      "leftHand": "(-0.0843, 0.6344, 39.4733)",
+      "rightHand": "(0.3470, 0.7591, 39.1427)"
+    },
+    {
+      "mode": "maximum",
+      "index": 4,
+      "frame": 7277,
+      "time": 48.1905,
+      "state": 1470200291,
+      "normalizedTime": 0.9716449,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 41.2722)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0171, 0.5520, 41.2507)",
+      "leftHand": "(-0.2562, 0.7493, 41.4828)",
+      "rightHand": "(0.3145, 0.6112, 41.3693)"
+    },
+    {
+      "mode": "maximum",
+      "index": 5,
+      "frame": 7284,
+      "time": 48.3060074,
+      "state": 1470200291,
+      "normalizedTime": 1.16486073,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 43.3514)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0041, 0.5467, 43.3200)",
+      "leftHand": "(-0.2798, 0.9168, 43.1853)",
+      "rightHand": "(0.0004, 0.6559, 43.7149)"
+    },
+    {
+      "mode": "maximum",
+      "index": 6,
+      "frame": 7291,
+      "time": 48.41452,
+      "state": 1470200291,
+      "normalizedTime": 0.6062306,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 45.3046)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0181, 0.5392, 45.2810)",
+      "leftHand": "(-0.2076, 0.6664, 45.2925)",
+      "rightHand": "(0.1519, 0.6058, 45.5337)"
+    },
+    {
+      "mode": "maximum",
+      "index": 7,
+      "frame": 7297,
+      "time": 48.5186958,
+      "state": 1470200291,
+      "normalizedTime": 0.775989,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 47.1797)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0320, 0.5289, 47.1588)",
+      "leftHand": "(-0.0850, 0.6334, 47.4770)",
+      "rightHand": "(0.3455, 0.7581, 47.1512)"
+    },
+    {
+      "mode": "maximum",
+      "index": 8,
+      "frame": 7303,
+      "time": 48.6243324,
+      "state": 1470200291,
+      "normalizedTime": 0.956206,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 49.0812)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0193, 0.5524, 49.0597)",
+      "leftHand": "(-0.2366, 0.7290, 49.3119)",
+      "rightHand": "(0.3259, 0.6214, 49.1514)"
+    },
+    {
+      "mode": "maximum",
+      "index": 9,
+      "frame": 7309,
+      "time": 48.7254333,
+      "state": 1470200291,
+      "normalizedTime": 1.12432611,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 50.9010)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0021, 0.5426, 50.8726)",
+      "leftHand": "(-0.3014, 0.9138, 50.7897)",
+      "rightHand": "(0.0606, 0.6438, 51.2526)"
+    },
+    {
+      "mode": "maximum",
+      "index": 10,
+      "frame": 7315,
+      "time": 48.8305664,
+      "state": 1470200291,
+      "normalizedTime": 0.5520195,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 52.7934)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0142, 0.5489, 52.7648)",
+      "leftHand": "(-0.2403, 0.7674, 52.6587)",
+      "rightHand": "(0.0424, 0.6146, 53.1058)"
+    },
+    {
+      "mode": "maximum",
+      "index": 11,
+      "frame": 7321,
+      "time": 48.9459229,
+      "state": 1470200291,
+      "normalizedTime": 0.7309904,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 54.8699)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0295, 0.5223, 54.8499)",
+      "leftHand": "(-0.1021, 0.6200, 55.1287)",
+      "rightHand": "(0.3207, 0.7267, 54.8802)"
+    },
+    {
+      "mode": "maximum",
+      "index": 12,
+      "frame": 7328,
+      "time": 49.05701,
+      "state": 1470200291,
+      "normalizedTime": 0.926349,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 56.8694)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0231, 0.5516, 56.8477)",
+      "leftHand": "(-0.1966, 0.6949, 57.1306)",
+      "rightHand": "(0.3396, 0.6449, 56.8938)"
+    },
+    {
+      "mode": "maximum",
+      "index": 13,
+      "frame": 7334,
+      "time": 49.16846,
+      "state": 1470200291,
+      "normalizedTime": 1.11283469,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 58.8755)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0020, 0.5417, 58.8480)",
+      "leftHand": "(-0.3067, 0.9076, 58.7837)",
+      "rightHand": "(0.0807, 0.6378, 59.2190)"
+    },
+    {
+      "mode": "maximum",
+      "index": 14,
+      "frame": 7340,
+      "time": 49.26791,
+      "state": 1470200291,
+      "normalizedTime": 0.5264067,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 60.6656)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0127, 0.5506, 60.6355)",
+      "leftHand": "(-0.2504, 0.8074, 60.5041)",
+      "rightHand": "(0.0133, 0.6254, 60.9969)"
+    },
+    {
+      "mode": "maximum",
+      "index": 15,
+      "frame": 7346,
+      "time": 49.3733025,
+      "state": 1470200291,
+      "normalizedTime": 0.702103257,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 62.5627)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0272, 0.5235, 62.5425)",
+      "leftHand": "(-0.1244, 0.6139, 62.7796)",
+      "rightHand": "(0.3003, 0.6948, 62.6106)"
+    },
+    {
+      "mode": "maximum",
+      "index": 16,
+      "frame": 7351,
+      "time": 49.47313,
+      "state": 1470200291,
+      "normalizedTime": 0.8706236,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 64.3596)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0294, 0.5470, 64.3363)",
+      "leftHand": "(-0.1247, 0.6548, 64.6583)",
+      "rightHand": "(0.3521, 0.7043, 64.3234)"
+    },
+    {
+      "mode": "maximum",
+      "index": 17,
+      "frame": 7355,
+      "time": 49.57627,
+      "state": 1470200291,
+      "normalizedTime": 1.04249072,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 66.2161)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0068, 0.5445, 66.1923)",
+      "leftHand": "(-0.3175, 0.8407, 66.2745)",
+      "rightHand": "(0.2138, 0.6006, 66.4628)"
+    },
+    {
+      "mode": "maximum",
+      "index": 18,
+      "frame": 7361,
+      "time": 49.68296,
+      "state": 1470200291,
+      "normalizedTime": 0.455696136,
+      "speed": 18.0,
+      "position": "(0.0000, 0.0300, 68.1365)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(0.0076, 0.5503, 68.1043)",
+      "leftHand": "(-0.2694, 0.8927, 67.9531)",
+      "rightHand": "(-0.0173, 0.6514, 68.4949)"
+    },
+    {
+      "mode": "maximum",
+      "index": 19,
+      "frame": 7374,
+      "time": 49.9277344,
+      "state": -215346684,
+      "normalizedTime": 0.296719939,
+      "speed": 18.0,
+      "position": "(-1.0343, 0.0300, 72.5424)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Left"
+      ],
+      "hips": "(-1.0282, 0.5300, 72.4687)",
+      "leftHand": "(-1.3126, 0.7132, 72.3863)",
+      "rightHand": "(-0.7629, 0.7165, 72.6868)"
+    },
+    {
+      "mode": "maximum",
+      "index": 20,
+      "frame": 7380,
+      "time": 50.03228,
+      "state": -215346684,
+      "normalizedTime": 0.52102226,
+      "speed": 18.0,
+      "position": "(-1.6616, 0.0300, 74.4243)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Left"
+      ],
+      "hips": "(-1.6906, 0.7156, 74.3688)",
+      "leftHand": "(-1.5601, 0.9997, 74.0595)",
+      "rightHand": "(-1.3249, 1.0260, 74.4427)"
+    },
+    {
+      "mode": "maximum",
+      "index": 21,
+      "frame": 7386,
+      "time": 50.13735,
+      "state": -215346684,
+      "normalizedTime": 0.736801565,
+      "speed": 18.0,
+      "position": "(-1.8746, 0.0300, 76.3155)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Left"
+      ],
+      "hips": "(-1.8906, 0.4891, 76.3127)",
+      "leftHand": "(-2.0094, 0.7106, 76.0978)",
+      "rightHand": "(-1.8030, 0.6587, 76.5929)"
+    },
+    {
+      "mode": "maximum",
+      "index": 22,
+      "frame": 7391,
+      "time": 50.2379875,
+      "state": -215346684,
+      "normalizedTime": 0.939469755,
+      "speed": 18.0,
+      "position": "(-1.8390, 0.0300, 78.1270)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Left"
+      ],
+      "hips": "(-1.8438, 0.5416, 78.0925)",
+      "leftHand": "(-2.1500, 0.8868, 78.0208)",
+      "rightHand": "(-1.7647, 0.6362, 78.4624)"
+    },
+    {
+      "mode": "maximum",
+      "index": 23,
+      "frame": 7397,
+      "time": 50.3526878,
+      "state": 1470200291,
+      "normalizedTime": 0.5440832,
+      "speed": 18.0,
+      "position": "(-1.8188, 0.0300, 80.1916)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-1.8051, 0.5495, 80.1626)",
+      "leftHand": "(-2.0625, 0.7793, 80.0483)",
+      "rightHand": "(-1.7854, 0.6175, 80.5102)"
+    },
+    {
+      "mode": "maximum",
+      "index": 24,
+      "frame": 7404,
+      "time": 50.4668961,
+      "state": 1470200291,
+      "normalizedTime": 0.7311568,
+      "speed": 18.0,
+      "position": "(-1.8091, 0.0300, 82.2474)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-1.7796, 0.5223, 82.2274)",
+      "leftHand": "(-1.9112, 0.6200, 82.5063)",
+      "rightHand": "(-1.4883, 0.7268, 82.2576)"
+    },
+    {
+      "mode": "maximum",
+      "index": 25,
+      "frame": 7411,
+      "time": 50.5814972,
+      "state": 1470200291,
+      "normalizedTime": 0.92160517,
+      "speed": 18.0,
+      "position": "(-1.8044, 0.0300, 84.3102)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-1.7807, 0.5512, 84.2883)",
+      "leftHand": "(-1.9946, 0.6902, 84.5753)",
+      "rightHand": "(-1.4636, 0.6489, 84.3280)"
+    },
+    {
+      "mode": "maximum",
+      "index": 26,
+      "frame": 7417,
+      "time": 50.688427,
+      "state": 1470200291,
+      "normalizedTime": 1.10080135,
+      "speed": 18.0,
+      "position": "(-1.8022, 0.0300, 86.2349)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-1.8001, 0.5412, 86.2083)",
+      "leftHand": "(-2.1140, 0.9002, 86.1649)",
+      "rightHand": "(-1.7001, 0.6311, 86.5684)"
+    },
+    {
+      "mode": "maximum",
+      "index": 27,
+      "frame": 7424,
+      "time": 50.8067436,
+      "state": 1470200291,
+      "normalizedTime": 0.550751269,
+      "speed": 18.0,
+      "position": "(-1.8011, 0.0300, 88.3646)",
+      "isVisible": true,
+      "clips": [
+        "MaxFree-Run"
+      ],
+      "hips": "(-1.7870, 0.5490, 88.3360)",
+      "leftHand": "(-2.0419, 0.7693, 88.2285)",
+      "rightHand": "(-1.7601, 0.6150, 88.6780)"
+    }
+  ],
+  "controllerCoverage": {
+    "statesInspected": 29,
+    "distinctHumanoidClipsInspected": 38,
+    "allClipsIndividuallyPlayed": false,
+    "note": "Runtime tests exercise applicable production transitions; clip inspection is distinct from individual clip playback."
+  },
+  "applicability": [
+    {
+      "area": "Generic retargeting",
+      "status": "not-applicable",
+      "reason": "All 38 consumed controller clips are Humanoid."
+    },
+    {
+      "area": "Animation-event receivers",
+      "status": "not-applicable",
+      "reason": "Inspected controller clips have zero animation events; existing script timing remains."
+    },
+    {
+      "area": "Source Blender repair",
+      "status": "not-applicable",
+      "reason": "Reproduced scale/reference-pose faults resolved in Unity configuration; source weights unchanged."
+    },
+    {
+      "area": "Android build",
+      "status": "not-applicable",
+      "reason": "Explicitly excluded by owner."
+    },
+    {
+      "area": "Phone CPU/GPU/FPS/RAM",
+      "status": "not-run",
+      "reason": "Editor-only authorization; no device performance inference."
+    },
+    {
+      "area": "Full runs of level variants 2 and 3",
+      "status": "not-run",
+      "reason": "Both scenes inspected and default Santa bindings validated; live navigation exercised level 1, endless and no-enemy routes."
+    }
+  ],
+  "limitations": [
+    "No exhaustive proof of every possible procedural obstacle/clip combination.",
+    "Core/equipment/navigation logic tests preceded the last import-only texture adjustment; final native motion/front/side captures and matching-resolution comparison verified the final texture settings. Rig, clips and gameplay were unchanged."
+  ]
+}

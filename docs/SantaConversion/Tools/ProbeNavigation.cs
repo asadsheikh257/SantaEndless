@@ -1,0 +1,2 @@
+using System.Linq;using UnityEngine;using UnityEditor;
+var sprite=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Runner/Characters/Santa/SantaPortrait.png");var g=D3GUIManager.instance;return new{spriteName=sprite?sprite.name:null,spritePath=AssetDatabase.GetAssetPath(sprite),paused=EditorApplication.isPaused,gameover=g?g.GameOverGui.activeInHierarchy:false,win=g?g.WinGameGui.activeInHierarchy:false,attribute=D3GameAttribute.gameAttribute?new{D3GameAttribute.gameAttribute.ScoreToWin,D3GameAttribute.gameAttribute.distance,D3GameAttribute.gameAttribute.UseSpecificScore}:null};

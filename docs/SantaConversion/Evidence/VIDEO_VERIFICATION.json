@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "normal",
+    "video": "Evidence/Santa_Portrait_normal.mp4",
+    "frames": 29,
+    "firstUnityFrame": 6962,
+    "lastUnityFrame": 7141,
+    "elapsedGameSeconds": 3.079492899999998,
+    "color": "BT.709 limited range; explicit full-RGB to limited-YUV conversion; no grading",
+    "decodedFrames": 29,
+    "comparisons": [
+      {
+        "frame": 0,
+        "mean_absolute_rgb_error": 1.5564561631944445,
+        "p95_rgb_error": 3.0
+      },
+      {
+        "frame": 14,
+        "mean_absolute_rgb_error": 1.6121393952546297,
+        "p95_rgb_error": 4.0
+      },
+      {
+        "frame": 28,
+        "mean_absolute_rgb_error": 1.6528135850694445,
+        "p95_rgb_error": 4.0
+      }
+    ],
+    "sha256": "b4a2f6771815c6500093406f6b2a27f7d56a3088861353c743b1ec7db321d4b1"
+  },
+  {
+    "mode": "maximum",
+    "video": "Evidence/Santa_Portrait_maximum.mp4",
+    "frames": 28,
+    "firstUnityFrame": 7251,
+    "lastUnityFrame": 7424,
+    "elapsedGameSeconds": 3.0573195999999996,
+    "color": "BT.709 limited range; explicit full-RGB to limited-YUV conversion; no grading",
+    "decodedFrames": 28,
+    "comparisons": [
+      {
+        "frame": 0,
+        "mean_absolute_rgb_error": 1.5925459346064814,
+        "p95_rgb_error": 4.0
+      },
+      {
+        "frame": 14,
+        "mean_absolute_rgb_error": 1.6001935040509259,
+        "p95_rgb_error": 4.0
+      },
+      {
+        "frame": 27,
+        "mean_absolute_rgb_error": 1.6098140914351853,
+        "p95_rgb_error": 4.0
+      }
+    ],
+    "sha256": "138fb6dcf97399c0ce27513a0d4514f09e3cca83d261d7a4d5356ad62243c58e"
+  }
+]

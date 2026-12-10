@@ -1,0 +1,1 @@
+using UnityEditor;AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);return new{EditorApplication.isPlaying,EditorApplication.isCompiling,EditorApplication.isUpdating};
