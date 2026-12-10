@@ -1,0 +1,2942 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1193777512546855770
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8930007105331249580}
+  - component: {fileID: 3729491866118001294}
+  - component: {fileID: 2721592887753529850}
+  - component: {fileID: 7796685042181944534}
+  - component: {fileID: 3549336167203885355}
+  - component: {fileID: 3277485011454073789}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8930007105331249580
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -5, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5583947998470107135}
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &3729491866118001294
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 1, g: 1, b: 1, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.01
+  far clip plane: 90
+  field of view: 60
+  orthographic: 0
+  orthographic size: 100
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!124 &2721592887753529850
+Behaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  m_Enabled: 1
+--- !u!81 &7796685042181944534
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  m_Enabled: 1
+--- !u!114 &3549336167203885355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97557dfb9da3537448f1734f712a0019, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  target: {fileID: 0}
+  angle: 20
+  distance: -3.5
+  height: 2.5
+--- !u!114 &3277485011454073789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193777512546855770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f868d92543774ae4b156d39c63f9af5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fpsTarget: 60
+--- !u!1 &1949048001914011263
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8132966780985404481}
+  - component: {fileID: 1593539281027186738}
+  m_Layer: 5
+  m_Name: Camera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8132966780985404481
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1949048001914011263}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 0.5, z: 1.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5583947998470107135}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!20 &1593539281027186738
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1949048001914011263}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 100
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 1024
+  m_RenderingPath: 1
+  m_TargetTexture: {fileID: 8400000, guid: 0b4eb94c01186804789930eeb6f1d043, type: 2}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!1 &3005988592416505707
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7089749958909812487}
+  - component: {fileID: 6149893624408774029}
+  - component: {fileID: 368260851205760008}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7089749958909812487
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3005988592416505707}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -337.4628, y: -540.132, z: 103.629776}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6149893624408774029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3005988592416505707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!114 &368260851205760008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3005988592416505707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
+  m_HorizontalAxis: Horizontal
+  m_VerticalAxis: Vertical
+  m_SubmitButton: Submit
+  m_CancelButton: Cancel
+  m_InputActionsPerSecond: 10
+  m_RepeatDelay: 0.5
+  m_ForceModuleActive: 0
+--- !u!1 &3700213420070012585
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2373589616310236678}
+  - component: {fileID: 6916054708707121925}
+  m_Layer: 0
+  m_Name: GameSingleton
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 4294967295
+  m_IsActive: 1
+--- !u!4 &2373589616310236678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3700213420070012585}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6916054708707121925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3700213420070012585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 206ebd86772594b3a8554fda77970190, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  TimeToShowTheWindowDeath: 1
+  starterSpeed: 7
+  distance: 0
+  coin: 253
+  Totalcoin: 0
+  ScoreToWin: 1200
+  BestScore: 0
+  level: 0
+  isPlaying: 0
+  pause: 0
+  ageless: 0
+  deleyDetect: 0
+  multiplyValue: 0
+  lifeSave: 0
+  speed: 18.15
+  life: 1
+  HoveBoard: 0
+  SceneTitleToload: TitleScene
+  UseRandomScore: 1
+  UseSpecificScore: 0
+  MinScoreToWin: 300
+  MaxScoreToWin: 600
+  showSumGUI: 0
+  UseStartSystem: 1
+--- !u!1 &4839779150579726853
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4176648848168897843}
+  - component: {fileID: 3735333129763532957}
+  m_Layer: 0
+  m_Name: 3DRunnerGameScene
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4176648848168897843
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4839779150579726853}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4920594980431527516}
+  - {fileID: 2373589616310236678}
+  - {fileID: 7139446307144124}
+  - {fileID: 6516104889515858496}
+  - {fileID: 8930007105331249580}
+  - {fileID: 1256015115944018264}
+  - {fileID: 8310815877306406889}
+  - {fileID: 8569351362131196852}
+  - {fileID: 7089749958909812487}
+  - {fileID: 1173491984164480985}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3735333129763532957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4839779150579726853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d1e9de748dc914d9515a46599dd95d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GameController: {fileID: 8830298829106615633}
+  MainCamera: {fileID: 1193777512546855770}
+  SoundManager: {fileID: 9065264613793365054}
+  GuiManager: {fileID: 0}
+  PatternSystem: {fileID: 6879577369039851077}
+  StaterPaltform: {fileID: 0}
+  GameSingleton: {fileID: 0}
+--- !u!1 &5955107786150901336
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8569351362131196852}
+  - component: {fileID: 2544842469784364986}
+  m_Layer: 0
+  m_Name: Monetization Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8569351362131196852
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5955107786150901336}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2544842469784364986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5955107786150901336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63b8f725e5f89ea4091602157258d84a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  UNITY_ADSID_ANDROID: 5574755
+  UNITY_ADSID_IOS: 5549351
+  _adVideoUnitId: 
+  _AdVideoUnitName: Rewarded_Android
+  _adInterstitialUnitId: 
+  _AdInterstitiaUnitName: Interstitial_Android
+  _adBannerUnitId: 
+  _AdBannerUnitName: Banner_Android
+  _gameId: 
+  _bannerPosition: 0
+  EnableUnityADS: 0
+  EnableTESTMODE: 0
+  ShowCompleteUnityBanner:
+    m_PersistentCalls:
+      m_Calls: []
+  BannerDestroyOrHide:
+    m_PersistentCalls:
+      m_Calls: []
+  ShowCompleteUnityRewardedVideo:
+    m_PersistentCalls:
+      m_Calls: []
+  SkippedUnityRewardedVideo:
+    m_PersistentCalls:
+      m_Calls: []
+  ShowCompleteUnityInterstitial:
+    m_PersistentCalls:
+      m_Calls: []
+  SkippedUnityinterstitial:
+    m_PersistentCalls:
+      m_Calls: []
+  TitleScene: {fileID: 0}
+  GameScene: {fileID: 5123653932024802741}
+  IDButton: 0
+  ADSReady: 0
+  ADSInsterstitialReady: 0
+  ADSRewardReady: 0
+  Unlocked: 0
+--- !u!1 &6327193934377596355
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4920594980431527516}
+  - component: {fileID: 6266409044524125667}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4920594980431527516
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6327193934377596355}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.40659362, y: 0.7547217, z: 0.04949833, w: 0.5124712}
+  m_LocalPosition: {x: 0, y: 800, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 20, y: 120, z: 45}
+--- !u!108 &6266409044524125667
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6327193934377596355}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 0.5188679, g: 0.5188679, b: 0.5188679, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 10, y: 10}
+  m_Shadows:
+    m_Type: 1
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &6879577369039851077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8310815877306406889}
+  - component: {fileID: 1634820582815430109}
+  m_Layer: 0
+  m_Name: PatternSystemManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 4294967295
+  m_IsActive: 1
+--- !u!4 &8310815877306406889
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6879577369039851077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1634820582815430109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6879577369039851077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7616bde8e22956c4cb1b68a7e71981dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  item_Pref:
+  - {fileID: 100002, guid: 346960ba2fcc04b1fa5491729216b5e8, type: 3}
+  - {fileID: 100012, guid: 3e9b386cd233c4f469bfa385474b352f, type: 3}
+  - {fileID: 100004, guid: 7565cd1a2504d40f1b9842f936943a1a, type: 3}
+  - {fileID: 100002, guid: deb1dd20b0f6048bf964d75ccbfed363, type: 3}
+  - {fileID: 100002, guid: 2c2cf0e62b0e24d90ab5107c3096237d, type: 3}
+  - {fileID: 100002, guid: e2820074a4d3b4051aec93b94a4df45f, type: 3}
+  - {fileID: 100002, guid: b5fafb9511f7d4ec59a8ddb5cfd96a4c, type: 3}
+  - {fileID: 100002, guid: ebd66764aa27a4694a99e132d4b90789, type: 3}
+  - {fileID: 100002, guid: 50cc6b079e6f74910902371be2050c99, type: 3}
+  - {fileID: 100006, guid: e9ccd5abcb6f2494382b24bd386052de, type: 3}
+  - {fileID: 1000011947803352, guid: 66fc18b09a9600f4b9b9e4869b3857cd, type: 3}
+  - {fileID: 100014, guid: f8a9d7535ef5b40b7bade4a903c82976, type: 3}
+  - {fileID: 7386690445424195799, guid: 80634b57e04361e42a770180e9838f8a, type: 3}
+  - {fileID: 100008, guid: 93133c6018b3844c6ad2e808d68b0649, type: 3}
+  - {fileID: 100004, guid: fe202a4652e8f4438995ff35a512c1bf, type: 3}
+  - {fileID: 100008, guid: 7768b3faef0da46b4942a8052dde361b, type: 3}
+  - {fileID: 100008, guid: 45b7c0fc16c95423eac7a89b2148c835, type: 3}
+  - {fileID: 100002, guid: 4c4b74cb86da055419ea4699f4f7e4a8, type: 3}
+  - {fileID: 100004, guid: 8739ec0bb288694438dd62698df9ac9f, type: 3}
+  - {fileID: 1463344445172094637, guid: a582a94ccfc0cb342ac865765aa19ed2, type: 3}
+  ChangueSkybox: 1
+  SkyBoxForDefaultPatternSystem: {fileID: 2100000, guid: 169a1b8f06c17c84e8de491f2bfef986, type: 2}
+  SkyBoxForSpecialtPatternSystem: {fileID: 2100000, guid: ceb0a3ed2cb53a94fa21843cc958c52b, type: 2}
+  building_Pref:
+  - {fileID: 5267050834515525820, guid: 1276f16be30a43b4395692862a78563a, type: 3}
+  - {fileID: 5267050834515525820, guid: 6b68eb4ab01ca6646b29f48909b28f02, type: 3}
+  - {fileID: 5267050834515525820, guid: 192b9a2efaaebe6488bb2d95d827457f, type: 3}
+  - {fileID: 5267050834515525820, guid: 9758753728805654e90ae28fdc636e62, type: 3}
+  - {fileID: 5267050834515525820, guid: 683f24dd5b632fd42b4f407eb3f7816b, type: 3}
+  - {fileID: 5267050834515525820, guid: f6efca67e9cc6d44395dee35702735f8, type: 3}
+  - {fileID: 5267050834515525820, guid: 5d9f2ea66d79650448023ed0ce7ecf47, type: 3}
+  ItemsPool: {fileID: 0}
+  BuildingPool: {fileID: 0}
+  GeneratedPatternPool: {fileID: 0}
+  ScrappedPool: {fileID: 0}
+  FirstFloorClean: 1
+  defaultPosBuilding_Left:
+  - {x: -3, y: 0, z: 16}
+  - {x: -3, y: 0, z: 8}
+  - {x: -3, y: 0, z: 0}
+  - {x: -3, y: 0, z: -8}
+  defaultPosBuilding_Right:
+  - {x: 3, y: 0, z: 16}
+  - {x: 3, y: 0, z: 8}
+  - {x: 3, y: 0, z: 0}
+  - {x: 3, y: 0, z: -8}
+  patternBuilding:
+  - stateBuilding_Left: 01000000020000000100000002000000i
+    stateBuilding_Right: 02000000010000000200000001000000i
+  - stateBuilding_Left: 02000000030000000200000003000000i
+    stateBuilding_Right: 03000000020000000300000002000000i
+  - stateBuilding_Left: 04000000050000000400000005000000i
+    stateBuilding_Right: 05000000040000000500000004000000i
+  - stateBuilding_Left: 01000000020000000300000001000000i
+    stateBuilding_Right: 04000000010000000200000005000000i
+  PositionYItem: 0
+  defaultPosItem_Left:
+  - {x: -1.8, y: 0, z: 15}
+  - {x: -1.8, y: 0, z: 14}
+  - {x: -1.8, y: 0, z: 13}
+  - {x: -1.8, y: 0, z: 12}
+  - {x: -1.8, y: 1, z: 11}
+  - {x: -1.8, y: 0, z: 10}
+  - {x: -1.8, y: 0, z: 9}
+  - {x: -1.8, y: 0, z: 8}
+  - {x: -1.8, y: 0, z: 7}
+  - {x: -1.8, y: 0, z: 6}
+  - {x: -1.8, y: 0, z: 5}
+  - {x: -1.8, y: 0, z: 4}
+  - {x: -1.8, y: 0, z: 3}
+  - {x: -1.8, y: 0, z: 2}
+  - {x: -1.8, y: 0, z: 1}
+  - {x: -1.8, y: 0, z: 0}
+  - {x: -1.8, y: 0, z: -1}
+  - {x: -1.8, y: 0, z: -2}
+  - {x: -1.8, y: 0, z: -3}
+  - {x: -1.8, y: 0, z: -4}
+  - {x: -1.8, y: 0, z: -5}
+  - {x: -1.8, y: 0, z: -6}
+  - {x: -1.8, y: 0, z: -7}
+  - {x: -1.8, y: 0, z: -8}
+  - {x: -1.8, y: 0, z: -9}
+  - {x: -1.8, y: 0, z: -10}
+  - {x: -1.8, y: 0, z: -11}
+  - {x: -1.8, y: 0, z: -12}
+  - {x: -1.8, y: 0, z: -13}
+  - {x: -1.8, y: 0, z: -14}
+  - {x: -1.8, y: 0, z: -15}
+  defaultPosItem_Middle:
+  - {x: 0, y: 0, z: 15}
+  - {x: 0, y: 0, z: 14}
+  - {x: 0, y: 0, z: 13}
+  - {x: 0, y: 0, z: 12}
+  - {x: 0, y: 0, z: 11}
+  - {x: 0, y: 0, z: 10}
+  - {x: 0, y: 0, z: 9}
+  - {x: 0, y: 0, z: 8}
+  - {x: 0, y: 0, z: 7}
+  - {x: 0, y: 0, z: 6}
+  - {x: 0, y: 0, z: 5}
+  - {x: 0, y: 0, z: 4}
+  - {x: 0, y: 0, z: 3}
+  - {x: 0, y: 1, z: 2}
+  - {x: 0, y: 0, z: 1}
+  - {x: 0, y: 0, z: 0}
+  - {x: 0, y: 1, z: -1}
+  - {x: 0, y: 0, z: -2}
+  - {x: 0, y: 0, z: -3}
+  - {x: 0, y: 0, z: -4}
+  - {x: 0, y: 0, z: -5}
+  - {x: 0, y: 0, z: -6}
+  - {x: 0, y: 0, z: -7}
+  - {x: 0, y: 0, z: -8}
+  - {x: 0, y: 0, z: -9}
+  - {x: 0, y: 0, z: -10}
+  - {x: 0, y: 0, z: -11}
+  - {x: 0, y: 0, z: -12}
+  - {x: 0, y: 0, z: -13}
+  - {x: 0, y: 0, z: -14}
+  - {x: 0, y: 0, z: -15}
+  defaultPosItem_Right:
+  - {x: 1.8, y: 0, z: 15}
+  - {x: 1.8, y: 0, z: 14}
+  - {x: 1.8, y: 0, z: 13}
+  - {x: 1.8, y: 0, z: 12}
+  - {x: 1.8, y: 0, z: 11}
+  - {x: 1.8, y: 0, z: 10}
+  - {x: 1.8, y: 0, z: 9}
+  - {x: 1.8, y: 0, z: 8}
+  - {x: 1.8, y: 0, z: 7}
+  - {x: 1.8, y: 0, z: 6}
+  - {x: 1.8, y: 0, z: 5}
+  - {x: 1.8, y: 0, z: 4}
+  - {x: 1.8, y: 0, z: 3}
+  - {x: 1.8, y: 0, z: 2}
+  - {x: 1.8, y: 0, z: 1}
+  - {x: 1.8, y: 0, z: 0}
+  - {x: 1.8, y: 0, z: -1}
+  - {x: 1.8, y: 0, z: -2}
+  - {x: 1.8, y: 0, z: -3}
+  - {x: 1.8, y: 0, z: -4}
+  - {x: 1.8, y: 0, z: -5}
+  - {x: 1.8, y: 0, z: -6}
+  - {x: 1.8, y: 0, z: -7}
+  - {x: 1.8, y: 0, z: -8}
+  - {x: 1.8, y: 0, z: -9}
+  - {x: 1.8, y: 0, z: -10}
+  - {x: 1.8, y: 0, z: -11}
+  - {x: 1.8, y: 0, z: -12}
+  - {x: 1.8, y: 0, z: -13}
+  - {x: 1.8, y: 0, z: -14}
+  - {x: 1.8, y: 0, z: -15}
+  patternItem:
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 13, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 18, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 13, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 2, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 20, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 6, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 7, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 14, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 17, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 18, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 15, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 6, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 2, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 18, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 9, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 2, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 7, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 13, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 4, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 13, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 12, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 8, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 13, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 5, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 15, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 15, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 11, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  item_Obj: []
+  PositionYItemRocket: 6
+  TimeForTheTransitionToRocket: 1.5
+  defaultPosItem_LeftRocket:
+  - {x: -1.8, y: 6, z: 15}
+  - {x: -1.8, y: 6, z: 14}
+  - {x: -1.8, y: 6, z: 13}
+  - {x: -1.8, y: 6, z: 12}
+  - {x: -1.8, y: 6, z: 11}
+  - {x: -1.8, y: 6, z: 10}
+  - {x: -1.8, y: 6, z: 9}
+  - {x: -1.8, y: 6, z: 8}
+  - {x: -1.8, y: 6, z: 7}
+  - {x: -1.8, y: 6, z: 6}
+  - {x: -1.8, y: 6, z: 5}
+  - {x: -1.8, y: 6, z: 4}
+  - {x: -1.8, y: 6, z: 3}
+  - {x: -1.8, y: 6, z: 2}
+  - {x: -1.8, y: 6, z: 1}
+  - {x: -1.8, y: 6, z: 0}
+  - {x: -1.8, y: 6, z: -1}
+  - {x: -1.8, y: 6, z: -2}
+  - {x: -1.8, y: 6, z: -3}
+  - {x: -1.8, y: 6, z: -4}
+  - {x: -1.8, y: 6, z: -5}
+  - {x: -1.8, y: 6, z: -6}
+  - {x: -1.8, y: 6, z: -7}
+  - {x: -1.8, y: 6, z: -8}
+  - {x: -1.8, y: 6, z: -9}
+  - {x: -1.8, y: 6, z: -10}
+  - {x: -1.8, y: 6, z: -11}
+  - {x: -1.8, y: 6, z: -12}
+  - {x: -1.8, y: 6, z: -13}
+  - {x: -1.8, y: 6, z: -14}
+  - {x: -1.8, y: 6, z: -15}
+  defaultPosItem_MiddleRocket:
+  - {x: 0, y: 6, z: 15}
+  - {x: 0, y: 6, z: 14}
+  - {x: 0, y: 6, z: 13}
+  - {x: 0, y: 6, z: 12}
+  - {x: 0, y: 6, z: 11}
+  - {x: 0, y: 6, z: 10}
+  - {x: 0, y: 6, z: 9}
+  - {x: 0, y: 6, z: 8}
+  - {x: 0, y: 6, z: 7}
+  - {x: 0, y: 6, z: 6}
+  - {x: 0, y: 6, z: 5}
+  - {x: 0, y: 6, z: 4}
+  - {x: 0, y: 6, z: 3}
+  - {x: 0, y: 6, z: 2}
+  - {x: 0, y: 6, z: 1}
+  - {x: 0, y: 6, z: 0}
+  - {x: 0, y: 6, z: -1}
+  - {x: 0, y: 6, z: -2}
+  - {x: 0, y: 6, z: -3}
+  - {x: 0, y: 6, z: -4}
+  - {x: 0, y: 6, z: -5}
+  - {x: 0, y: 6, z: -6}
+  - {x: 0, y: 6, z: -7}
+  - {x: 0, y: 6, z: -8}
+  - {x: 0, y: 6, z: -9}
+  - {x: 0, y: 6, z: -10}
+  - {x: 0, y: 6, z: -11}
+  - {x: 0, y: 6, z: -12}
+  - {x: 0, y: 6, z: -13}
+  - {x: 0, y: 6, z: -14}
+  - {x: 0, y: 6, z: -15}
+  defaultPosItem_RightRocket:
+  - {x: 1.8, y: 6, z: 15}
+  - {x: 1.8, y: 6, z: 14}
+  - {x: 1.8, y: 6, z: 13}
+  - {x: 1.8, y: 6, z: 12}
+  - {x: 1.8, y: 6, z: 11}
+  - {x: 1.8, y: 6, z: 10}
+  - {x: 1.8, y: 6, z: 9}
+  - {x: 1.8, y: 6, z: 8}
+  - {x: 1.8, y: 6, z: 7}
+  - {x: 1.8, y: 6, z: 6}
+  - {x: 1.8, y: 6, z: 5}
+  - {x: 1.8, y: 6, z: 4}
+  - {x: 1.8, y: 6, z: 3}
+  - {x: 1.8, y: 6, z: 2}
+  - {x: 1.8, y: 6, z: 1}
+  - {x: 1.8, y: 6, z: 0}
+  - {x: 1.8, y: 6, z: -1}
+  - {x: 1.8, y: 6, z: -2}
+  - {x: 1.8, y: 6, z: -3}
+  - {x: 1.8, y: 6, z: -4}
+  - {x: 1.8, y: 6, z: -5}
+  - {x: 1.8, y: 6, z: -6}
+  - {x: 1.8, y: 6, z: -7}
+  - {x: 1.8, y: 6, z: -8}
+  - {x: 1.8, y: 6, z: -9}
+  - {x: 1.8, y: 6, z: -10}
+  - {x: 1.8, y: 6, z: -11}
+  - {x: 1.8, y: 6, z: -12}
+  - {x: 1.8, y: 6, z: -13}
+  - {x: 1.8, y: 6, z: -14}
+  - {x: 1.8, y: 6, z: -15}
+  patternItemRocket:
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 6, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 7, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 9, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  PositionYItemSpecial: 0
+  TimeForTheTransitionToSpecial: 1
+  PositionAnimationYItemSpecial: 9
+  defaultPosItem_LeftSpecial:
+  - {x: -1.8, y: 0, z: 15}
+  - {x: -1.8, y: 0, z: 14}
+  - {x: -1.8, y: 0, z: 13}
+  - {x: -1.8, y: 0, z: 12}
+  - {x: -1.8, y: 0, z: 11}
+  - {x: -1.8, y: 0, z: 10}
+  - {x: -1.8, y: 0, z: 9}
+  - {x: -1.8, y: 0, z: 8}
+  - {x: -1.8, y: 0, z: 7}
+  - {x: -1.8, y: 0, z: 6}
+  - {x: -1.8, y: 2, z: 5}
+  - {x: -1.8, y: 2, z: 4}
+  - {x: -1.8, y: 2, z: 3}
+  - {x: -1.8, y: 0, z: 2}
+  - {x: -1.8, y: 0, z: 1}
+  - {x: -1.8, y: 0, z: 0}
+  - {x: -1.8, y: 0, z: -1}
+  - {x: -1.8, y: 0, z: -2}
+  - {x: -1.8, y: 0, z: -3}
+  - {x: -1.8, y: 0, z: -4}
+  - {x: -1.8, y: 0, z: -5}
+  - {x: -1.8, y: 0, z: -6}
+  - {x: -1.8, y: 0, z: -7}
+  - {x: -1.8, y: 0, z: -8}
+  - {x: -1.8, y: 0, z: -9}
+  - {x: -1.8, y: 0, z: -10}
+  - {x: -1.8, y: 0, z: -11}
+  - {x: -1.8, y: 0, z: -12}
+  - {x: -1.8, y: 0, z: -13}
+  - {x: -1.8, y: 0, z: -14}
+  - {x: -1.8, y: 0, z: -15}
+  defaultPosItem_MiddleSpecial:
+  - {x: 0, y: 1.5, z: 15}
+  - {x: 0, y: 1.5, z: 14}
+  - {x: 0, y: 1.5, z: 13}
+  - {x: 0, y: 1.5, z: 12}
+  - {x: 0, y: 1.5, z: 11}
+  - {x: 0, y: 1.5, z: 10}
+  - {x: 0, y: 1.5, z: 9}
+  - {x: 0, y: 1.5, z: 8}
+  - {x: 0, y: 1.5, z: 7}
+  - {x: 0, y: 1.5, z: 6}
+  - {x: 0, y: 1.5, z: 5}
+  - {x: 0, y: 1.5, z: 4}
+  - {x: 0, y: 1.5, z: 3}
+  - {x: 0, y: 1.5, z: 2}
+  - {x: 0, y: 1.5, z: 1}
+  - {x: 0, y: 1.5, z: 0}
+  - {x: 0, y: 1.5, z: -1}
+  - {x: 0, y: 1.5, z: -2}
+  - {x: 0, y: 1.5, z: -3}
+  - {x: 0, y: 2, z: -4}
+  - {x: 0, y: 2, z: -5}
+  - {x: 0, y: 2, z: -6}
+  - {x: 0, y: 2, z: -7}
+  - {x: 0, y: 2, z: -8}
+  - {x: 0, y: 2, z: -9}
+  - {x: 0, y: 2, z: -10}
+  - {x: 0, y: 2, z: -11}
+  - {x: 0, y: 2, z: -12}
+  - {x: 0, y: 2, z: -13}
+  - {x: 0, y: 2, z: -14}
+  - {x: 0, y: 2, z: -15}
+  defaultPosItem_RightSpecial:
+  - {x: 1.8, y: 0, z: 15}
+  - {x: 1.8, y: 0, z: 14}
+  - {x: 1.8, y: 0, z: 13}
+  - {x: 1.8, y: 0, z: 12}
+  - {x: 1.8, y: 0, z: 11}
+  - {x: 1.8, y: 0, z: 10}
+  - {x: 1.8, y: 0, z: 9}
+  - {x: 1.8, y: 0, z: 8}
+  - {x: 1.8, y: 0, z: 7}
+  - {x: 1.8, y: 0, z: 6}
+  - {x: 1.8, y: 0, z: 5}
+  - {x: 1.8, y: 0, z: 4}
+  - {x: 1.8, y: 0, z: 3}
+  - {x: 1.8, y: 0, z: 2}
+  - {x: 1.8, y: 0, z: 1}
+  - {x: 1.8, y: 0, z: 0}
+  - {x: 1.8, y: 0, z: -1}
+  - {x: 1.8, y: 0, z: -2}
+  - {x: 1.8, y: 0, z: -3}
+  - {x: 1.8, y: 0, z: -4}
+  - {x: 1.8, y: 0, z: -5}
+  - {x: 1.8, y: 0, z: -6}
+  - {x: 1.8, y: 0, z: -7}
+  - {x: 1.8, y: 0, z: -8}
+  - {x: 1.8, y: 0, z: -9}
+  - {x: 1.8, y: 2, z: -10}
+  - {x: 1.8, y: 2, z: -11}
+  - {x: 1.8, y: 2, z: -12}
+  - {x: 1.8, y: 2, z: -13}
+  - {x: 1.8, y: 2, z: -14}
+  - {x: 1.8, y: 2, z: -15}
+  patternItemSpecial:
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 7, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 6, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - itemType_Left:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    itemType_Middle:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 7, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    itemType_Right:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  defaultPosBuildingSpecial_Left:
+  - {x: -3, y: 0, z: 16}
+  - {x: -3, y: 0, z: 8}
+  - {x: -3, y: 0, z: 0}
+  - {x: -3, y: 0, z: -8}
+  defaultPosBuildingSpecial_Right:
+  - {x: 3, y: 0, z: 16}
+  - {x: 3, y: 0, z: 8}
+  - {x: 3, y: 0, z: 0}
+  - {x: 3, y: 0, z: -8}
+  patternBuildingSpecial:
+  - stateBuilding_Left: 06000000070000000600000007000000i
+    stateBuilding_Right: 07000000060000000700000006000000i
+  spawnObj_Pref: {fileID: 100002, guid: db90f53cce092e74db0c391f47928011, type: 3}
+  floor_Pref: {fileID: 7579469174856885448, guid: 38950d74537d0e846a0e23ca83b4e168, type: 3}
+  queneFloor: []
+  loadingComplete: 0
+  loadingPercent: 0
+  FloorsCleanwhenFinishingRocketItem: 3
+  CleanwhenFinishingRocketItem: 1
+  ObjectToInstantiateObject: []
+  ObjectInstantiate: []
+  FloorObjectInstantiate:
+    floorClass:
+      floor_Slot_Left: 
+      floor_Slot_Right: 
+    floorClassBuildingSpecial:
+      floor_Slot_Left: 
+      floor_Slot_Right: 
+    floorItemSlotClass:
+      floor_Slot_Left: 
+      floor_Slot_Middle: 
+      floor_Slot_Right: 
+    floorItemSlotClassRocket:
+      floor_Slot_Left: 
+      floor_Slot_Middle: 
+      floor_Slot_Right: 
+    floorItemSlotClassSpecial:
+      floor_Slot_Left: 
+      floor_Slot_Middle: 
+      floor_Slot_Right: 
+    floorObj: {fileID: 0}
+    getBuilding: []
+    getBuildingSpecial: []
+    getItem: []
+    getItemRocket: []
+    getItemSpecial: []
+  ListItemsToInstantiate: []
+  Distance: 0
+--- !u!1 &6897767436379514408
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6516104889515858496}
+  - component: {fileID: 1961343223446027052}
+  m_Layer: 0
+  m_Name: CurvedWorld
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6516104889515858496
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6897767436379514408}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1961343223446027052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6897767436379514408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 768aa4549a6e8c940b8e79343e10e88c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Curvature: {x: 0, y: 3, z: 0}
+  Distance: 20
+  CurvatureScaleUnit: 1000
+--- !u!1 &8623890290979969616
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5583947998470107135}
+  m_Layer: 5
+  m_Name: PlayerView
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5583947998470107135
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8623890290979969616}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 3000, y: 3005, z: 3010}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8132966780985404481}
+  m_Father: {fileID: 8930007105331249580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8684343873998887863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3973081517795924305}
+  - component: {fileID: 5502042516132741659}
+  m_Layer: 0
+  m_Name: AudioSourceSFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3973081517795924305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8684343873998887863}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1256015115944018264}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &5502042516132741659
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8684343873998887863}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 243485103152924164, guid: a9e5d729576b0a5478cec30207263369, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.5
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!1 &8830298829106615633
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7139446307144124}
+  - component: {fileID: 5123653932024802741}
+  - component: {fileID: 1217890144782379299}
+  m_Layer: 0
+  m_Name: GameController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 4294967295
+  m_IsActive: 1
+--- !u!4 &7139446307144124
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8830298829106615633}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5123653932024802741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8830298829106615633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 335862d216dc2ce4ba1650d28516aeb1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  patSysm: {fileID: 1634820582815430109}
+  cameraFol: {fileID: 3549336167203885355}
+  speedAddEveryDistance: 300
+  speedAdd: 0.5
+  speedMax: 18
+  selectPlayer: 0
+  playerPref:
+  - {fileID: 2020716365277300749, guid: 2dfa5adbfff24b64e8d4d9e9a431909b, type: 3}
+  - {fileID: 6291587733673787251, guid: 50419ffeeefb60e43a6b9b5e5309202e, type: 3}
+  - {fileID: 1268482985655579960, guid: 9ffc40f1f51f29740bc251ecb1cfc33d, type: 3}
+  - {fileID: 3541536239316174242, guid: 6c63164a54543fa4ca7b783570cdf46c, type: 3}
+  - {fileID: 2971522893760637227, guid: 25074c0a84983d544b8c1c0b28056b05, type: 3}
+  - {fileID: 3625096305695123746, guid: 3d4286a7b1c9ae847832e98f0a000a74, type: 3}
+  - {fileID: 3164797871049693693, guid: 8bec6219c4f4cd243bd7be4234d299d7, type: 3}
+  - {fileID: 1694537975981221302, guid: c15749bf5fa6af54d8e43200b2bae4c9, type: 3}
+  posStart: {x: 0, y: 2, z: 32}
+  useShowPercent: 1
+  countAddSpeed: 0
+  UseEnemyFollower: 1
+  Player: {fileID: 0}
+  Enemy: {fileID: 5980450630006565264, guid: eb86a202b67b2fd428fd20f9808f2dad, type: 3}
+  PlayerView: {fileID: 8623890290979969616}
+  PlayerCam: {fileID: 0}
+  EnableADSOnScene: 0
+  UseBanner: 0
+  EnableRewardedADOnScene: 0
+  EnableInterstitialADSOnGameOver: 0
+  EnableInterstitialADSOnWim: 0
+  EnableRewardedWindow: 1
+  RewardSelect: 0
+  ListRandomRewardedAD:
+  - IdButton: 0
+    TypeReward: 1
+    CantReward: 1
+    duration: 0
+    ImgReward: {fileID: 21300000, guid: a7ba08c5d1f2b7142ba84d7c22cf47ca, type: 3}
+  - IdButton: 1
+    TypeReward: 3
+    CantReward: 500
+    duration: 0
+    ImgReward: {fileID: 21300000, guid: 25f6f2a6698764c4bb2de9720ee0479f, type: 3}
+  - IdButton: 2
+    TypeReward: 5
+    CantReward: 0
+    duration: 10
+    ImgReward: {fileID: 21300000, guid: b21bdc1630275fa47963d945fc133334, type: 3}
+  - IdButton: 3
+    TypeReward: 7
+    CantReward: 0
+    duration: 20
+    ImgReward: {fileID: 21300000, guid: 53a4cad41f5d7274894aa225b1d5cee3, type: 3}
+  SpawnPlayerOnDead: 1
+--- !u!114 &1217890144782379299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8830298829106615633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df9af4d5f0ae048b08bb04469020005d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GlobalFactor: {x: 0, y: 0}
+--- !u!1 &9065264613793365054
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1256015115944018264}
+  - component: {fileID: 7876118908984486512}
+  - component: {fileID: 8166263920995839287}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1256015115944018264
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9065264613793365054}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3973081517795924305}
+  m_Father: {fileID: 4176648848168897843}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7876118908984486512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9065264613793365054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b87f490e73f29407f80221805bc2311e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  BGSound: {fileID: 8300000, guid: eb948c11a2dd767488c575df74d98bf4, type: 3}
+  BGSoundSpecial: {fileID: 8300000, guid: 3277958462b2d2b42a9dabfbf99cd51c, type: 3}
+  bgmSound: {fileID: 8166263920995839287}
+  SFXSound: {fileID: 5502042516132741659}
+  sound_List:
+  - audioClip: {fileID: 8300000, guid: b0dab97727168ea45a14e49647b0fa36, type: 3}
+    soundName: GetCoin
+  - audioClip: {fileID: 8300000, guid: bd1211d4ee7dbcb41b2269bddddc8754, type: 3}
+    soundName: Jump
+  - audioClip: {fileID: 8300000, guid: a3124d0bd35db0e4bbc9824a0212d274, type: 3}
+    soundName: HitOBJ
+  - audioClip: {fileID: 8300000, guid: 674d8a6b22e31374cbe07ea47e3c8316, type: 3}
+    soundName: GetItem
+  - audioClip: {fileID: 8300000, guid: bd1211d4ee7dbcb41b2269bddddc8754, type: 3}
+    soundName: Step
+  - audioClip: {fileID: 8300000, guid: bd1211d4ee7dbcb41b2269bddddc8754, type: 3}
+    soundName: Roll
+  - audioClip: {fileID: 8300000, guid: f809bd90dc3ff774f81eb4f79342bf12, type: 3}
+    soundName: Button
+  musicVolumeSlider: {fileID: 0}
+  musicVolume: 1
+  SFXVolumeSlider: {fileID: 0}
+  SFXVolume: 1
+--- !u!82 &8166263920995839287
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9065264613793365054}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 243864778437365490, guid: a9e5d729576b0a5478cec30207263369, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.5
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!1001 &6707251576778557784
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4176648848168897843}
+    m_Modifications:
+    - target: {fileID: 2356453352211793560, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4460918243434362459, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: SoundManager
+      value: 
+      objectReference: {fileID: 7876118908984486512}
+    - target: {fileID: 5396015959331049487, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_Name
+      value: UI Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7611898529827396169, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9022477221745148919, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+--- !u!4 &1173491984164480985 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5574864218319285889, guid: 99ecd28f957141043b1eb10eed39c55c, type: 3}
+  m_PrefabInstance: {fileID: 6707251576778557784}
+  m_PrefabAsset: {fileID: 0}
