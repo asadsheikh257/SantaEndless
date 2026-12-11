@@ -1,0 +1,869 @@
+{
+  "startingHead": "1bc229b75d9b67ae2f78b36d486dcaf61f27ec7d",
+  "utc": "2026-12-11T14:11:03.980764+00:00",
+  "status": "PASS_WITH_DOCUMENTED_BASELINE_FINDINGS",
+  "sourceFiles": [
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Mesh/SantaClaus.FBX",
+      "bytes": 1079728,
+      "sha256": "f91f535dd4a5bfcb737af0576fe27736ac3388a70a583f7a08ad5ac9893d1de4",
+      "startingSha256": "f91f535dd4a5bfcb737af0576fe27736ac3388a70a583f7a08ad5ac9893d1de4",
+      "reviewedSha256": "f91f535dd4a5bfcb737af0576fe27736ac3388a70a583f7a08ad5ac9893d1de4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Albedo.png",
+      "bytes": 10866968,
+      "sha256": "8674da7495e9e581c9b5cbc14565658cc6b5c20c4e0b877856621953965d7d9b",
+      "startingSha256": "8674da7495e9e581c9b5cbc14565658cc6b5c20c4e0b877856621953965d7d9b",
+      "reviewedSha256": "8674da7495e9e581c9b5cbc14565658cc6b5c20c4e0b877856621953965d7d9b",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Normal.png",
+      "bytes": 30959619,
+      "sha256": "3d4f3d078c676315ce8aceb81a59f9341811ba1f0e55b0f83f524bcdc37304f8",
+      "startingSha256": "3d4f3d078c676315ce8aceb81a59f9341811ba1f0e55b0f83f524bcdc37304f8",
+      "reviewedSha256": "3d4f3d078c676315ce8aceb81a59f9341811ba1f0e55b0f83f524bcdc37304f8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Albedo.png",
+      "bytes": 12760627,
+      "sha256": "6ae5738df0cab6746e1118b0cd0d65dba1709a83a67387929158b20f8948f6d6",
+      "startingSha256": "6ae5738df0cab6746e1118b0cd0d65dba1709a83a67387929158b20f8948f6d6",
+      "reviewedSha256": "6ae5738df0cab6746e1118b0cd0d65dba1709a83a67387929158b20f8948f6d6",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Normal.png",
+      "bytes": 23966673,
+      "sha256": "fbe4d967168986d11d10353b94cf40d820669a109d5784a3c7e1084017548431",
+      "startingSha256": "fbe4d967168986d11d10353b94cf40d820669a109d5784a3c7e1084017548431",
+      "reviewedSha256": "fbe4d967168986d11d10353b94cf40d820669a109d5784a3c7e1084017548431",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Hair and Eye.png",
+      "bytes": 1588658,
+      "sha256": "c4a8ecbc030d1e17036f53ad1e92057533825f855657dde758a741ccb1c16426",
+      "startingSha256": "c4a8ecbc030d1e17036f53ad1e92057533825f855657dde758a741ccb1c16426",
+      "reviewedSha256": "c4a8ecbc030d1e17036f53ad1e92057533825f855657dde758a741ccb1c16426",
+      "unchanged": true
+    }
+  ],
+  "approvedSourceBytesPreserved": true,
+  "protectedFiles": [
+    {
+      "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+      "unchanged": true,
+      "sha256": "72360a3eed2b1b5ad7882a4634cac994a55a488e1fa6aae212c5127d15e95a31"
+    },
+    {
+      "path": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "unchanged": true,
+      "sha256": "c26edb885bf73ffad9706a20b201db99443124639e9a202072cd9483cf8a5155"
+    },
+    {
+      "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+      "unchanged": true,
+      "sha256": "93438784c3b2876f1b04fcbc5517d1ec61c69ef089e56dfb4250c4a261343729"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+      "unchanged": true,
+      "sha256": "55aee18694a118811e58ef16c7e3076d76f58d70f64aff3477a0fb892a4da80b"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameController.cs",
+      "unchanged": true,
+      "sha256": "62a91f1a8dead3b49194c4ba3e7e41f1979928a8d3d13f6b90f376d22524c11a"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameAttribute.cs",
+      "unchanged": true,
+      "sha256": "4f0c3840513727ffb1e359157b3753ea5dc6a603a0a3a4e8415a02f4c2832c67"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+      "unchanged": true,
+      "sha256": "f6c712f21057c2a3f76b7586ee5140958ce03f4c2a1e89475a4c3f7b288a129f"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3EnemyController.cs",
+      "unchanged": true,
+      "sha256": "2e6c8ade62a7736b76edff07dae93c3ade11bfa6c8017b36661b1245c07bd760"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3PatternSystem.cs",
+      "unchanged": true,
+      "sha256": "749e205c82a093756f261aef9ed5f8fdd18410cbc3485b409564f24ca8e06a95"
+    }
+  ],
+  "packagesAndProjectSettingsUnchanged": true,
+  "unrelatedRecoveryPreserved": true,
+  "nativeRootAvatarSkinCollider": {
+    "utc": "2026-12-11T13:49:55.9670093Z",
+    "version": "6000.6.12f1",
+    "productName": "Santa Endless Runner",
+    "companyName": "DefaultCompany",
+    "colorSpace": "Gamma",
+    "pipeline": "Built-in",
+    "isPlaying": false,
+    "isCompiling": false,
+    "root": {
+      "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+      "animatorOnGameplayRoot": true,
+      "scale": "(1.00, 1.00, 1.00)",
+      "applyRootMotion": false,
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "isValid": true,
+      "isHuman": true,
+      "height": 0.9,
+      "radius": 0.24,
+      "center": "(0.00, 0.50, 0.00)",
+      "skinWidth": 0.08,
+      "stepOffset": 0.3,
+      "slopeLimit": 70.0,
+      "characterControllers": 1,
+      "boardEntries": 10,
+      "IsArrest": true
+    },
+    "skins": [
+      {
+        "mesh": "Assets/Ergin3d/Santa Claus/Mesh/SantaClaus.FBX",
+        "vertexCount": 11461,
+        "subMeshCount": 3,
+        "bindposes": 77,
+        "bones": 77,
+        "nullBones": 0,
+        "rootBone": "SantaVisual/Bip001",
+        "bounds": "Center: (0.00, 0.00, 0.00), Extents: (2.00, 2.00, 2.00)",
+        "updateWhenOffscreen": false,
+        "forceMatrixRecalculationPerRender": false,
+        "materials": [
+          {
+            "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Cloth.mat",
+            "shader": "Runner/Curved Character",
+            "textures": [
+              {
+                "name": "_MainTex",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Albedo.png"
+              },
+              {
+                "name": "_EmissionMap",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Albedo.png"
+              },
+              {
+                "name": "_BumpMap",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Normal.png"
+              },
+              {
+                "name": "_DetailNormalMap",
+                "path": ""
+              },
+              {
+                "name": "_MetallicGlossMap",
+                "path": ""
+              },
+              {
+                "name": "_ParallaxMap",
+                "path": ""
+              },
+              {
+                "name": "_OcclusionMap",
+                "path": ""
+              },
+              {
+                "name": "_DetailMask",
+                "path": ""
+              },
+              {
+                "name": "_DetailAlbedoMap",
+                "path": ""
+              }
+            ]
+          },
+          {
+            "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Face and Hands.mat",
+            "shader": "Runner/Curved Character",
+            "textures": [
+              {
+                "name": "_MainTex",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Albedo.png"
+              },
+              {
+                "name": "_EmissionMap",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Albedo.png"
+              },
+              {
+                "name": "_BumpMap",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Normal.png"
+              },
+              {
+                "name": "_DetailNormalMap",
+                "path": ""
+              },
+              {
+                "name": "_MetallicGlossMap",
+                "path": ""
+              },
+              {
+                "name": "_ParallaxMap",
+                "path": ""
+              },
+              {
+                "name": "_OcclusionMap",
+                "path": ""
+              },
+              {
+                "name": "_DetailMask",
+                "path": ""
+              },
+              {
+                "name": "_DetailAlbedoMap",
+                "path": ""
+              }
+            ]
+          },
+          {
+            "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Beard and Eyes.mat",
+            "shader": "Runner/Curved Character Transparent",
+            "textures": [
+              {
+                "name": "_MainTex",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Hair and Eye.png"
+              },
+              {
+                "name": "_EmissionMap",
+                "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Hair and Eye.png"
+              },
+              {
+                "name": "_BumpMap",
+                "path": ""
+              },
+              {
+                "name": "_DetailNormalMap",
+                "path": ""
+              },
+              {
+                "name": "_MetallicGlossMap",
+                "path": ""
+              },
+              {
+                "name": "_ParallaxMap",
+                "path": ""
+              },
+              {
+                "name": "_OcclusionMap",
+                "path": ""
+              },
+              {
+                "name": "_DetailMask",
+                "path": ""
+              },
+              {
+                "name": "_DetailAlbedoMap",
+                "path": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+        "cameras": [
+          {
+            "name": "MainCamera",
+            "transform": {
+              "path": "Menu/MainCamera",
+              "position": "(0.0000, 0.0000, 0.0000)",
+              "local": "(0.0000, 0.0000, 0.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": true,
+            "orthographicSize": 100.0,
+            "fieldOfView": 1e-05,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [],
+        "attributes": [],
+        "gui": [],
+        "previewComponents": 0,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene.unity",
+        "cameras": [
+          {
+            "name": "MainCamera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera",
+              "position": "(0.0000, 0.0000, 0.0000)",
+              "local": "(0.0000, 0.0000, 0.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": true,
+            "orthographicSize": 100.0,
+            "fieldOfView": 1e-05,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [],
+        "attributes": [
+          {
+            "starterSpeed": 9.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 0,
+            "MaxScoreToWin": 0,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+        "cameras": [
+          {
+            "name": "MainCamera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera",
+              "position": "(0.0000, 0.0000, 0.0000)",
+              "local": "(0.0000, 0.0000, 0.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": true,
+            "orthographicSize": 100.0,
+            "fieldOfView": 1e-05,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [],
+        "attributes": [
+          {
+            "starterSpeed": 9.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 0,
+            "MaxScoreToWin": 0,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleNoEnemy.unity",
+        "cameras": [
+          {
+            "name": "MainCamera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera",
+              "position": "(0.0000, 0.0000, 0.0000)",
+              "local": "(0.0000, 0.0000, 0.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": true,
+            "orthographicSize": 100.0,
+            "fieldOfView": 1e-05,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [],
+        "attributes": [
+          {
+            "starterSpeed": 9.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 0,
+            "MaxScoreToWin": 0,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+        "cameras": [
+          {
+            "name": "Main Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera",
+              "position": "(0.0000, -5.0000, -10.0000)",
+              "local": "(0.0000, -5.0000, -10.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 100.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [
+          {
+            "speedMax": 18.0,
+            "speedAdd": 0.5,
+            "speedAddEveryDistance": 300.0,
+            "SpawnPlayerOnDead": true,
+            "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+          }
+        ],
+        "attributes": [
+          {
+            "starterSpeed": 7.0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "SceneTitleToload": "TitleNoEnemy"
+          }
+        ],
+        "gui": [
+          {
+            "AutoRun": true
+          }
+        ],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "cameras": [
+          {
+            "name": "Main Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera",
+              "position": "(0.0000, -5.0000, -10.0000)",
+              "local": "(0.0000, -5.0000, -10.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 100.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [
+          {
+            "speedMax": 18.0,
+            "speedAdd": 0.5,
+            "speedAddEveryDistance": 300.0,
+            "SpawnPlayerOnDead": true,
+            "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+          }
+        ],
+        "attributes": [
+          {
+            "starterSpeed": 7.0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "SceneTitleToload": "TitleInfintyRunner"
+          }
+        ],
+        "gui": [
+          {
+            "AutoRun": false
+          }
+        ],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "cameras": [
+          {
+            "name": "Main Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera",
+              "position": "(0.0000, -5.0000, -10.0000)",
+              "local": "(0.0000, -5.0000, -10.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 100.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+              "position": "(3000.0000, 3000.5000, 3001.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [
+          {
+            "speedMax": 18.0,
+            "speedAdd": 0.5,
+            "speedAddEveryDistance": 300.0,
+            "SpawnPlayerOnDead": true,
+            "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+          }
+        ],
+        "attributes": [
+          {
+            "starterSpeed": 7.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [
+          {
+            "AutoRun": true
+          }
+        ],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "cameras": [
+          {
+            "name": "Main Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera",
+              "position": "(0.0000, -5.0000, -10.0000)",
+              "local": "(0.0000, -5.0000, -10.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 100.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+              "position": "(3000.0000, 3005.5000, 3011.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [
+          {
+            "speedMax": 18.0,
+            "speedAdd": 0.5,
+            "speedAddEveryDistance": 300.0,
+            "SpawnPlayerOnDead": true,
+            "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+          }
+        ],
+        "attributes": [
+          {
+            "starterSpeed": 7.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 600,
+            "MaxScoreToWin": 1200,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [
+          {
+            "AutoRun": true
+          }
+        ],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      },
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+        "cameras": [
+          {
+            "name": "Main Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera",
+              "position": "(0.0000, -5.0000, -10.0000)",
+              "local": "(0.0000, -5.0000, -10.0000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+            },
+            "cullingMask": -1,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 100.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          },
+          {
+            "name": "Camera",
+            "transform": {
+              "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+              "position": "(3000.0000, 3005.5000, 3011.5000)",
+              "local": "(0.0000, 0.5000, 1.5000)",
+              "scale": "(1.0000, 1.0000, 1.0000)",
+              "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+            },
+            "cullingMask": 1024,
+            "depth": 0.0,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "fieldOfView": 60.0,
+            "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+          }
+        ],
+        "camerasUnchanged": true,
+        "games": [
+          {
+            "speedMax": 18.0,
+            "speedAdd": 0.5,
+            "speedAddEveryDistance": 300.0,
+            "SpawnPlayerOnDead": true,
+            "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+          }
+        ],
+        "attributes": [
+          {
+            "starterSpeed": 7.0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 1000,
+            "MaxScoreToWin": 1800,
+            "SceneTitleToload": "TitleScene"
+          }
+        ],
+        "gui": [
+          {
+            "AutoRun": true
+          }
+        ],
+        "previewComponents": 1,
+        "temporaryFixtureObjects": []
+      }
+    ]
+  },
+  "controllerSemantics": "Evidence/CONTROLLER_SEMANTICS_COMPARISON.json",
+  "referenceComparison": {
+    "baselineCount": 95,
+    "finalCount": 95,
+    "newSlots": [],
+    "resolvedSlots": [],
+    "identicalLogicalSlots": true,
+    "identityFields": [
+      "asset",
+      "path",
+      "component",
+      "property",
+      "kind"
+    ],
+    "excluded": "Transient Editor entity/reference IDs",
+    "baseline": "docs/SantaConversion/REFERENCE_VALIDATION.json"
+  },
+  "nativeReferenceScan": "Evidence/REFERENCE_VALIDATION_NATIVE.json",
+  "sheruScan": {
+    "obsoletePaths": [],
+    "obsoleteObjects": [],
+    "staleDependencies": []
+  },
+  "compile": {
+    "status": "completed",
+    "failed": false,
+    "errors": [],
+    "compilationFailed": false
+  },
+  "console": {
+    "productionErrorsObserved": 0,
+    "unexplainedNewErrors": 0,
+    "historicalHelperErrorsRetained": 100,
+    "classification": {
+      "Can't remove CharacterController because D3Controller (Script) depends on it": 50,
+      "Can't remove D3AnimationManager (Script) because D3Controller (Script) depends on it": 50
+    },
+    "cause": "Original board-only preview inspector removed required components in the wrong order. Production scene/game code did not emit these errors.",
+    "correction": "Remove dependent D3Controller, then remaining MonoBehaviours, then colliders on the temporary clone. All 50 captures rerun; no new errors after cursor 274.",
+    "correctedRun": "Evidence/CMD_All_Ten_Boards_Corrected_Cleanup.json",
+    "finalRead": "Evidence/CMD_Final_Errors_After_Controller_Comparison.json",
+    "history": "Evidence/CMD_Final_Complete_Console_History.json",
+    "warningCategories": [
+      "Existing legacy FX prefab version warnings",
+      "Existing HoverBoard.FBX obsolete external-material importer setting",
+      "Unity AI account-service timeout"
+    ],
+    "consoleCleared": false
+  },
+  "finalEnvironment": "Evidence/FINAL_ENVIRONMENT.json",
+  "finalEditorStatus": "Evidence/CMD_Final_Editor_Status.json",
+  "autoTickRestored": "Evidence/CMD_Restore_Temporary_Auto_Tick_Off.json",
+  "rawSavesAfterReload": "Evidence/SAVE_RESTORATION_AFTER_RELOAD.json",
+  "changedExistingAssets": [
+    "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+    "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleNoEnemy.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+    "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene.unity",
+    "Assets/3D Runner Engine/Scripts/Gameplay/D3AnimationManager.cs",
+    "Assets/Runner/Editor/SantaEditorPreferences.cs"
+  ],
+  "addedAssetsAndMetas": [
+    "Assets/Runner/Scripts/SantaPreviewCamera.cs",
+    "Assets/Runner/Scripts/SantaPreviewCamera.cs.meta",
+    "Assets/Runner/Scripts/SantaPreviewLayout.cs",
+    "Assets/Runner/Scripts/SantaPreviewLayout.cs.meta"
+  ],
+  "limits": [
+    "Editor validation only; no phone FPS/RAM/thermal claim or Android build.",
+    "95 identical legacy serialized-reference slots retained.",
+    "Native four-times-goal automatic three-star run not executed; assigned production goals completed."
+  ],
+  "media": {
+    "portraitMovies": 82,
+    "allEndpointAndColorChecksPassed": true,
+    "maxNativeMeanRgbDifference": 2.546304615162037,
+    "archiveMoviesCorrected": 4,
+    "validation": "Evidence/PORTRAIT_VIDEO_VALIDATION.json",
+    "archiveValidation": "Evidence/ARCHIVE_PRESENTATION_CORRECTION.json",
+    "diagnosticLiveMovies": 25,
+    "sourceTimestampValidation": "Evidence/LIVE_TIMESTAMP_VALIDATION.json",
+    "note": "Recording row-orientation corrected only; native PNGs, game assets/rendering and source frame/time journals unchanged."
+  }
+}

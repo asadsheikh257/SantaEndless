@@ -1,0 +1,122 @@
+[
+  {
+    "asset": "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "panel": "Pause",
+    "upper": "PauseLevelText",
+    "lower": "ButtonResume",
+    "maximumSize": 280.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "panel": "GameOver",
+    "upper": "GameLevelText",
+    "lower": "Info",
+    "maximumSize": 280.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "panel": "WinGame",
+    "upper": "WinLevelText",
+    "lower": "BestDistance",
+    "maximumSize": 280.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "panel": "Hero",
+    "upper": "Label",
+    "lower": "Center/Statistics",
+    "maximumSize": 200.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/Resources/Game/GUI_Manager.prefab",
+    "panel": "BestScore",
+    "upper": "Label",
+    "lower": "BestScore",
+    "maximumSize": 280.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene.unity",
+    "panel": "Hero",
+    "upper": "Label",
+    "lower": "Center/Statistics",
+    "maximumSize": 200.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+    "panel": "Hero",
+    "upper": "Label",
+    "lower": "Center/Statistics",
+    "maximumSize": 200.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleNoEnemy.unity",
+    "panel": "Hero",
+    "upper": "Label",
+    "lower": "Center/Statistics",
+    "maximumSize": 200.0,
+    "operation": "Bind preview image between existing controls; decorative raycast disabled"
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleNoEnemy.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  },
+  {
+    "asset": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+    "operation": "Dedicated preview camera receives complete-motion envelopes",
+    "camera": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+    "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "gameplayCameraChanged": false
+  }
+]

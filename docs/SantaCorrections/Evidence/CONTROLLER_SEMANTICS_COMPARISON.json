@@ -1,0 +1,4134 @@
+{
+  "passed": true,
+  "excludedAuthorizedChange": "NormalRunCadence float parameter and Rum speedParameter binding only",
+  "baseline": {
+    "parameters": [
+      {
+        "name": "isSprint",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsHoverBoard",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsDead",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsPause",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "ForRocket",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsMagnet",
+        "type": 1,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "GetItemSpecial",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsSpecial",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsUIManger",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsCatch",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      }
+    ],
+    "layers": [
+      {
+        "name": "CharacterAnimationGame",
+        "blendingMode": 0,
+        "defaultWeight": 0.0,
+        "iKPass": false,
+        "syncedLayerIndex": -1,
+        "syncedLayerAffectsTiming": false,
+        "mask": "",
+        "machine": {
+          "name": "Base Layer",
+          "defaultState": "Rum",
+          "any": [
+            {
+              "to": "Rum",
+              "toMachine": null,
+              "isExit": false,
+              "hasExitTime": true,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "offset": 0.0,
+              "canTransitionToSelf": true,
+              "interruptionSource": 0,
+              "orderedInterruption": true,
+              "mute": false,
+              "solo": false,
+              "conditions": [
+                {
+                  "parameter": "isSprint",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsDead",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsPause",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "ForRocket",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsUIManger",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsCatch",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                }
+              ]
+            },
+            {
+              "to": "HoverLoop",
+              "toMachine": null,
+              "isExit": false,
+              "hasExitTime": false,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "offset": 0.0,
+              "canTransitionToSelf": true,
+              "interruptionSource": 0,
+              "orderedInterruption": true,
+              "mute": false,
+              "solo": false,
+              "conditions": [
+                {
+                  "parameter": "isSprint",
+                  "threshold": 0.0,
+                  "mode": "If"
+                },
+                {
+                  "parameter": "IsCatch",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                }
+              ]
+            }
+          ],
+          "entries": [],
+          "states": [
+            {
+              "name": "BestScoreUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFree-Run",
+                "guid": "4742eecb0a2048d4d966054ff102887b",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "Dead",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "IsCatch",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.67391336,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Floating",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxJetpack-Jump",
+                "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                "id": 7400006
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 1.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "GameOverUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "GetItemSpecial",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxJetpack-Run",
+                "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.8,
+                  "hasFixedDuration": true,
+                  "duration": 0.09181821,
+                  "offset": 0.07378997,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "GetItemSpecial",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    },
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardJump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-JumpHighA",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400008
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-JumpHighMagnetA",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400020
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Left",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-LeftMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400016
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Right",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-RightMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardRum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Run",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-RunMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": false,
+                  "exitTime": 0.08091316,
+                  "hasFixedDuration": true,
+                  "duration": 0.168255731,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsHoverBoard",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardScroll",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Scroll",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400010
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-ScrollMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400022
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Left",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-LeftMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverLoop",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9166667,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverLoop",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Run",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-RunMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400008
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.127268016,
+                  "hasFixedDuration": true,
+                  "duration": 0.0999999642,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "isSprint",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Right",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-RightMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverLoop",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9166667,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Idle",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxIdle-TypeA",
+                "guid": "f5c97ccf960575144bd878515150ba7c",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.001,
+                  "hasFixedDuration": true,
+                  "duration": 0.234130532,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsPause",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "IsCatch",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "IsSpecialJump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-Jump",
+                      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                      "id": 7400006
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-JumpMagnet",
+                      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.7500002,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-LeftB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-LeftMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RightB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RightMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400008
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9910088,
+                  "hasFixedDuration": true,
+                  "duration": 0.0738953054,
+                  "offset": 0.247752115,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialRum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400006
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.00142176426,
+                  "hasFixedDuration": true,
+                  "duration": 0.0178850871,
+                  "offset": 0.0030641316,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialScroll",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400006
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.700000167,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Jump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-JumpA",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400006
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-JumpMagnetA",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400016
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5833334,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "JumpSecond",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFree-JumpA",
+                "guid": "4742eecb0a2048d4d966054ff102887b",
+                "id": 7400006
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.75,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Left",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Left",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-LeftMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "PauseUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxIdle-TypeA",
+                "guid": "f5c97ccf960575144bd878515150ba7c",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "Right",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Right",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-RightMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Rum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "Blend",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": false,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Run",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-RunMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.6319906,
+                  "hasFixedDuration": true,
+                  "duration": 0.156578,
+                  "offset": 0.0145971943,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsHoverBoard",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "Dead",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 9.856735E-10,
+                  "hasFixedDuration": true,
+                  "duration": 0.0278734639,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsDead",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "Idle",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.01,
+                  "hasFixedDuration": true,
+                  "duration": 0.218260944,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsPause",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "TransitionForRocket",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0217747837,
+                  "hasFixedDuration": true,
+                  "duration": 0.08212252,
+                  "offset": 0.008930802,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "ForRocket",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "GetItemSpecial",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.111885846,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "GetItemSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 2.901834E-10,
+                  "hasFixedDuration": true,
+                  "duration": 0.025500901,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "IsCatch",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5833333,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Sliding",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "Sliding",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxExtra-Scroll1",
+                      "guid": "cfd6cfc26e7110c45a2cd7f8a299b360",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-ScrollMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400018
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.7580645,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "TransitionForRocket",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Win",
+                "guid": "710adc71eb96a0d46872ad0f27037b9d",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.224132344,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "ForRocket",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "WinGameUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Win",
+                "guid": "710adc71eb96a0d46872ad0f27037b9d",
+                "id": 7400000
+              },
+              "transitions": []
+            }
+          ],
+          "children": []
+        }
+      }
+    ]
+  },
+  "final": {
+    "parameters": [
+      {
+        "name": "isSprint",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsHoverBoard",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsDead",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsPause",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "ForRocket",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsMagnet",
+        "type": 1,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "GetItemSpecial",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsSpecial",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsUIManger",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      },
+      {
+        "name": "IsCatch",
+        "type": 4,
+        "defaultFloat": 0.0,
+        "defaultInt": 0,
+        "defaultBool": false
+      }
+    ],
+    "layers": [
+      {
+        "name": "CharacterAnimationGame",
+        "blendingMode": 0,
+        "defaultWeight": 0.0,
+        "iKPass": false,
+        "syncedLayerIndex": -1,
+        "syncedLayerAffectsTiming": false,
+        "mask": "",
+        "machine": {
+          "name": "Base Layer",
+          "defaultState": "Rum",
+          "any": [
+            {
+              "to": "Rum",
+              "toMachine": null,
+              "isExit": false,
+              "hasExitTime": true,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "offset": 0.0,
+              "canTransitionToSelf": true,
+              "interruptionSource": 0,
+              "orderedInterruption": true,
+              "mute": false,
+              "solo": false,
+              "conditions": [
+                {
+                  "parameter": "isSprint",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsDead",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsPause",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "ForRocket",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsUIManger",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                },
+                {
+                  "parameter": "IsCatch",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                }
+              ]
+            },
+            {
+              "to": "HoverLoop",
+              "toMachine": null,
+              "isExit": false,
+              "hasExitTime": false,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "offset": 0.0,
+              "canTransitionToSelf": true,
+              "interruptionSource": 0,
+              "orderedInterruption": true,
+              "mute": false,
+              "solo": false,
+              "conditions": [
+                {
+                  "parameter": "isSprint",
+                  "threshold": 0.0,
+                  "mode": "If"
+                },
+                {
+                  "parameter": "IsCatch",
+                  "threshold": 0.0,
+                  "mode": "IfNot"
+                }
+              ]
+            }
+          ],
+          "entries": [],
+          "states": [
+            {
+              "name": "BestScoreUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFree-Run",
+                "guid": "4742eecb0a2048d4d966054ff102887b",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "Dead",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "IsCatch",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.67391336,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Floating",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxJetpack-Jump",
+                "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                "id": 7400006
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 1.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "GameOverUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "GetItemSpecial",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxJetpack-Run",
+                "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.8,
+                  "hasFixedDuration": true,
+                  "duration": 0.09181821,
+                  "offset": 0.07378997,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "GetItemSpecial",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    },
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardJump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-JumpHighA",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400008
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-JumpHighMagnetA",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400020
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Left",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-LeftMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400016
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Right",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-RightMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardRum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Run",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-RunMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": false,
+                  "exitTime": 0.08091316,
+                  "hasFixedDuration": true,
+                  "duration": 0.168255731,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsHoverBoard",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverBoardScroll",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-Scroll",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400010
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBoard-ScrollMagnet",
+                      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+                      "id": 7400022
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.875,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Left",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-LeftMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverLoop",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9166667,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "HoverLoop",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Run",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-RunMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400008
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.127268016,
+                  "hasFixedDuration": true,
+                  "duration": 0.0999999642,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "isSprint",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HoverRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-Right",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxHoverBike-RightMagnet",
+                      "guid": "d540259a34c5c84459a1cb1585c04f92",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverLoop",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9166667,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Idle",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxIdle-TypeA",
+                "guid": "f5c97ccf960575144bd878515150ba7c",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.001,
+                  "hasFixedDuration": true,
+                  "duration": 0.234130532,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsPause",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "IsCatch",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Lose",
+                "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "IsSpecialJump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-Jump",
+                      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                      "id": 7400006
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-JumpMagnet",
+                      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.7500002,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialLeft",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-LeftB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-LeftMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialRight",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RightB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RightMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400008
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.9910088,
+                  "hasFixedDuration": true,
+                  "duration": 0.0738953054,
+                  "offset": 0.247752115,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialRum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400006
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.00142176426,
+                  "hasFixedDuration": true,
+                  "duration": 0.0178850871,
+                  "offset": 0.0030641316,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "IsSpecialScroll",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxJetpack-RunMagnetB",
+                      "guid": "4df5be6f262bf994b947189a1c93406b",
+                      "id": 7400006
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.700000167,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Jump",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-JumpA",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400006
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-JumpMagnetA",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400016
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5833334,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "JumpSecond",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFree-JumpA",
+                "guid": "4742eecb0a2048d4d966054ff102887b",
+                "id": 7400006
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.75,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Left",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Left",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-LeftMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400014
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "PauseUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxIdle-TypeA",
+                "guid": "f5c97ccf960575144bd878515150ba7c",
+                "id": 7400000
+              },
+              "transitions": []
+            },
+            {
+              "name": "Right",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Right",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400002
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-RightMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400012
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5000001,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "Rum",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "Blend",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": false,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-Run",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400000
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-RunMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400010
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "HoverBoardRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.6319906,
+                  "hasFixedDuration": true,
+                  "duration": 0.156578,
+                  "offset": 0.0145971943,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsHoverBoard",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "Dead",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 9.856735E-10,
+                  "hasFixedDuration": true,
+                  "duration": 0.0278734639,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsDead",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "Idle",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.01,
+                  "hasFixedDuration": true,
+                  "duration": 0.218260944,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsPause",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "TransitionForRocket",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0217747837,
+                  "hasFixedDuration": true,
+                  "duration": 0.08212252,
+                  "offset": 0.008930802,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "ForRocket",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                },
+                {
+                  "to": "GetItemSpecial",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.111885846,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "GetItemSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "IsSpecialRum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 2.901834E-10,
+                  "hasFixedDuration": true,
+                  "duration": 0.025500901,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsSpecial",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    },
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                },
+                {
+                  "to": "IsCatch",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.5833333,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "IsCatch",
+                      "threshold": 0.0,
+                      "mode": "If"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Sliding",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "Sliding",
+              "speedParameterActive": false,
+              "speedParameter": "JumpSpeed",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "Blend Tree",
+                "blendType": 0,
+                "blendParameter": "IsMagnet",
+                "blendParameterY": "IsMagnet",
+                "minThreshold": 0.0,
+                "maxThreshold": 1.0,
+                "useAutomaticThresholds": true,
+                "children": [
+                  {
+                    "threshold": 0.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxExtra-Scroll1",
+                      "guid": "cfd6cfc26e7110c45a2cd7f8a299b360",
+                      "id": 7400004
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "position": "(0.000000, 0.000000)",
+                    "timeScale": 1.0,
+                    "cycleOffset": 0.0,
+                    "mirror": false,
+                    "directBlendParameter": "IsMagnet",
+                    "motion": {
+                      "name": "MaxFree-ScrollMagnet",
+                      "guid": "4742eecb0a2048d4d966054ff102887b",
+                      "id": 7400018
+                    }
+                  }
+                ]
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.7580645,
+                  "hasFixedDuration": true,
+                  "duration": 0.25,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "name": "TransitionForRocket",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Win",
+                "guid": "710adc71eb96a0d46872ad0f27037b9d",
+                "id": 7400000
+              },
+              "transitions": [
+                {
+                  "to": "Rum",
+                  "toMachine": null,
+                  "isExit": false,
+                  "hasExitTime": true,
+                  "exitTime": 0.0,
+                  "hasFixedDuration": true,
+                  "duration": 0.224132344,
+                  "offset": 0.0,
+                  "canTransitionToSelf": true,
+                  "interruptionSource": 0,
+                  "orderedInterruption": true,
+                  "mute": false,
+                  "solo": false,
+                  "conditions": [
+                    {
+                      "parameter": "ForRocket",
+                      "threshold": 0.0,
+                      "mode": "IfNot"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "WinGameUI",
+              "speed": 1.0,
+              "cycleOffset": 0.0,
+              "mirror": false,
+              "iKOnFeet": false,
+              "writeDefaultValues": true,
+              "tag": "",
+              "speedParameterActive": false,
+              "speedParameter": "",
+              "mirrorParameter": "",
+              "mirrorParameterActive": false,
+              "cycleOffsetParameter": "",
+              "cycleOffsetParameterActive": false,
+              "timeParameter": "",
+              "timeParameterActive": false,
+              "behaviours": [],
+              "motion": {
+                "name": "MaxFeel-Win",
+                "guid": "710adc71eb96a0d46872ad0f27037b9d",
+                "id": 7400000
+              },
+              "transitions": []
+            }
+          ],
+          "children": []
+        }
+      }
+    ]
+  },
+  "method": "Read initial binary from fresh verified backup; temporary controller imported through Unity with a new GUID, compared via native Animator APIs, then deleted.",
+  "utc": "2026-12-11T14:06:04.7974256Z"
+}

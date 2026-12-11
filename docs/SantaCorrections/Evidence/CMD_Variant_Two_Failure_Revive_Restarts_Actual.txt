@@ -1,0 +1,4 @@
+error: The entry point threw Exception: Revive spends one original life credit and uses native protection
+  at FailureRegression+<>c__DisplayClass0_0.<Run>g__Check|1 (System.String label, System.Boolean passed, System.Object detail) [0x00030] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:64 
+  at FailureRegression.Run () [0x00551] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:65 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x004a2] in .\Library\PackageCache\com.unity.pipeline@c0af79690db1\Editor\Commands\Scripts\RunScriptCommand.cs:240 

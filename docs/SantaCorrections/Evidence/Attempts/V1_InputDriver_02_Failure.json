@@ -1,0 +1,1590 @@
+{
+  "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+  "phase": "failed",
+  "outcome": "FAIL",
+  "checks": [
+    {
+      "label": "Ready wait",
+      "status": "NOT_APPLICABLE",
+      "reason": "Native level configuration starts with AutoRun enabled; no Ready phase. Existing startup preserved."
+    },
+    {
+      "label": "Exact intended variant and native goal",
+      "passed": true,
+      "detail": {
+        "goal": 398,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "automaticGoal": 1592,
+        "automaticCompletion": false
+      }
+    },
+    {
+      "label": "Pause preserves distance/coins/position",
+      "passed": true,
+      "detail": {
+        "before": 23.0253048,
+        "after": 23.0253048
+      }
+    },
+    {
+      "label": "Completed production reward/win flow",
+      "passed": false,
+      "detail": {
+        "goal": 398,
+        "automaticGoal": 1592,
+        "actualDistance": 94.711235,
+        "automaticCompletion": false,
+        "elapsedGameTime": 15.5930786
+      }
+    }
+  ],
+  "actions": [
+    {
+      "eventName": "native startup",
+      "path": "Evidence/Screenshots/GamePlayCurvedVariant1_startup.png",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:15.5433483Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25199,
+        "time": 162.739655,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.0,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 0.5461862,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "eventName": "pause",
+      "path": "Evidence/Screenshots/GamePlayCurvedVariant1_pause.png",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:19.5587992Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25430,
+        "time": 166.652008,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 53.7501373,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 23.0253048,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": true,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": true,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "A",
+      "reason": "Avoid natural obstacle via lane input",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:22.7872884Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25624,
+        "time": 169.877579,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 73.36148,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 42.6366539,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "W",
+      "reason": "Jump natural low obstacle",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:24.0037900Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25697,
+        "time": 171.093933,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -1.80009341,
+          "y": 0.03000009,
+          "z": 81.8759,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 51.1510849,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "D",
+      "reason": "Avoid natural obstacle via lane input",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:27.2242224Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25890,
+        "time": 174.315491,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -1.80007231,
+          "y": 0.0654498339,
+          "z": 104.426819,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 73.702,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "A",
+      "reason": "Avoid natural obstacle via lane input",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:28.6569683Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 25976,
+        "time": 175.748291,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -9.197613E-05,
+          "y": 0.03000009,
+          "z": 114.4564,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 83.73157,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "D",
+      "reason": "Avoid natural obstacle via lane input",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:29.9915665Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 26056,
+        "time": 177.082916,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -1.8001802,
+          "y": 0.03000009,
+          "z": 123.798813,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 93.07398,
+          "coin": 1.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "key": "W",
+      "reason": "Jump natural low obstacle",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:30.1766125Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 26067,
+        "time": 177.267334,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -0.7920178,
+          "y": 0.030000031,
+          "z": 125.089767,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 94.36494,
+          "coin": 1.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 29,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "eventName": "failure",
+      "error": "System.Exception: Completed production reward/win flow\r\n  at ProductionRuns.Check (System.String label, System.Boolean passed, System.Object detail) [0x00030] in D:\\Projects\\SheruKiAseiTesi\\docs\\SantaCorrections\\Tools\\RuntimeHarness.cs:21 \r\n  at ProductionRuns.RunCurrent (System.Boolean automaticCompletion) [0x00d56] in D:\\Projects\\SheruKiAseiTesi\\docs\\SantaCorrections\\Tools\\RuntimeHarness.cs:42 ",
+      "snapshot": {
+        "utc": "2026-12-11T11:51:31.2486111Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+        "frame": 26131,
+        "time": 178.332733,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "63334:1792",
+          "x": -0.495192468,
+          "y": 0.3931014,
+          "z": 124.999374,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 94.711235,
+          "coin": 1.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 398,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": true,
+          "life": 0.0,
+          "lifeSave": 28,
+          "isPlaying": false
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": true,
+          "win": false,
+          "best": false
+        }
+      },
+      "path": "Evidence/Screenshots/GamePlayCurvedVariant1_attempt_failure.png"
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-11T11:51:15.6005836Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25199,
+      "time": 162.739655,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 32.0,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 0.5461862,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:16.0553967Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25226,
+      "time": 163.252533,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 34.8611336,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 4.13630724,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:16.5699591Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25257,
+      "time": 163.76651,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 38.4589767,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 7.73415136,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:17.0714801Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25287,
+      "time": 164.268234,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 41.97099,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 11.2461643,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:17.5717006Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25317,
+      "time": 164.768356,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 45.4718933,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 14.7470684,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:18.0724226Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25347,
+      "time": 165.269058,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 48.9768028,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 18.251976,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:20.0845843Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25462,
+      "time": 167.176636,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 54.4548035,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 23.729969,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:20.6007403Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25493,
+      "time": 167.692673,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 58.0670929,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 27.3422546,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:21.1009044Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25523,
+      "time": 168.19281,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 61.5681,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 30.8432655,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:21.6025471Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25553,
+      "time": 168.694763,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.030000031,
+        "z": 65.08175,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 34.35692,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:22.1192002Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25584,
+      "time": 169.210938,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 68.6949844,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 37.9701462,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:22.6364181Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25615,
+      "time": 169.72821,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 72.31586,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 41.5910225,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:23.1512661Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25646,
+      "time": 170.243561,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.81826556,
+        "y": 0.03000009,
+        "z": 75.92332,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 45.1984863,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:23.6518936Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25676,
+      "time": 170.743744,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80077231,
+        "y": 0.03000009,
+        "z": 79.42455,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 48.6997375,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:24.1895005Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25708,
+      "time": 171.281769,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 1.14702642,
+        "z": 83.1907959,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 52.4659767,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:24.7059103Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25739,
+      "time": 171.798233,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 0.5846224,
+        "z": 86.80605,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 56.081234,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:25.2058586Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25769,
+      "time": 172.298523,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 1.04374361,
+        "z": 90.3081055,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 59.5832825,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:25.7236187Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25800,
+      "time": 172.815628,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 1.95848465,
+        "z": 93.92776,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 63.2029266,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:26.2237896Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25830,
+      "time": 173.315979,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 1.95848489,
+        "z": 97.4303,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 66.7054749,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:26.7407687Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25861,
+      "time": 173.832458,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80007231,
+        "y": 1.81415939,
+        "z": 101.045631,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 70.320816,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:27.4068944Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25901,
+      "time": 174.4989,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -0.7904397,
+        "y": 0.030000031,
+        "z": 105.710739,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 74.98592,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:27.9077126Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25931,
+      "time": 174.999985,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -0.00768008735,
+        "y": 0.030000031,
+        "z": 109.218323,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 78.49349,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:28.4213708Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25962,
+      "time": 175.513672,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -0.0002982282,
+        "y": 0.03000009,
+        "z": 112.81411,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 82.08928,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:28.9233365Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 25992,
+      "time": 176.015732,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.50560117,
+        "y": 0.03000009,
+        "z": 116.328545,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 85.603714,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:29.4440827Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 26023,
+      "time": 176.531235,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.805907,
+        "y": 0.03000009,
+        "z": 119.937004,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 89.21217,
+        "coin": 1.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    },
+    {
+      "utc": "2026-12-11T11:51:29.9409490Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "frame": 26053,
+      "time": 177.032684,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "63334:1792",
+        "x": -1.80024767,
+        "y": 0.03000009,
+        "z": 123.447166,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 92.7223358,
+        "coin": 1.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 398,
+        "UseRandomScore": true,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": false,
+        "life": 1.0,
+        "lifeSave": 29,
+        "isPlaying": true
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": false,
+        "win": false,
+        "best": false
+      }
+    }
+  ],
+  "productionRules": "No score/goal/time/speed/position/collision/immunity mutation. Only normal keyboard/pointer controls; original scene configuration.",
+  "utc": "2026-12-11T11:51:31.3624583Z"
+}

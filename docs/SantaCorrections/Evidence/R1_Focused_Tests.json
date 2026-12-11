@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "label": "Bounded normal cadence at speed 7",
+      "passed": true,
+      "detail": {
+        "speed": 7.0,
+        "expected": 1.0,
+        "actual": 1.0
+      }
+    },
+    {
+      "label": "Bounded normal cadence at speed 12.5",
+      "passed": true,
+      "detail": {
+        "speed": 12.5,
+        "expected": 1.4,
+        "actual": 1.4
+      }
+    },
+    {
+      "label": "Bounded normal cadence at speed 18",
+      "passed": true,
+      "detail": {
+        "speed": 18.0,
+        "expected": 1.8,
+        "actual": 1.8
+      }
+    },
+    {
+      "label": "Bounded normal cadence at speed 100",
+      "passed": true,
+      "detail": {
+        "speed": 100.0,
+        "expected": 1.8,
+        "actual": 1.8
+      }
+    },
+    {
+      "label": "Bounded normal cadence at speed 0",
+      "passed": true,
+      "detail": {
+        "speed": 0.0,
+        "expected": 1.0,
+        "actual": 1.0
+      }
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Invalid cadence inputs safely return 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Only normal Rum consumes the new multiplier",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "All non-running state speeds and speed-parameter bindings remain baseline values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Consumed clip identities remain unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

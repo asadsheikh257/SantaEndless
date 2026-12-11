@@ -8,21 +8,33 @@ namespace SantaEndlessRunner.Editor
 {
     // Product display names select a different PlayerPrefs registry namespace in Windows Editor.
     // Copy missing values verbatim, including Unity's eight-byte float representation.
-    [InitializeOnLoad]
     public static class SantaEditorPreferences
     {
         const string LegacyPath = @"Software\Unity\UnityEditor\DefaultCompany\SheruKiAseiTesi";
         const string Product = "Santa Endless Runner";
 
-        static SantaEditorPreferences() => EditorApplication.delayCall += CopyMissingLegacyValues;
-
-        static void CopyMissingLegacyValues() => Migrate();
+        [MenuItem("Tools/Santa Endless Runner/Import Legacy Editor Preferences (Copy Missing)")]
+        public static void ImportLegacyEditorPreferences()
+        {
+            int copied = Migrate();
+            UnityEngine.Debug.Log("Imported " + copied + " missing legacy Editor preferences. Existing destination values were preserved.");
+        }
 
         public static int Migrate()
         {
             if (PlayerSettings.productName != Product || PlayerSettings.companyName != "DefaultCompany") return 0;
             string targetPath = @"Software\Unity\UnityEditor\" + PlayerSettings.companyName + @"\" + Product;
-            using (var source = Registry.CurrentUser.OpenSubKey(LegacyPath))
+            return CopyMissingValues(LegacyPath, targetPath);
+        }
+
+        // Explicit, injectable Editor utility; no automatic domain-load or Play-mode hook.
+        // Callers may supply isolated namespaces to verify raw type preservation safely.
+        public static int CopyMissingValues(string sourcePath, string targetPath)
+        {
+            if (string.IsNullOrEmpty(sourcePath) || string.IsNullOrEmpty(targetPath) ||
+                string.Equals(sourcePath, targetPath, StringComparison.OrdinalIgnoreCase))
+                throw new ArgumentException("Distinct source and destination registry namespaces are required.");
+            using (var source = Registry.CurrentUser.OpenSubKey(sourcePath))
             {
                 if (source == null) return 0;
                 using (var target = Registry.CurrentUser.CreateSubKey(targetPath))

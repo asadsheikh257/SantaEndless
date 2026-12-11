@@ -1,0 +1,4 @@
+error: The entry point threw TimeoutException: Condition not reached within 5s
+  at Harness.Until (System.Func`1[TResult] test, System.Double seconds) [0x000e5] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:4 
+  at CatchAndRosterValidation.Catch () [0x0048f] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:163 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x004a2] in .\Library\PackageCache\com.unity.pipeline@c0af79690db1\Editor\Commands\Scripts\RunScriptCommand.cs:240 

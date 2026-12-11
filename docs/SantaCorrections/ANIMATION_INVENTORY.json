@@ -1,0 +1,1105 @@
+{
+  "utc": "2026-12-10T14:41:33.1108000Z",
+  "states": [
+    {
+      "path": "CharacterAnimationGame/Rum",
+      "name": "Rum",
+      "hash": -248335462,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.6319906,
+          "duration": 0.156578
+        },
+        {
+          "to": "Dead",
+          "hasExitTime": true,
+          "exitTime": 9.856735E-10,
+          "duration": 0.0278734639
+        },
+        {
+          "to": "Idle",
+          "hasExitTime": true,
+          "exitTime": 0.01,
+          "duration": 0.218260944
+        },
+        {
+          "to": "TransitionForRocket",
+          "hasExitTime": true,
+          "exitTime": 0.0217747837,
+          "duration": 0.08212252
+        },
+        {
+          "to": "GetItemSpecial",
+          "hasExitTime": true,
+          "exitTime": 0.0,
+          "duration": 0.111885846
+        },
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 2.901834E-10,
+          "duration": 0.025500901
+        },
+        {
+          "to": "IsCatch",
+          "hasExitTime": true,
+          "exitTime": 0.5833333,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Jump",
+      "name": "Jump",
+      "hash": 125937960,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5833334,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Dead",
+      "name": "Dead",
+      "hash": 1293411866,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsCatch",
+          "hasExitTime": true,
+          "exitTime": 0.67391336,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Sliding",
+      "name": "Sliding",
+      "hash": -1078995872,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.7580645,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Left",
+      "name": "Left",
+      "hash": -631945130,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Right",
+      "name": "Right",
+      "hash": 1963678224,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/JumpSecond",
+      "name": "JumpSecond",
+      "hash": 2010229048,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.75,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverLoop",
+      "name": "HoverLoop",
+      "hash": -30236099,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.127268016,
+          "duration": 0.0999999642
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverLeft",
+      "name": "HoverLeft",
+      "hash": 621435067,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverLoop",
+          "hasExitTime": true,
+          "exitTime": 0.9166667,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverRight",
+      "name": "HoverRight",
+      "hash": -1420846139,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverLoop",
+          "hasExitTime": true,
+          "exitTime": 0.9166667,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Floating",
+      "name": "Floating",
+      "hash": 281388118,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 1.0,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardRum",
+      "name": "HoverBoardRum",
+      "hash": -1577330694,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": false,
+          "exitTime": 0.08091316,
+          "duration": 0.168255731
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardLeft",
+      "name": "HoverBoardLeft",
+      "hash": -1749557142,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardRight",
+      "name": "HoverBoardRight",
+      "hash": 1512686655,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardJump",
+      "name": "HoverBoardJump",
+      "hash": 1248002324,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardScroll",
+      "name": "HoverBoardScroll",
+      "hash": 1095050354,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Idle",
+      "name": "Idle",
+      "hash": 2081823275,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.001,
+          "duration": 0.234130532
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/TransitionForRocket",
+      "name": "TransitionForRocket",
+      "hash": 493603612,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.0,
+          "duration": 0.224132344
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/GetItemSpecial",
+      "name": "GetItemSpecial",
+      "hash": -799515336,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.8,
+          "duration": 0.09181821
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialRum",
+      "name": "IsSpecialRum",
+      "hash": -987735143,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.00142176426,
+          "duration": 0.0178850871
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialRight",
+      "name": "IsSpecialRight",
+      "hash": -252225653,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.9910088,
+          "duration": 0.0738953054
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialJump",
+      "name": "IsSpecialJump",
+      "hash": -1631786374,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.7500002,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialScroll",
+      "name": "IsSpecialScroll",
+      "hash": -1914466956,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.700000167,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialLeft",
+      "name": "IsSpecialLeft",
+      "hash": 1130892036,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/GameOverUI",
+      "name": "GameOverUI",
+      "hash": 1565094300,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/WinGameUI",
+      "name": "WinGameUI",
+      "hash": 495232544,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/BestScoreUI",
+      "name": "BestScoreUI",
+      "hash": -209657545,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/IsCatch",
+      "name": "IsCatch",
+      "hash": 62993350,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/PauseUI",
+      "name": "PauseUI",
+      "hash": -1283861739,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    }
+  ],
+  "clips": [
+    {
+      "name": "MaxFree-Run",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400000,
+      "length": 0.6,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Rum/Blend Tree[IsMagnet=0]"
+        },
+        {
+          "context": "CharacterAnimationGame/BestScoreUI"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-RunMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400010,
+      "length": 0.5999999,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Rum/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-JumpA",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400006,
+      "length": 1.00000024,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Jump/Blend Tree[IsMagnet=0]"
+        },
+        {
+          "context": "CharacterAnimationGame/JumpSecond"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-JumpMagnetA",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400016,
+      "length": 1.00000048,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Jump/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFeel-Lose",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+      "guid": "cb6a46e85915a4d429a26abd0f3d4e47",
+      "localFileId": 7400000,
+      "length": 10.000001,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Dead"
+        },
+        {
+          "context": "CharacterAnimationGame/GameOverUI"
+        },
+        {
+          "context": "CharacterAnimationGame/IsCatch"
+        }
+      ]
+    },
+    {
+      "name": "MaxExtra-Scroll1",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxExtra.FBX",
+      "guid": "cfd6cfc26e7110c45a2cd7f8a299b360",
+      "localFileId": 7400004,
+      "length": 0.8333335,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Sliding/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-ScrollMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400018,
+      "length": 0.933334351,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Sliding/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-Left",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400004,
+      "length": 0.5000001,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Left/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-LeftMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400014,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Left/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-Right",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400002,
+      "length": 0.5000001,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Right/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxFree-RightMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "guid": "4742eecb0a2048d4d966054ff102887b",
+      "localFileId": 7400012,
+      "length": 0.5000005,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Right/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-Run",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400000,
+      "length": 1.33333337,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverLoop/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-RunMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400008,
+      "length": 1.33333373,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverLoop/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-Left",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400004,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverLeft/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-LeftMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400012,
+      "length": 0.5000005,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverLeft/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-Right",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400002,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverRight/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBike-RightMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "guid": "d540259a34c5c84459a1cb1585c04f92",
+      "localFileId": 7400010,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverRight/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-Jump",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+      "localFileId": 7400006,
+      "length": 0.8333335,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Floating"
+        },
+        {
+          "context": "CharacterAnimationGame/IsSpecialJump/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-Run",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400000,
+      "length": 2.0,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardRum/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-RunMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400012,
+      "length": 2.00000048,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardRum/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-Left",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400004,
+      "length": 0.500000238,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardLeft/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-LeftMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400016,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardLeft/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-Right",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400002,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardRight/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-RightMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400014,
+      "length": 0.500000954,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardRight/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-JumpHighA",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400008,
+      "length": 1.00000048,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardJump/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-JumpHighMagnetA",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400020,
+      "length": 1.000001,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardJump/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-Scroll",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400010,
+      "length": 0.8333335,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardScroll/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxHoverBoard-ScrollMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "guid": "4170476ab7ca0374aa216f62789d1dd6",
+      "localFileId": 7400022,
+      "length": 0.833333969,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/HoverBoardScroll/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxIdle-TypeA",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxIdle.FBX",
+      "guid": "f5c97ccf960575144bd878515150ba7c",
+      "localFileId": 7400000,
+      "length": 6.666667,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/Idle"
+        },
+        {
+          "context": "CharacterAnimationGame/PauseUI"
+        }
+      ]
+    },
+    {
+      "name": "MaxFeel-Win",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX",
+      "guid": "710adc71eb96a0d46872ad0f27037b9d",
+      "localFileId": 7400000,
+      "length": 5.00000048,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/TransitionForRocket"
+        },
+        {
+          "context": "CharacterAnimationGame/WinGameUI"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-Run",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+      "localFileId": 7400000,
+      "length": 2.0,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/GetItemSpecial"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-RunB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400000,
+      "length": 0.6666667,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialRum/Blend Tree[IsMagnet=0]"
+        },
+        {
+          "context": "CharacterAnimationGame/IsSpecialScroll/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-RunMagnetB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400006,
+      "length": 0.666666746,
+      "frameRate": 30.0,
+      "isLooping": true,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialRum/Blend Tree[IsMagnet=1]"
+        },
+        {
+          "context": "CharacterAnimationGame/IsSpecialScroll/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-RightB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400002,
+      "length": 0.50000006,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialRight/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-RightMagnetB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400008,
+      "length": 0.500000238,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialRight/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-JumpMagnet",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+      "guid": "0b60701c4cf0a784c9038ef9ba6d3e2b",
+      "localFileId": 7400014,
+      "length": 0.833333969,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialJump/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-LeftB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400004,
+      "length": 0.5,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialLeft/Blend Tree[IsMagnet=0]"
+        }
+      ]
+    },
+    {
+      "name": "MaxJetpack-LeftMagnetB",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "guid": "4df5be6f262bf994b947189a1c93406b",
+      "localFileId": 7400010,
+      "length": 0.500000238,
+      "frameRate": 30.0,
+      "isLooping": false,
+      "isHumanMotion": true,
+      "contexts": [
+        {
+          "context": "CharacterAnimationGame/IsSpecialLeft/Blend Tree[IsMagnet=1]"
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "name": "CharacterAnimationGame",
+      "mask": ""
+    }
+  ],
+  "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller"
+}

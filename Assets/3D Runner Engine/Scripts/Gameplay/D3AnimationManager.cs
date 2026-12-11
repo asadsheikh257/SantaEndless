@@ -4,21 +4,25 @@ public class D3AnimationManager : MonoBehaviour {
 
 	public Animator m_Animator;
 	private D3Controller controller;
-	private float speed_Run;
-	private float default_Speed_Run;
+    public const string NormalRunCadenceParameter = "NormalRunCadence";
+    static readonly int NormalRunCadenceId = Animator.StringToHash(NormalRunCadenceParameter);
+    bool supportsRunCadence;
+    float appliedRunCadence = float.NaN;
 	[HideInInspector] public float timesliding = 1f;
 	[HideInInspector] public bool IsSliding = false;
 
 	void Start() {
-		if (GetComponent<D3Controller>())
-		{
-            controller = this.GetComponent<D3Controller>();
-            default_Speed_Run = D3GameAttribute.gameAttribute.speed;
-        }
+        controller = GetComponent<D3Controller>();
+        if (m_Animator)
+            foreach (var parameter in m_Animator.parameters)
+                if (parameter.nameHash == NormalRunCadenceId && parameter.type == AnimatorControllerParameterType.Float)
+                    supportsRunCadence = true;
+        UpdateRunCadence();
 	}
 
 	private void Update()
 	{
+        UpdateRunCadence();
 		if (IsSliding)
 		{
 			if (timesliding > 0)
@@ -41,9 +45,35 @@ public class D3AnimationManager : MonoBehaviour {
 	public void Run() {
         m_Animator.SetBool("IsPause", false);
         m_Animator.PlayInFixedTime("Rum");
-		speed_Run = (D3GameAttribute.gameAttribute.speed / default_Speed_Run);
+        UpdateRunCadence();
 
 	}
+
+    // Only the controller's normal Rum state consumes this parameter. Shared clips in
+    // equipment/results states keep their original timing, as does Animator.speed.
+    void UpdateRunCadence()
+    {
+        if (!supportsRunCadence || !m_Animator) return;
+        var attributes = D3GameAttribute.gameAttribute;
+        var game = D3GameController.instace;
+        float cadence = controller && attributes && game
+            ? EvaluateNormalRunCadence(attributes.speed, attributes.starterSpeed, game.speedMax)
+            : 1f;
+        if (Mathf.Approximately(appliedRunCadence, cadence)) return;
+        m_Animator.SetFloat(NormalRunCadenceId, cadence);
+        appliedRunCadence = cadence;
+    }
+
+    public static float EvaluateNormalRunCadence(float speed, float referenceSpeed, float normalCap)
+    {
+        if (float.IsNaN(speed) || float.IsInfinity(speed) ||
+            float.IsNaN(referenceSpeed) || float.IsInfinity(referenceSpeed) || referenceSpeed <= 0f ||
+            float.IsNaN(normalCap) || float.IsInfinity(normalCap) || normalCap <= referenceSpeed)
+            return 1f;
+        // Bounded stylized stride: 1 at the start, 1.4 halfway, 1.8 at the normal cap.
+        // World movement, jump/slide timers and equipment speeds remain authoritative.
+        return Mathf.Lerp(1f, 1.8f, Mathf.InverseLerp(referenceSpeed, normalCap, speed));
+    }
 
 	//Jump State
 	public void Jump() {

@@ -1,0 +1,17 @@
+{
+  "exitCode": 0,
+  "output": "CMD_Level_Three_Production_Continuation.json",
+  "utc": "2026-12-11T12:21:59.3104466Z",
+  "arguments": [
+    "script",
+    "run",
+    "--file",
+    "docs/SantaCorrections/Tools/RuntimeHarness.cs",
+    "--entry",
+    "ProductionRuns.RunCurrent",
+    "--args",
+    "[false]",
+    "--timeout",
+    "1800"
+  ]
+}

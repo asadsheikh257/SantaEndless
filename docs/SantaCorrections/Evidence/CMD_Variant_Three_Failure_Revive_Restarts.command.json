@@ -1,0 +1,15 @@
+{
+  "output": "CMD_Variant_Three_Failure_Revive_Restarts.json",
+  "utc": "2026-12-11T12:14:38.7453942Z",
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "run",
+    "--file",
+    "docs/SantaCorrections/Tools/RuntimeHarness.cs",
+    "--entry",
+    "FailureRegression.Run",
+    "--timeout",
+    "180"
+  ]
+}

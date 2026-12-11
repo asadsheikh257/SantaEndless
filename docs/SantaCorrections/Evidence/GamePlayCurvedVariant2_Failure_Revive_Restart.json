@@ -1,0 +1,272 @@
+{
+  "scene": "GamePlayCurvedVariant2",
+  "events": [
+    {
+      "label": "Genuine prior obstacle failure",
+      "passed": true,
+      "detail": {
+        "failureEvidence": "Attempts/GamePlayCurvedVariant2_native_failure",
+        "path": "Evidence/Screenshots/GamePlayCurvedVariant2_failure_settled.png"
+      },
+      "snapshot": {
+        "utc": "2026-12-11T12:06:02.1942413Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "frame": 35576,
+        "time": 338.3766,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "74519:3328",
+          "x": 1.80003846,
+          "y": 0.03000009,
+          "z": 211.517685,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 182.636032,
+          "coin": 12.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 980,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "pause": true,
+          "life": 0.0,
+          "lifeSave": 26,
+          "isPlaying": false
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": true,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "label": "Revive preserves intended distance and coin progress",
+      "passed": true,
+      "detail": {
+        "distanceBefore": 182.636032,
+        "distanceAfter": 183.661209,
+        "minimum": 182.636032,
+        "coinBefore": 12.0,
+        "coinAfter": 12.0
+      },
+      "snapshot": {
+        "utc": "2026-12-11T12:06:02.7949529Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "frame": 35605,
+        "time": 338.9779,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "74519:3328",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.02517,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 183.661209,
+          "coin": 12.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 980,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 26,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "label": "Revive spends one original life credit and uses native protection",
+      "passed": false,
+      "detail": {
+        "savedBefore": 26,
+        "savedAfter": 26,
+        "ImmortalityTimeWhenRevived": 2.0
+      },
+      "snapshot": {
+        "utc": "2026-12-11T12:06:02.7999502Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "frame": 35605,
+        "time": 338.9779,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "74519:3328",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 33.02517,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 183.661209,
+          "coin": 12.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 980,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 26,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "label": "Authoritative persisted revive credit",
+      "passed": true,
+      "before": 26,
+      "after": 25,
+      "cachedDisplay": 26,
+      "observation": "Prior assertion inspected cached D3GameAttribute.lifeSave. This field is initialized only at Start; persisted D3GameData credit is authoritative. No economy changes made."
+    },
+    {
+      "label": "Native pause and clean restart 1",
+      "passed": true,
+      "held": true,
+      "clean": true,
+      "path": "Evidence/Screenshots/GamePlayCurvedVariant2_restart_1.png",
+      "snapshot": {
+        "utc": "2026-12-11T12:07:02.4807999Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "frame": 35793,
+        "time": 342.465668,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "43678:5376",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.0,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 0.432547539,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 812,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 25,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "label": "Native pause and clean restart 2",
+      "passed": true,
+      "held": true,
+      "clean": true,
+      "path": "Evidence/Screenshots/GamePlayCurvedVariant2_restart_2.png",
+      "snapshot": {
+        "utc": "2026-12-11T12:07:06.1895535Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+        "frame": 35968,
+        "time": 345.6057,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "91875:3840",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.0,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 0.4399178,
+          "coin": 0.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 841,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 25,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    }
+  ],
+  "utc": "2026-12-11T12:07:06.1905463Z",
+  "outcome": "PASS_WITH_EXISTING_CACHED_FIELD_NOTE"
+}

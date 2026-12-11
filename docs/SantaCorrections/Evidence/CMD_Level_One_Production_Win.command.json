@@ -1,0 +1,18 @@
+{
+  "exitCode": 6,
+  "output": "CMD_Level_One_Production_Win.txt",
+  "utc": "2026-12-11T11:47:45.7490404Z",
+  "arguments": [
+    "script",
+    "run",
+    "--",
+    "--file",
+    "docs/SantaCorrections/Tools/RuntimeHarness.cs",
+    "--entry",
+    "ProductionRuns.RunCurrent",
+    "--args",
+    "[false]",
+    "--timeout",
+    "1200"
+  ]
+}

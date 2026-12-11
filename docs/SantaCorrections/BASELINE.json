@@ -1,0 +1,1799 @@
+{
+  "utc": "2026-12-10T14:41:33.6193156Z",
+  "version": "6000.6.12f1",
+  "productName": "Santa Endless Runner",
+  "companyName": "DefaultCompany",
+  "pipeline": "Built-in",
+  "colorSpace": "Gamma",
+  "initial": [
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+      "name": "Menu",
+      "isDirty": false,
+      "saved": true,
+      "active": true
+    }
+  ],
+  "state": {
+    "scenes": [
+      {
+        "path": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+        "name": "Menu",
+        "isDirty": false,
+        "saved": true,
+        "active": true
+      }
+    ],
+    "activeScene": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+    "gameViewIndex": 0,
+    "inputPolicy": "PointersAndKeyboardsRespectGameViewFocus",
+    "inputBackground": "ResetAndDisableNonBackgroundDevices",
+    "runInBackground": true,
+    "isPlaying": false,
+    "isPaused": false
+  },
+  "scenes": [
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+      "games": [],
+      "attributes": [],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "MainCamera",
+          "transform": {
+            "path": "Menu/MainCamera",
+            "position": "(0.0000, 0.0000, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": true,
+          "orthographicSize": 100.0,
+          "fieldOfView": 1E-05,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "Menu/Canvas GUI/TopReservedContent90/TitleGUI/ButtonHero",
+            "position": "(407.0000, 211.7153, 0.0000)",
+            "local": "(0.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-150.00, y:-25.00, width:300.00, height:50.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene.unity",
+      "games": [],
+      "attributes": [
+        {
+          "starterSpeed": 9.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [
+        {
+          "preview": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "selectPlayer": 0
+        }
+      ],
+      "cameras": [
+        {
+          "name": "MainCamera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera",
+            "position": "(0.0000, 0.0000, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": true,
+          "orthographicSize": 100.0,
+          "fieldOfView": 1E-05,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/TitleGUI/ButtonHero",
+            "position": "(407.0000, 201.8681, 0.0000)",
+            "local": "(0.0000, -110.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "TemplateListShopItemHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/TemplateListShopItemHero",
+            "position": "(167.4028, 162.4792, 0.0000)",
+            "local": "(-243.3145, -95.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-150.00, y:-150.00, width:300.00, height:300.00)"
+        },
+        {
+          "name": "HeroPanel",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel",
+            "position": "(407.0000, 157.5556, 0.0000)",
+            "local": "(0.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-175.00, width:806.63, height:350.00)"
+        },
+        {
+          "name": "ContentHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel/Scroll View/Viewport/ContentHero",
+            "position": "(407.0000, 145.2465, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-154.00, width:806.63, height:308.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+      "games": [],
+      "attributes": [
+        {
+          "starterSpeed": 9.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [
+        {
+          "preview": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "selectPlayer": 0
+        }
+      ],
+      "cameras": [
+        {
+          "name": "MainCamera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera",
+            "position": "(0.0000, 0.0000, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": true,
+          "orthographicSize": 100.0,
+          "fieldOfView": 1E-05,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/TitleGUI/ButtonHero",
+            "position": "(407.0000, 201.8681, 0.0000)",
+            "local": "(0.0000, -110.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "TemplateListShopItemHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/TemplateListShopItemHero",
+            "position": "(167.4028, 162.4792, 0.0000)",
+            "local": "(-243.3145, -95.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-150.00, y:-150.00, width:300.00, height:300.00)"
+        },
+        {
+          "name": "HeroPanel",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel",
+            "position": "(407.0000, 157.5556, 0.0000)",
+            "local": "(0.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-175.00, width:806.63, height:350.00)"
+        },
+        {
+          "name": "ContentHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel/Scroll View/Viewport/ContentHero",
+            "position": "(407.0000, 145.2465, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-154.00, width:806.63, height:308.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleNoEnemy.unity",
+      "games": [],
+      "attributes": [
+        {
+          "starterSpeed": 9.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [
+        {
+          "preview": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "selectPlayer": 0
+        }
+      ],
+      "cameras": [
+        {
+          "name": "MainCamera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera",
+            "position": "(0.0000, 0.0000, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": true,
+          "orthographicSize": 100.0,
+          "fieldOfView": 1E-05,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerTitleScene/MainCamera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3000.0000, 3000.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/TitleGUI/ButtonHero",
+            "position": "(407.0000, 201.8681, 0.0000)",
+            "local": "(0.0000, -110.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "TemplateListShopItemHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/TemplateListShopItemHero",
+            "position": "(167.4028, 162.4792, 0.0000)",
+            "local": "(-243.3145, -95.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-150.00, y:-150.00, width:300.00, height:300.00)"
+        },
+        {
+          "name": "HeroPanel",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel",
+            "position": "(407.0000, 157.5556, 0.0000)",
+            "local": "(0.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-175.00, width:806.63, height:350.00)"
+        },
+        {
+          "name": "ContentHero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Shop/BG/Popup/HeroPanel/Scroll View/Viewport/ContentHero",
+            "position": "(407.0000, 145.2465, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-403.31, y:-154.00, width:806.63, height:308.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerTitleScene/Canvas GUI/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+      "games": [
+        {
+          "name": "GameController",
+          "speedMax": 18.0,
+          "speedAdd": 0.5,
+          "speedAddEveryDistance": 300.0,
+          "SpawnPlayerOnDead": true,
+          "preview": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+        }
+      ],
+      "attributes": [
+        {
+          "starterSpeed": 7.0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "SceneTitleToload": "TitleNoEnemy"
+        }
+      ],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "Main Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera",
+            "position": "(0.0000, -5.0000, -10.0000)",
+            "local": "(0.0000, -5.0000, -10.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 100.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "PanelBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+            "position": "(961.7084, 492.3611, 0.0000)",
+            "local": "(563.3146, 185.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-75.00, width:75.00, height:75.00)"
+        },
+        {
+          "name": "TextCountBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+            "position": "(924.7813, 423.4305, 0.0000)",
+            "local": "(0.0000, -32.5000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-37.50, y:0.00, width:75.00, height:15.00)"
+        },
+        {
+          "name": "PauseBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+            "position": "(414.9536, 346.6222, 0.0000)",
+            "local": "(-75.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+            "position": "(407.0000, 221.5625, 0.0000)",
+            "local": "(0.0000, -90.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "GameOverBestScoreText",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+            "position": "(431.6180, 310.1875, 0.0000)",
+            "local": "(-75.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+            "position": "(407.0000, 177.2500, 0.0000)",
+            "local": "(0.0000, -135.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-80.00, y:0.00, width:160.00, height:40.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+      "games": [
+        {
+          "name": "GameController",
+          "speedMax": 18.0,
+          "speedAdd": 0.5,
+          "speedAddEveryDistance": 300.0,
+          "SpawnPlayerOnDead": true,
+          "preview": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+        }
+      ],
+      "attributes": [
+        {
+          "starterSpeed": 7.0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "SceneTitleToload": "TitleInfintyRunner"
+        }
+      ],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "Main Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera",
+            "position": "(0.0000, -5.0000, -10.0000)",
+            "local": "(0.0000, -5.0000, -10.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 100.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "PanelBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+            "position": "(961.7084, 492.3611, 0.0000)",
+            "local": "(563.3146, 185.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-75.00, width:75.00, height:75.00)"
+        },
+        {
+          "name": "TextCountBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+            "position": "(924.7813, 423.4305, 0.0000)",
+            "local": "(0.0000, -32.5000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-37.50, y:0.00, width:75.00, height:15.00)"
+        },
+        {
+          "name": "PauseBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+            "position": "(414.9536, 346.6222, 0.0000)",
+            "local": "(-75.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+            "position": "(407.0000, 221.5625, 0.0000)",
+            "local": "(0.0000, -90.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "GameOverBestScoreText",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+            "position": "(431.6180, 310.1875, 0.0000)",
+            "local": "(-75.0000, -100.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+            "position": "(407.0000, 177.2500, 0.0000)",
+            "local": "(0.0000, -135.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-80.00, y:0.00, width:160.00, height:40.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+      "games": [
+        {
+          "name": "GameController",
+          "speedMax": 18.0,
+          "speedAdd": 0.5,
+          "speedAddEveryDistance": 300.0,
+          "SpawnPlayerOnDead": true,
+          "preview": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+        }
+      ],
+      "attributes": [
+        {
+          "starterSpeed": 7.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "Main Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera",
+            "position": "(0.0000, -5.0000, -10.0000)",
+            "local": "(0.0000, -5.0000, -10.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 100.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+            "position": "(3000.0000, 3000.5000, 3001.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3000.0000, 3000.0000)",
+            "local": "(3000.0000, 3005.0000, 3010.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "PanelBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+            "position": "(961.7084, 492.3611, 0.0000)",
+            "local": "(563.3146, 185.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-75.00, width:75.00, height:75.00)"
+        },
+        {
+          "name": "TextCountBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+            "position": "(924.7813, 423.4305, 0.0000)",
+            "local": "(0.0000, -32.5000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-37.50, y:0.00, width:75.00, height:15.00)"
+        },
+        {
+          "name": "PauseBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+            "position": "(488.8078, 379.4463, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+            "position": "(407.0000, 221.5625, 0.0000)",
+            "local": "(0.0000, -90.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "GameOverBestScoreText",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+            "position": "(505.4722, 343.0116, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+            "position": "(407.0000, 177.2500, 0.0000)",
+            "local": "(0.0000, -135.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-80.00, y:0.00, width:160.00, height:40.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+      "games": [
+        {
+          "name": "GameController",
+          "speedMax": 18.0,
+          "speedAdd": 0.5,
+          "speedAddEveryDistance": 300.0,
+          "SpawnPlayerOnDead": true,
+          "preview": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3005.0000, 3010.0000)",
+            "local": "(3000.0000, 3010.0000, 3020.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+        }
+      ],
+      "attributes": [
+        {
+          "starterSpeed": 7.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 600,
+          "MaxScoreToWin": 1200,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "Main Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera",
+            "position": "(0.0000, -5.0000, -10.0000)",
+            "local": "(0.0000, -5.0000, -10.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 100.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+            "position": "(3000.0000, 3005.5000, 3011.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3005.0000, 3010.0000)",
+            "local": "(3000.0000, 3010.0000, 3020.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "PanelBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+            "position": "(961.7084, 492.3611, 0.0000)",
+            "local": "(563.3146, 185.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-75.00, width:75.00, height:75.00)"
+        },
+        {
+          "name": "TextCountBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+            "position": "(924.7813, 423.4305, 0.0000)",
+            "local": "(0.0000, -32.5000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-37.50, y:0.00, width:75.00, height:15.00)"
+        },
+        {
+          "name": "PauseBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+            "position": "(488.8078, 379.4463, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+            "position": "(407.0000, 221.5625, 0.0000)",
+            "local": "(0.0000, -90.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "GameOverBestScoreText",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+            "position": "(505.4722, 343.0116, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+            "position": "(407.0000, 177.2500, 0.0000)",
+            "local": "(0.0000, -135.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-80.00, y:0.00, width:160.00, height:40.00)"
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+      "games": [
+        {
+          "name": "GameController",
+          "speedMax": 18.0,
+          "speedAdd": 0.5,
+          "speedAddEveryDistance": 300.0,
+          "SpawnPlayerOnDead": true,
+          "preview": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3005.0000, 3010.0000)",
+            "local": "(3000.0000, 3010.0000, 3020.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "player": "Assets/Runner/Characters/Santa/Player(1).prefab"
+        }
+      ],
+      "attributes": [
+        {
+          "starterSpeed": 7.0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 1000,
+          "MaxScoreToWin": 1800,
+          "SceneTitleToload": "TitleScene"
+        }
+      ],
+      "shops": [],
+      "cameras": [
+        {
+          "name": "Main Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera",
+            "position": "(0.0000, -5.0000, -10.0000)",
+            "local": "(0.0000, -5.0000, -10.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "cullingMask": -1,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 100.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        },
+        {
+          "name": "Camera",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+            "position": "(3000.0000, 3005.5000, 3011.5000)",
+            "local": "(0.0000, 0.5000, 1.5000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 1.0000, 0.0000, 0.0000)"
+          },
+          "cullingMask": 1024,
+          "depth": 0.0,
+          "orthographic": false,
+          "orthographicSize": 5.0,
+          "fieldOfView": 60.0,
+          "rect": "(x:0.0000, y:0.0000, width:1.0000, height:1.0000)"
+        }
+      ],
+      "panels": [
+        {
+          "name": "PlayerView",
+          "transform": {
+            "path": "3DRunnerGameScene/Main Camera/PlayerView",
+            "position": "(3000.0000, 3005.0000, 3010.0000)",
+            "local": "(3000.0000, 3010.0000, 3020.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": null
+        },
+        {
+          "name": "PanelBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+            "position": "(961.7084, 492.3611, 0.0000)",
+            "local": "(563.3146, 185.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-75.00, width:75.00, height:75.00)"
+        },
+        {
+          "name": "TextCountBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+            "position": "(924.7813, 423.4305, 0.0000)",
+            "local": "(0.0000, -32.5000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-37.50, y:0.00, width:75.00, height:15.00)"
+        },
+        {
+          "name": "PauseBestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+            "position": "(488.8078, 379.4463, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "ButtonHero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+            "position": "(407.0000, 221.5625, 0.0000)",
+            "local": "(0.0000, -90.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-65.00, y:-25.00, width:130.00, height:50.00)"
+        },
+        {
+          "name": "GameOverBestScoreText",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+            "position": "(505.4722, 343.0116, 0.0000)",
+            "local": "(0.0000, -66.6667, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-75.00, y:-15.00, width:150.00, height:30.00)"
+        },
+        {
+          "name": "Hero",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/Hero",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore",
+            "position": "(407.0000, 310.1875, 0.0000)",
+            "local": "(0.0000, 0.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-413.31, y:-315.00, width:826.63, height:630.00)"
+        },
+        {
+          "name": "BestScore",
+          "transform": {
+            "path": "3DRunnerGameScene/UI Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+            "position": "(407.0000, 177.2500, 0.0000)",
+            "local": "(0.0000, -135.0000, 0.0000)",
+            "scale": "(1.0000, 1.0000, 1.0000)",
+            "rotation": "(0.0000, 0.0000, 0.0000, 1.0000)"
+          },
+          "rect": "(x:-80.00, y:0.00, width:160.00, height:40.00)"
+        }
+      ]
+    }
+  ],
+  "clipCount": 38,
+  "controllerStates": [
+    {
+      "path": "CharacterAnimationGame/Rum",
+      "name": "Rum",
+      "hash": -248335462,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.6319906,
+          "duration": 0.156578
+        },
+        {
+          "to": "Dead",
+          "hasExitTime": true,
+          "exitTime": 9.856735E-10,
+          "duration": 0.0278734639
+        },
+        {
+          "to": "Idle",
+          "hasExitTime": true,
+          "exitTime": 0.01,
+          "duration": 0.218260944
+        },
+        {
+          "to": "TransitionForRocket",
+          "hasExitTime": true,
+          "exitTime": 0.0217747837,
+          "duration": 0.08212252
+        },
+        {
+          "to": "GetItemSpecial",
+          "hasExitTime": true,
+          "exitTime": 0.0,
+          "duration": 0.111885846
+        },
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 2.901834E-10,
+          "duration": 0.025500901
+        },
+        {
+          "to": "IsCatch",
+          "hasExitTime": true,
+          "exitTime": 0.5833333,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Jump",
+      "name": "Jump",
+      "hash": 125937960,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5833334,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Dead",
+      "name": "Dead",
+      "hash": 1293411866,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsCatch",
+          "hasExitTime": true,
+          "exitTime": 0.67391336,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Sliding",
+      "name": "Sliding",
+      "hash": -1078995872,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.7580645,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Left",
+      "name": "Left",
+      "hash": -631945130,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Right",
+      "name": "Right",
+      "hash": 1963678224,
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/JumpSecond",
+      "name": "JumpSecond",
+      "hash": 2010229048,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.75,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverLoop",
+      "name": "HoverLoop",
+      "hash": -30236099,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.127268016,
+          "duration": 0.0999999642
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverLeft",
+      "name": "HoverLeft",
+      "hash": 621435067,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverLoop",
+          "hasExitTime": true,
+          "exitTime": 0.9166667,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverRight",
+      "name": "HoverRight",
+      "hash": -1420846139,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverLoop",
+          "hasExitTime": true,
+          "exitTime": 0.9166667,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Floating",
+      "name": "Floating",
+      "hash": 281388118,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 1.0,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardRum",
+      "name": "HoverBoardRum",
+      "hash": -1577330694,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": false,
+          "exitTime": 0.08091316,
+          "duration": 0.168255731
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardLeft",
+      "name": "HoverBoardLeft",
+      "hash": -1749557142,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardRight",
+      "name": "HoverBoardRight",
+      "hash": 1512686655,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardJump",
+      "name": "HoverBoardJump",
+      "hash": 1248002324,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/HoverBoardScroll",
+      "name": "HoverBoardScroll",
+      "hash": 1095050354,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "hasExitTime": true,
+          "exitTime": 0.875,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/Idle",
+      "name": "Idle",
+      "hash": 2081823275,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.001,
+          "duration": 0.234130532
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/TransitionForRocket",
+      "name": "TransitionForRocket",
+      "hash": 493603612,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.0,
+          "duration": 0.224132344
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/GetItemSpecial",
+      "name": "GetItemSpecial",
+      "hash": -799515336,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.8,
+          "duration": 0.09181821
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialRum",
+      "name": "IsSpecialRum",
+      "hash": -987735143,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.00142176426,
+          "duration": 0.0178850871
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialRight",
+      "name": "IsSpecialRight",
+      "hash": -252225653,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.9910088,
+          "duration": 0.0738953054
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialJump",
+      "name": "IsSpecialJump",
+      "hash": -1631786374,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.7500002,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialScroll",
+      "name": "IsSpecialScroll",
+      "hash": -1914466956,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.700000167,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/IsSpecialLeft",
+      "name": "IsSpecialLeft",
+      "hash": 1130892036,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "IsSpecialRum",
+          "hasExitTime": true,
+          "exitTime": 0.5000001,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "path": "CharacterAnimationGame/GameOverUI",
+      "name": "GameOverUI",
+      "hash": 1565094300,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/WinGameUI",
+      "name": "WinGameUI",
+      "hash": 495232544,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/BestScoreUI",
+      "name": "BestScoreUI",
+      "hash": -209657545,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/IsCatch",
+      "name": "IsCatch",
+      "hash": 62993350,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    },
+    {
+      "path": "CharacterAnimationGame/PauseUI",
+      "name": "PauseUI",
+      "hash": -1283861739,
+      "speed": 1.0,
+      "speedParameter": "",
+      "speedParameterActive": false,
+      "iKOnFeet": false,
+      "transitions": []
+    }
+  ],
+  "root": {
+    "name": "Player(1)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "applyRootMotion": false,
+    "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+    "isValid": true,
+    "isHuman": true,
+    "height": 0.9,
+    "radius": 0.24,
+    "center": "(0.00, 0.50, 0.00)",
+    "skinWidth": 0.08,
+    "stepOffset": 0.3,
+    "slopeLimit": 70.0
+  }
+}

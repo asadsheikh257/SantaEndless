@@ -1,0 +1,1 @@
+using UnityEngine;using UnityEditor;using UnityEngine.SceneManagement;return new{Application.unityVersion,PlayerSettings.companyName,PlayerSettings.productName,EditorApplication.isPlaying,EditorApplication.isPaused,scene=SceneManager.GetActiveScene().path,dirty=SceneManager.GetActiveScene().isDirty,hasCoin=PlayerPrefs.HasKey("Coin"),hasLife=PlayerPrefs.HasKey("Life")};

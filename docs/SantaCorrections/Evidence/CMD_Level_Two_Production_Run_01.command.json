@@ -1,0 +1,17 @@
+{
+  "arguments": [
+    "script",
+    "run",
+    "--file",
+    "docs/SantaCorrections/Tools/RuntimeHarness.cs",
+    "--entry",
+    "ProductionRuns.RunCurrent",
+    "--args",
+    "[true]",
+    "--timeout",
+    "1800"
+  ],
+  "output": "CMD_Level_Two_Production_Run_01.txt",
+  "exitCode": 6,
+  "utc": "2026-12-11T12:02:33.8396630Z"
+}

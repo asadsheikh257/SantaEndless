@@ -1,0 +1,6461 @@
+{
+  "policy": "Only Rum consumes NormalRunCadence. Source clips, global Animator.speed and existing transition semantics unchanged.",
+  "cases": [
+    {
+      "speed": 7.0,
+      "reference": 7.0,
+      "normalCap": 18.0,
+      "multiplier": 1.0,
+      "elapsedGameTime": 3.557129,
+      "completedClipInstances": 8,
+      "medianPhaseRate": 1.66848493,
+      "expectedPhaseRate": 1.66666663,
+      "measuredDistance": 24.89909,
+      "expectedDistance": 24.8999023,
+      "passed": true,
+      "pose": {
+        "label": "run_7_0",
+        "durationRequested": 3.60000014,
+        "elapsedGameTime": 3.60375977,
+        "width": 1152,
+        "height": 640,
+        "fps": 24,
+        "frames": 70,
+        "views": [
+          "front",
+          "right side",
+          "rear"
+        ],
+        "method": "Advancing real Play Mode root Animator and movement; three temporary disabled diagnostic cameras follow the actual Santa. Original gameplay camera, lighting, renderer flags and assets unchanged. Video is a frame sequence at nominal 24fps; source times are recorded.",
+        "samples": [
+          {
+            "videoFrame": 0,
+            "sourceFrame": 106107,
+            "gameTime": 1670.9917,
+            "relative": 0.04663086,
+            "worldSpeed": 7.0,
+            "z": 34.0394821,
+            "state": -248335462,
+            "normalizedTime": 0.3699628,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              0.326770782
+            ],
+            "leftFoot": [
+              -0.0266867857,
+              0.140746146,
+              0.0123329163
+            ],
+            "rightFoot": [
+              -0.053475257,
+              0.152019,
+              -0.2627983
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 1,
+            "sourceFrame": 106108,
+            "gameTime": 1671.06,
+            "relative": 0.114990234,
+            "worldSpeed": 7.0,
+            "z": 34.5179367,
+            "state": -248335462,
+            "normalizedTime": 0.447765,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              0.8052254
+            ],
+            "leftFoot": [
+              -0.0110997884,
+              0.0997571051,
+              0.11050415
+            ],
+            "rightFoot": [
+              -0.102995135,
+              0.197277158,
+              -0.285339355
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 2,
+            "sourceFrame": 106111,
+            "gameTime": 1671.11572,
+            "relative": 0.1706543,
+            "worldSpeed": 7.0,
+            "z": 34.9073563,
+            "state": -248335462,
+            "normalizedTime": 0.623306334,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.19464493
+            ],
+            "leftFoot": [
+              -0.0424337871,
+              0.0535565019,
+              0.00374603271
+            ],
+            "rightFoot": [
+              0.0243582,
+              0.2439259,
+              -0.170284271
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 3,
+            "sourceFrame": 106114,
+            "gameTime": 1671.16724,
+            "relative": 0.222167969,
+            "worldSpeed": 7.0,
+            "z": 35.267746,
+            "state": -248335462,
+            "normalizedTime": 0.712130666,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.55503464
+            ],
+            "leftFoot": [
+              -0.007543802,
+              0.07576531,
+              -0.129920959
+            ],
+            "rightFoot": [
+              0.08666481,
+              0.278296,
+              -0.0782661438
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 4,
+            "sourceFrame": 106117,
+            "gameTime": 1671.21631,
+            "relative": 0.271240234,
+            "worldSpeed": 7.0,
+            "z": 35.6115723,
+            "state": -248335462,
+            "normalizedTime": 0.7949318,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0449318,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8921637
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.89886093
+            ],
+            "leftFoot": [
+              0.04471963,
+              0.127042145,
+              -0.200511932
+            ],
+            "rightFoot": [
+              0.09899062,
+              0.206003636,
+              -0.0362968445
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 5,
+            "sourceFrame": 106120,
+            "gameTime": 1671.26672,
+            "relative": 0.321655273,
+            "worldSpeed": 7.0,
+            "z": 35.9644,
+            "state": -248335462,
+            "normalizedTime": 0.890588,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.140587956,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6625889
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              2.25169
+            ],
+            "leftFoot": [
+              0.067735,
+              0.208340347,
+              -0.222187042
+            ],
+            "rightFoot": [
+              0.09873632,
+              0.113881618,
+              -0.00316619873
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 6,
+            "sourceFrame": 106123,
+            "gameTime": 1671.31836,
+            "relative": 0.373291016,
+            "worldSpeed": 7.0,
+            "z": 36.3257179,
+            "state": -248335462,
+            "normalizedTime": 0.9657233,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.215723276,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4822641
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              2.61300659
+            ],
+            "leftFoot": [
+              0.0531432,
+              0.260048836,
+              -0.200874329
+            ],
+            "rightFoot": [
+              0.09775496,
+              0.08044988,
+              -0.036151886
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 7,
+            "sourceFrame": 106126,
+            "gameTime": 1671.36841,
+            "relative": 0.423339844,
+            "worldSpeed": 7.0,
+            "z": 36.6761932,
+            "state": -248335462,
+            "normalizedTime": 1.04770875,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.29770875,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.285498917
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              2.963482
+            ],
+            "leftFoot": [
+              0.00417061476,
+              0.223796517,
+              -0.116786957
+            ],
+            "rightFoot": [
+              0.0555923134,
+              0.09248048,
+              -0.167037964
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 8,
+            "sourceFrame": 106129,
+            "gameTime": 1671.419,
+            "relative": 0.473876953,
+            "worldSpeed": 7.0,
+            "z": 37.0298767,
+            "state": -248335462,
+            "normalizedTime": 1.13209736,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3820974,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.08296615
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              3.31716537
+            ],
+            "leftFoot": [
+              -0.0230827127,
+              0.135757178,
+              0.005622864
+            ],
+            "rightFoot": [
+              -0.04996544,
+              0.150921077,
+              -0.261543274
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 9,
+            "sourceFrame": 106132,
+            "gameTime": 1671.46838,
+            "relative": 0.5233154,
+            "worldSpeed": 7.0,
+            "z": 37.3757973,
+            "state": -248335462,
+            "normalizedTime": 0.4640289,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              3.663086
+            ],
+            "leftFoot": [
+              -0.0102250269,
+              0.096937865,
+              0.120952606
+            ],
+            "rightFoot": [
+              -0.103992738,
+              0.203015625,
+              -0.284732819
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 10,
+            "sourceFrame": 106135,
+            "gameTime": 1671.51929,
+            "relative": 0.57421875,
+            "worldSpeed": 7.0,
+            "z": 37.731823,
+            "state": -248335462,
+            "normalizedTime": 0.5456189,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.01911163
+            ],
+            "leftFoot": [
+              -0.0219709855,
+              0.0788509846,
+              0.1196022
+            ],
+            "rightFoot": [
+              -0.06967779,
+              0.2221182,
+              -0.258544922
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 11,
+            "sourceFrame": 106138,
+            "gameTime": 1671.56946,
+            "relative": 0.624389648,
+            "worldSpeed": 7.0,
+            "z": 38.08365,
+            "state": -248335462,
+            "normalizedTime": 0.629393339,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.37093735
+            ],
+            "leftFoot": [
+              -0.0416864939,
+              0.0534840226,
+              -0.007663727
+            ],
+            "rightFoot": [
+              0.030725887,
+              0.246779,
+              -0.16230011
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 12,
+            "sourceFrame": 106141,
+            "gameTime": 1671.6178,
+            "relative": 0.6727295,
+            "worldSpeed": 7.0,
+            "z": 38.4219437,
+            "state": -248335462,
+            "normalizedTime": 0.714326859,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.70923233
+            ],
+            "leftFoot": [
+              -0.0062740366,
+              0.07677063,
+              -0.1323967
+            ],
+            "rightFoot": [
+              0.08752964,
+              0.278826654,
+              -0.07656479
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 13,
+            "sourceFrame": 106142,
+            "gameTime": 1671.67737,
+            "relative": 0.7322998,
+            "worldSpeed": 7.0,
+            "z": 38.83864,
+            "state": -248335462,
+            "normalizedTime": 0.7412077,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              5.125927
+            ],
+            "leftFoot": [
+              0.008390713,
+              0.08811021,
+              -0.154960632
+            ],
+            "rightFoot": [
+              0.0931103155,
+              0.269381672,
+              -0.064453125
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 14,
+            "sourceFrame": 106145,
+            "gameTime": 1671.7301,
+            "relative": 0.7850342,
+            "worldSpeed": 7.0,
+            "z": 39.208065,
+            "state": -248335462,
+            "normalizedTime": 0.8982596,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.14825955,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6441771
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              5.4953537
+            ],
+            "leftFoot": [
+              0.0674624443,
+              0.2155602,
+              -0.2218132
+            ],
+            "rightFoot": [
+              0.09909182,
+              0.109003365,
+              -0.00372695923
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 15,
+            "sourceFrame": 106148,
+            "gameTime": 1671.77917,
+            "relative": 0.834106445,
+            "worldSpeed": 7.0,
+            "z": 39.55147,
+            "state": -248335462,
+            "normalizedTime": 0.9836133,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.233613208,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4393283
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              5.83876038
+            ],
+            "leftFoot": [
+              0.04717486,
+              0.2620758,
+              -0.192340851
+            ],
+            "rightFoot": [
+              0.09328676,
+              0.07664171,
+              -0.05292511
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 16,
+            "sourceFrame": 106151,
+            "gameTime": 1671.82874,
+            "relative": 0.883667,
+            "worldSpeed": 7.0,
+            "z": 39.8980827,
+            "state": -248335462,
+            "normalizedTime": 1.06617653,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.316176385,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.241176724
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              6.1853714
+            ],
+            "leftFoot": [
+              -0.005950063,
+              0.206826925,
+              -0.09302139
+            ],
+            "rightFoot": [
+              0.0349805839,
+              0.10663116,
+              -0.204181671
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 17,
+            "sourceFrame": 106154,
+            "gameTime": 1671.87988,
+            "relative": 0.934814453,
+            "worldSpeed": 7.0,
+            "z": 40.256485,
+            "state": -248335462,
+            "normalizedTime": 1.14946222,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.399462223,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.04129076
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              6.54377365
+            ],
+            "leftFoot": [
+              -0.0221366044,
+              0.120297462,
+              0.03860092
+            ],
+            "rightFoot": [
+              -0.06981892,
+              0.165206254,
+              -0.2712822
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 18,
+            "sourceFrame": 106157,
+            "gameTime": 1671.93,
+            "relative": 0.984985352,
+            "worldSpeed": 7.0,
+            "z": 40.6073532,
+            "state": -248335462,
+            "normalizedTime": 0.48264572,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              6.894642
+            ],
+            "leftFoot": [
+              -0.008850767,
+              0.0947368741,
+              0.132762909
+            ],
+            "rightFoot": [
+              -0.105092056,
+              0.209682256,
+              -0.2839737
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 19,
+            "sourceFrame": 106160,
+            "gameTime": 1671.97937,
+            "relative": 1.03430176,
+            "worldSpeed": 7.0,
+            "z": 40.953,
+            "state": -248335462,
+            "normalizedTime": 0.563779,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              7.240288
+            ],
+            "leftFoot": [
+              -0.0288847331,
+              0.07152578,
+              0.101688385
+            ],
+            "rightFoot": [
+              -0.05019415,
+              0.22720027,
+              -0.24654007
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 20,
+            "sourceFrame": 106163,
+            "gameTime": 1672.02856,
+            "relative": 1.08349609,
+            "worldSpeed": 7.0,
+            "z": 41.29751,
+            "state": -248335462,
+            "normalizedTime": 0.648971,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              7.584797
+            ],
+            "leftFoot": [
+              -0.03757372,
+              0.0549522042,
+              -0.0431251526
+            ],
+            "rightFoot": [
+              0.0504966639,
+              0.257464767,
+              -0.136512756
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 21,
+            "sourceFrame": 106166,
+            "gameTime": 1672.0791,
+            "relative": 1.1340332,
+            "worldSpeed": 7.0,
+            "z": 41.65049,
+            "state": -248335462,
+            "normalizedTime": 0.732753038,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              7.93777847
+            ],
+            "leftFoot": [
+              0.00393222971,
+              0.08466104,
+              -0.148857117
+            ],
+            "rightFoot": [
+              0.09200984,
+              0.274450839,
+              -0.06729889
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 22,
+            "sourceFrame": 106169,
+            "gameTime": 1672.12939,
+            "relative": 1.18432617,
+            "worldSpeed": 7.0,
+            "z": 42.0027428,
+            "state": -248335462,
+            "normalizedTime": 0.8146827,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.06468271,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8447615
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              8.290031
+            ],
+            "leftFoot": [
+              0.0532453544,
+              0.141629577,
+              -0.208297729
+            ],
+            "rightFoot": [
+              0.09922484,
+              0.1818364,
+              -0.0254135132
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 23,
+            "sourceFrame": 106172,
+            "gameTime": 1672.18,
+            "relative": 1.23498535,
+            "worldSpeed": 7.0,
+            "z": 42.3579521,
+            "state": -248335462,
+            "normalizedTime": 0.901234269,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.15123421,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6370379
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              8.645241
+            ],
+            "leftFoot": [
+              0.06724579,
+              0.21837917,
+              -0.2215805
+            ],
+            "rightFoot": [
+              0.099258,
+              0.107209295,
+              -0.00411605835
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 24,
+            "sourceFrame": 106175,
+            "gameTime": 1672.23059,
+            "relative": 1.28552246,
+            "worldSpeed": 7.0,
+            "z": 42.7110138,
+            "state": -248335462,
+            "normalizedTime": 0.9820414,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.232041374,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4431007
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              8.998302
+            ],
+            "leftFoot": [
+              0.0476790667,
+              0.262219965,
+              -0.1930275
+            ],
+            "rightFoot": [
+              0.09387029,
+              0.07692024,
+              -0.0513305664
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 25,
+            "sourceFrame": 106176,
+            "gameTime": 1672.293,
+            "relative": 1.34790039,
+            "worldSpeed": 7.0,
+            "z": 43.14816,
+            "state": -248335462,
+            "normalizedTime": 1.012415,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.262415051,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.3702039
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              9.435448
+            ],
+            "leftFoot": [
+              0.0302242115,
+              0.251543283,
+              -0.165798187
+            ],
+            "rightFoot": [
+              0.0823967,
+              0.07709074,
+              -0.0945587158
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 26,
+            "sourceFrame": 106179,
+            "gameTime": 1672.3512,
+            "relative": 1.40612793,
+            "worldSpeed": 7.0,
+            "z": 43.555603,
+            "state": -248335462,
+            "normalizedTime": 0.430596918,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              9.842892
+            ],
+            "leftFoot": [
+              -0.0153841181,
+              0.103682548,
+              0.0904579163
+            ],
+            "rightFoot": [
+              -0.09514082,
+              0.187865138,
+              -0.28219986
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 27,
+            "sourceFrame": 106182,
+            "gameTime": 1672.40125,
+            "relative": 1.45617676,
+            "worldSpeed": 7.0,
+            "z": 43.9059029,
+            "state": -248335462,
+            "normalizedTime": 0.522341251,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.1931915
+            ],
+            "leftFoot": [
+              -0.0145248352,
+              0.08635023,
+              0.132125854
+            ],
+            "rightFoot": [
+              -0.08865202,
+              0.218551427,
+              -0.271408081
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 28,
+            "sourceFrame": 106185,
+            "gameTime": 1672.45544,
+            "relative": 1.510376,
+            "worldSpeed": 7.0,
+            "z": 44.28547,
+            "state": -248335462,
+            "normalizedTime": 0.605929732,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.5727577
+            ],
+            "leftFoot": [
+              -0.04226018,
+              0.05586338,
+              0.0355033875
+            ],
+            "rightFoot": [
+              0.00528543768,
+              0.238456637,
+              -0.195529938
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 29,
+            "sourceFrame": 106188,
+            "gameTime": 1672.50464,
+            "relative": 1.55957031,
+            "worldSpeed": 7.0,
+            "z": 44.6293449,
+            "state": -248335462,
+            "normalizedTime": 0.691521168,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.9166336
+            ],
+            "leftFoot": [
+              -0.0190298315,
+              0.06702426,
+              -0.105445862
+            ],
+            "rightFoot": [
+              0.0781642,
+              0.273756027,
+              -0.0942688
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 30,
+            "sourceFrame": 106191,
+            "gameTime": 1672.55566,
+            "relative": 1.6105957,
+            "worldSpeed": 7.0,
+            "z": 44.986927,
+            "state": -248335462,
+            "normalizedTime": 0.773718059,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0237180591,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.94307667
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.2742157
+            ],
+            "leftFoot": [
+              0.0320527665,
+              0.110414773,
+              -0.186103821
+            ],
+            "rightFoot": [
+              0.09765724,
+              0.235135943,
+              -0.04786682
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 31,
+            "sourceFrame": 106194,
+            "gameTime": 1672.60681,
+            "relative": 1.66174316,
+            "worldSpeed": 7.0,
+            "z": 45.3450928,
+            "state": -248335462,
+            "normalizedTime": 0.8596179,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.109617874,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.7369171
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.6323814
+            ],
+            "leftFoot": [
+              0.0650702044,
+              0.179921269,
+              -0.219802856
+            ],
+            "rightFoot": [
+              0.09922615,
+              0.1368739,
+              -0.00659561157
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 32,
+            "sourceFrame": 106197,
+            "gameTime": 1672.65759,
+            "relative": 1.71252441,
+            "worldSpeed": 7.0,
+            "z": 45.70057,
+            "state": -248335462,
+            "normalizedTime": 0.936301231,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.1863012,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.552877069
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.9878578
+            ],
+            "leftFoot": [
+              0.0617270768,
+              0.24607265,
+              -0.214981079
+            ],
+            "rightFoot": [
+              0.0992719457,
+              0.08978495,
+              -0.01568985
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 33,
+            "sourceFrame": 106200,
+            "gameTime": 1672.70715,
+            "relative": 1.762085,
+            "worldSpeed": 7.0,
+            "z": 46.04713,
+            "state": -248335462,
+            "normalizedTime": 1.02863371,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.2786337,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.331279159
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              12.3344193
+            ],
+            "leftFoot": [
+              0.0167907663,
+              0.2417289,
+              -0.142406464
+            ],
+            "rightFoot": [
+              0.0737775341,
+              0.08181116,
+              -0.124435425
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 34,
+            "sourceFrame": 106203,
+            "gameTime": 1672.75574,
+            "relative": 1.810669,
+            "worldSpeed": 7.0,
+            "z": 46.38768,
+            "state": -248335462,
+            "normalizedTime": 1.11290419,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.362904221,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.12902993
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              12.6749687
+            ],
+            "leftFoot": [
+              -0.0218096543,
+              0.1565767,
+              -0.0287055969
+            ],
+            "rightFoot": [
+              -0.02454401,
+              0.135486573,
+              -0.2471695
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 35,
+            "sourceFrame": 106206,
+            "gameTime": 1672.8064,
+            "relative": 1.86132813,
+            "worldSpeed": 7.0,
+            "z": 46.742012,
+            "state": -248335462,
+            "normalizedTime": 0.445103884,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              13.0293007
+            ],
+            "leftFoot": [
+              -0.011216606,
+              0.100298345,
+              0.108787537
+            ],
+            "rightFoot": [
+              -0.102828972,
+              0.196346343,
+              -0.285434723
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 36,
+            "sourceFrame": 106209,
+            "gameTime": 1672.85828,
+            "relative": 1.913208,
+            "worldSpeed": 7.0,
+            "z": 47.10475,
+            "state": -248335462,
+            "normalizedTime": 0.5308131,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              13.39204
+            ],
+            "leftFoot": [
+              -0.0172605347,
+              0.08361158,
+              0.127643585
+            ],
+            "rightFoot": [
+              -0.08182782,
+              0.219742268,
+              -0.2667923
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 37,
+            "sourceFrame": 106210,
+            "gameTime": 1672.917,
+            "relative": 1.97192383,
+            "worldSpeed": 7.0,
+            "z": 47.51625,
+            "state": -248335462,
+            "normalizedTime": 0.558543742,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              13.8035393
+            ],
+            "leftFoot": [
+              -0.02650288,
+              0.07413134,
+              0.109592438
+            ],
+            "rightFoot": [
+              -0.0573512167,
+              0.225100935,
+              -0.250587463
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 38,
+            "sourceFrame": 106213,
+            "gameTime": 1672.97229,
+            "relative": 2.02722168,
+            "worldSpeed": 7.0,
+            "z": 47.90293,
+            "state": -248335462,
+            "normalizedTime": 0.712944031,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              14.19022
+            ],
+            "leftFoot": [
+              -0.00707481,
+              0.07613605,
+              -0.1308403
+            ],
+            "rightFoot": [
+              0.08698587,
+              0.2784915,
+              -0.07763672
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 39,
+            "sourceFrame": 106216,
+            "gameTime": 1673.02319,
+            "relative": 2.078125,
+            "worldSpeed": 7.0,
+            "z": 48.25938,
+            "state": -248335462,
+            "normalizedTime": 0.8056847,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0556846857,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.86635673
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              14.546669
+            ],
+            "leftFoot": [
+              0.049468603,
+              0.134663165,
+              -0.204803467
+            ],
+            "rightFoot": [
+              0.09925387,
+              0.192270011,
+              -0.0303497314
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 40,
+            "sourceFrame": 106219,
+            "gameTime": 1673.07251,
+            "relative": 2.12744141,
+            "worldSpeed": 7.0,
+            "z": 48.6051331,
+            "state": -248335462,
+            "normalizedTime": 0.8850436,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.135043681,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6758952
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              14.8924217
+            ],
+            "leftFoot": [
+              0.0676834658,
+              0.203167588,
+              -0.222179413
+            ],
+            "rightFoot": [
+              0.09870479,
+              0.11754,
+              -0.00311660767
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 41,
+            "sourceFrame": 106222,
+            "gameTime": 1673.12183,
+            "relative": 2.17675781,
+            "worldSpeed": 7.0,
+            "z": 48.9502525,
+            "state": -248335462,
+            "normalizedTime": 0.9697879,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.219788015,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4725088
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              15.2375412
+            ],
+            "leftFoot": [
+              0.0516223535,
+              0.2617065,
+              -0.198516846
+            ],
+            "rightFoot": [
+              0.0974893942,
+              0.07948971,
+              -0.0396995544
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 42,
+            "sourceFrame": 106225,
+            "gameTime": 1673.1731,
+            "relative": 2.22802734,
+            "worldSpeed": 7.0,
+            "z": 49.30847,
+            "state": -248335462,
+            "normalizedTime": 1.0529604,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3029605,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.272894859
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              15.59576
+            ],
+            "leftFoot": [
+              0.0010422467,
+              0.218718022,
+              -0.109596252
+            ],
+            "rightFoot": [
+              0.0500562675,
+              0.09621444,
+              -0.1783905
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 43,
+            "sourceFrame": 106228,
+            "gameTime": 1673.22388,
+            "relative": 2.27880859,
+            "worldSpeed": 7.0,
+            "z": 49.6644821,
+            "state": -248335462,
+            "normalizedTime": 1.13445222,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3844523,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.07731444
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              15.9517708
+            ],
+            "leftFoot": [
+              -0.023005547,
+              0.133429557,
+              0.01027298
+            ],
+            "rightFoot": [
+              -0.0530454963,
+              0.152955592,
+              -0.263233185
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 44,
+            "sourceFrame": 106231,
+            "gameTime": 1673.27588,
+            "relative": 2.33081055,
+            "worldSpeed": 7.0,
+            "z": 50.02819,
+            "state": -248335462,
+            "normalizedTime": 0.468478829,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              16.31548
+            ],
+            "leftFoot": [
+              -0.009933568,
+              0.09631267,
+              0.123786926
+            ],
+            "rightFoot": [
+              -0.104259029,
+              0.204599619,
+              -0.284561157
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 45,
+            "sourceFrame": 106234,
+            "gameTime": 1673.32617,
+            "relative": 2.38110352,
+            "worldSpeed": 7.0,
+            "z": 50.38082,
+            "state": -248335462,
+            "normalizedTime": 0.551590145,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              16.66811
+            ],
+            "leftFoot": [
+              -0.023843,
+              0.07694554,
+              0.116298676
+            ],
+            "rightFoot": [
+              -0.0647138,
+              0.223192126,
+              -0.2551384
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 46,
+            "sourceFrame": 106237,
+            "gameTime": 1673.37476,
+            "relative": 2.4296875,
+            "worldSpeed": 7.0,
+            "z": 50.72083,
+            "state": -248335462,
+            "normalizedTime": 0.641346931,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.0081177
+            ],
+            "leftFoot": [
+              -0.039480526,
+              0.0540810823,
+              -0.0295677185
+            ],
+            "rightFoot": [
+              0.0429514758,
+              0.253019929,
+              -0.146564484
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 47,
+            "sourceFrame": 106240,
+            "gameTime": 1673.4248,
+            "relative": 2.47973633,
+            "worldSpeed": 7.0,
+            "z": 51.07104,
+            "state": -248335462,
+            "normalizedTime": 0.725321,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.35833
+            ],
+            "leftFoot": [
+              2.004206e-06,
+              0.08170369,
+              -0.143390656
+            ],
+            "rightFoot": [
+              0.09100341,
+              0.27893576,
+              -0.06957245
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 48,
+            "sourceFrame": 106243,
+            "gameTime": 1673.47534,
+            "relative": 2.53027344,
+            "worldSpeed": 7.0,
+            "z": 51.4249878,
+            "state": -248335462,
+            "normalizedTime": 0.8098215,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0598214939,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8564284
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.7122765
+            ],
+            "leftFoot": [
+              0.05126397,
+              0.137850642,
+              -0.20647049
+            ],
+            "rightFoot": [
+              0.09925749,
+              0.187367618,
+              -0.0280723572
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 49,
+            "sourceFrame": 106244,
+            "gameTime": 1673.53333,
+            "relative": 2.58825684,
+            "worldSpeed": 7.0,
+            "z": 51.830822,
+            "state": -248335462,
+            "normalizedTime": 0.8371713,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.08717132,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.7907888
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.11811
+            ],
+            "leftFoot": [
+              0.0606672429,
+              0.159826815,
+              -0.2151413
+            ],
+            "rightFoot": [
+              0.09891088,
+              0.158549011,
+              -0.014213562
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 50,
+            "sourceFrame": 106247,
+            "gameTime": 1673.585,
+            "relative": 2.63989258,
+            "worldSpeed": 7.0,
+            "z": 52.19152,
+            "state": -248335462,
+            "normalizedTime": 0.987087965,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.237088,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.430988848
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.47881
+            ],
+            "leftFoot": [
+              0.0460383631,
+              0.261686862,
+              -0.190776825
+            ],
+            "rightFoot": [
+              0.0919668451,
+              0.07607448,
+              -0.0565185547
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 51,
+            "sourceFrame": 106250,
+            "gameTime": 1673.63574,
+            "relative": 2.69067383,
+            "worldSpeed": 7.0,
+            "z": 52.5472031,
+            "state": -248335462,
+            "normalizedTime": 1.07616544,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3261655,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.217202842
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.8344917
+            ],
+            "leftFoot": [
+              -0.0106015233,
+              0.197589338,
+              -0.08084488
+            ],
+            "rightFoot": [
+              0.0230073873,
+              0.1119954,
+              -0.215000153
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 52,
+            "sourceFrame": 106253,
+            "gameTime": 1673.686,
+            "relative": 2.7409668,
+            "worldSpeed": 7.0,
+            "z": 52.8991356,
+            "state": -248335462,
+            "normalizedTime": 1.15312171,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.403121829,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.032507658
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              19.1864243
+            ],
+            "leftFoot": [
+              -0.0216909144,
+              0.117512673,
+              0.0455970764
+            ],
+            "rightFoot": [
+              -0.0735702,
+              0.168199241,
+              -0.272930145
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 53,
+            "sourceFrame": 106256,
+            "gameTime": 1673.73657,
+            "relative": 2.791504,
+            "worldSpeed": 7.0,
+            "z": 53.2535858,
+            "state": -248335462,
+            "normalizedTime": 0.494740516,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              19.5408745
+            ],
+            "leftFoot": [
+              -0.007724851,
+              0.09388745,
+              0.140331268
+            ],
+            "rightFoot": [
+              -0.1057825,
+              0.214067012,
+              -0.283435822
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 54,
+            "sourceFrame": 106259,
+            "gameTime": 1673.78687,
+            "relative": 2.84179688,
+            "worldSpeed": 7.0,
+            "z": 53.6050568,
+            "state": -248335462,
+            "normalizedTime": 0.579591334,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              19.8923454
+            ],
+            "leftFoot": [
+              -0.03517798,
+              0.06455323,
+              0.07760239
+            ],
+            "rightFoot": [
+              -0.0282662343,
+              0.234158784,
+              -0.233562469
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 55,
+            "sourceFrame": 106262,
+            "gameTime": 1673.8374,
+            "relative": 2.892334,
+            "worldSpeed": 7.0,
+            "z": 53.9590073,
+            "state": -248335462,
+            "normalizedTime": 0.662418962,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.2462959
+            ],
+            "leftFoot": [
+              -0.0332959779,
+              0.0573626757,
+              -0.0661430359
+            ],
+            "rightFoot": [
+              0.0631892,
+              0.266226828,
+              -0.11889267
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 56,
+            "sourceFrame": 106265,
+            "gameTime": 1673.8866,
+            "relative": 2.94152832,
+            "worldSpeed": 7.0,
+            "z": 54.3034821,
+            "state": -248335462,
+            "normalizedTime": 0.743135452,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.59077
+            ],
+            "leftFoot": [
+              0.009405143,
+              0.088909,
+              -0.156337738
+            ],
+            "rightFoot": [
+              0.09335414,
+              0.268231362,
+              -0.06376648
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 57,
+            "sourceFrame": 106268,
+            "gameTime": 1673.93579,
+            "relative": 2.99072266,
+            "worldSpeed": 7.0,
+            "z": 54.6477,
+            "state": -248335462,
+            "normalizedTime": 0.82829833,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.07829828,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.812084138
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.93499
+            ],
+            "leftFoot": [
+              0.0580633134,
+              0.152405381,
+              -0.212680817
+            ],
+            "rightFoot": [
+              0.09899125,
+              0.16759035,
+              -0.0182724
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 58,
+            "sourceFrame": 106271,
+            "gameTime": 1673.98767,
+            "relative": 3.04260254,
+            "worldSpeed": 7.0,
+            "z": 55.0107079,
+            "state": -248335462,
+            "normalizedTime": 0.912632644,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.1626326,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6096817
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              21.2979965
+            ],
+            "leftFoot": [
+              0.06581602,
+              0.229280561,
+              -0.220214844
+            ],
+            "rightFoot": [
+              0.100044116,
+              0.1008032,
+              -0.0064888
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 59,
+            "sourceFrame": 106274,
+            "gameTime": 1674.03674,
+            "relative": 3.0916748,
+            "worldSpeed": 7.0,
+            "z": 55.354393,
+            "state": -248335462,
+            "normalizedTime": 0.994509,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.244508937,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.413178563
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              21.6416817
+            ],
+            "leftFoot": [
+              0.0435049,
+              0.260534644,
+              -0.187232971
+            ],
+            "rightFoot": [
+              0.08899646,
+              0.07508579,
+              -0.06455994
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 60,
+            "sourceFrame": 106277,
+            "gameTime": 1674.0863,
+            "relative": 3.14123535,
+            "worldSpeed": 7.0,
+            "z": 55.7014351,
+            "state": -248335462,
+            "normalizedTime": 1.07887208,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.328872085,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.210706949
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              21.9887238
+            ],
+            "leftFoot": [
+              -0.0117701879,
+              0.195020825,
+              -0.07740402
+            ],
+            "rightFoot": [
+              0.0197000131,
+              0.11352542,
+              -0.217834473
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 61,
+            "sourceFrame": 106278,
+            "gameTime": 1674.14478,
+            "relative": 3.199707,
+            "worldSpeed": 7.0,
+            "z": 56.1108856,
+            "state": -248335462,
+            "normalizedTime": 1.10537243,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.355372429,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.147106171
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              22.3981743
+            ],
+            "leftFoot": [
+              -0.020311499,
+              0.165234953,
+              -0.0407142639
+            ],
+            "rightFoot": [
+              -0.0145810721,
+              0.130073488,
+              -0.2411995
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 62,
+            "sourceFrame": 106281,
+            "gameTime": 1674.1991,
+            "relative": 3.25402832,
+            "worldSpeed": 7.0,
+            "z": 56.4912224,
+            "state": -248335462,
+            "normalizedTime": 0.514982462,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              22.778511
+            ],
+            "leftFoot": [
+              -0.0121281175,
+              0.08874449,
+              0.135959625
+            ],
+            "rightFoot": [
+              -0.09449365,
+              0.217617571,
+              -0.275348663
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 63,
+            "sourceFrame": 106284,
+            "gameTime": 1674.24939,
+            "relative": 3.30432129,
+            "worldSpeed": 7.0,
+            "z": 56.84287,
+            "state": -248335462,
+            "normalizedTime": 0.598170459,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              23.1301575
+            ],
+            "leftFoot": [
+              -0.0406415649,
+              0.0580908954,
+              0.0482215881
+            ],
+            "rightFoot": [
+              -0.003962859,
+              0.2385346,
+              -0.209648132
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 64,
+            "sourceFrame": 106287,
+            "gameTime": 1674.29932,
+            "relative": 3.354248,
+            "worldSpeed": 7.0,
+            "z": 57.19233,
+            "state": -248335462,
+            "normalizedTime": 0.6812446,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              23.4796181
+            ],
+            "leftFoot": [
+              -0.02443861,
+              0.063171804,
+              -0.09244537
+            ],
+            "rightFoot": [
+              0.07366944,
+              0.271771759,
+              -0.102211
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 65,
+            "sourceFrame": 106290,
+            "gameTime": 1674.3512,
+            "relative": 3.406128,
+            "worldSpeed": 7.0,
+            "z": 57.55586,
+            "state": -248335462,
+            "normalizedTime": 0.757966638,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.007966638,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.9808801
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              23.8431473
+            ],
+            "leftFoot": [
+              0.02001551,
+              0.0980927646,
+              -0.170608521
+            ],
+            "rightFoot": [
+              0.0954998359,
+              0.253959179,
+              -0.05709076
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 66,
+            "sourceFrame": 106293,
+            "gameTime": 1674.39868,
+            "relative": 3.45361328,
+            "worldSpeed": 7.0,
+            "z": 57.88808,
+            "state": -248335462,
+            "normalizedTime": 0.843375862,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0933758,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.7758981
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              24.17537
+            ],
+            "leftFoot": [
+              0.06222976,
+              0.165313274,
+              -0.216739655
+            ],
+            "rightFoot": [
+              0.09896346,
+              0.1520791,
+              -0.0117836
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 67,
+            "sourceFrame": 106296,
+            "gameTime": 1674.44873,
+            "relative": 3.503662,
+            "worldSpeed": 7.0,
+            "z": 58.2383575,
+            "state": -248335462,
+            "normalizedTime": 0.9315181,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.181517944,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.564356863
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              24.5256462
+            ],
+            "leftFoot": [
+              0.0627686754,
+              0.243428469,
+              -0.2167511
+            ],
+            "rightFoot": [
+              0.09954448,
+              0.09176618,
+              -0.0132904053
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 68,
+            "sourceFrame": 106299,
+            "gameTime": 1674.5,
+            "relative": 3.55493164,
+            "worldSpeed": 7.0,
+            "z": 58.59744,
+            "state": -248335462,
+            "normalizedTime": 1.00817823,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.2581781,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.380372465
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              24.8847275
+            ],
+            "leftFoot": [
+              0.03399053,
+              0.2541584,
+              -0.172088623
+            ],
+            "rightFoot": [
+              0.08407553,
+              0.07612553,
+              -0.086566925
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 69,
+            "sourceFrame": 106302,
+            "gameTime": 1674.54883,
+            "relative": 3.60375977,
+            "worldSpeed": 7.0,
+            "z": 58.9385719,
+            "state": -248335462,
+            "normalizedTime": 1.099315,
+            "speed": 1.0,
+            "speedMultiplier": 1.0,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.349314958,
+            "globalSpeed": 1.0,
+            "parameter": 1.0,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.1616441
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              25.22586
+            ],
+            "leftFoot": [
+              -0.0187625978,
+              0.172263,
+              -0.0498275757
+            ],
+            "rightFoot": [
+              -0.0066129,
+              0.125975281,
+              -0.2362442
+            ],
+            "grounded": true
+          }
+        ],
+        "utc": "2026-12-11T13:01:43.9980973Z",
+        "presentationRetimedToGameTime": true,
+        "presentationTiming": "Variable frame timestamps follow recorded source game time; no game-time manipulation. Second H.264 encoding retains BT.709 limited range.",
+        "originalNominalVideoSha256": "46559f4102468cc05dea2def52100637666ce48d3c28674a1818796ee2e84646",
+        "retimingDecodedMeanRgbDifference": 0.40078438895089286,
+        "videoSha256": "09b7631ae14875b92f8e68b6823e3ddc4659e6449ec6a87df6852460cf27754f"
+      },
+      "trace": "Evidence/Transitions/run_7_0.json",
+      "measurement": "Existing Any State -> Rum self-transitions retained. Complete source-clip phase crossings and positive phase slopes are measured across native state re-entries; start/end normalized subtraction is invalid here.",
+      "fixture": "Temporary actual speed input at native start/midpoint/cap on a fresh endless run. No goal/completion claim."
+    },
+    {
+      "speed": 12.5,
+      "reference": 7.0,
+      "normalCap": 18.0,
+      "multiplier": 1.4,
+      "elapsedGameTime": 2.56494141,
+      "completedClipInstances": 8,
+      "medianPhaseRate": 2.32879019,
+      "expectedPhaseRate": 2.33333325,
+      "measuredDistance": 32.0619469,
+      "expectedDistance": 32.0617676,
+      "passed": true,
+      "pose": {
+        "label": "run_12_5",
+        "durationRequested": 2.57142878,
+        "elapsedGameTime": 2.58422852,
+        "width": 1152,
+        "height": 640,
+        "fps": 24,
+        "frames": 51,
+        "views": [
+          "front",
+          "right side",
+          "rear"
+        ],
+        "method": "Advancing real Play Mode root Animator and movement; three temporary disabled diagnostic cameras follow the actual Santa. Original gameplay camera, lighting, renderer flags and assets unchanged. Video is a frame sequence at nominal 24fps; source times are recorded.",
+        "samples": [
+          {
+            "videoFrame": 0,
+            "sourceFrame": 106562,
+            "gameTime": 1679.1405,
+            "relative": 0.01928711,
+            "worldSpeed": 12.5,
+            "z": 34.3753929,
+            "state": -248335462,
+            "normalizedTime": 0.403213084,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              0.240875244
+            ],
+            "leftFoot": [
+              -0.0212035012,
+              0.115762711,
+              0.0561752319
+            ],
+            "rightFoot": [
+              -0.0792362,
+              0.1721819,
+              -0.27558136
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 1,
+            "sourceFrame": 106563,
+            "gameTime": 1679.21545,
+            "relative": 0.09423828,
+            "worldSpeed": 12.5,
+            "z": 35.3128052,
+            "state": -248335462,
+            "normalizedTime": 0.448176652,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.17828751
+            ],
+            "leftFoot": [
+              -0.0110813966,
+              0.09967539,
+              0.110771179
+            ],
+            "rightFoot": [
+              -0.103020988,
+              0.197421759,
+              -0.2853279
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 2,
+            "sourceFrame": 106566,
+            "gameTime": 1679.26807,
+            "relative": 0.146850586,
+            "worldSpeed": 12.5,
+            "z": 35.9695625,
+            "state": -248335462,
+            "normalizedTime": 0.7009558,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.83504486
+            ],
+            "leftFoot": [
+              -0.0138727119,
+              0.07086563,
+              -0.116916656
+            ],
+            "rightFoot": [
+              0.08214121,
+              0.275738031,
+              -0.0869407654
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 3,
+            "sourceFrame": 106569,
+            "gameTime": 1679.31445,
+            "relative": 0.1932373,
+            "worldSpeed": 12.5,
+            "z": 36.5496559,
+            "state": -248335462,
+            "normalizedTime": 0.815859139,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.06585914,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8870986
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              2.41513824
+            ],
+            "leftFoot": [
+              0.05201004,
+              0.137408525,
+              -0.2073822
+            ],
+            "rightFoot": [
+              0.0987294242,
+              0.188848257,
+              -0.02715683
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 4,
+            "sourceFrame": 106572,
+            "gameTime": 1679.36572,
+            "relative": 0.244506836,
+            "worldSpeed": 12.5,
+            "z": 37.191433,
+            "state": -248335462,
+            "normalizedTime": 0.933114767,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.183114737,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.686089
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              3.05691528
+            ],
+            "leftFoot": [
+              0.07599966,
+              0.228861749,
+              -0.22902298
+            ],
+            "rightFoot": [
+              0.09269798,
+              0.0958389044,
+              0.006652832
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 5,
+            "sourceFrame": 106575,
+            "gameTime": 1679.41418,
+            "relative": 0.29296875,
+            "worldSpeed": 12.5,
+            "z": 37.7968559,
+            "state": -248335462,
+            "normalizedTime": 1.04801679,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.2980167,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.489114165
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              3.66233826
+            ],
+            "leftFoot": [
+              0.0293044038,
+              0.22753644,
+              -0.1582756
+            ],
+            "rightFoot": [
+              0.07351142,
+              0.07830536,
+              -0.109020233
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 6,
+            "sourceFrame": 106578,
+            "gameTime": 1679.46521,
+            "relative": 0.343994141,
+            "worldSpeed": 12.5,
+            "z": 38.43401,
+            "state": -248335462,
+            "normalizedTime": 1.16590285,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.415902764,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.287023783
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.299492
+            ],
+            "leftFoot": [
+              -0.0223180074,
+              0.136015624,
+              -0.0177726746
+            ],
+            "rightFoot": [
+              -0.0354406834,
+              0.143486261,
+              -0.251472473
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 7,
+            "sourceFrame": 106581,
+            "gameTime": 1679.51489,
+            "relative": 0.393676758,
+            "worldSpeed": 12.5,
+            "z": 39.0548439,
+            "state": -248335462,
+            "normalizedTime": 1.28380084,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.5338007,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.0849129558
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.920326
+            ],
+            "leftFoot": [
+              -0.0240634177,
+              0.08246955,
+              0.10351944
+            ],
+            "rightFoot": [
+              -0.0715235248,
+              0.208890885,
+              -0.261753082
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 8,
+            "sourceFrame": 106584,
+            "gameTime": 1679.56421,
+            "relative": 0.442993164,
+            "worldSpeed": 12.5,
+            "z": 39.67211,
+            "state": -248335462,
+            "normalizedTime": 0.647477448,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              5.537594
+            ],
+            "leftFoot": [
+              -0.03797729,
+              0.05475217,
+              -0.0404968262
+            ],
+            "rightFoot": [
+              0.04903653,
+              0.2565645,
+              -0.13848114
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 9,
+            "sourceFrame": 106587,
+            "gameTime": 1679.61475,
+            "relative": 0.493530273,
+            "worldSpeed": 12.5,
+            "z": 40.30356,
+            "state": -248335462,
+            "normalizedTime": 0.769592643,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.01959264,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.9664126
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              6.16904068
+            ],
+            "leftFoot": [
+              0.0274653472,
+              0.105226219,
+              -0.180198669
+            ],
+            "rightFoot": [
+              0.0969294459,
+              0.243531346,
+              -0.0511817932
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 10,
+            "sourceFrame": 106590,
+            "gameTime": 1679.66455,
+            "relative": 0.543334961,
+            "worldSpeed": 12.5,
+            "z": 40.92691,
+            "state": -248335462,
+            "normalizedTime": 0.8819984,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.1319984,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.773717046
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              6.79239273
+            ],
+            "leftFoot": [
+              0.07152385,
+              0.188764513,
+              -0.225971222
+            ],
+            "rightFoot": [
+              0.0958102942,
+              0.12722218,
+              0.00122833252
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 11,
+            "sourceFrame": 106593,
+            "gameTime": 1679.71521,
+            "relative": 0.593994141,
+            "worldSpeed": 12.5,
+            "z": 41.55938,
+            "state": -248335462,
+            "normalizedTime": 1.00121844,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.251218438,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.569339752
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              7.424862
+            ],
+            "leftFoot": [
+              0.0705059,
+              0.2590198,
+              -0.223632813
+            ],
+            "rightFoot": [
+              0.081506215,
+              0.0720914,
+              -0.018913269
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 12,
+            "sourceFrame": 106596,
+            "gameTime": 1679.7655,
+            "relative": 0.6442871,
+            "worldSpeed": 12.5,
+            "z": 42.1883621,
+            "state": -248335462,
+            "normalizedTime": 1.11802709,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3680272,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.36909616
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              8.053844
+            ],
+            "leftFoot": [
+              -0.009873844,
+              0.176755846,
+              -0.0767326355
+            ],
+            "rightFoot": [
+              0.0130539211,
+              0.115869045,
+              -0.22057724
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 13,
+            "sourceFrame": 106597,
+            "gameTime": 1679.82214,
+            "relative": 0.700927734,
+            "worldSpeed": 12.5,
+            "z": 42.8957,
+            "state": -248335462,
+            "normalizedTime": 1.1565969,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.406596959,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.302976549
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              8.761181
+            ],
+            "leftFoot": [
+              -0.0204009544,
+              0.143510848,
+              -0.0299758911
+            ],
+            "rightFoot": [
+              -0.0268074479,
+              0.137928516,
+              -0.2468338
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 14,
+            "sourceFrame": 106600,
+            "gameTime": 1679.876,
+            "relative": 0.754760742,
+            "worldSpeed": 12.5,
+            "z": 43.5695877,
+            "state": -248335462,
+            "normalizedTime": 0.6272185,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              9.43507
+            ],
+            "leftFoot": [
+              -0.04198302,
+              0.0534805655,
+              -0.003604889
+            ],
+            "rightFoot": [
+              0.028459765,
+              0.245735228,
+              -0.165157318
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 15,
+            "sourceFrame": 106603,
+            "gameTime": 1679.92578,
+            "relative": 0.8045654,
+            "worldSpeed": 12.5,
+            "z": 44.1914063,
+            "state": -248335462,
+            "normalizedTime": 0.74050504,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.0568886
+            ],
+            "leftFoot": [
+              0.00802027,
+              0.0878202,
+              -0.154457092
+            ],
+            "rightFoot": [
+              0.0930207,
+              0.269801259,
+              -0.0646972656
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 16,
+            "sourceFrame": 106606,
+            "gameTime": 1679.976,
+            "relative": 0.8547363,
+            "worldSpeed": 12.5,
+            "z": 44.8181839,
+            "state": -248335462,
+            "normalizedTime": 0.8598569,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.109856918,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8116739
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.6836662
+            ],
+            "leftFoot": [
+              0.06643312,
+              0.170808017,
+              -0.221290588
+            ],
+            "rightFoot": [
+              0.09746698,
+              0.145079583,
+              -0.00611877441
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 17,
+            "sourceFrame": 106609,
+            "gameTime": 1680.02722,
+            "relative": 0.906005859,
+            "worldSpeed": 12.5,
+            "z": 45.4589462,
+            "state": -248335462,
+            "normalizedTime": 0.975963354,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.225963354,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.612634242
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.3244286
+            ],
+            "leftFoot": [
+              0.07407854,
+              0.2544795,
+              -0.226238251
+            ],
+            "rightFoot": [
+              0.08837413,
+              0.07900351,
+              -0.00415802
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 18,
+            "sourceFrame": 106612,
+            "gameTime": 1680.077,
+            "relative": 0.955810547,
+            "worldSpeed": 12.5,
+            "z": 46.08146,
+            "state": -248335462,
+            "normalizedTime": 1.09454334,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3445434,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4093542
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.9469414
+            ],
+            "leftFoot": [
+              0.000405158818,
+              0.196435064,
+              -0.103061676
+            ],
+            "rightFoot": [
+              0.0373686738,
+              0.104590178,
+              -0.199558258
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 19,
+            "sourceFrame": 106615,
+            "gameTime": 1680.126,
+            "relative": 1.00476074,
+            "worldSpeed": 12.5,
+            "z": 46.69376,
+            "state": -248335462,
+            "normalizedTime": 1.20827413,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.458274245,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.214387
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              12.5592422
+            ],
+            "leftFoot": [
+              -0.024051575,
+              0.106300026,
+              0.04185486
+            ],
+            "rightFoot": [
+              -0.06860269,
+              0.170502722,
+              -0.267307281
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 20,
+            "sourceFrame": 106618,
+            "gameTime": 1680.17822,
+            "relative": 1.05700684,
+            "worldSpeed": 12.5,
+            "z": 47.34739,
+            "state": -248335462,
+            "normalizedTime": 1.3245374,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.574537456,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.0150786042
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              13.2128716
+            ],
+            "leftFoot": [
+              -0.0335624181,
+              0.0671854,
+              0.08308792
+            ],
+            "rightFoot": [
+              -0.03506169,
+              0.230101734,
+              -0.2380104
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 21,
+            "sourceFrame": 106621,
+            "gameTime": 1680.22839,
+            "relative": 1.10717773,
+            "worldSpeed": 12.5,
+            "z": 47.9749146,
+            "state": -248335462,
+            "normalizedTime": 0.695456147,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              13.8403969
+            ],
+            "leftFoot": [
+              -0.0169010069,
+              0.06859255,
+              -0.110286713
+            ],
+            "rightFoot": [
+              0.0798402354,
+              0.274563134,
+              -0.09121323
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 22,
+            "sourceFrame": 106624,
+            "gameTime": 1680.27747,
+            "relative": 1.15625,
+            "worldSpeed": 12.5,
+            "z": 48.58719,
+            "state": -248335462,
+            "normalizedTime": 0.8147361,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.06473611,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8890238
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              14.4526711
+            ],
+            "leftFoot": [
+              0.0515421145,
+              0.136630148,
+              -0.206947327
+            ],
+            "rightFoot": [
+              0.0987502038,
+              0.190040141,
+              -0.0277633667
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 23,
+            "sourceFrame": 106627,
+            "gameTime": 1680.32678,
+            "relative": 1.20556641,
+            "worldSpeed": 12.5,
+            "z": 49.20359,
+            "state": -248335462,
+            "normalizedTime": 0.931162238,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.181162223,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6894362
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              15.0690727
+            ],
+            "leftFoot": [
+              0.0759633854,
+              0.227554739,
+              -0.229030609
+            ],
+            "rightFoot": [
+              0.09292145,
+              0.09680265,
+              0.006778717
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 24,
+            "sourceFrame": 106630,
+            "gameTime": 1680.37781,
+            "relative": 1.2565918,
+            "worldSpeed": 12.5,
+            "z": 49.8413239,
+            "state": -248335462,
+            "normalizedTime": 1.04388738,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.293887436,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.496192932
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              15.7068062
+            ],
+            "leftFoot": [
+              0.0324846953,
+              0.230898321,
+              -0.164157867
+            ],
+            "rightFoot": [
+              0.0756145939,
+              0.0770415962,
+              -0.100349426
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 25,
+            "sourceFrame": 106631,
+            "gameTime": 1680.43665,
+            "relative": 1.31542969,
+            "worldSpeed": 12.5,
+            "z": 50.5770531,
+            "state": -248335462,
+            "normalizedTime": 1.08515024,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.335150331,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.425456524
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              16.4425354
+            ],
+            "leftFoot": [
+              0.00534394337,
+              0.20381704,
+              -0.113708496
+            ],
+            "rightFoot": [
+              0.04624573,
+              0.0981063545,
+              -0.183883667
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 26,
+            "sourceFrame": 106634,
+            "gameTime": 1680.49036,
+            "relative": 1.36914063,
+            "worldSpeed": 12.5,
+            "z": 51.2490463,
+            "state": -248335462,
+            "normalizedTime": 1.3023634,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.5523636,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.05309099
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.1145287
+            ],
+            "leftFoot": [
+              -0.0267642867,
+              0.0770718455,
+              0.104122162
+            ],
+            "rightFoot": [
+              -0.0606810637,
+              0.216872275,
+              -0.253673553
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 27,
+            "sourceFrame": 106637,
+            "gameTime": 1680.54041,
+            "relative": 1.41918945,
+            "worldSpeed": 12.5,
+            "z": 51.8743,
+            "state": -248335462,
+            "normalizedTime": 0.6742959,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.73978
+            ],
+            "leftFoot": [
+              -0.0279646572,
+              0.0607740879,
+              -0.08337021
+            ],
+            "rightFoot": [
+              0.07053588,
+              0.2705273,
+              -0.107555389
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 28,
+            "sourceFrame": 106640,
+            "gameTime": 1680.5885,
+            "relative": 1.46728516,
+            "worldSpeed": 12.5,
+            "z": 52.4758835,
+            "state": -248335462,
+            "normalizedTime": 0.78978914,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.03978915,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.93179
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.3413658
+            ],
+            "leftFoot": [
+              0.0401425026,
+              0.120225221,
+              -0.196388245
+            ],
+            "rightFoot": [
+              0.09843818,
+              0.2194044,
+              -0.0407142639
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 29,
+            "sourceFrame": 106643,
+            "gameTime": 1680.63867,
+            "relative": 1.517456,
+            "worldSpeed": 12.5,
+            "z": 53.1030655,
+            "state": -248335462,
+            "normalizedTime": 0.9047865,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.154786527,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.7346517
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.9685478
+            ],
+            "leftFoot": [
+              0.07460934,
+              0.207651317,
+              -0.228397369
+            ],
+            "rightFoot": [
+              0.0947568342,
+              0.111607373,
+              0.005836487
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 30,
+            "sourceFrame": 106646,
+            "gameTime": 1680.6886,
+            "relative": 1.56738281,
+            "worldSpeed": 12.5,
+            "z": 53.72659,
+            "state": -248335462,
+            "normalizedTime": 1.02116835,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.2711683,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.535140038
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              19.5920715
+            ],
+            "leftFoot": [
+              0.05155581,
+              0.248500586,
+              -0.197193146
+            ],
+            "rightFoot": [
+              0.0827601552,
+              0.07281211,
+              -0.0543823242
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 31,
+            "sourceFrame": 106649,
+            "gameTime": 1680.74011,
+            "relative": 1.61889648,
+            "worldSpeed": 12.5,
+            "z": 54.3702354,
+            "state": -248335462,
+            "normalizedTime": 1.1421212,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.392121047,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.3277924
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.2357178
+            ],
+            "leftFoot": [
+              -0.01680571,
+              0.155466378,
+              -0.04758072
+            ],
+            "rightFoot": [
+              -0.0133036552,
+              0.129739285,
+              -0.239086151
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 32,
+            "sourceFrame": 106652,
+            "gameTime": 1680.79065,
+            "relative": 1.66943359,
+            "worldSpeed": 12.5,
+            "z": 55.00241,
+            "state": -248335462,
+            "normalizedTime": 1.25480938,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.504809141,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.1346128
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.8678932
+            ],
+            "leftFoot": [
+              -0.0211265329,
+              0.09008592,
+              0.0974159241
+            ],
+            "rightFoot": [
+              -0.0848614648,
+              0.196972728,
+              -0.2721634
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 33,
+            "sourceFrame": 106655,
+            "gameTime": 1680.83936,
+            "relative": 1.71813965,
+            "worldSpeed": 12.5,
+            "z": 55.6116142,
+            "state": -248335462,
+            "normalizedTime": 0.6239165,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              21.4770966
+            ],
+            "leftFoot": [
+              -0.0423703752,
+              0.05353743,
+              0.00259780884
+            ],
+            "rightFoot": [
+              0.0250000581,
+              0.244202465,
+              -0.169483185
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 34,
+            "sourceFrame": 106658,
+            "gameTime": 1680.89026,
+            "relative": 1.769043,
+            "worldSpeed": 12.5,
+            "z": 56.24753,
+            "state": -248335462,
+            "normalizedTime": 0.741269648,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              22.1130142
+            ],
+            "leftFoot": [
+              0.008423517,
+              0.0881361961,
+              -0.155006409
+            ],
+            "rightFoot": [
+              0.09311825,
+              0.269344628,
+              -0.06443405
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 35,
+            "sourceFrame": 106661,
+            "gameTime": 1680.93848,
+            "relative": 1.81726074,
+            "worldSpeed": 12.5,
+            "z": 56.8500977,
+            "state": -248335462,
+            "normalizedTime": 0.8555808,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.105580829,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8190043
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              22.71558
+            ],
+            "leftFoot": [
+              0.06539961,
+              0.1673562,
+              -0.220233917
+            ],
+            "rightFoot": [
+              0.09759339,
+              0.148958981,
+              -0.007846832
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 36,
+            "sourceFrame": 106664,
+            "gameTime": 1680.98792,
+            "relative": 1.86669922,
+            "worldSpeed": 12.5,
+            "z": 57.4684448,
+            "state": -248335462,
+            "normalizedTime": 0.975684464,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.225684464,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.61311233
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              23.3339272
+            ],
+            "leftFoot": [
+              0.07409852,
+              0.25440824,
+              -0.2262497
+            ],
+            "rightFoot": [
+              0.0884527043,
+              0.07909444,
+              -0.00403594971
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 37,
+            "sourceFrame": 106665,
+            "gameTime": 1681.04382,
+            "relative": 1.92260742,
+            "worldSpeed": 12.5,
+            "z": 58.16652,
+            "state": -248335462,
+            "normalizedTime": 1.008879,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.258878946,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.5562075
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              24.0320015
+            ],
+            "leftFoot": [
+              0.0631119162,
+              0.257050842,
+              -0.2162056
+            ],
+            "rightFoot": [
+              0.08252445,
+              0.07205477,
+              -0.0323028564
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 38,
+            "sourceFrame": 106668,
+            "gameTime": 1681.09375,
+            "relative": 1.97253418,
+            "worldSpeed": 12.5,
+            "z": 58.79079,
+            "state": -248335462,
+            "normalizedTime": 1.221688,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.471688032,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.191391826
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              24.6562729
+            ],
+            "leftFoot": [
+              -0.0242260415,
+              0.100545049,
+              0.05841446
+            ],
+            "rightFoot": [
+              -0.07460403,
+              0.178101748,
+              -0.2695465
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 39,
+            "sourceFrame": 106671,
+            "gameTime": 1681.14539,
+            "relative": 2.02417,
+            "worldSpeed": 12.5,
+            "z": 59.43736,
+            "state": -248335462,
+            "normalizedTime": 1.333175,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.583174944,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.000271379948
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              25.3028412
+            ],
+            "leftFoot": [
+              -0.0364128463,
+              0.06317067,
+              0.07208252
+            ],
+            "rightFoot": [
+              -0.0232661869,
+              0.235846817,
+              -0.230464935
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 40,
+            "sourceFrame": 106674,
+            "gameTime": 1681.19409,
+            "relative": 2.072876,
+            "worldSpeed": 12.5,
+            "z": 60.044735,
+            "state": -248335462,
+            "normalizedTime": 0.701469362,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              25.9102173
+            ],
+            "leftFoot": [
+              -0.0135874739,
+              0.07108247,
+              -0.117534637
+            ],
+            "rightFoot": [
+              0.0823534653,
+              0.27585,
+              -0.08654404
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 41,
+            "sourceFrame": 106677,
+            "gameTime": 1681.245,
+            "relative": 2.1237793,
+            "worldSpeed": 12.5,
+            "z": 60.682373,
+            "state": -248335462,
+            "normalizedTime": 0.8200125,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.07001253,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.879978538
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              26.5478554
+            ],
+            "leftFoot": [
+              0.0536939949,
+              0.140297771,
+              -0.208930969
+            ],
+            "rightFoot": [
+              0.09863217,
+              0.184530079,
+              -0.0249137878
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 42,
+            "sourceFrame": 106680,
+            "gameTime": 1681.297,
+            "relative": 2.17578125,
+            "worldSpeed": 12.5,
+            "z": 61.3321075,
+            "state": -248335462,
+            "normalizedTime": 0.92222,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.172219992,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.7047657
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              27.19759
+            ],
+            "leftFoot": [
+              0.07561184,
+              0.2214958,
+              -0.228939056
+            ],
+            "rightFoot": [
+              0.0939447358,
+              0.101435483,
+              0.00699234
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 43,
+            "sourceFrame": 106683,
+            "gameTime": 1681.34375,
+            "relative": 2.22253418,
+            "worldSpeed": 12.5,
+            "z": 61.9157829,
+            "state": -248335462,
+            "normalizedTime": 1.04375064,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.293750733,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4964273
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              27.7812653
+            ],
+            "leftFoot": [
+              0.03259173,
+              0.231010139,
+              -0.164352417
+            ],
+            "rightFoot": [
+              0.07568192,
+              0.07700297,
+              -0.100063324
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 44,
+            "sourceFrame": 106686,
+            "gameTime": 1681.39417,
+            "relative": 2.27294922,
+            "worldSpeed": 12.5,
+            "z": 62.5470543,
+            "state": -248335462,
+            "normalizedTime": 1.16666412,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.4166642,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.2857185
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              28.4125366
+            ],
+            "leftFoot": [
+              -0.0224597137,
+              0.135412961,
+              -0.016746521
+            ],
+            "rightFoot": [
+              -0.03614477,
+              0.143951714,
+              -0.2518463
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 45,
+            "sourceFrame": 106689,
+            "gameTime": 1681.44519,
+            "relative": 2.32397461,
+            "worldSpeed": 12.5,
+            "z": 63.1844673,
+            "state": -248335462,
+            "normalizedTime": 1.28313828,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.533138335,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.08604854
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              29.04995
+            ],
+            "leftFoot": [
+              -0.02398624,
+              0.08265567,
+              0.103443146
+            ],
+            "rightFoot": [
+              -0.0718731955,
+              0.208602726,
+              -0.262008667
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 46,
+            "sourceFrame": 106692,
+            "gameTime": 1681.49475,
+            "relative": 2.37353516,
+            "worldSpeed": 12.5,
+            "z": 63.8031731,
+            "state": -248335462,
+            "normalizedTime": 0.6508755,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              29.6686554
+            ],
+            "leftFoot": [
+              -0.03703807,
+              0.0552267432,
+              -0.046459198
+            ],
+            "rightFoot": [
+              0.0523448475,
+              0.2586331,
+              -0.1340065
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 47,
+            "sourceFrame": 106695,
+            "gameTime": 1681.54456,
+            "relative": 2.42333984,
+            "worldSpeed": 12.5,
+            "z": 64.4261551,
+            "state": -248335462,
+            "normalizedTime": 0.7726918,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.0226917863,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.9610998
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              30.2916374
+            ],
+            "leftFoot": [
+              0.02951035,
+              0.107331246,
+              -0.182769775
+            ],
+            "rightFoot": [
+              0.09729778,
+              0.240455419,
+              -0.0494308472
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 48,
+            "sourceFrame": 106698,
+            "gameTime": 1681.59534,
+            "relative": 2.474121,
+            "worldSpeed": 12.5,
+            "z": 65.06155,
+            "state": -248335462,
+            "normalizedTime": 0.8840086,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.134008586,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.770271
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              30.9270287
+            ],
+            "leftFoot": [
+              0.0718867853,
+              0.190412581,
+              -0.2263031
+            ],
+            "rightFoot": [
+              0.0956432745,
+              0.125762612,
+              0.00175476074
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 49,
+            "sourceFrame": 106699,
+            "gameTime": 1681.65674,
+            "relative": 2.53552246,
+            "worldSpeed": 12.5,
+            "z": 65.82857,
+            "state": -248335462,
+            "normalizedTime": 0.926257551,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.176257551,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6978442
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              31.69405
+            ],
+            "leftFoot": [
+              0.07580865,
+              0.224245876,
+              -0.2290039
+            ],
+            "rightFoot": [
+              0.09348383,
+              0.09929836,
+              0.0069732666
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 50,
+            "sourceFrame": 106702,
+            "gameTime": 1681.70544,
+            "relative": 2.58422852,
+            "worldSpeed": 12.5,
+            "z": 66.43734,
+            "state": -248335462,
+            "normalizedTime": 1.1458801,
+            "speed": 1.0,
+            "speedMultiplier": 1.4,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.395879954,
+            "globalSpeed": 1.0,
+            "parameter": 1.4,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.3213486
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              32.3028221
+            ],
+            "leftFoot": [
+              -0.0178056229,
+              0.1523436,
+              -0.0431594849
+            ],
+            "rightFoot": [
+              -0.0168154184,
+              0.131813377,
+              -0.241157532
+            ],
+            "grounded": true
+          }
+        ],
+        "utc": "2026-12-11T13:01:52.3730187Z",
+        "presentationRetimedToGameTime": true,
+        "presentationTiming": "Variable frame timestamps follow recorded source game time; no game-time manipulation. Second H.264 encoding retains BT.709 limited range.",
+        "originalNominalVideoSha256": "4918b41d17d184322036ccf8cd50a2f41048598377ac01e3631bc1600d302270",
+        "retimingDecodedMeanRgbDifference": 0.4067097006626725,
+        "videoSha256": "a5e0a0236cc6281de357b0d8f5e3d7fa962b26977ceccdd212f01621a5c9cdd0"
+      },
+      "trace": "Evidence/Transitions/run_12_5.json",
+      "measurement": "Existing Any State -> Rum self-transitions retained. Complete source-clip phase crossings and positive phase slopes are measured across native state re-entries; start/end normalized subtraction is invalid here.",
+      "fixture": "Temporary actual speed input at native start/midpoint/cap on a fresh endless run. No goal/completion claim."
+    },
+    {
+      "speed": 18.0,
+      "reference": 7.0,
+      "normalCap": 18.0,
+      "multiplier": 1.8,
+      "elapsedGameTime": 1.97753906,
+      "completedClipInstances": 4,
+      "medianPhaseRate": 2.99682021,
+      "expectedPhaseRate": 2.99999976,
+      "measuredDistance": 35.5952454,
+      "expectedDistance": 35.5957031,
+      "passed": true,
+      "pose": {
+        "label": "run_18_0",
+        "durationRequested": 2.00000024,
+        "elapsedGameTime": 2.001587,
+        "width": 1152,
+        "height": 640,
+        "fps": 24,
+        "frames": 39,
+        "views": [
+          "front",
+          "right side",
+          "rear"
+        ],
+        "method": "Advancing real Play Mode root Animator and movement; three temporary disabled diagnostic cameras follow the actual Santa. Original gameplay camera, lighting, renderer flags and assets unchanged. Video is a frame sequence at nominal 24fps; source times are recorded.",
+        "samples": [
+          {
+            "videoFrame": 0,
+            "sourceFrame": 106960,
+            "gameTime": 1686.16125,
+            "relative": 0.0240478516,
+            "worldSpeed": 18.0,
+            "z": 34.7910767,
+            "state": -248335462,
+            "normalizedTime": 0.4194444,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              0.432910919
+            ],
+            "leftFoot": [
+              -0.0181037467,
+              0.107701331,
+              0.0762558
+            ],
+            "rightFoot": [
+              -0.08878594,
+              0.1813654,
+              -0.279529572
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 1,
+            "sourceFrame": 106961,
+            "gameTime": 1686.24146,
+            "relative": 0.104248047,
+            "worldSpeed": 18.0,
+            "z": 36.2335663,
+            "state": -248335462,
+            "normalizedTime": 0.491596818,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              1.87540054
+            ],
+            "leftFoot": [
+              -0.008035599,
+              0.09406486,
+              0.138374329
+            ],
+            "rightFoot": [
+              -0.105604611,
+              0.212922931,
+              -0.28358078
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 2,
+            "sourceFrame": 106964,
+            "gameTime": 1686.29553,
+            "relative": 0.1583252,
+            "worldSpeed": 18.0,
+            "z": 37.20781,
+            "state": -248335462,
+            "normalizedTime": 0.8388111,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.08881112,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8815852
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              2.84964371
+            ],
+            "leftFoot": [
+              0.06010935,
+              0.150010079,
+              -0.215065
+            ],
+            "rightFoot": [
+              0.0975760445,
+              0.170635909,
+              -0.0161323547
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 3,
+            "sourceFrame": 106967,
+            "gameTime": 1686.34766,
+            "relative": 0.210449219,
+            "worldSpeed": 18.0,
+            "z": 38.14577,
+            "state": -248335462,
+            "normalizedTime": 0.986212254,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.236212209,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.685050368
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              3.78760529
+            ],
+            "leftFoot": [
+              0.08722734,
+              0.249081135,
+              -0.236961365
+            ],
+            "rightFoot": [
+              0.07886412,
+              0.07749063,
+              0.0161819458
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 4,
+            "sourceFrame": 106970,
+            "gameTime": 1686.39661,
+            "relative": 0.2593994,
+            "worldSpeed": 18.0,
+            "z": 39.0273,
+            "state": -248335462,
+            "normalizedTime": 1.14571381,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.3957138,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.472381532
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              4.669136
+            ],
+            "leftFoot": [
+              -0.0121341636,
+              0.1766448,
+              -0.07645416
+            ],
+            "rightFoot": [
+              0.0122573422,
+              0.116395265,
+              -0.2210083
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 5,
+            "sourceFrame": 106973,
+            "gameTime": 1686.44739,
+            "relative": 0.310180664,
+            "worldSpeed": 18.0,
+            "z": 39.9405975,
+            "state": -248335462,
+            "normalizedTime": 1.30002356,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.5500236,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.26663512
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              5.582432
+            ],
+            "leftFoot": [
+              -0.0330967419,
+              0.08787125,
+              0.057144165
+            ],
+            "rightFoot": [
+              -0.04734454,
+              0.190557808,
+              -0.249290466
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 6,
+            "sourceFrame": 106976,
+            "gameTime": 1686.49731,
+            "relative": 0.360107422,
+            "worldSpeed": 18.0,
+            "z": 40.8392563,
+            "state": -248335462,
+            "normalizedTime": 1.45040035,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.7004004,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.0661326647
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              6.48109055
+            ],
+            "leftFoot": [
+              -0.0171804335,
+              0.07055712,
+              -0.102226257
+            ],
+            "rightFoot": [
+              0.07289194,
+              0.2668302,
+              -0.104259491
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 7,
+            "sourceFrame": 106979,
+            "gameTime": 1686.546,
+            "relative": 0.408813477,
+            "worldSpeed": 18.0,
+            "z": 41.7173462,
+            "state": -248335462,
+            "normalizedTime": 0.8458881,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              7.35918045
+            ],
+            "leftFoot": [
+              0.06195865,
+              0.140376925,
+              -0.217472076
+            ],
+            "rightFoot": [
+              0.09560741,
+              0.1811637,
+              -0.0148735046
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 8,
+            "sourceFrame": 106982,
+            "gameTime": 1686.59619,
+            "relative": 0.458984375,
+            "worldSpeed": 18.0,
+            "z": 42.6196022,
+            "state": -248335462,
+            "normalizedTime": 0.997293,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              8.261436
+            ],
+            "leftFoot": [
+              0.133018777,
+              0.231947,
+              -0.2774124
+            ],
+            "rightFoot": [
+              0.0344271138,
+              0.09367904,
+              0.11126709
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 9,
+            "sourceFrame": 106985,
+            "gameTime": 1686.647,
+            "relative": 0.5097656,
+            "worldSpeed": 18.0,
+            "z": 43.5338,
+            "state": -248335462,
+            "normalizedTime": 1.15279531,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              9.175632
+            ],
+            "leftFoot": [
+              0.008924461,
+              0.2877008,
+              -0.131755829
+            ],
+            "rightFoot": [
+              0.1218233,
+              0.07093832,
+              -0.08062363
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 10,
+            "sourceFrame": 106988,
+            "gameTime": 1686.6969,
+            "relative": 0.5596924,
+            "worldSpeed": 18.0,
+            "z": 44.43283,
+            "state": -248335462,
+            "normalizedTime": 1.30008936,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.0746651
+            ],
+            "leftFoot": [
+              -0.0294517782,
+              0.223121673,
+              -0.0576133728
+            ],
+            "rightFoot": [
+              0.0161424037,
+              0.11461845,
+              -0.222366333
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 11,
+            "sourceFrame": 106991,
+            "gameTime": 1686.7467,
+            "relative": 0.6094971,
+            "worldSpeed": 18.0,
+            "z": 45.32919,
+            "state": -248335462,
+            "normalizedTime": 1.44919193,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              10.9710236
+            ],
+            "leftFoot": [
+              -0.0110343685,
+              0.09947622,
+              0.111423492
+            ],
+            "rightFoot": [
+              -0.103084214,
+              0.197777539,
+              -0.285289764
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 12,
+            "sourceFrame": 106994,
+            "gameTime": 1686.79626,
+            "relative": 0.6590576,
+            "worldSpeed": 18.0,
+            "z": 46.2215,
+            "state": -248335462,
+            "normalizedTime": 1.597716,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              11.8633347
+            ],
+            "leftFoot": [
+              -0.04053622,
+              0.0582285523,
+              0.04896927
+            ],
+            "rightFoot": [
+              -0.004505604,
+              0.238562137,
+              -0.210475922
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 13,
+            "sourceFrame": 106995,
+            "gameTime": 1686.85291,
+            "relative": 0.715698242,
+            "worldSpeed": 18.0,
+            "z": 47.239872,
+            "state": -248335462,
+            "normalizedTime": 1.646667,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              12.8817062
+            ],
+            "leftFoot": [
+              -0.038190227,
+              0.0546501279,
+              -0.0390663147
+            ],
+            "rightFoot": [
+              0.04824034,
+              0.2560824,
+              -0.139549255
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 14,
+            "sourceFrame": 106998,
+            "gameTime": 1686.90552,
+            "relative": 0.768310547,
+            "worldSpeed": 18.0,
+            "z": 48.1867638,
+            "state": -248335462,
+            "normalizedTime": 1.92446125,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.174461275,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.767384946
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              13.828598
+            ],
+            "leftFoot": [
+              0.08165335,
+              0.214567721,
+              -0.234405518
+            ],
+            "rightFoot": [
+              0.0898906961,
+              0.103391528,
+              0.0163002014
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 15,
+            "sourceFrame": 107001,
+            "gameTime": 1686.95581,
+            "relative": 0.8186035,
+            "worldSpeed": 18.0,
+            "z": 49.09319,
+            "state": -248335462,
+            "normalizedTime": 2.076161,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.326160729,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.565118968
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              14.7350235
+            ],
+            "leftFoot": [
+              0.0228209682,
+              0.218049437,
+              -0.147098541
+            ],
+            "rightFoot": [
+              0.06869366,
+              0.08122048,
+              -0.1283493
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 16,
+            "sourceFrame": 107004,
+            "gameTime": 1687.00537,
+            "relative": 0.868164063,
+            "worldSpeed": 18.0,
+            "z": 49.9857941,
+            "state": -248335462,
+            "normalizedTime": 2.22095561,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.470955431,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.372059345
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              15.6276283
+            ],
+            "leftFoot": [
+              -0.0287227612,
+              0.123793066,
+              0.0006790161
+            ],
+            "rightFoot": [
+              -0.0435750075,
+              0.153414071,
+              -0.252864838
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 17,
+            "sourceFrame": 107007,
+            "gameTime": 1687.05518,
+            "relative": 0.91796875,
+            "worldSpeed": 18.0,
+            "z": 50.8808861,
+            "state": -248335462,
+            "normalizedTime": 2.37694073,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.6269407,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.164078951
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              16.52272
+            ],
+            "leftFoot": [
+              -0.03845143,
+              0.06548679,
+              0.00448989868
+            ],
+            "rightFoot": [
+              0.0153059764,
+              0.232673764,
+              -0.191230774
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 18,
+            "sourceFrame": 107010,
+            "gameTime": 1687.10474,
+            "relative": 0.9675293,
+            "worldSpeed": 18.0,
+            "z": 51.7732544,
+            "state": -248335462,
+            "normalizedTime": 0.771403551,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              17.4150887
+            ],
+            "leftFoot": [
+              0.0242059622,
+              0.101113379,
+              -0.175750732
+            ],
+            "rightFoot": [
+              0.0965779,
+              0.2516951,
+              -0.05208206
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 19,
+            "sourceFrame": 107013,
+            "gameTime": 1687.15466,
+            "relative": 1.017456,
+            "worldSpeed": 18.0,
+            "z": 52.6728,
+            "state": -248335462,
+            "normalizedTime": 0.924890161,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              18.3146324
+            ],
+            "leftFoot": [
+              0.09900045,
+              0.187581182,
+              -0.251850128
+            ],
+            "rightFoot": [
+              0.07486896,
+              0.115159929,
+              0.04736328
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 20,
+            "sourceFrame": 107016,
+            "gameTime": 1687.20642,
+            "relative": 1.06921387,
+            "worldSpeed": 18.0,
+            "z": 53.6047249,
+            "state": -248335462,
+            "normalizedTime": 1.07489371,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              19.24656
+            ],
+            "leftFoot": [
+              0.06931256,
+              0.251371443,
+              -0.21685791
+            ],
+            "rightFoot": [
+              0.103993692,
+              0.0690259337,
+              0.0275535583
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 21,
+            "sourceFrame": 107019,
+            "gameTime": 1687.25439,
+            "relative": 1.1171875,
+            "worldSpeed": 18.0,
+            "z": 54.46759,
+            "state": -248335462,
+            "normalizedTime": 1.22141683,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              20.1094246
+            ],
+            "leftFoot": [
+              -0.0220854413,
+              0.2989803,
+              -0.0890197754
+            ],
+            "rightFoot": [
+              0.08960993,
+              0.08601281,
+              -0.1558075
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 22,
+            "sourceFrame": 107022,
+            "gameTime": 1687.306,
+            "relative": 1.16882324,
+            "worldSpeed": 18.0,
+            "z": 55.3960724,
+            "state": -248335462,
+            "normalizedTime": 1.37573647,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              21.0379066
+            ],
+            "leftFoot": [
+              -0.0257992577,
+              0.1354756,
+              0.020236969
+            ],
+            "rightFoot": [
+              -0.05877017,
+              0.155699849,
+              -0.2656517
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 23,
+            "sourceFrame": 107025,
+            "gameTime": 1687.35486,
+            "relative": 1.21765137,
+            "worldSpeed": 18.0,
+            "z": 56.2764664,
+            "state": -248335462,
+            "normalizedTime": 1.52582371,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              21.9183
+            ],
+            "leftFoot": [
+              -0.015652841,
+              0.0852221847,
+              0.1302948
+            ],
+            "rightFoot": [
+              -0.0858590752,
+              0.219026029,
+              -0.2695198
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 24,
+            "sourceFrame": 107028,
+            "gameTime": 1687.40442,
+            "relative": 1.26721191,
+            "worldSpeed": 18.0,
+            "z": 57.16768,
+            "state": -248335462,
+            "normalizedTime": 1.67171407,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              22.8095131
+            ],
+            "leftFoot": [
+              -0.02924793,
+              0.0599274635,
+              -0.0799407959
+            ],
+            "rightFoot": [
+              0.06935216,
+              0.270083129,
+              -0.1095314
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 25,
+            "sourceFrame": 107029,
+            "gameTime": 1687.4635,
+            "relative": 1.326294,
+            "worldSpeed": 18.0,
+            "z": 58.23089,
+            "state": -248335462,
+            "normalizedTime": 1.72103024,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              -5.96046448e-08,
+              23.8727226
+            ],
+            "leftFoot": [
+              -0.00234533078,
+              0.07991955,
+              -0.1397934
+            ],
+            "rightFoot": [
+              0.09012105,
+              0.2805044,
+              -0.0713806152
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 26,
+            "sourceFrame": 107032,
+            "gameTime": 1687.51611,
+            "relative": 1.37890625,
+            "worldSpeed": 18.0,
+            "z": 59.1780968,
+            "state": -248335462,
+            "normalizedTime": 2.00693583,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.256935954,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.6574187
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              24.819931
+            ],
+            "leftFoot": [
+              0.08097712,
+              0.252223849,
+              -0.2314682
+            ],
+            "rightFoot": [
+              0.07734497,
+              0.07240766,
+              0.00147628784
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 27,
+            "sourceFrame": 107035,
+            "gameTime": 1687.56519,
+            "relative": 1.42797852,
+            "worldSpeed": 18.0,
+            "z": 60.0620956,
+            "state": -248335462,
+            "normalizedTime": 2.153657,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.403657258,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.461790323
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              25.70393
+            ],
+            "leftFoot": [
+              -0.0149692176,
+              0.171432823,
+              -0.06902695
+            ],
+            "rightFoot": [
+              0.00562077528,
+              0.119920939,
+              -0.225708008
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 28,
+            "sourceFrame": 107038,
+            "gameTime": 1687.61658,
+            "relative": 1.47937012,
+            "worldSpeed": 18.0,
+            "z": 60.9865265,
+            "state": -248335462,
+            "normalizedTime": 2.29968786,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.5496882,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.267082334
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              26.62836
+            ],
+            "leftFoot": [
+              -0.0330747254,
+              0.0879884958,
+              0.05702591
+            ],
+            "rightFoot": [
+              -0.0474460237,
+              0.190394849,
+              -0.249362946
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 29,
+            "sourceFrame": 107041,
+            "gameTime": 1687.66675,
+            "relative": 1.529541,
+            "worldSpeed": 18.0,
+            "z": 61.8891945,
+            "state": -248335462,
+            "normalizedTime": 2.449281,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.6992814,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.06762469
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              27.5310287
+            ],
+            "leftFoot": [
+              -0.0177661087,
+              0.0701924562,
+              -0.100616455
+            ],
+            "rightFoot": [
+              0.07221749,
+              0.266448468,
+              -0.105487823
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 30,
+            "sourceFrame": 107044,
+            "gameTime": 1687.7168,
+            "relative": 1.57958984,
+            "worldSpeed": 18.0,
+            "z": 62.7910919,
+            "state": -248335462,
+            "normalizedTime": 0.8477772,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              28.4329262
+            ],
+            "leftFoot": [
+              0.06287598,
+              0.141466737,
+              -0.218372345
+            ],
+            "rightFoot": [
+              0.09540502,
+              0.179184586,
+              -0.0136833191
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 31,
+            "sourceFrame": 107047,
+            "gameTime": 1687.76733,
+            "relative": 1.630127,
+            "worldSpeed": 18.0,
+            "z": 63.70142,
+            "state": -248335462,
+            "normalizedTime": 0.995766,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              29.3432541
+            ],
+            "leftFoot": [
+              0.132313237,
+              0.231001049,
+              -0.276927948
+            ],
+            "rightFoot": [
+              0.03548392,
+              0.09373647,
+              0.109977722
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 32,
+            "sourceFrame": 107050,
+            "gameTime": 1687.81909,
+            "relative": 1.68188477,
+            "worldSpeed": 18.0,
+            "z": 64.63186,
+            "state": -248335462,
+            "normalizedTime": 1.14912,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              30.2736931
+            ],
+            "leftFoot": [
+              0.0114814145,
+              0.285560966,
+              -0.13520813
+            ],
+            "rightFoot": [
+              0.122304484,
+              0.07040888,
+              -0.07575989
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 33,
+            "sourceFrame": 107053,
+            "gameTime": 1687.87878,
+            "relative": 1.74157715,
+            "worldSpeed": 18.0,
+            "z": 65.70726,
+            "state": -248335462,
+            "normalizedTime": 1.32777107,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              31.3490944
+            ],
+            "leftFoot": [
+              -0.0298841428,
+              0.188987434,
+              -0.0356140137
+            ],
+            "rightFoot": [
+              -0.0123236654,
+              0.127898932,
+              -0.240699768
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 34,
+            "sourceFrame": 107056,
+            "gameTime": 1687.93042,
+            "relative": 1.79321289,
+            "worldSpeed": 18.0,
+            "z": 66.6366348,
+            "state": -248335462,
+            "normalizedTime": 1.4927839,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              32.27847
+            ],
+            "leftFoot": [
+              -0.007919985,
+              0.0939945,
+              0.13910675
+            ],
+            "rightFoot": [
+              -0.105672143,
+              0.213354975,
+              -0.2835312
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 35,
+            "sourceFrame": 107059,
+            "gameTime": 1687.97693,
+            "relative": 1.83972168,
+            "worldSpeed": 18.0,
+            "z": 67.4721,
+            "state": -248335462,
+            "normalizedTime": 1.64262688,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": false,
+            "nextState": 0,
+            "nextNormalized": 0.0,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 1.0
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              33.1139336
+            ],
+            "leftFoot": [
+              -0.0391869731,
+              0.0542014837,
+              -0.03186798
+            ],
+            "rightFoot": [
+              0.0442336351,
+              0.2537406,
+              -0.144874573
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 36,
+            "sourceFrame": 107062,
+            "gameTime": 1688.0293,
+            "relative": 1.89208984,
+            "worldSpeed": 18.0,
+            "z": 68.41501,
+            "state": -248335462,
+            "normalizedTime": 1.80075324,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.05075324,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.932329
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              34.0568428
+            ],
+            "leftFoot": [
+              0.044301983,
+              0.125102162,
+              -0.200340271
+            ],
+            "rightFoot": [
+              0.09853874,
+              0.209986389,
+              -0.03630066
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 37,
+            "sourceFrame": 107063,
+            "gameTime": 1688.08691,
+            "relative": 1.949707,
+            "worldSpeed": 18.0,
+            "z": 69.45308,
+            "state": -248335462,
+            "normalizedTime": 1.84558439,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.09558433,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.8725542
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              35.0949135
+            ],
+            "leftFoot": [
+              0.06252732,
+              0.1550228,
+              -0.217475891
+            ],
+            "rightFoot": [
+              0.09730295,
+              0.163564265,
+              -0.0127944946
+            ],
+            "grounded": true
+          },
+          {
+            "videoFrame": 38,
+            "sourceFrame": 107066,
+            "gameTime": 1688.13879,
+            "relative": 2.001587,
+            "worldSpeed": 18.0,
+            "z": 70.38632,
+            "state": -248335462,
+            "normalizedTime": 2.129943,
+            "speed": 1.0,
+            "speedMultiplier": 1.8,
+            "inTransition": true,
+            "nextState": -248335462,
+            "nextNormalized": 0.379942924,
+            "globalSpeed": 1.0,
+            "parameter": 1.8,
+            "clips": [
+              {
+                "name": "MaxFree-Run",
+                "weight": 0.4934094
+              }
+            ],
+            "root": [
+              0.0,
+              0.0,
+              36.0281563
+            ],
+            "leftFoot": [
+              -0.00625747768,
+              0.187179208,
+              -0.09147644
+            ],
+            "rightFoot": [
+              0.026603587,
+              0.10927245,
+              -0.209533691
+            ],
+            "grounded": true
+          }
+        ],
+        "utc": "2026-12-11T13:02:00.0363909Z",
+        "presentationRetimedToGameTime": true,
+        "presentationTiming": "Variable frame timestamps follow recorded source game time; no game-time manipulation. Second H.264 encoding retains BT.709 limited range.",
+        "originalNominalVideoSha256": "e17b79b38dca3a040b3b9813a9f9f6edbff3abd63e2e7ff59e3ef5c09269a77f",
+        "retimingDecodedMeanRgbDifference": 0.3954315794159544,
+        "videoSha256": "4070a1667bb1adbc7bae602222411c6ef64f739c98f2c7261bbf2dceaedf63a6"
+      },
+      "trace": "Evidence/Transitions/run_18_0.json",
+      "measurement": "Existing Any State -> Rum self-transitions retained. Complete source-clip phase crossings and positive phase slopes are measured across native state re-entries; start/end normalized subtraction is invalid here.",
+      "fixture": "Temporary actual speed input at native start/midpoint/cap on a fresh endless run. No goal/completion claim."
+    }
+  ],
+  "startingHead": "1bc229b75d9b67ae2f78b36d486dcaf61f27ec7d",
+  "footContactReview": {
+    "method": "Reviewed live Play Mode front, right-side and rear temporal sheets plus native key frames, with frame/game-time labels. Full source-frame sequences retained.",
+    "cases": [
+      {
+        "speed": 7,
+        "result": "PASS",
+        "evidence": "Evidence/LiveReview/run_7_0.jpg",
+        "observation": "Alternating knees/boots and arm motion remain coherent, with stable vertical stance and no new hat/coat/cuff separation or severe snapping. Existing in-place stylized locomotion and native run self-blends retained; no foot-locking or movement ownership change."
+      },
+      {
+        "speed": 12.5,
+        "result": "PASS",
+        "evidence": "Evidence/LiveReview/run_12_5.jpg",
+        "observation": "Alternating knees/boots and arm motion remain coherent, with stable vertical stance and no new hat/coat/cuff separation or severe snapping. Existing in-place stylized locomotion and native run self-blends retained; no foot-locking or movement ownership change."
+      },
+      {
+        "speed": 18,
+        "result": "PASS",
+        "evidence": "Evidence/LiveReview/run_18_0.jpg",
+        "observation": "Alternating knees/boots and arm motion remain coherent, with stable vertical stance and no new hat/coat/cuff separation or severe snapping. Existing in-place stylized locomotion and native run self-blends retained; no foot-locking or movement ownership change."
+      }
+    ],
+    "rationale": "Bounded multiplier 1 to 1.8 makes faster motion visibly quicker while keeping individual boot and coat poses readable. It preserves the baseline in-place style and avoids changing movement, rig scale or root motion."
+  },
+  "focusedTests": "Evidence/R1_Focused_Tests.json",
+  "nonRunningTimings": [
+    {
+      "speed": 7.0,
+      "state": "Jump",
+      "runMultiplier": 1.0,
+      "nonRunStateMultiplier": [
+        1.0
+      ],
+      "firstTime": 1691.89917,
+      "lastTime": 1692.72913,
+      "normalizedFirst": 0.0,
+      "normalizedLast": 0.8298662,
+      "passed": true,
+      "trace": "Evidence/Transitions/timing_Jump_7.json",
+      "pose": "Evidence/LivePose/timing_Jump_7.mp4",
+      "fixture": "Focused actual-speed input at native start/cap; normal jump/slide key, no completion claim"
+    },
+    {
+      "speed": 7.0,
+      "state": "Sliding",
+      "runMultiplier": 1.0,
+      "nonRunStateMultiplier": [
+        1.0
+      ],
+      "firstTime": 1695.515,
+      "lastTime": 1696.37683,
+      "normalizedFirst": 0.0,
+      "normalizedLast": 1.03410053,
+      "passed": true,
+      "trace": "Evidence/Transitions/timing_Sliding_7.json",
+      "pose": "Evidence/LivePose/timing_Sliding_7.mp4",
+      "fixture": "Focused actual-speed input at native start/cap; normal jump/slide key, no completion claim"
+    },
+    {
+      "speed": 18.0,
+      "state": "Jump",
+      "runMultiplier": 1.8,
+      "nonRunStateMultiplier": [
+        1.0
+      ],
+      "firstTime": 1699.041,
+      "lastTime": 1699.862,
+      "normalizedFirst": 0.0,
+      "normalizedLast": 0.8209481,
+      "passed": true,
+      "trace": "Evidence/Transitions/timing_Jump_18.json",
+      "pose": "Evidence/LivePose/timing_Jump_18.mp4",
+      "fixture": "Focused actual-speed input at native start/cap; normal jump/slide key, no completion claim"
+    },
+    {
+      "speed": 18.0,
+      "state": "Sliding",
+      "runMultiplier": 1.8,
+      "nonRunStateMultiplier": [
+        1.0
+      ],
+      "firstTime": 1702.5907,
+      "lastTime": 1703.46191,
+      "normalizedFirst": 0.0,
+      "normalizedLast": 1.0454365,
+      "passed": true,
+      "trace": "Evidence/Transitions/timing_Sliding_18.json",
+      "pose": "Evidence/LivePose/timing_Sliding_18.mp4",
+      "fixture": "Focused actual-speed input at native start/cap; normal jump/slide key, no completion claim"
+    }
+  ],
+  "otherRoster": "Evidence/R1_Other_Roster.json",
+  "reviveResume": "Evidence/GamePlayCurvedVariant2_Transactions_And_Regression.json",
+  "equipmentExit": "Evidence/R3_Gear_Modes.json",
+  "uiTimings": "Evidence/R2_FINAL_CASES.json",
+  "measurement": "Existing Any-State self transitions reset state normalized time. Per-frame positive phase slopes and source-clip instance completion crossings were measured; end-minus-start normalized time was rejected. Original transitions preserved.",
+  "visualChoice": "Bounded 1.0 to 1.8 preserves readable boot/knee/body motion at the native cap while making normal cadence meaningfully faster. Existing stylized in-place stride/glide is retained; no foot locking or root-motion change is claimed.",
+  "videoTimestamps": "Evidence/LIVE_TIMESTAMP_VALIDATION.json"
+}

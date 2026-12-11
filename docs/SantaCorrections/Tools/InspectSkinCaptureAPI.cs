@@ -1,0 +1,1 @@
+using System.Linq;using UnityEngine;return typeof(SkinnedMeshRenderer).GetProperties().Where(p=>p.Name.Contains("force")||p.Name.Contains("updateWhen")).Select(p=>new{p.Name,type=p.PropertyType.Name,p.CanWrite});

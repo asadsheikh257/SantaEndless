@@ -1,0 +1,116 @@
+{
+  "policy": "Explicit menu command; no InitializeOnLoad, static initializer or Play-mode import",
+  "checks": [
+    {
+      "label": "Empty destination remains empty before explicit import",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Explicit import copies all missing values",
+      "passed": true,
+      "detail": {
+        "copied": 4
+      }
+    },
+    {
+      "label": "Integer, UTF16 string, binary and eight-byte float retain raw types/data",
+      "passed": true,
+      "detail": [
+        {
+          "name": "Binary",
+          "kind": 3,
+          "bytes": "AQQJEA=="
+        },
+        {
+          "name": "Integer",
+          "kind": 4,
+          "bytes": "JQAAAA=="
+        },
+        {
+          "name": "String",
+          "kind": 1,
+          "bytes": "UwBhAG4AdABhACAAaQBzAG8AbABhAHQAZQBkACAAqQMAAA=="
+        },
+        {
+          "name": "UnityFloatEightBytes",
+          "kind": 4,
+          "bytes": "AAAAAAAA+j8="
+        }
+      ]
+    },
+    {
+      "label": "Second explicit import is idempotent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Existing destination wins while additional missing value imports",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Absent legacy source is harmless",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Migration class has no automatic load attribute or type initializer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Explicit Editor menu is exposed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Deliberate isolated reset leaves destination empty with legacy data intact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Real domain reload occurred",
+      "passed": true,
+      "detail": {
+        "beforeDomain": 1,
+        "afterDomain": 1
+      }
+    },
+    {
+      "label": "Cleared isolated destination stays cleared after reload",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Entering and exiting Play does not silently import",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "label": "Only test-owned registry data cleaned",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "preparedUtc": "2026-12-10T14:50:23.2571157Z",
+  "isolatedTestDataCleaned": true,
+  "completedUtc": "2026-12-11T11:38:16.7609209Z",
+  "originalProgressRestoration": {
+    "passed": true,
+    "rawValues": 28,
+    "nativeCacheMismatches": 0,
+    "afterRealFinalReload": {
+      "identical": true,
+      "values": 28,
+      "expectedValues": 28,
+      "method": "Read-only raw registry comparison after final Editor reload"
+    },
+    "environment": "Evidence/FINAL_ENVIRONMENT.json",
+    "layout": "Evidence/LAYOUT_RESTORATION.json",
+    "privateData": "Original raw/typed snapshots remain outside the repository; no real project hive was deleted and PlayerPrefs.DeleteAll was not used."
+  },
+  "command": "Tools/Santa Endless Runner/Import Legacy Editor Preferences (Copy Missing)",
+  "whenToUse": "Only to intentionally adopt missing legacy Windows Editor preferences. Exit Play Mode, invoke explicitly, then restart the Editor before playing so Unity native preference caches re-read imported raw values. Do not invoke after a deliberate fresh reset unless old progress is wanted.",
+  "runtimeOwnershipMigration": "SantaSaveCompatibility.cs remains byte-for-byte unchanged."
+}

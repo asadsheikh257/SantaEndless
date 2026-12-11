@@ -1,0 +1,5 @@
+error: The entry point threw Exception: Unavailable button
+  at Harness.Click (UnityEngine.UI.Button button) [0x000a5] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:10 
+  at PreviewValidation.GamePanels (System.String scene, System.Int32 width, System.Int32 height) [0x00813] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:88 
+  at PreviewBatch.All () [0x000ed] in D:\Projects\SheruKiAseiTesi\docs\SantaCorrections\Tools\RuntimeHarness.cs:116 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x004a2] in .\Library\PackageCache\com.unity.pipeline@c0af79690db1\Editor\Commands\Scripts\RunScriptCommand.cs:240 
