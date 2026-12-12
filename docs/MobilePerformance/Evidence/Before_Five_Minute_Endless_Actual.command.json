@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-12T06:32:13.8787370Z",
+  "output": "Before_Five_Minute_Endless_Actual.txt",
+  "sourceSha256": "3157730955f81607495f1ef4453872673bb62ebddac445d0b6c9341196de5ee2",
+  "exitCode": 6,
+  "arguments": [
+    "script",
+    "run",
+    "--file",
+    "docs/MobilePerformance/Tools/MemoryChecks.generated.cs",
+    "--entry",
+    "MemoryChecks.Endurance",
+    "--args",
+    "[\"before\",300]",
+    "--timeout",
+    "1200"
+  ]
+}

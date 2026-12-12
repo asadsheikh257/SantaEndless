@@ -179,6 +179,55 @@ public class D3GUIManager : MonoBehaviour
 
     public GameObject ImgInfoToRun;
 
+    bool distanceTextInitialized;
+    int displayedDistance, displayedTarget;
+    bool displayedHasTarget;
+    string displayedPrefix;
+    bool numberTextInitialized;
+    bool boardTextInitialized;
+    float displayedTotalCoin, displayedRunCoin;
+    int displayedLives, displayedBoards;
+
+    void SetDistanceText(int distance, int target, bool hasTarget)
+    {
+        if (distanceTextInitialized && displayedDistance == distance &&
+            displayedTarget == target && displayedHasTarget == hasTarget && displayedPrefix == TextScore)
+            return;
+        Textdistance.text = hasTarget ? distance + " / " + target.ToString() : TextScore + distance;
+        displayedDistance = distance;
+        displayedTarget = target;
+        displayedHasTarget = hasTarget;
+        displayedPrefix = TextScore;
+        distanceTextInitialized = true;
+    }
+
+    void RefreshHudNumbers()
+    {
+        var attributes = D3GameAttribute.gameAttribute;
+        if (!numberTextInitialized || displayedTotalCoin != attributes.Totalcoin)
+        {
+            CoinT.text = attributes.Totalcoin.ToString();
+            displayedTotalCoin = attributes.Totalcoin;
+        }
+        if (!numberTextInitialized || displayedLives != attributes.lifeSave)
+        {
+            LifeT.text = attributes.lifeSave.ToString();
+            displayedLives = attributes.lifeSave;
+        }
+        if (!numberTextInitialized || displayedRunCoin != attributes.coin)
+        {
+            TextCoinCollect.text = "" + attributes.coin;
+            displayedRunCoin = attributes.coin;
+        }
+        if (D3Controller.instace != null && (!boardTextInitialized || displayedBoards != attributes.HoveBoard))
+        {
+            CantHoverBoard.text = attributes.HoveBoard.ToString();
+            displayedBoards = attributes.HoveBoard;
+            boardTextInitialized = true;
+        }
+        numberTextInitialized = true;
+    }
+
     public void BeginRunning()
     {
         AutoRun = true;
@@ -835,42 +884,32 @@ public class D3GUIManager : MonoBehaviour
 
                     }
 
-					if ((int)D3GameAttribute.gameAttribute.distance < GetStart1)
-					{
-                        Textdistance.text = (int)D3GameAttribute.gameAttribute.distance +" / " +D3GameAttribute.gameAttribute.ScoreToWin.ToString();
-					}
-					if (StartON1.activeSelf)
-					{
-                        Textdistance.text = (int)D3GameAttribute.gameAttribute.distance + " / " + Getstart2.ToString(); 
-					}
-					if (StartON2.activeSelf)
-					{
-                        Textdistance.text = (int)D3GameAttribute.gameAttribute.distance + " / " + Getstart3.ToString();
-					}
+                    // Preserve the original target precedence and equality boundary.
+                    if ((int)D3GameAttribute.gameAttribute.distance < GetStart1 || StartON1.activeSelf || StartON2.activeSelf)
+                    {
+                        int target = StartON2.activeSelf ? Getstart3 : StartON1.activeSelf ? Getstart2 : D3GameAttribute.gameAttribute.ScoreToWin;
+                        SetDistanceText((int)D3GameAttribute.gameAttribute.distance, target, true);
+                    }
 
 				}
 				else {
                     if (D3GameAttribute.gameAttribute.UseRandomScore)
                     {
-                        Textdistance.text = (int)D3GameAttribute.gameAttribute.distance + " / " + D3GameAttribute.gameAttribute.ScoreToWin.ToString();
+                        SetDistanceText((int)D3GameAttribute.gameAttribute.distance, D3GameAttribute.gameAttribute.ScoreToWin, true);
                     }
                     if (!D3GameAttribute.gameAttribute.UseRandomScore)
                     {
-                        Textdistance.text = TextScore + (int)D3GameAttribute.gameAttribute.distance;
+                        SetDistanceText((int)D3GameAttribute.gameAttribute.distance, 0, false);
                     }
                 }
 
 
 				ButtonHoverBoard.gameObject.SetActive(true);
-				CoinT.text = D3GameAttribute.gameAttribute.Totalcoin.ToString();
-				LifeT.text = D3GameAttribute.gameAttribute.lifeSave.ToString();
-				TextCoinCollect.text = "" + D3GameAttribute.gameAttribute.coin;
+                RefreshHudNumbers();
 
 
 				if (D3Controller.instace != null)
 				{
-					CantHoverBoard.text = D3GameAttribute.gameAttribute.HoveBoard.ToString();
-
 					if (D3GameAttribute.gameAttribute.HoveBoard > 0 || !D3Controller.instace.IsHoverboard || !D3Controller.instace.isSprint)
 					{
 						if (!ButtonHoverBoard.interactable)
@@ -1016,6 +1055,9 @@ public class D3GUIManager : MonoBehaviour
 			{
 				TextCoinCollect.text = "";
 				Textdistance.text = "";
+                distanceTextInitialized = false;
+                numberTextInitialized = false;
+                boardTextInitialized = false;
 			}
 		}
 
@@ -1641,6 +1683,9 @@ public class D3GUIManager : MonoBehaviour
 
     public void Reset()
 	{
+        distanceTextInitialized = false;
+        numberTextInitialized = false;
+        boardTextInitialized = false;
 		for (int i = 0; i < menuButtonSet.Count; i++)
 		{
 			menuButtonSet[i].button.transform.gameObject.SetActive(false);

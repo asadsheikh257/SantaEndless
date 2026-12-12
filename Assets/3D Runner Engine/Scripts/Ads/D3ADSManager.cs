@@ -93,13 +93,11 @@ public class D3ADSManager : MonoBehaviour
     {
         if (GameScene == null)
         {
-            var found = FindObjectsByType<D3GameController>(FindObjectsInactive.Exclude);
-            if (found != null && found.Length > 0) GameScene = found[0];
+            GameScene = D3GameController.instace;
         }
         if (TitleScene == null)
         {
-            var found = FindObjectsByType<D3TitleCharacter>(FindObjectsInactive.Exclude);
-            if (found != null && found.Length > 0) TitleScene = found[0];
+            TitleScene = D3TitleCharacter.instance;
         }
     }
 

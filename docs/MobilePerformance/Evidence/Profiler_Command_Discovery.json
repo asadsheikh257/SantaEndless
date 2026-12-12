@@ -1,0 +1,1331 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "D:\\Projects\\SheruKiAseiTesi"
+    },
+    "server": {
+      "version": "1.0.1",
+      "port": 51861
+    },
+    "commands": [
+      {
+        "command": "diagnostics memory_snapshot",
+        "name": "memory_snapshot",
+        "group": "diagnostics",
+        "description": "Capture a memory snapshot (.snap) of whatever the Editor's Profiler is connected to (see diagnostics profiler_connect). Returns immediately; poll diagnostics memory_snapshot_status until status is 'completed', then read the path.",
+        "tags": [
+          "observability/memory"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "flags",
+            "description": "Comma-separated capture flags (ManagedObjects,NativeObjects,NativeAllocations,NativeAllocationSites,NativeStackTraces). Default: the Memory Profiler package's configured flags, else ManagedObjects,NativeObjects. NativeStackTraces captures nothing unless the target Editor/Player was launched with -enable-memoryprofiler-callstacks.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "output-path",
+            "description": "Output .snap path (absolute or relative to the project root). Defaults to <snapshot folder>/<product-name>_<timestamp>_<snapshotId>.snap. Always written on the Editor machine, even for a Player.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "collect-garbage",
+            "description": "Run GC.Collect before capturing, so that entirely empty managed heap pages get unmapped. Editor only: ignored for a Player, where it would collect the Editor's heap instead.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": true
+          },
+          {
+            "name": "timeout-seconds",
+            "description": "Give up waiting for the capture after this long. Default 600. Raise it for slow remote connections.",
+            "type": "Double",
+            "required": false,
+            "defaultValue": 600
+          }
+        ],
+        "readOnly": false,
+        "destructive": true,
+        "idempotent": false,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics memory_snapshot",
+          "description": "Capture a memory snapshot (.snap) of whatever the Editor's Profiler is connected to (see diagnostics profiler_connect). Returns immediately; poll diagnostics memory_snapshot_status until status is 'completed', then read the path.",
+          "properties": {
+            "flags": {
+              "type": "string",
+              "description": "Comma-separated capture flags (ManagedObjects,NativeObjects,NativeAllocations,NativeAllocationSites,NativeStackTraces). Default: the Memory Profiler package's configured flags, else ManagedObjects,NativeObjects. NativeStackTraces captures nothing unless the target Editor/Player was launched with -enable-memoryprofiler-callstacks.",
+              "default": ""
+            },
+            "output-path": {
+              "type": "string",
+              "description": "Output .snap path (absolute or relative to the project root). Defaults to <snapshot folder>/<product-name>_<timestamp>_<snapshotId>.snap. Always written on the Editor machine, even for a Player.",
+              "default": ""
+            },
+            "collect-garbage": {
+              "type": "boolean",
+              "description": "Run GC.Collect before capturing, so that entirely empty managed heap pages get unmapped. Editor only: ignored for a Player, where it would collect the Editor's heap instead.",
+              "default": true
+            },
+            "timeout-seconds": {
+              "type": "number",
+              "description": "Give up waiting for the capture after this long. Default 600. Raise it for slow remote connections.",
+              "default": 600
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Memory.MemorySnapshotCommands.MemorySnapshot"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_close",
+        "name": "profiler_close",
+        "group": "diagnostics",
+        "description": "Close a capture session, or all of them, releasing its cached frame views and Profiler event subscriptions. The Profiler keeps whatever frames it holds.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session, or 'all' to close every session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_close",
+          "description": "Close a capture session, or all of them, releasing its cached frame views and Profiler event subscriptions. The Profiler keeps whatever frames it holds.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session, or 'all' to close every session.",
+              "default": ""
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerSessionCommands.ProfilerClose"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_connect",
+        "name": "profiler_connect",
+        "group": "diagnostics",
+        "description": "Point the Editor's Profiler connection at a target from diagnostics profiler_targets, as choosing it in the Profiler window does. It stays there afterwards. Refused while a recording or memory snapshot is in progress.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "target",
+            "description": "'editor' for this Editor, or a guid or name from diagnostics profiler_targets.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_connect",
+          "description": "Point the Editor's Profiler connection at a target from diagnostics profiler_targets, as choosing it in the Profiler window does. It stays there afterwards. Refused while a recording or memory snapshot is in progress.",
+          "properties": {
+            "target": {
+              "type": "string",
+              "description": "'editor' for this Editor, or a guid or name from diagnostics profiler_targets.",
+              "default": ""
+            }
+          },
+          "required": [
+            "target"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerTargetCommands.ProfilerConnect"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_counters",
+        "name": "profiler_counters",
+        "group": "diagnostics",
+        "description": "List the counters recorded in a capture session, or summarize chosen counters over a frame range: min, median, p95, max and mean, optionally per frame.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          },
+          {
+            "name": "counters",
+            "description": "Comma-separated counter names, e.g. 'GC Allocated In Frame,CPU Main Thread Active Time'. A name shared by several categories returns each; write 'Category/Name' to pick one. Empty lists the available counters.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "first-frame",
+            "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "last-frame",
+            "description": "Last frame to analyze. Defaults to the capture's last frame.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "per-frame",
+            "description": "Also return each counter's value on every analyzed frame.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_counters",
+          "description": "List the counters recorded in a capture session, or summarize chosen counters over a frame range: min, median, p95, max and mean, optionally per frame.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session.",
+              "default": ""
+            },
+            "counters": {
+              "type": "string",
+              "description": "Comma-separated counter names, e.g. 'GC Allocated In Frame,CPU Main Thread Active Time'. A name shared by several categories returns each; write 'Category/Name' to pick one. Empty lists the available counters.",
+              "default": ""
+            },
+            "first-frame": {
+              "type": "integer",
+              "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+              "default": -1
+            },
+            "last-frame": {
+              "type": "integer",
+              "description": "Last frame to analyze. Defaults to the capture's last frame.",
+              "default": -1
+            },
+            "per-frame": {
+              "type": "boolean",
+              "description": "Also return each counter's value on every analyzed frame.",
+              "default": false
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerCountersCommands.ProfilerCounters"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_frame",
+        "name": "profiler_frame",
+        "group": "diagnostics",
+        "description": "Break down one frame of a capture session: timings, bottleneck, the hot path through each thread's call tree, and the samples with the most self time and the most direct GC allocation, each with a sampleId, path and marker description for diagnostics profiler_sample.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          },
+          {
+            "name": "frame",
+            "description": "Frame index. Defaults to the slowest frame (by CPU frame time, or by GPU time with domain gpu) in the default range.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "thread",
+            "description": "Thread name, or 'all'. Default 'Main Thread'. With domain gpu the default means every thread that has GPU samples; pass 'all' or a thread name to be explicit.",
+            "type": "String",
+            "required": false,
+            "defaultValue": "Main Thread"
+          },
+          {
+            "name": "domain",
+            "description": "cpu (default) or gpu: rank and trace GPU time per sample instead of CPU time.",
+            "type": "String",
+            "required": false,
+            "defaultValue": "cpu"
+          },
+          {
+            "name": "limit",
+            "description": "How many entries to list in each of hotPaths, topSelf and topGc. Default 10.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": 10
+          },
+          {
+            "name": "exclude",
+            "description": "Comma-separated marker names to leave out of hotPaths and topSelf, e.g. 'WaitForTargetFPS,Gfx.WaitForPresentOnGfxThread'. Idle, Semaphore.WaitForSignal and GC.Alloc are always left out.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "target-frame-ms",
+            "description": "Frame budget in ms. 0 uses the Profiler's Target FPS (60 when unavailable).",
+            "type": "Double",
+            "required": false,
+            "defaultValue": 0
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_frame",
+          "description": "Break down one frame of a capture session: timings, bottleneck, the hot path through each thread's call tree, and the samples with the most self time and the most direct GC allocation, each with a sampleId, path and marker description for diagnostics profiler_sample.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session.",
+              "default": ""
+            },
+            "frame": {
+              "type": "integer",
+              "description": "Frame index. Defaults to the slowest frame (by CPU frame time, or by GPU time with domain gpu) in the default range.",
+              "default": -1
+            },
+            "thread": {
+              "type": "string",
+              "description": "Thread name, or 'all'. Default 'Main Thread'. With domain gpu the default means every thread that has GPU samples; pass 'all' or a thread name to be explicit.",
+              "default": "Main Thread"
+            },
+            "domain": {
+              "type": "string",
+              "description": "cpu (default) or gpu: rank and trace GPU time per sample instead of CPU time.",
+              "default": "cpu"
+            },
+            "limit": {
+              "type": "integer",
+              "description": "How many entries to list in each of hotPaths, topSelf and topGc. Default 10.",
+              "default": 10
+            },
+            "exclude": {
+              "type": "string",
+              "description": "Comma-separated marker names to leave out of hotPaths and topSelf, e.g. 'WaitForTargetFPS,Gfx.WaitForPresentOnGfxThread'. Idle, Semaphore.WaitForSignal and GC.Alloc are always left out.",
+              "default": ""
+            },
+            "target-frame-ms": {
+              "type": "number",
+              "description": "Frame budget in ms. 0 uses the Profiler's Target FPS (60 when unavailable).",
+              "default": 0
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerFrameCommands.ProfilerFrame"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_markers",
+        "name": "profiler_markers",
+        "group": "diagnostics",
+        "description": "Aggregate CPU (default) or GPU (domain gpu) markers over a frame range of a capture session, as the Profile Analyzer does: per-frame self and total time, calls and GC allocation, with marker descriptions.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          },
+          {
+            "name": "first-frame",
+            "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "last-frame",
+            "description": "Last frame to analyze. Defaults to the capture's last frame.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "thread",
+            "description": "Thread name, or 'all' to rank leaf cost across every thread. Default 'Main Thread'; with domain gpu the default means every thread that has GPU samples. Pass 'all' or a thread name to be explicit.",
+            "type": "String",
+            "required": false,
+            "defaultValue": "Main Thread"
+          },
+          {
+            "name": "sort",
+            "description": "Rank markers by: self (default) | total | gc | calls; with domain gpu, self or total. Self, total and gc rank by cost per analyzed frame.",
+            "type": "String",
+            "required": false,
+            "defaultValue": "self"
+          },
+          {
+            "name": "filter",
+            "description": "Case-insensitive substring of the marker name.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "exclude",
+            "description": "Comma-separated marker names to leave out of the ranking and of selfPercent, e.g. 'WaitForTargetFPS,Gfx.WaitForPresentOnGfxThread'. Idle, Semaphore.WaitForSignal and GC.Alloc are always left out.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "limit",
+            "description": "Maximum markers to return. Default 25.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": 25
+          },
+          {
+            "name": "domain",
+            "description": "cpu (default) or gpu: aggregate GPU time per marker instead of CPU time. GPU needs a capture recorded with the GPU module (see diagnostics profiler_record areas).",
+            "type": "String",
+            "required": false,
+            "defaultValue": "cpu"
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_markers",
+          "description": "Aggregate CPU (default) or GPU (domain gpu) markers over a frame range of a capture session, as the Profile Analyzer does: per-frame self and total time, calls and GC allocation, with marker descriptions.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session.",
+              "default": ""
+            },
+            "first-frame": {
+              "type": "integer",
+              "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+              "default": -1
+            },
+            "last-frame": {
+              "type": "integer",
+              "description": "Last frame to analyze. Defaults to the capture's last frame.",
+              "default": -1
+            },
+            "thread": {
+              "type": "string",
+              "description": "Thread name, or 'all' to rank leaf cost across every thread. Default 'Main Thread'; with domain gpu the default means every thread that has GPU samples. Pass 'all' or a thread name to be explicit.",
+              "default": "Main Thread"
+            },
+            "sort": {
+              "type": "string",
+              "description": "Rank markers by: self (default) | total | gc | calls; with domain gpu, self or total. Self, total and gc rank by cost per analyzed frame.",
+              "default": "self"
+            },
+            "filter": {
+              "type": "string",
+              "description": "Case-insensitive substring of the marker name.",
+              "default": ""
+            },
+            "exclude": {
+              "type": "string",
+              "description": "Comma-separated marker names to leave out of the ranking and of selfPercent, e.g. 'WaitForTargetFPS,Gfx.WaitForPresentOnGfxThread'. Idle, Semaphore.WaitForSignal and GC.Alloc are always left out.",
+              "default": ""
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Maximum markers to return. Default 25.",
+              "default": 25
+            },
+            "domain": {
+              "type": "string",
+              "description": "cpu (default) or gpu: aggregate GPU time per marker instead of CPU time. GPU needs a capture recorded with the GPU module (see diagnostics profiler_record areas).",
+              "default": "cpu"
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerMarkersCommands.ProfilerMarkers"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_record",
+        "name": "profiler_record",
+        "group": "diagnostics",
+        "description": "Record Unity Profiler frames from whatever the Editor's Profiler is connected to (see diagnostics profiler_connect) and save them to a .data file. Returns immediately; poll diagnostics profiler_record_status until status is 'completed', then read the path.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "frames",
+            "description": "Number of frames to record before stopping and saving. Use 0 to record until diagnostics profiler_record_stop. Default 300. The Profiler keeps a bounded history (Preferences > Analysis > Profiler > Frame Count, 300 by default), so a longer recording drops its earliest frames: the status reports framesSaved alongside framesRecorded.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": 300
+          },
+          {
+            "name": "output-path",
+            "description": "Output .data path (absolute or relative to the project root). Defaults to <Profiler capture folder>/<product-name>_<timestamp>_<captureId>.data. Always written on the Editor machine, even when recording a Player.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "deep-profile",
+            "description": "Whether this is a deep-profiling recording. Must match the Profiler's Deep Profile setting, which this command does not change: turn it on or off in the Profiler window first (for the Editor that reloads scripts). A Player must be a development build with Deep Profiling Support (see diagnostics profiler_targets).",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          },
+          {
+            "name": "timeout-seconds",
+            "description": "Stop and save what was recorded after this long. Default 300.",
+            "type": "Double",
+            "required": false,
+            "defaultValue": 300
+          },
+          {
+            "name": "areas",
+            "description": "Comma-separated Profiler modules to turn on for this recording, as in the Profiler window: CPU, GPU, Rendering, Memory, Audio, Video, Physics, Physics2D, NetworkMessages, NetworkOperations, UI, UIDetails, GlobalIllumination, VirtualTexturing. GPU records per-sample GPU time. Modules not listed stay as they are; the listed ones go back to their previous setting when the recording ends.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "callstacks",
+            "description": "Comma-separated allocation call stacks to record, as in the Profiler window's Call Stacks menu: GCAlloc, UnsafeUtilityMalloc, JobHandleComplete, NativeAlloc, or none. Empty leaves the setting as it is; it goes back to its previous value when the recording ends.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          }
+        ],
+        "readOnly": false,
+        "destructive": true,
+        "idempotent": false,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_record",
+          "description": "Record Unity Profiler frames from whatever the Editor's Profiler is connected to (see diagnostics profiler_connect) and save them to a .data file. Returns immediately; poll diagnostics profiler_record_status until status is 'completed', then read the path.",
+          "properties": {
+            "frames": {
+              "type": "integer",
+              "description": "Number of frames to record before stopping and saving. Use 0 to record until diagnostics profiler_record_stop. Default 300. The Profiler keeps a bounded history (Preferences > Analysis > Profiler > Frame Count, 300 by default), so a longer recording drops its earliest frames: the status reports framesSaved alongside framesRecorded.",
+              "default": 300
+            },
+            "output-path": {
+              "type": "string",
+              "description": "Output .data path (absolute or relative to the project root). Defaults to <Profiler capture folder>/<product-name>_<timestamp>_<captureId>.data. Always written on the Editor machine, even when recording a Player.",
+              "default": ""
+            },
+            "deep-profile": {
+              "type": "boolean",
+              "description": "Whether this is a deep-profiling recording. Must match the Profiler's Deep Profile setting, which this command does not change: turn it on or off in the Profiler window first (for the Editor that reloads scripts). A Player must be a development build with Deep Profiling Support (see diagnostics profiler_targets).",
+              "default": false
+            },
+            "timeout-seconds": {
+              "type": "number",
+              "description": "Stop and save what was recorded after this long. Default 300.",
+              "default": 300
+            },
+            "areas": {
+              "type": "string",
+              "description": "Comma-separated Profiler modules to turn on for this recording, as in the Profiler window: CPU, GPU, Rendering, Memory, Audio, Video, Physics, Physics2D, NetworkMessages, NetworkOperations, UI, UIDetails, GlobalIllumination, VirtualTexturing. GPU records per-sample GPU time. Modules not listed stay as they are; the listed ones go back to their previous setting when the recording ends.",
+              "default": ""
+            },
+            "callstacks": {
+              "type": "string",
+              "description": "Comma-separated allocation call stacks to record, as in the Profiler window's Call Stacks menu: GCAlloc, UnsafeUtilityMalloc, JobHandleComplete, NativeAlloc, or none. Empty leaves the setting as it is; it goes back to its previous value when the recording ends.",
+              "default": ""
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerRecordCommands.ProfilerRecord"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_record_status",
+        "name": "profiler_record_status",
+        "group": "diagnostics",
+        "description": "Get the status of the last Profiler recording: idle | queued | recording | completed | failed | interrupted.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": false,
+        "parameters": [],
+        "readOnly": true,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_record_status",
+          "description": "Get the status of the last Profiler recording: idle | queued | recording | completed | failed | interrupted.",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": false,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerRecordCommands.ProfilerRecordStatus"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_record_stop",
+        "name": "profiler_record_stop",
+        "group": "diagnostics",
+        "description": "Stop the Profiler recording early and save the frames recorded so far. Returns the final status.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": false,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_record_stop",
+          "description": "Stop the Profiler recording early and save the frames recorded so far. Returns the final status.",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerRecordCommands.ProfilerRecordStop"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_sample",
+        "name": "profiler_sample",
+        "group": "diagnostics",
+        "description": "Read one sample of a capture session (diagnostics profiler_session), found by marker name path or sampleId: its total/self ms, calls, GC alloc and share of the thread, and its children with their share of it, with marker descriptions, for one frame and thread.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          },
+          {
+            "name": "frame",
+            "description": "Frame index to read. Defaults to the last frame. An out-of-range value fails, and the error gives the available frame range.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "thread",
+            "description": "Thread name to read (e.g. 'Main Thread'). Defaults to the first (main) thread; an unknown name fails, and the error lists the available thread names.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "marker",
+            "description": "Marker name path to drill into, '/'-separated (e.g. 'PlayerLoop/Update.ScriptRunBehaviourUpdate'). Defaults to the thread root, returning the top-level markers.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "max-children",
+            "description": "Maximum child markers to return under the selected node, sorted by total time descending. Default 25.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": 25
+          },
+          {
+            "name": "sample-id",
+            "description": "A sampleId (raw sample index) from diagnostics profiler_frame, diagnostics profiler_markers or an earlier diagnostics profiler_sample, for the same frame and thread. Overrides marker.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "callstacks",
+            "description": "Also return the GC allocations (bytes and callstack) made directly under the selected marker. Needs a capture recorded with GC.Alloc call stacks enabled.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          },
+          {
+            "name": "related-thread",
+            "description": "Also return the samples on this thread that overlap in time with the selected marker's instances. Needs a marker or sample-id.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_sample",
+          "description": "Read one sample of a capture session (diagnostics profiler_session), found by marker name path or sampleId: its total/self ms, calls, GC alloc and share of the thread, and its children with their share of it, with marker descriptions, for one frame and thread.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session.",
+              "default": ""
+            },
+            "frame": {
+              "type": "integer",
+              "description": "Frame index to read. Defaults to the last frame. An out-of-range value fails, and the error gives the available frame range.",
+              "default": -1
+            },
+            "thread": {
+              "type": "string",
+              "description": "Thread name to read (e.g. 'Main Thread'). Defaults to the first (main) thread; an unknown name fails, and the error lists the available thread names.",
+              "default": ""
+            },
+            "marker": {
+              "type": "string",
+              "description": "Marker name path to drill into, '/'-separated (e.g. 'PlayerLoop/Update.ScriptRunBehaviourUpdate'). Defaults to the thread root, returning the top-level markers.",
+              "default": ""
+            },
+            "max-children": {
+              "type": "integer",
+              "description": "Maximum child markers to return under the selected node, sorted by total time descending. Default 25.",
+              "default": 25
+            },
+            "sample-id": {
+              "type": "integer",
+              "description": "A sampleId (raw sample index) from diagnostics profiler_frame, diagnostics profiler_markers or an earlier diagnostics profiler_sample, for the same frame and thread. Overrides marker.",
+              "default": -1
+            },
+            "callstacks": {
+              "type": "boolean",
+              "description": "Also return the GC allocations (bytes and callstack) made directly under the selected marker. Needs a capture recorded with GC.Alloc call stacks enabled.",
+              "default": false
+            },
+            "related-thread": {
+              "type": "string",
+              "description": "Also return the samples on this thread that overlap in time with the selected marker's instances. Needs a marker or sample-id.",
+              "default": ""
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerSampleCommands.ProfilerSample"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_session",
+        "name": "profiler_session",
+        "group": "diagnostics",
+        "description": "Open a capture session on a saved Profiler .data capture and return its sessionId, which every analysis command takes. Reopening the same file returns its existing session. Without capture, lists the open sessions. Loads the capture into this Editor's Profiler, replacing what it holds: a capture open in the Profiler window or an unsaved recording is discarded, so loading requires confirm=true (use dry-run to preview).",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "capture",
+            "description": "Path to a .data capture (absolute or relative to the project root), from diagnostics profiler_record or the Profiler window's Save. Omit to list the open sessions.",
+            "type": "String",
+            "required": false,
+            "defaultValue": ""
+          },
+          {
+            "name": "confirm",
+            "description": "Apply the load, replacing the Editor's current Profiler history. Without it the call is refused. Not needed when the capture is already loaded.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          },
+          {
+            "name": "dry-run",
+            "description": "Preview the capture to load and the Profiler history it would replace, without loading anything.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          }
+        ],
+        "readOnly": false,
+        "destructive": true,
+        "idempotent": false,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_session",
+          "description": "Open a capture session on a saved Profiler .data capture and return its sessionId, which every analysis command takes. Reopening the same file returns its existing session. Without capture, lists the open sessions. Loads the capture into this Editor's Profiler, replacing what it holds: a capture open in the Profiler window or an unsaved recording is discarded, so loading requires confirm=true (use dry-run to preview).",
+          "properties": {
+            "capture": {
+              "type": "string",
+              "description": "Path to a .data capture (absolute or relative to the project root), from diagnostics profiler_record or the Profiler window's Save. Omit to list the open sessions.",
+              "default": ""
+            },
+            "confirm": {
+              "type": "boolean",
+              "description": "Apply the load, replacing the Editor's current Profiler history. Without it the call is refused. Not needed when the capture is already loaded.",
+              "default": false
+            },
+            "dry-run": {
+              "type": "boolean",
+              "description": "Preview the capture to load and the Profiler history it would replace, without loading anything.",
+              "default": false
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerSessionCommands.ProfilerSession"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_summary",
+        "name": "profiler_summary",
+        "group": "diagnostics",
+        "description": "Summarize a capture session over a frame range: frame-time and GC statistics, frames over budget, hiccups (frames far above the median CPU time), the median frame, and the frames ranked by CPU, GC, GPU or thread active time. Break one down with diagnostics profiler_frame.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "session",
+            "description": "A sessionId from diagnostics profiler_session.",
+            "type": "String",
+            "required": true,
+            "defaultValue": ""
+          },
+          {
+            "name": "first-frame",
+            "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "last-frame",
+            "description": "Last frame to analyze. Defaults to the capture's last frame.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": -1
+          },
+          {
+            "name": "target-frame-ms",
+            "description": "Frame budget in ms. 0 uses the Profiler's Target FPS (60 when unavailable).",
+            "type": "Double",
+            "required": false,
+            "defaultValue": 0
+          },
+          {
+            "name": "spikes",
+            "description": "How many frames to list, ranked by sort. Default 5.",
+            "type": "Int32",
+            "required": false,
+            "defaultValue": 5
+          },
+          {
+            "name": "sort",
+            "description": "Rank the listed frames by: cpu (default) | gc | gpu | main | render.",
+            "type": "String",
+            "required": false,
+            "defaultValue": "cpu"
+          },
+          {
+            "name": "hiccup-factor",
+            "description": "A frame is a hiccup when its CPU time is at least this many times the median. Default 2.",
+            "type": "Double",
+            "required": false,
+            "defaultValue": 2
+          }
+        ],
+        "readOnly": false,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_summary",
+          "description": "Summarize a capture session over a frame range: frame-time and GC statistics, frames over budget, hiccups (frames far above the median CPU time), the median frame, and the frames ranked by CPU, GC, GPU or thread active time. Break one down with diagnostics profiler_frame.",
+          "properties": {
+            "session": {
+              "type": "string",
+              "description": "A sessionId from diagnostics profiler_session.",
+              "default": ""
+            },
+            "first-frame": {
+              "type": "integer",
+              "description": "First frame to analyze. Defaults to the capture's second frame, because the first is usually partial.",
+              "default": -1
+            },
+            "last-frame": {
+              "type": "integer",
+              "description": "Last frame to analyze. Defaults to the capture's last frame.",
+              "default": -1
+            },
+            "target-frame-ms": {
+              "type": "number",
+              "description": "Frame budget in ms. 0 uses the Profiler's Target FPS (60 when unavailable).",
+              "default": 0
+            },
+            "spikes": {
+              "type": "integer",
+              "description": "How many frames to list, ranked by sort. Default 5.",
+              "default": 5
+            },
+            "sort": {
+              "type": "string",
+              "description": "Rank the listed frames by: cpu (default) | gc | gpu | main | render.",
+              "default": "cpu"
+            },
+            "hiccup-factor": {
+              "type": "number",
+              "description": "A frame is a hiccup when its CPU time is at least this many times the median. Default 2.",
+              "default": 2
+            }
+          },
+          "required": [
+            "session"
+          ],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerSummaryCommands.ProfilerSummary"
+          }
+        }
+      },
+      {
+        "command": "diagnostics profiler_targets",
+        "name": "profiler_targets",
+        "group": "diagnostics",
+        "description": "List what the Editor's Profiler can connect to: this Editor plus any connected development Players. 'current' marks what diagnostics profiler_record and diagnostics memory_snapshot capture from; change it with diagnostics profiler_connect.",
+        "tags": [
+          "observability/profiling"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [],
+        "readOnly": true,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "diagnostics profiler_targets",
+          "description": "List what the Editor's Profiler can connect to: this Editor plus any connected development Players. 'current' marks what diagnostics profiler_record and diagnostics memory_snapshot capture from; change it with diagnostics profiler_connect.",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.Profiling.ProfilerTargetCommands.ProfilerTargets"
+          }
+        }
+      }
+    ],
+    "count": 13,
+    "total": 13,
+    "offset": 0,
+    "limit": null,
+    "search": {
+      "pattern": "profiler",
+      "count": 13,
+      "matches": [
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_close",
+          "path": "diagnostics profiler_close",
+          "description": "Close a capture session, or all of them, releasing its cached frame views and Profiler event subscriptions. The Profiler keeps whatever frames it holds.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_close --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_connect",
+          "path": "diagnostics profiler_connect",
+          "description": "Point the Editor's Profiler connection at a target from diagnostics profiler_targets, as choosing it in the Profiler window does. It stays there afterwards. Refused while a recording or memory snapshot is in progress.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_connect --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_counters",
+          "path": "diagnostics profiler_counters",
+          "description": "List the counters recorded in a capture session, or summarize chosen counters over a frame range: min, median, p95, max and mean, optionally per frame.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_counters --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_frame",
+          "path": "diagnostics profiler_frame",
+          "description": "Break down one frame of a capture session: timings, bottleneck, the hot path through each thread's call tree, and the samples with the most self time and the most direct GC allocation, each with a sampleId, path and marker description for diagnostics profiler_sample.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_frame --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_markers",
+          "path": "diagnostics profiler_markers",
+          "description": "Aggregate CPU (default) or GPU (domain gpu) markers over a frame range of a capture session, as the Profile Analyzer does: per-frame self and total time, calls and GC allocation, with marker descriptions.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_markers --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record",
+          "path": "diagnostics profiler_record",
+          "description": "Record Unity Profiler frames from whatever the Editor's Profiler is connected to (see diagnostics profiler_connect) and save them to a .data file. Returns immediately; poll diagnostics profiler_record_status until status is 'completed', then read the path.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record_status",
+          "path": "diagnostics profiler_record_status",
+          "description": "Get the status of the last Profiler recording: idle | queued | recording | completed | failed | interrupted.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record_status --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record_stop",
+          "path": "diagnostics profiler_record_stop",
+          "description": "Stop the Profiler recording early and save the frames recorded so far. Returns the final status.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record_stop --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_sample",
+          "path": "diagnostics profiler_sample",
+          "description": "Read one sample of a capture session (diagnostics profiler_session), found by marker name path or sampleId: its total/self ms, calls, GC alloc and share of the thread, and its children with their share of it, with marker descriptions, for one frame and thread.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_sample --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_session",
+          "path": "diagnostics profiler_session",
+          "description": "Open a capture session on a saved Profiler .data capture and return its sessionId, which every analysis command takes. Reopening the same file returns its existing session. Without capture, lists the open sessions. Loads the capture into this Editor's Profiler, replacing what it holds: a capture open in the Profiler window or an unsaved recording is discarded, so loading requires confirm=true (use dry-run to preview).",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_session --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_summary",
+          "path": "diagnostics profiler_summary",
+          "description": "Summarize a capture session over a frame range: frame-time and GC statistics, frames over budget, hiccups (frames far above the median CPU time), the median frame, and the frames ranked by CPU, GC, GPU or thread active time. Break one down with diagnostics profiler_frame.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_summary --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_targets",
+          "path": "diagnostics profiler_targets",
+          "description": "List what the Editor's Profiler can connect to: this Editor plus any connected development Players. 'current' marks what diagnostics profiler_record and diagnostics memory_snapshot capture from; change it with diagnostics profiler_connect.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_targets --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics memory_snapshot",
+          "path": "diagnostics memory_snapshot",
+          "description": "Capture a memory snapshot (.snap) of whatever the Editor's Profiler is connected to (see diagnostics profiler_connect). Returns immediately; poll diagnostics memory_snapshot_status until status is 'completed', then read the path.",
+          "matchedOn": "description",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics memory_snapshot --project-path D:/Projects/SheruKiAseiTesi"
+        }
+      ],
+      "hint": "",
+      "items": [
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_close",
+          "path": "diagnostics profiler_close",
+          "description": "Close a capture session, or all of them, releasing its cached frame views and Profiler event subscriptions. The Profiler keeps whatever frames it holds.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_close --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_connect",
+          "path": "diagnostics profiler_connect",
+          "description": "Point the Editor's Profiler connection at a target from diagnostics profiler_targets, as choosing it in the Profiler window does. It stays there afterwards. Refused while a recording or memory snapshot is in progress.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_connect --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_counters",
+          "path": "diagnostics profiler_counters",
+          "description": "List the counters recorded in a capture session, or summarize chosen counters over a frame range: min, median, p95, max and mean, optionally per frame.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_counters --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_frame",
+          "path": "diagnostics profiler_frame",
+          "description": "Break down one frame of a capture session: timings, bottleneck, the hot path through each thread's call tree, and the samples with the most self time and the most direct GC allocation, each with a sampleId, path and marker description for diagnostics profiler_sample.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_frame --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_markers",
+          "path": "diagnostics profiler_markers",
+          "description": "Aggregate CPU (default) or GPU (domain gpu) markers over a frame range of a capture session, as the Profile Analyzer does: per-frame self and total time, calls and GC allocation, with marker descriptions.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_markers --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record",
+          "path": "diagnostics profiler_record",
+          "description": "Record Unity Profiler frames from whatever the Editor's Profiler is connected to (see diagnostics profiler_connect) and save them to a .data file. Returns immediately; poll diagnostics profiler_record_status until status is 'completed', then read the path.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record_status",
+          "path": "diagnostics profiler_record_status",
+          "description": "Get the status of the last Profiler recording: idle | queued | recording | completed | failed | interrupted.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record_status --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_record_stop",
+          "path": "diagnostics profiler_record_stop",
+          "description": "Stop the Profiler recording early and save the frames recorded so far. Returns the final status.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_record_stop --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_sample",
+          "path": "diagnostics profiler_sample",
+          "description": "Read one sample of a capture session (diagnostics profiler_session), found by marker name path or sampleId: its total/self ms, calls, GC alloc and share of the thread, and its children with their share of it, with marker descriptions, for one frame and thread.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_sample --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_session",
+          "path": "diagnostics profiler_session",
+          "description": "Open a capture session on a saved Profiler .data capture and return its sessionId, which every analysis command takes. Reopening the same file returns its existing session. Without capture, lists the open sessions. Loads the capture into this Editor's Profiler, replacing what it holds: a capture open in the Profiler window or an unsaved recording is discarded, so loading requires confirm=true (use dry-run to preview).",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_session --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_summary",
+          "path": "diagnostics profiler_summary",
+          "description": "Summarize a capture session over a frame range: frame-time and GC statistics, frames over budget, hiccups (frames far above the median CPU time), the median frame, and the frames ranked by CPU, GC, GPU or thread active time. Break one down with diagnostics profiler_frame.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_summary --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics profiler_targets",
+          "path": "diagnostics profiler_targets",
+          "description": "List what the Editor's Profiler can connect to: this Editor plus any connected development Players. 'current' marks what diagnostics profiler_record and diagnostics memory_snapshot capture from; change it with diagnostics profiler_connect.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics profiler_targets --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "diagnostics memory_snapshot",
+          "path": "diagnostics memory_snapshot",
+          "description": "Capture a memory snapshot (.snap) of whatever the Editor's Profiler is connected to (see diagnostics profiler_connect). Returns immediately; poll diagnostics memory_snapshot_status until status is 'completed', then read the path.",
+          "matchedOn": "description",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command diagnostics memory_snapshot --project-path D:/Projects/SheruKiAseiTesi"
+        }
+      ],
+      "total": 13,
+      "nextPage": null,
+      "partial": false
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

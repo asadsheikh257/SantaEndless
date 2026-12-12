@@ -1,0 +1,13 @@
+{
+  "exitCode": 0,
+  "sourceSha256": null,
+  "output": "Persist_Approved_Quality_With_Absolute_Native_Path.json",
+  "utc": "2026-12-12T08:07:37.3795493Z",
+  "arguments": [
+    "script",
+    "eval",
+    "var target=UnityEditor.AssetDatabase.LoadAllAssetsAtPath(\"ProjectSettings/QualitySettings.asset\")[0];var path=System.IO.Path.GetFullPath(System.IO.Path.Combine(UnityEngine.Application.dataPath,\"../ProjectSettings/QualitySettings.asset\"));UnityEditorInternal.InternalEditorUtility.SaveToSerializedFileAndForget(new[]{target},path,true);return new{path,disk=System.IO.File.ReadAllLines(path).FirstOrDefault(l=>l.Contains(\"shadowDistance:\")),dirty=UnityEditor.EditorUtility.IsDirty(target)};",
+    "--timeout",
+    "120"
+  ]
+}

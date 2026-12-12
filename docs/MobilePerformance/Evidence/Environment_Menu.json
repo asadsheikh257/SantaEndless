@@ -1,0 +1,140 @@
+{
+  "utc": "2026-12-12T05:40:35.9629060Z",
+  "scene": "Assets/3D Runner Engine/SceneGame/Menu.unity",
+  "frame": 142251,
+  "gameTime": 417.967743,
+  "timeScale": 1.0,
+  "width": 720,
+  "height": 1280,
+  "targetFrameRate": -1,
+  "vSyncCount": 1,
+  "gameView": {
+    "showStats": null,
+    "m_Stats": true,
+    "vSyncEnabled": false,
+    "targetSize": "(720.00, 1280.00)",
+    "properties": [
+      {
+        "Name": "vSyncEnabled",
+        "type": "System.Boolean"
+      }
+    ]
+  },
+  "quality": {
+    "index": 0,
+    "name": "Fantastic",
+    "names": [
+      "Fantastic"
+    ],
+    "pixelLightCount": 4,
+    "shadows": "HardOnly",
+    "shadowResolution": "VeryHigh",
+    "shadowDistance": 150.0,
+    "shadowCascades": 4,
+    "antiAliasing": 4,
+    "lodBias": 2.0,
+    "maximumLODLevel": 0,
+    "realtimeReflectionProbes": true
+  },
+  "pipeline": "Built-in",
+  "colorSpace": "Gamma",
+  "target": "Android",
+  "api": "Direct3D11",
+  "androidGraphicsApis": [
+    "Vulkan",
+    "OpenGLES3"
+  ],
+  "defaultAndroidGraphics": true,
+  "memory": {
+    "allocated": 1230561086,
+    "reserved": 2442043392,
+    "unusedReserved": 1211482306,
+    "managedUsed": 141115392,
+    "managedHeap": 208748544
+  },
+  "renderStats": {
+    "drawCalls": 8,
+    "setPassCalls": 4,
+    "triangles": 590,
+    "vertices": 1440
+  },
+  "cameras": [
+    {
+      "path": "Menu/MainCamera",
+      "enabled": true,
+      "active": true,
+      "depth": 0.0,
+      "cullingMask": -1,
+      "fieldOfView": 1E-05,
+      "farClipPlane": 100.0,
+      "nearClipPlane": 0.3,
+      "allowHDR": true,
+      "allowMSAA": true,
+      "targetDisplay": 0,
+      "renderingPath": "Forward",
+      "rt": null
+    }
+  ],
+  "lights": [
+    {
+      "path": "SceneLight",
+      "enabled": false,
+      "active": true,
+      "type": "Directional",
+      "intensity": 1.0,
+      "range": 10.0,
+      "shadows": "None",
+      "shadowStrength": 1.0,
+      "shadowBias": 0.05,
+      "shadowNormalBias": 0.4,
+      "mode": "ForceVertex",
+      "cullingMask": -1
+    },
+    {
+      "path": "SceneLight",
+      "enabled": false,
+      "active": true,
+      "type": "Directional",
+      "intensity": 1.0,
+      "range": 10.0,
+      "shadows": "None",
+      "shadowStrength": 1.0,
+      "shadowBias": 0.05,
+      "shadowNormalBias": 0.4,
+      "mode": "ForceVertex",
+      "cullingMask": -1
+    },
+    {
+      "path": "SceneLight",
+      "enabled": false,
+      "active": true,
+      "type": "Directional",
+      "intensity": 1.0,
+      "range": 10.0,
+      "shadows": "None",
+      "shadowStrength": 1.0,
+      "shadowBias": 0.05,
+      "shadowNormalBias": 0.4,
+      "mode": "Auto",
+      "cullingMask": -1
+    }
+  ],
+  "ambient": {
+    "mode": "Flat",
+    "ambientIntensity": 1.0,
+    "light": "RGBA(0.904, 0.843, 1.000, 1.000)",
+    "fog": true
+  },
+  "animators": [
+    {
+      "path": "Menu/Canvas GUI/TopReservedContent90/TitleGUI",
+      "enabled": true,
+      "active": true,
+      "culling": "AlwaysAnimate",
+      "isInitialized": true,
+      "avatar": "",
+      "controller": "Assets/3D Runner Engine/Animators/LayerAnimator.controller"
+    }
+  ],
+  "skins": []
+}

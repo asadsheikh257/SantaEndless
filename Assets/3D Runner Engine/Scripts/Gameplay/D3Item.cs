@@ -190,7 +190,8 @@ public class D3Item : MonoBehaviour {
     IEnumerator MovingItem(){
 		while (itemActive && !D3GameAttribute.gameAttribute.pause) {
 			transform.Translate(Vector3.back * speedMove * Time.deltaTime);
-			yield return 0;
+			// Both forms resume on the next frame; null avoids boxing an int per item.
+			yield return null;
 		}
 	}
 

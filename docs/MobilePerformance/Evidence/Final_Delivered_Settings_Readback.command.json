@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "exitCode": 0,
+  "utc": "2026-12-12T09:00:29.5660939Z",
+  "output": "Final_Delivered_Settings_Readback.json",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var t=typeof(UnityEditor.EditorWindow).Assembly.GetType(\"UnityEditor.GameView\");var v=UnityEngine.Resources.FindObjectsOfTypeAll(t)[0];var f=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic;return new{UnityEngine.QualitySettings.shadowDistance,quality=UnityEngine.QualitySettings.GetQualityLevel(),pipeline=UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline?\"CUSTOM\":\"Built-in\",colorSpace=UnityEngine.QualitySettings.activeColorSpace.ToString(),playing=UnityEditor.EditorApplication.isPlaying,paused=UnityEditor.EditorApplication.isPaused,stats=t.GetField(\"m_Stats\",f).GetValue(v),sessionTickEnabled=UnityEditor.SessionState.GetBool(\"Unity.Pipeline.AutoTick.Enabled\",false),sessionTickInterval=UnityEditor.SessionState.GetInt(\"Unity.Pipeline.AutoTick.IntervalMs\",-1)};",
+    "--timeout",
+    "60"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "label": "endless_before_native_2",
+  "seed": 12345,
+  "path": "Temp/MobilePerformance/endless_before_native_2.data",
+  "framesRequested": 180,
+  "sourceFrameStart": 190571,
+  "sourceFrameEnd": 190751,
+  "gameTimeStart": 947.7042,
+  "gameTimeEnd": 950.7037,
+  "realSeconds": 3.0058938000001945,
+  "before": {
+    "utc": "2026-12-12T05:49:32.6521119Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 190571,
+    "time": 947.7042,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "82278:1792",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 47.35989,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": false,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 15.2689552,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 29,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "after": {
+    "utc": "2026-12-12T05:49:35.6524337Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 190751,
+    "time": 950.7037,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "82278:1792",
+      "x": -0.795831561,
+      "y": 0.03000009,
+      "z": 68.35566,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": false,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 36.26473,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 29,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "validOrdinaryRun": true,
+  "deepProfile": false,
+  "profileEditor": false,
+  "method": "Native Unity Profiler API, PlayerLoop recording in the actual connected Editor. Exact advancing game-frame window after seeded native scene load/warm-up. No recording/JSON/screenshots/resource inventory during sample. Cached-input driver cost separately marked.",
+  "profilerEvidenceStatus": "REJECTED: missing Editor ProfilerDriver enable; header-only data. Advancing-game observations are real but not Profiler evidence."
+}

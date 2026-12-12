@@ -1,0 +1,14 @@
+{
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var type=typeof(UnityEditor.EditorWindow).Assembly.GetType(\"UnityEditor.GameView\"); var view=UnityEngine.Resources.FindObjectsOfTypeAll(type)[0];var flags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic;type.GetProperty(\"stats\",flags).SetValue(view,false); return new{UnityEngine.QualitySettings.shadowDistance,tier=UnityEngine.QualitySettings.GetQualityLevel(),UnityEngine.QualitySettings.vSyncCount,UnityEngine.Application.targetFrameRate,deep=UnityEditorInternal.ProfilerDriver.deepProfiling,UnityEngine.Application.isPlaying};",
+    "--timeout",
+    "60"
+  ],
+  "sourceSha256": null,
+  "exitCode": 6,
+  "output": "Confirm_Final60_Runtime_Conditions.txt",
+  "utc": "2026-12-12T08:16:57.5892705Z"
+}

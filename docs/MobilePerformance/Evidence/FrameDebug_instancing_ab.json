@@ -1,0 +1,2442 @@
+{
+  "label": "instancing_ab",
+  "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+  "sourceFrame": 195338,
+  "gameTime": 968.035339,
+  "width": 720,
+  "height": 1280,
+  "events": 184,
+  "unavailable": 0,
+  "rows": [
+    {
+      "index": 0,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 0,
+        "m_IndexCount": 0,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "",
+        "m_RealShaderName": "",
+        "m_PassName": "",
+        "m_PassLightMode": "",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 0,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 2048,
+        "m_RenderTargetHeight": 2048,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 1,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 21,
+      "batchBreak": "This is the first draw call of a new shadow cascade.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 4095,
+        "m_IndexCount": 22164,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 2048,
+        "m_RenderTargetHeight": 2048,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 2,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 5142,
+        "m_IndexCount": 27339,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 2048,
+        "m_RenderTargetHeight": 2048,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 3,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2224,
+        "m_IndexCount": 7308,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character Transparent",
+        "m_RealShaderName": "Standard",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 1,
+        "m_ShaderPassIndex": 2,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 2048,
+        "m_RenderTargetHeight": 2048,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 4,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Clear",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 0,
+        "m_IndexCount": 0,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character Transparent",
+        "m_RealShaderName": "Standard",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 1,
+        "m_ShaderPassIndex": 2,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "PlayerView",
+        "m_RenderTargetWidth": 512,
+        "m_RenderTargetHeight": 512,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 5,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 4095,
+        "m_IndexCount": 22164,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "FORWARD",
+        "m_PassLightMode": "FORWARDBASE",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 0,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "PlayerView",
+        "m_RenderTargetWidth": 512,
+        "m_RenderTargetHeight": 512,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 6,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 5142,
+        "m_IndexCount": 27339,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "FORWARD",
+        "m_PassLightMode": "FORWARDBASE",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 0,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "PlayerView",
+        "m_RenderTargetWidth": 512,
+        "m_RenderTargetHeight": 512,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 7,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.TransparentGeometry/RenderForwardAlpha.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2224,
+        "m_IndexCount": 7308,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character Transparent",
+        "m_RealShaderName": "Runner/Curved Character Transparent",
+        "m_PassName": "FORWARD",
+        "m_PassLightMode": "FORWARDBASE",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 0,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "PlayerView",
+        "m_RenderTargetWidth": 512,
+        "m_RenderTargetHeight": 512,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 8,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 0,
+        "m_IndexCount": 0,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character Transparent",
+        "m_RealShaderName": "Runner/Curved Character Transparent",
+        "m_PassName": "FORWARD",
+        "m_PassLightMode": "FORWARDBASE",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 0,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 9,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "62494:3328",
+      "objectName": "modelTheCube",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[4]/Item[17][1]/modelTheCube",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelTheCube.fbx",
+      "meshName": "modelTheCube",
+      "sourceVertices": 96,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 44,
+      "position": "(0.00, 1.70, 162.00)",
+      "batchBreakCode": 21,
+      "batchBreak": "This is the first draw call of a new shadow cascade.",
+      "materials": [
+        {
+          "name": "TheCube_shield",
+          "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_shield.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha",
+          "enableInstancing": false,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 96,
+        "m_IndexCount": 132,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha",
+        "m_RealShaderName": "Legacy Shaders/VertexLit",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 2,
+        "m_ShaderPassIndex": 2,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 10,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "75187:3328",
+      "objectName": "modelTunnel",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[3]/Item[14][2]/modelTunnel",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Tunnel/modelTunnel(2).fbx",
+      "meshName": "modelTunner",
+      "sourceVertices": 2573,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 1629,
+      "position": "(0.00, 0.14, 130.04)",
+      "batchBreakCode": 10,
+      "batchBreak": "Objects either have different shadow caster shaders, or have different shader properties / keywords that affect the output of the shadow caster pass.",
+      "materials": [
+        {
+          "name": "Tx_tunnel_Long(2)",
+          "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_Long(2).mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 5146,
+        "m_IndexCount": 9774,
+        "m_InstanceCount": 2,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 11,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "50431:3328",
+      "objectName": "modelB1-1 (2)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][0]/modelB1-1 (2)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Building/modelB1-1.fbx",
+      "meshName": "modelB001",
+      "sourceVertices": 512,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 300,
+      "position": "(-17.00, 0.00, 68.00)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelB001 2",
+          "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 2.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 16896,
+        "m_IndexCount": 29700,
+        "m_InstanceCount": 33,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 12,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "51766:3328",
+      "objectName": "modelFloor(1)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][1]/modelFloor(1)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Floor/modelFloor1-1.fbx",
+      "meshName": "polySurface1",
+      "sourceVertices": 138,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 72,
+      "position": "(-3.00, -0.10, 56.00)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Material_modelFloor1-1",
+          "path": "Assets/3D Runner Engine/Model/Floor/Materials/Material_modelFloor1-1.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 50232,
+        "m_IndexCount": 78624,
+        "m_InstanceCount": 364,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 13,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "89293:3328",
+      "objectName": "modelBridge",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[2]/Item[16][0]/modelBridge",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelBridge(2).fbx",
+      "meshName": "modelBridge",
+      "sourceVertices": 3395,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 4504,
+      "position": "(0.00, 0.00, 89.21)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_Bridge(2)",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Bridge(2).mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 3395,
+        "m_IndexCount": 13512,
+        "m_InstanceCount": 1,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 14,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "72360:3328",
+      "objectName": "modelB1-1",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[1][5]/modelB1-1",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Building/modelC1-1.fbx",
+      "meshName": "modelB001",
+      "sourceVertices": 4712,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 2908,
+      "position": "(-3.34, -0.16, 59.97)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelC1-1",
+          "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-1.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 136648,
+        "m_IndexCount": 252996,
+        "m_InstanceCount": 29,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 15,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "72337:3328",
+      "objectName": "modelB1-3 (1)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[1][5]/modelB1-3 (1)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Building/modelC1-3.fbx",
+      "meshName": "modelB001",
+      "sourceVertices": 5276,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 3233,
+      "position": "(-9.98, -0.12, 64.01)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelC1-3",
+          "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-3.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 89692,
+        "m_IndexCount": 164883,
+        "m_InstanceCount": 17,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 16,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "51724:3328",
+      "objectName": "modelB1-2 (6)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][0]/modelB1-2 (6)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Building/modelB1-2.fbx",
+      "meshName": "modelB002",
+      "sourceVertices": 411,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 238,
+      "position": "(-24.00, 0.00, 72.00)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelB001 2",
+          "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 2.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 15207,
+        "m_IndexCount": 26418,
+        "m_InstanceCount": 37,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 17,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "70740:3328",
+      "objectName": "modelC1-2",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[2]/Building[4][1]/modelC1-2",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Building/modelC1-2.fbx",
+      "meshName": "modelB001",
+      "sourceVertices": 1775,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 1127,
+      "position": "(-2.68, -0.11, 85.85)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelC1-2",
+          "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-2.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 33725,
+        "m_IndexCount": 64239,
+        "m_InstanceCount": 19,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 18,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "51789:3328",
+      "objectName": "modelGave (1)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][0]/modelGave (1)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelGave.fbx",
+      "meshName": "Gravestone01",
+      "sourceVertices": 1073,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 1052,
+      "position": "(-4.74, 0.14, 69.00)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Gravestone02_Tex 1",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex 1.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 9657,
+        "m_IndexCount": 28404,
+        "m_InstanceCount": 9,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 19,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "60321:3328",
+      "objectName": "modelGave",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[2]/Building[3][1]/modelGave",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelGave.fbx",
+      "meshName": "Gravestone01",
+      "sourceVertices": 1073,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 1052,
+      "position": "(-4.12, 0.14, 92.72)",
+      "batchBreakCode": 25,
+      "batchBreak": "The previous instanced draw call has reached its maximum instance count.",
+      "materials": [
+        {
+          "name": "Gravestone02_Tex 1",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex 1.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 21460,
+        "m_IndexCount": 63120,
+        "m_InstanceCount": 20,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 20,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "51781:3328",
+      "objectName": "modelCar",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][0]/modelCar(2) (1)/modelCar",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelCar(2).fbx",
+      "meshName": "modelCar",
+      "sourceVertices": 415,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 390,
+      "position": "(-10.10, 0.16, 70.12)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_Car(2)",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Car(2).mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": [
+            "_EMISSION"
+          ]
+        }
+      ],
+      "values": {
+        "m_VertexCount": 6640,
+        "m_IndexCount": 18720,
+        "m_InstanceCount": 16,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 21,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "51799:3328",
+      "objectName": "modelStone2",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][0]/modelStone2",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelStone2.fbx",
+      "meshName": "modelStone",
+      "sourceVertices": 1515,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 1949,
+      "position": "(-7.37, 0.55, 69.11)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_Stone2",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Stone2.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 22725,
+        "m_IndexCount": 87705,
+        "m_InstanceCount": 15,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 22,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "65791:3328",
+      "objectName": "Coin",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[2]/Item[16][0]/Coin/Cylinder/Coin",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Coin/Coin.FBX",
+      "meshName": "Coin",
+      "sourceVertices": 50,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 44,
+      "position": "(0.00, 3.19, 95.49)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Coin-Coin",
+          "path": "Assets/3D Runner Engine/Model/Coin/Materials/Coin-Coin.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 1250,
+        "m_IndexCount": 3300,
+        "m_InstanceCount": 25,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 23,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "56609:3328",
+      "objectName": "modelBus",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[1][5]/modelBus(2)/modelBus",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Obstacle/modelBus(2).fbx",
+      "meshName": "modelBus",
+      "sourceVertices": 2526,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 3052,
+      "position": "(-9.56, 0.16, 61.49)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_Buss(2)",
+          "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Buss(2).mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 32838,
+        "m_IndexCount": 119028,
+        "m_InstanceCount": 13,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 24,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "85198:3328",
+      "objectName": "modelFence1-1",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/Building[2][1]/Fence (1)/modelFence1-1",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Floor/modelFence1-1.fbx",
+      "meshName": "modelFence002",
+      "sourceVertices": 200,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 126,
+      "position": "(-3.34, 0.22, 58.92)",
+      "batchBreakCode": 18,
+      "batchBreak": "Rendering different meshes or submeshes with GPU instancing.",
+      "materials": [
+        {
+          "name": "Tx_modelFence1-1",
+          "path": "Assets/3D Runner Engine/Model/Floor/Materials/Tx_modelFence1-1.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 34600,
+        "m_IndexCount": 65394,
+        "m_InstanceCount": 173,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 25,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2505,
+        "m_IndexCount": 11118,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 26,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2505,
+        "m_IndexCount": 11118,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 27,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2505,
+        "m_IndexCount": 11118,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 28,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "57805:3328",
+      "objectName": "modelRoad(2)",
+      "objectType": "GameObject",
+      "path": "3DRunnerGameScene/PatternSystemManager/GeneratedPatternPool/Floor[1]/FloorVariant 1/modelRoad (1)/modelRoad(2)",
+      "prefab": "",
+      "mesh": "Assets/3D Runner Engine/Model/Floor/modelRoad(2).fbx",
+      "meshName": "modelRoad",
+      "sourceVertices": 4,
+      "sourceSubmeshes": 1,
+      "sourceTriangles": 2,
+      "position": "(0.00, 0.00, 58.92)",
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": [
+        {
+          "name": "Road (2)",
+          "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (2).mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "enableInstancing": true,
+          "keywords": []
+        }
+      ],
+      "values": {
+        "m_VertexCount": 56,
+        "m_IndexCount": 84,
+        "m_InstanceCount": 14,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_RealShaderName": "DenvzlaEstudio/Curved/CurvedSurface",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 29,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 10,
+      "batchBreak": "Objects either have different shadow caster shaders, or have different shader properties / keywords that affect the output of the shadow caster pass.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 4095,
+        "m_IndexCount": 22164,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 30,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 5142,
+        "m_IndexCount": 27339,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character",
+        "m_RealShaderName": "Runner/Curved Character",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 0,
+        "m_ShaderPassIndex": 3,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 31,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "dataAvailable": true,
+      "component": "0:0",
+      "objectName": null,
+      "objectType": null,
+      "path": null,
+      "prefab": null,
+      "mesh": null,
+      "meshName": null,
+      "sourceVertices": 0,
+      "sourceSubmeshes": 0,
+      "sourceTriangles": 0,
+      "position": null,
+      "batchBreakCode": 1,
+      "batchBreak": "Unknown reason.",
+      "materials": null,
+      "values": {
+        "m_VertexCount": 2224,
+        "m_IndexCount": 7308,
+        "m_InstanceCount": 0,
+        "m_DrawCallCount": 1,
+        "m_OriginalShaderName": "Runner/Curved Character Transparent",
+        "m_RealShaderName": "Standard",
+        "m_PassName": "ShadowCaster",
+        "m_PassLightMode": "SHADOWCASTER",
+        "m_SubShaderIndex": 1,
+        "m_ShaderPassIndex": 2,
+        "shaderKeywords": "",
+        "m_MeshSubset": 0,
+        "m_RenderTargetName": "Shadowmap",
+        "m_RenderTargetWidth": 4096,
+        "m_RenderTargetHeight": 4096,
+        "m_RenderTargetIsBackBuffer": false
+      }
+    },
+    {
+      "index": 32,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Clear",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 33,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 34,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 35,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 36,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 37,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 38,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 39,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 40,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 41,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 42,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 43,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 44,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 45,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 46,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 47,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 48,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 49,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 50,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 51,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 52,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 53,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 54,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 55,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 56,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 57,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 58,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 59,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 60,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 61,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 62,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 63,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 64,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 65,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 66,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 67,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 68,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 69,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 70,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 71,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 72,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 73,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 74,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 75,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 76,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 77,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 78,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 79,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 80,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 81,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 82,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 83,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 84,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 85,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 86,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 87,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 88,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 89,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 90,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 91,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 92,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 93,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 94,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 95,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 96,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 97,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 98,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 99,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 100,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 101,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 102,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 103,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 104,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 105,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 106,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 107,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 108,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 109,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 110,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 111,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 112,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 113,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 114,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 115,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 116,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 117,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 118,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 119,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 120,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 121,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 122,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 123,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 124,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 125,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 126,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 127,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 128,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 129,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 130,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 131,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 132,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 133,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 134,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 135,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 136,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 137,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 138,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 139,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 140,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 141,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 142,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 143,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 144,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 145,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 146,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 147,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 148,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 149,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 150,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 151,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 152,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 153,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 154,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 155,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 156,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 157,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 158,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 159,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 160,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 161,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 162,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 163,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 164,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 165,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.TransparentGeometry/RenderForwardAlpha.Render/RenderForward.RenderLoopJob",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 166,
+      "type": "ResolveRT",
+      "name": "Camera.Render/Camera.ImageEffects/Graphics.Blit/RenderTexture.ResolveAA",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 167,
+      "type": "DynamicGeometry",
+      "name": "Camera.Render/Camera.ImageEffects/Graphics.Blit",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 168,
+      "type": "ClearDepthStencil",
+      "name": "UI.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 169,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 170,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 171,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 172,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 173,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 174,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 175,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 176,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 177,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 178,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 179,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 180,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 181,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 182,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    },
+    {
+      "index": 183,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "dataAvailable": false,
+      "diagnosticNotRequested": true
+    }
+  ],
+  "method": "Actual native Unity Frame Debugger render events. Game frozen only for this diagnostic; no steady CPU timing is inferred. State restored in finally.",
+  "utc": "2026-12-12T06:12:28.6525401Z"
+}

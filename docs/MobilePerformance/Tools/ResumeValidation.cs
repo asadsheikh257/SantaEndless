@@ -1,0 +1,4 @@
+using System;using System.IO;using UnityEngine;using UnityEditor;using UnityEngine.InputSystem;using Newtonsoft.Json;
+if(EditorApplication.isPlaying)throw new Exception("Expected stopped Editor");
+InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;Application.runInBackground=true;PlayerPrefs.SetInt("Life",60);PlayerPrefs.SetInt("SelectPlayer",0);PlayerPrefs.Save();
+var result=new{temporaryLives=60,processId=System.Diagnostics.Process.GetCurrentProcess().Id,utc=DateTime.UtcNow.ToString("o"),scope="Resume existing owned portrait sizes and fresh recovery point. Original snapshots are never overwritten."};File.WriteAllText("docs/MobilePerformance/Evidence/AFTER_VALIDATION_SETUP.json",JsonConvert.SerializeObject(result,Formatting.Indented));return result;

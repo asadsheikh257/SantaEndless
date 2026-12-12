@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace SantaEndlessRunner
 {
@@ -25,16 +26,37 @@ namespace SantaEndlessRunner
         Quaternion originalRotation;
         int fittedState = int.MinValue;
         bool actorReady;
+        RawImage[] previewImages;
+        bool originalEnabled;
 
         void Awake()
         {
             previewCamera = GetComponent<Camera>();
             originalPosition = transform.localPosition;
             originalRotation = transform.localRotation;
+            originalEnabled = previewCamera.enabled;
+            // The dedicated cameras and their scene UI exist before Awake/Start.
+            // Cache inactive panels too; never search the scene during ordinary play.
+            var images = FindObjectsByType<RawImage>(FindObjectsInactive.Include);
+            var consumers = new System.Collections.Generic.List<RawImage>();
+            foreach (var image in images)
+                if (image.texture == previewCamera.targetTexture)
+                    consumers.Add(image);
+            previewImages = consumers.ToArray();
         }
 
         void LateUpdate()
         {
+            bool visible = previewImages.Length == 0; // Unknown consumers: keep original rendering.
+            foreach (var image in previewImages)
+                if (image && image.isActiveAndEnabled && (!image.canvas || image.canvas.isActiveAndEnabled))
+                {
+                    visible = true;
+                    break;
+                }
+            previewCamera.enabled = originalEnabled && visible;
+            if (!previewCamera.enabled) return;
+
             GameObject current = shop ? shop.PlayerCam : game ? game.PlayerCam : null;
             if (current != actor)
             {
@@ -76,6 +98,11 @@ namespace SantaEndlessRunner
             distance = Mathf.Max(distance, previewCamera.nearClipPlane + extents.z + 0.05f);
             transform.localPosition = center - (originalRotation * Vector3.forward) * distance;
             fittedState = state;
+        }
+
+        void OnDisable()
+        {
+            if (previewCamera) previewCamera.enabled = originalEnabled;
         }
     }
 }

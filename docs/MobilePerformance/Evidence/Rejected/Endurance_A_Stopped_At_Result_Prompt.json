@@ -1,0 +1,116 @@
+{
+  "phase": "before",
+  "measuredActiveSeconds": 119.089355,
+  "realSeconds": 133.98238290000063,
+  "deaths": 1,
+  "events": [
+    {
+      "kind": "memory sample",
+      "active": 60.0710449,
+      "sample": {
+        "label": "before_endurance_60",
+        "memory": {
+          "allocated": 1415301161,
+          "reserved": 3534790656,
+          "unusedReserved": 2119489495,
+          "monoUsed": 159088640,
+          "monoHeap": 292634624,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63572,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11536,
+            "active": 4840
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2497
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2258
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 396
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 380
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 354
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 118
+          }
+        ]
+      }
+    },
+    {
+      "kind": "natural failure",
+      "active": 119.089355,
+      "snapshot": {
+        "utc": "2026-12-12T06:31:57.6353028Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 214608,
+        "time": 1254.59827,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "88201:14592",
+          "x": -1.80006146,
+          "y": 0.896842241,
+          "z": 940.617,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": -0.00226839073,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 908.5814,
+          "coin": 201.0,
+          "speed": 8.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 0.0,
+          "lifeSave": 60,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    }
+  ],
+  "completed": false,
+  "error": "System.TimeoutException: Condition not reached within 15s\r\n  at Harness.Until (System.Func`1[TResult] test, System.Double seconds) [0x000e5] in D:\\Projects\\SheruKiAseiTesi\\docs\\MobilePerformance\\Tools\\MemoryChecks.generated.cs:4 \r\n  at MemoryChecks.Endurance (System.String phase, System.Single activeSeconds) [0x002b5] in D:\\Projects\\SheruKiAseiTesi\\docs\\MobilePerformance\\Tools\\MemoryChecks.generated.cs:129 "
+}

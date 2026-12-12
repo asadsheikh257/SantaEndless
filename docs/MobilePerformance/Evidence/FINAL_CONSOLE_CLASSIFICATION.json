@@ -1,0 +1,69 @@
+{
+  "originalCursor": 1,
+  "finalClassifiedCursor": 412,
+  "session": "56a414cfddeb4046863c30322ce31981",
+  "newErrorEntriesSinceOriginal": 8,
+  "gameplayOrProjectCompileErrors": 0,
+  "diagnosticErrors": [
+    {
+      "seq": 127,
+      "timestampUtc": "2026-12-12T06:42:22.6538691Z",
+      "message": "ExecuteCommandByName: No command named 'editor playmode' is available. Commands starting with 'editor playmode': editor.playmode list_instances, editor.playmode pause, editor.playmode set_run_in_background, editor.playmode start, editor.playmode stop.",
+      "classification": "diagnostic incorrect CLI command spelling"
+    },
+    {
+      "seq": 274,
+      "timestampUtc": "2026-12-12T08:06:12.7013016Z",
+      "message": "You may not pass in objects that are already persistent",
+      "classification": "diagnostic native settings serializer rejected persistent object"
+    },
+    {
+      "seq": 275,
+      "timestampUtc": "2026-12-12T08:07:36.2209476Z",
+      "message": "You may not pass in objects that are already persistent",
+      "classification": "diagnostic native settings serializer rejected persistent object"
+    },
+    {
+      "seq": 276,
+      "timestampUtc": "2026-12-12T08:14:35.9352023Z",
+      "message": "You may not pass in objects that are already persistent",
+      "classification": "diagnostic native settings serializer rejected persistent object"
+    },
+    {
+      "seq": 277,
+      "timestampUtc": "2026-12-12T08:15:16.152353Z",
+      "message": "You may not pass in objects that are already persistent",
+      "classification": "diagnostic native settings serializer rejected persistent object"
+    },
+    {
+      "seq": 278,
+      "timestampUtc": "2026-12-12T08:15:47.0878911Z",
+      "message": "You may not pass in objects that are already persistent",
+      "classification": "diagnostic native settings serializer rejected persistent object"
+    },
+    {
+      "seq": 411,
+      "timestampUtc": "2026-12-12T09:16:30.929141Z",
+      "message": "NullReferenceException: Object reference not set to an instance of an object",
+      "classification": "diagnostic empty-component Editor fixture Reset callback; configured-scene replacement passes"
+    },
+    {
+      "seq": 412,
+      "timestampUtc": "2026-12-12T09:16:30.9311392Z",
+      "message": "NullReferenceException: Object reference not set to an instance of an object",
+      "classification": "diagnostic empty-component Editor fixture Reset callback; configured-scene replacement passes"
+    }
+  ],
+  "consoleManuallyCleared": false,
+  "currentNativeGroundTruth": {
+    "sampledUtc": "2026-12-12T09:21:26.4881218Z",
+    "ageMs": 90,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 2,
+    "consoleWarnings": 1,
+    "consoleLogs": 0,
+    "seeded": true
+  },
+  "scope": "Eight diagnostic errors disclosed; two are existing Reset callbacks invoked by an empty-component Editor fixture, not gameplay failures. The configured scene fixture passes and final since-412 query returns no further errors. Native Console retains the two setup exceptions; history is not cleared."
+}

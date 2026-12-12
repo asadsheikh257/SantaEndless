@@ -1,0 +1,13 @@
+{
+  "sourceSha256": null,
+  "exitCode": 0,
+  "output": "Save_Only_Intended_Dirty_Quality_Settings.json",
+  "arguments": [
+    "script",
+    "eval",
+    "var all=UnityEngine.Resources.FindObjectsOfTypeAll<UnityEngine.Object>();var dirty=all.Where(o=>o&&UnityEditor.EditorUtility.IsPersistent(o)&&UnityEditor.EditorUtility.IsDirty(o)).Select(o=>new{value=o,path=UnityEditor.AssetDatabase.GetAssetPath(o),type=o.GetType().FullName}).ToArray();var unrelated=dirty.Where(o=>o.path!=\"ProjectSettings/QualitySettings.asset\").ToArray();if(unrelated.Length>0)return new{saved=false,reason=\"Unrelated dirty assets would be affected\",dirty=dirty.Select(o=>new{o.path,o.type}).ToArray()};UnityEditor.AssetDatabase.SaveAssets();var path=System.IO.Path.Combine(UnityEngine.Application.dataPath,\"../ProjectSettings/QualitySettings.asset\");return new{saved=true,dirty=dirty.Select(o=>new{o.path,o.type}).ToArray(),disk=System.IO.File.ReadAllLines(path).First(l=>l.Contains(\"shadowDistance:\"))};",
+    "--timeout",
+    "120"
+  ],
+  "utc": "2026-12-12T08:08:33.8302350Z"
+}

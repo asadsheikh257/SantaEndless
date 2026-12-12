@@ -1,0 +1,187 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "D:\\Projects\\SheruKiAseiTesi"
+    },
+    "server": {
+      "version": "1.0.1",
+      "port": 53901
+    },
+    "commands": [
+      {
+        "command": "settings.quality get",
+        "name": "get",
+        "group": "settings.quality",
+        "description": "Read QualitySettings (current level, level names, vSync, anti-aliasing).",
+        "tags": [
+          "settings/quality"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [],
+        "readOnly": true,
+        "destructive": false,
+        "idempotent": true,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "settings.quality get",
+          "description": "Read QualitySettings (current level, level names, vSync, anti-aliasing).",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.ProjectSettings.QualitySettingsCommands.Get"
+          }
+        }
+      },
+      {
+        "command": "settings.quality set",
+        "name": "set",
+        "group": "settings.quality",
+        "description": "Change QualitySettings. Requires confirm=true; use dry-run to preview. Not undoable via Ctrl+Z.",
+        "tags": [
+          "settings/quality"
+        ],
+        "package": "Unity.Pipeline.Editor",
+        "mainThreadRequired": true,
+        "parameters": [
+          {
+            "name": "settings",
+            "description": "Fields to change; omitted fields are left unchanged.",
+            "type": "QualitySettingsInput",
+            "required": false,
+            "defaultValue": null
+          },
+          {
+            "name": "confirm",
+            "description": "Apply the change. Without it the call is refused.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          },
+          {
+            "name": "dry-run",
+            "description": "Preview the change without applying it.",
+            "type": "Boolean",
+            "required": false,
+            "defaultValue": false
+          }
+        ],
+        "readOnly": false,
+        "destructive": true,
+        "idempotent": false,
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "title": "settings.quality set",
+          "description": "Change QualitySettings. Requires confirm=true; use dry-run to preview. Not undoable via Ctrl+Z.",
+          "properties": {
+            "settings": {
+              "type": "object",
+              "properties": {
+                "level": {
+                  "type": "integer",
+                  "description": "Quality level index (see level-names from settings.quality get)."
+                },
+                "vsync-count": {
+                  "type": "integer",
+                  "description": "VSync count (0 = off, 1, 2)."
+                },
+                "anti-aliasing": {
+                  "type": "integer",
+                  "description": "MSAA sample count (0, 2, 4, 8)."
+                }
+              },
+              "additionalProperties": false,
+              "description": "Fields to change; omitted fields are left unchanged."
+            },
+            "confirm": {
+              "type": "boolean",
+              "description": "Apply the change. Without it the call is refused.",
+              "default": false
+            },
+            "dry-run": {
+              "type": "boolean",
+              "description": "Preview the change without applying it.",
+              "default": false
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "x-command-metadata": {
+            "mainThreadRequired": true,
+            "methodName": "Unity.Pipeline.Editor.Commands.ProjectSettings.QualitySettingsCommands.Set"
+          }
+        }
+      }
+    ],
+    "count": 2,
+    "total": 2,
+    "offset": 0,
+    "limit": null,
+    "search": {
+      "pattern": "quality",
+      "count": 2,
+      "matches": [
+        {
+          "kind": "pipeline",
+          "name": "settings.quality get",
+          "path": "settings.quality get",
+          "description": "Read QualitySettings (current level, level names, vSync, anti-aliasing).",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command settings.quality get --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "settings.quality set",
+          "path": "settings.quality set",
+          "description": "Change QualitySettings. Requires confirm=true; use dry-run to preview. Not undoable via Ctrl+Z.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command settings.quality set --project-path D:/Projects/SheruKiAseiTesi"
+        }
+      ],
+      "hint": "",
+      "items": [
+        {
+          "kind": "pipeline",
+          "name": "settings.quality get",
+          "path": "settings.quality get",
+          "description": "Read QualitySettings (current level, level names, vSync, anti-aliasing).",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command settings.quality get --project-path D:/Projects/SheruKiAseiTesi"
+        },
+        {
+          "kind": "pipeline",
+          "name": "settings.quality set",
+          "path": "settings.quality set",
+          "description": "Change QualitySettings. Requires confirm=true; use dry-run to preview. Not undoable via Ctrl+Z.",
+          "matchedOn": "name",
+          "state": null,
+          "installed": null,
+          "installCommand": null,
+          "invoke": "unity command settings.quality set --project-path D:/Projects/SheruKiAseiTesi"
+        }
+      ],
+      "total": 2,
+      "nextPage": null,
+      "partial": false
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

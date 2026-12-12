@@ -1,0 +1,13 @@
+{
+  "sourceSha256": null,
+  "arguments": [
+    "script",
+    "eval",
+    "var target=UnityEditor.AssetDatabase.LoadAllAssetsAtPath(\"ProjectSettings/QualitySettings.asset\")[0];var others=UnityEngine.Resources.FindObjectsOfTypeAll<UnityEngine.Object>().Where(o=>o&&o!=target&&UnityEditor.EditorUtility.IsPersistent(o)&&UnityEditor.EditorUtility.IsDirty(o)).ToArray();try{foreach(var o in others)UnityEditor.EditorUtility.ClearDirty(o);UnityEditor.EditorUtility.SetDirty(target);UnityEditor.AssetDatabase.SaveAssets();var path=System.IO.Path.Combine(UnityEngine.Application.dataPath,\"../ProjectSettings/QualitySettings.asset\");return new{otherDirtyFlagsPreserved=others.Length,disk=System.IO.File.ReadAllLines(path).First(l=>l.Contains(\"shadowDistance:\")),qualityDirty=UnityEditor.EditorUtility.IsDirty(target)};}finally{foreach(var o in others)if(o)UnityEditor.EditorUtility.SetDirty(o);}",
+    "--timeout",
+    "120"
+  ],
+  "output": "Save_Approved_Quality_Preserve_Other_Dirty_Flags.txt",
+  "utc": "2026-12-12T08:09:49.0136783Z",
+  "exitCode": 6
+}

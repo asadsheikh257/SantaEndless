@@ -1,0 +1,148 @@
+{
+  "scenario": "Shield",
+  "root": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/PowerUpContainerGreen",
+  "before": {
+    "utc": "2026-12-12T08:48:47.7989850Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 50514,
+    "time": 736.1289,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "66761:91392",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 50.0814667,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": false,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": true,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 17.964447,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 57,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "after": {
+    "utc": "2026-12-12T08:48:52.1906730Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 50583,
+    "time": 736.1289,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "66761:91392",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 50.0814667,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": false,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": true,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 17.964447,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 57,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "description": [
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/PowerUpContainerGreen/Particle System",
+      "type": "ParticleSystemRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/Shine.mat",
+          "shader": "Legacy Shaders/Particles/Additive",
+          "queue": 3000
+        }
+      ],
+      "bounds": "Center: (0.02, 0.63, 50.04), Extents: (0.81, 0.94, 0.84)"
+    },
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/PowerUpContainerGreen/PowerUp",
+      "type": "MeshRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUpGreen.mat",
+          "shader": "Legacy Shaders/Particles/Additive (Soft)",
+          "queue": 3000
+        }
+      ],
+      "bounds": "Center: (0.02, 0.63, 50.04), Extents: (0.77, 0.90, 0.80)"
+    },
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/PowerUpContainerGreen/InnerPowerUp",
+      "type": "MeshRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUp.mat",
+          "shader": "Legacy Shaders/Particles/Additive (Soft)",
+          "queue": 3000
+        }
+      ],
+      "bounds": "Center: (0.02, 0.63, 50.04), Extents: (0.77, 0.90, 0.80)"
+    }
+  ],
+  "on": {
+    "drawCalls": 1146,
+    "setPassCalls": 142,
+    "triangles": 572826,
+    "vertices": 763294
+  },
+  "off": {
+    "drawCalls": 1145,
+    "setPassCalls": 138,
+    "triangles": 572444,
+    "vertices": 762602
+  },
+  "image": "Evidence/Screenshots/effect_Shield_on.png",
+  "omitted": "Evidence/Screenshots/effect_Shield_diagnostic_omission.png",
+  "fd": {
+    "file": "docs/MobilePerformance/Evidence/FrameDebug_effect_Shield_tail.json",
+    "events": 1151,
+    "unavailable": 0
+  },
+  "scope": "Bounded frozen native effect-renderer isolation only. Effect state/timer/physics retained; all renderer flags restored. Native transparent event tail captured. Pixel coverage is not overdraw cost; no GPU timing or cheapness inferred from triangle count."
+}

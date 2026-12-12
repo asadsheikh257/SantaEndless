@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-12T08:07:55.3504253Z",
+  "sourceSha256": null,
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "var f=System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Instance;var types=new[]{typeof(UnityEngine.QualitySettings),typeof(UnityEditor.Unsupported),typeof(UnityEditor.EditorSettings),typeof(UnityEditorInternal.InternalEditorUtility),typeof(UnityEditor.EditorApplication)};return types.Select(t=>new{type=t.FullName,methods=t.GetMethods(f).Where(m=>m.Name.Contains(\"Save\")||m.Name.Contains(\"Dirty\")||m.Name.Contains(\"WriteSettings\")).Select(m=>new{m.Name,args=m.GetParameters().Select(p=>new{p.Name,type=p.ParameterType.FullName}).ToArray()}).ToArray()}).ToArray();",
+    "--timeout",
+    "120"
+  ],
+  "output": "Discover_Native_Project_Settings_Save_API.jsonl"
+}

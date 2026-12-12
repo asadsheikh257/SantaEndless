@@ -1,0 +1,148 @@
+{
+  "scenario": "Jetpack",
+  "root": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/Jetpack",
+  "before": {
+    "utc": "2026-12-12T08:49:17.3499135Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 51856,
+    "time": 751.3581,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "88867:94976",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 37.7736,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": true,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": true,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 23.2013416,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 57,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "after": {
+    "utc": "2026-12-12T08:49:21.4753589Z",
+    "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "frame": 51923,
+    "time": 751.3581,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "88867:94976",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 37.7736,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": true,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": true,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 23.2013416,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 57,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    }
+  },
+  "description": [
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/Jetpack/JETPACK",
+      "type": "MeshRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemJetpack.mat",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "queue": 2000
+        }
+      ],
+      "bounds": "Center: (0.00, 0.83, 37.87), Extents: (0.36, 0.20, 0.23)"
+    },
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/Jetpack/JETPACK/FlameBlue02L",
+      "type": "ParticleSystemRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Default.mat",
+          "shader": "Legacy Shaders/Particles/Additive",
+          "queue": 3000
+        }
+      ],
+      "bounds": "Center: (-0.30, 0.61, 35.17), Extents: (0.17, 0.35, 2.59)"
+    },
+    {
+      "path": "Player(1)/SantaVisual/Bip001/Bip001 Pelvis/Jetpack/JETPACK/FlameBlue02R",
+      "type": "ParticleSystemRenderer",
+      "materials": [
+        {
+          "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Default.mat",
+          "shader": "Legacy Shaders/Particles/Additive",
+          "queue": 3000
+        }
+      ],
+      "bounds": "Center: (0.28, 0.61, 35.15), Extents: (0.17, 0.34, 2.59)"
+    }
+  ],
+  "on": {
+    "drawCalls": 343,
+    "setPassCalls": 50,
+    "triangles": 138738,
+    "vertices": 290059
+  },
+  "off": {
+    "drawCalls": 340,
+    "setPassCalls": 48,
+    "triangles": 134590,
+    "vertices": 285017
+  },
+  "image": "Evidence/Screenshots/effect_Jetpack_on.png",
+  "omitted": "Evidence/Screenshots/effect_Jetpack_diagnostic_omission.png",
+  "fd": {
+    "file": "docs/MobilePerformance/Evidence/FrameDebug_effect_Jetpack_tail.json",
+    "events": 347,
+    "unavailable": 0
+  },
+  "scope": "Bounded frozen native effect-renderer isolation only. Effect state/timer/physics retained; all renderer flags restored. Native transparent event tail captured. Pixel coverage is not overdraw cost; no GPU timing or cheapness inferred from triangle count."
+}

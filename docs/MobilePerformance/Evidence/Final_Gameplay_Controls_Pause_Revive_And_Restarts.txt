@@ -1,0 +1,4 @@
+error: The entry point threw Exception: Regression failed: restart 0 runs
+  at FunctionalValidation.Check (System.String name, System.Boolean passed, System.Object detail) [0x0005f] in D:\Projects\SheruKiAseiTesi\docs\MobilePerformance\Tools\FunctionalValidation.generated.cs:109
+  at FunctionalValidation.Gameplay (System.String scene) [0x01124] in D:\Projects\SheruKiAseiTesi\docs\MobilePerformance\Tools\FunctionalValidation.generated.cs:121
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x004a2] in .\Library\PackageCache\com.unity.pipeline@c0af79690db1\Editor\Commands\Scripts\RunScriptCommand.cs:240

@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "output": "Matched_Final60_Runtime_Conditions.json",
+  "exitCode": 0,
+  "utc": "2026-12-12T08:23:47.9577031Z",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var t=typeof(UnityEditor.EditorWindow).Assembly.GetType(\"UnityEditor.GameView\");var v=UnityEngine.Resources.FindObjectsOfTypeAll(t)[0];var f=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic;return new{UnityEngine.QualitySettings.shadowDistance,tier=UnityEngine.QualitySettings.GetQualityLevel(),UnityEngine.QualitySettings.vSyncCount,UnityEngine.Application.targetFrameRate,deep=UnityEditorInternal.ProfilerDriver.deepProfiling,stats=t.GetField(\"m_Stats\",f).GetValue(v),viewVsync=t.GetProperty(\"vSyncEnabled\",f).GetValue(v),serialization=UnityEditor.EditorSettings.serializationMode.ToString()};",
+    "--timeout",
+    "60"
+  ]
+}

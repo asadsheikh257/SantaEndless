@@ -1,0 +1,886 @@
+{
+  "phase": "after_final",
+  "requiredActiveSeconds": 300.0,
+  "measuredActiveSeconds": 300.0303,
+  "realSeconds": 310.90203949999977,
+  "deaths": 4,
+  "baseline": {
+    "label": "after_final_warmed",
+    "memory": {
+      "allocated": 1353940913,
+      "reserved": 3541147648,
+      "unusedReserved": 2187206735,
+      "monoUsed": 121032704,
+      "monoHeap": 415039488,
+      "editorProcessPrivate": 0,
+      "editorWorkingSet": 0
+    },
+    "loadedObjects": 63277,
+    "sceneComponents": [
+      {
+        "type": "UnityEngine.Transform",
+        "total": 11534,
+        "active": 4276
+      },
+      {
+        "type": "UnityEngine.MeshFilter",
+        "total": 6461,
+        "active": 2471
+      },
+      {
+        "type": "UnityEngine.MeshRenderer",
+        "total": 5869,
+        "active": 2199
+      },
+      {
+        "type": "UnityEngine.BoxCollider",
+        "total": 996,
+        "active": 438
+      },
+      {
+        "type": "D3Item",
+        "total": 733,
+        "active": 413
+      },
+      {
+        "type": "UnityEngine.Rigidbody",
+        "total": 709,
+        "active": 386
+      },
+      {
+        "type": "UnityEngine.MeshCollider",
+        "total": 646,
+        "active": 0
+      },
+      {
+        "type": "UnityEngine.Animation",
+        "total": 553,
+        "active": 68
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "memory sample",
+      "active": 60.0900726,
+      "sample": {
+        "label": "after_final_endurance_60",
+        "memory": {
+          "allocated": 1389984128,
+          "reserved": 3541147648,
+          "unusedReserved": 2151163520,
+          "monoUsed": 131489792,
+          "monoHeap": 415039488,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63521,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11536,
+            "active": 4840
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2497
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2258
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 396
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 380
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 354
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 118
+          }
+        ]
+      }
+    },
+    {
+      "kind": "natural failure",
+      "active": 115.214378,
+      "snapshot": {
+        "utc": "2026-12-12T07:02:53.0837186Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 11432,
+        "time": 133.361023,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": -1.80006969,
+          "y": 0.608415,
+          "z": 908.4856,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": -0.00661025569,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 876.509644,
+          "coin": 198.0,
+          "speed": 8.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 0.0,
+          "lifeSave": 60,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "native paid revive",
+      "active": 115.214378,
+      "snapshot": {
+        "utc": "2026-12-12T07:02:54.8770573Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 11536,
+        "time": 135.136353,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.395298,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 876.9049,
+          "coin": 198.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 59,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "memory sample",
+      "active": 120.025124,
+      "sample": {
+        "label": "after_final_endurance_120",
+        "memory": {
+          "allocated": 1390005077,
+          "reserved": 3541147648,
+          "unusedReserved": 2151142571,
+          "monoUsed": 135135232,
+          "monoHeap": 415039488,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63517,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11534,
+            "active": 4270
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2453
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2226
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 392
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 368
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 341
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 78
+          }
+        ]
+      }
+    },
+    {
+      "kind": "natural failure",
+      "active": 170.72287,
+      "snapshot": {
+        "utc": "2026-12-12T07:03:50.5679097Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 14868,
+        "time": 190.845657,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": -1.80005729,
+          "y": 0.03000009,
+          "z": 428.513977,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": -0.0009931531,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 1273.05408,
+          "coin": 263.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 0.0,
+          "lifeSave": 59,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "native paid revive",
+      "active": 170.72287,
+      "snapshot": {
+        "utc": "2026-12-12T07:03:52.4926795Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 14982,
+        "time": 192.768219,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.5138664,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 1273.568,
+          "coin": 263.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 58,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "memory sample",
+      "active": 180.172073,
+      "sample": {
+        "label": "after_final_endurance_180",
+        "memory": {
+          "allocated": 1390578152,
+          "reserved": 3541147648,
+          "unusedReserved": 2150569496,
+          "monoUsed": 137355264,
+          "monoHeap": 415039488,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63522,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11535,
+            "active": 4764
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2445
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2222
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 399
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 364
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 337
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 81
+          }
+        ]
+      }
+    },
+    {
+      "kind": "natural failure",
+      "active": 238.964844,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:01.9672572Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 19134,
+        "time": 262.245056,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": -1.80007386,
+          "y": 0.03000009,
+          "z": 117.309013,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": true,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 1764.4917,
+          "coin": 292.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 0.0,
+          "lifeSave": 58,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "native Best Score prompt",
+      "active": 238.964844,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:02.8517058Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 19187,
+        "time": 263.128326,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": -1.80007386,
+          "y": 0.03000009,
+          "z": 117.002045,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 1764.4917,
+          "coin": 292.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": true,
+          "life": 0.0,
+          "lifeSave": 58,
+          "isPlaying": false
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": true
+        }
+      }
+    },
+    {
+      "kind": "native paid revive",
+      "active": 238.964844,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:04.6601934Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 19294,
+        "time": 264.93576,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.5343666,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 1765.02612,
+          "coin": 292.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 57,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "memory sample",
+      "active": 240.013611,
+      "sample": {
+        "label": "after_final_endurance_240",
+        "memory": {
+          "allocated": 1393785404,
+          "reserved": 3541147648,
+          "unusedReserved": 2147362244,
+          "monoUsed": 136851456,
+          "monoHeap": 415039488,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63517,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11534,
+            "active": 4586
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2408
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2206
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 345
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 313
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 292
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 56
+          }
+        ]
+      }
+    },
+    {
+      "kind": "natural failure",
+      "active": 282.43,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:48.3367517Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 21906,
+        "time": 308.614716,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 7.713865E-05,
+          "y": 0.03000009,
+          "z": 338.461884,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 2070.98071,
+          "coin": 314.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 0.0,
+          "lifeSave": 57,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "native Best Score prompt",
+      "active": 282.43,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:49.3243376Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 21965,
+        "time": 309.6009,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 7.713865E-05,
+          "y": 0.03000009,
+          "z": 338.055847,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 2070.98071,
+          "coin": 314.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": true,
+          "life": 0.0,
+          "lifeSave": 57,
+          "isPlaying": false
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": true
+        }
+      }
+    },
+    {
+      "kind": "native paid revive",
+      "active": 282.43,
+      "snapshot": {
+        "utc": "2026-12-12T07:05:51.1316771Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 22072,
+        "time": 311.407227,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "72855:29952",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 32.5166969,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": true,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 2071.49731,
+          "coin": 314.0,
+          "speed": 7.0,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 56,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "kind": "memory sample",
+      "active": 300.0303,
+      "sample": {
+        "label": "after_final_endurance_300",
+        "memory": {
+          "allocated": 1393372150,
+          "reserved": 3541147648,
+          "unusedReserved": 2147775498,
+          "monoUsed": 136867840,
+          "monoHeap": 415039488,
+          "editorProcessPrivate": 0,
+          "editorWorkingSet": 0
+        },
+        "loadedObjects": 63517,
+        "sceneComponents": [
+          {
+            "type": "UnityEngine.Transform",
+            "total": 11534,
+            "active": 4713
+          },
+          {
+            "type": "UnityEngine.MeshFilter",
+            "total": 6461,
+            "active": 2476
+          },
+          {
+            "type": "UnityEngine.MeshRenderer",
+            "total": 5869,
+            "active": 2256
+          },
+          {
+            "type": "UnityEngine.BoxCollider",
+            "total": 996,
+            "active": 381
+          },
+          {
+            "type": "D3Item",
+            "total": 733,
+            "active": 343
+          },
+          {
+            "type": "UnityEngine.Rigidbody",
+            "total": 709,
+            "active": 322
+          },
+          {
+            "type": "UnityEngine.MeshCollider",
+            "total": 646,
+            "active": 0
+          },
+          {
+            "type": "UnityEngine.Animation",
+            "total": 553,
+            "active": 93
+          }
+        ]
+      }
+    }
+  ],
+  "final": {
+    "label": "after_final_endurance_final",
+    "memory": {
+      "allocated": 1393372150,
+      "reserved": 3541147648,
+      "unusedReserved": 2147775498,
+      "monoUsed": 139075584,
+      "monoHeap": 415039488,
+      "editorProcessPrivate": 0,
+      "editorWorkingSet": 0
+    },
+    "loadedObjects": 63517,
+    "sceneComponents": [
+      {
+        "type": "UnityEngine.Transform",
+        "total": 11534,
+        "active": 4713
+      },
+      {
+        "type": "UnityEngine.MeshFilter",
+        "total": 6461,
+        "active": 2476
+      },
+      {
+        "type": "UnityEngine.MeshRenderer",
+        "total": 5869,
+        "active": 2256
+      },
+      {
+        "type": "UnityEngine.BoxCollider",
+        "total": 996,
+        "active": 381
+      },
+      {
+        "type": "D3Item",
+        "total": 733,
+        "active": 343
+      },
+      {
+        "type": "UnityEngine.Rigidbody",
+        "total": 709,
+        "active": 322
+      },
+      {
+        "type": "UnityEngine.MeshCollider",
+        "total": 646,
+        "active": 0
+      },
+      {
+        "type": "UnityEngine.Animation",
+        "total": 553,
+        "active": 93
+      }
+    ]
+  },
+  "completed": true,
+  "rules": "Continuous endless scene with normal input and native paid revives only; no score/speed/goal/position/timer/immunity changes. Only active living unpaused intervals count toward 300 seconds. Revive gaps recorded separately. Inventory diagnostics excluded from frame profiling."
+}

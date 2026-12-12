@@ -1,0 +1,13 @@
+{
+  "arguments": [
+    "script",
+    "eval",
+    "var path=System.IO.Path.GetFullPath(System.IO.Path.Combine(UnityEngine.Application.dataPath,\"../ProjectSettings/QualitySettings.asset\"));var objects=UnityEditor.AssetDatabase.LoadAllAssetsAtPath(\"ProjectSettings/QualitySettings.asset\");return new{cwd=System.IO.Directory.GetCurrentDirectory(),UnityEngine.Application.dataPath,path,targetType=objects[0].GetType().FullName,assetPath=UnityEditor.AssetDatabase.GetAssetPath(objects[0]),disk=System.IO.File.ReadAllLines(path).FirstOrDefault(l=>l.Contains(\"shadowDistance:\")),memory=UnityEngine.QualitySettings.shadowDistance,dirty=UnityEditor.EditorUtility.IsDirty(objects[0])};",
+    "--timeout",
+    "120"
+  ],
+  "exitCode": 0,
+  "sourceSha256": null,
+  "utc": "2026-12-12T08:07:12.6538459Z",
+  "output": "Inspect_Native_Quality_Settings_File_Target.json"
+}

@@ -1,0 +1,23 @@
+{
+  "sourceSha256": null,
+  "output": "Menu_Before_Record.json",
+  "utc": "2026-12-12T05:33:54.7817366Z",
+  "exitCode": 0,
+  "arguments": [
+    "diagnostics",
+    "profiler_record",
+    "--",
+    "--frames",
+    "180",
+    "--deep-profile",
+    "false",
+    "--areas",
+    "CPU,GPU,Rendering,Memory,Physics,Audio,UI",
+    "--callstacks",
+    "none",
+    "--output-path",
+    "Temp/MobilePerformance/menu_before.data",
+    "--timeout-seconds",
+    "60"
+  ]
+}

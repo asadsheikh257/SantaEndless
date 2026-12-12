@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "utc": "2026-12-12T08:46:05.9111224Z",
+  "output": "Inspect_Actual_Restart_Cycle_Timeout.json",
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var a=D3GameAttribute.gameAttribute;var g=D3GUIManager.instance;var p=D3Controller.instace;return new{scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene().name,a.distance,a.pause,a.life,a.isPlaying,g.AutoRun,loading=D3PatternSystem.instance.loadingComplete,fade=g.PanelFade.activeInHierarchy,prompt=g.ImgInfoToRun.activeInHierarchy,inGame=g.InGameGui.activeInHierarchy,loss=g.GameOverGui.activeInHierarchy,pausedPanel=g.PauseGui.activeInHierarchy,p.EnableControl,selected=UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject?UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject.name:null,frame=UnityEngine.Time.frameCount,time=UnityEngine.Time.time};",
+    "--timeout",
+    "60"
+  ]
+}

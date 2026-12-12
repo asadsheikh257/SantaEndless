@@ -1,0 +1,13 @@
+{
+  "output": "Inspect_Variant3_Win_Navigation_Buttons.jsonl",
+  "sourceSha256": null,
+  "utc": "2026-12-12T07:49:12.0034577Z",
+  "arguments": [
+    "script",
+    "eval",
+    "return D3GUIManager.instance.WinGameGui.GetComponentsInChildren<UnityEngine.UI.Button>(true).Select(b=>new{b.name,active=b.gameObject.activeInHierarchy,b.interactable,methods=System.Linq.Enumerable.Range(0,b.onClick.GetPersistentEventCount()).Select(i=>b.onClick.GetPersistentMethodName(i)).ToArray()}).ToArray();",
+    "--timeout",
+    "120"
+  ],
+  "exitCode": 0
+}

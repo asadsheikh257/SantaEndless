@@ -1,0 +1,11 @@
+public static class AudioDiagnostics {
+ public static async Task<object> Verify(){
+  bool paused=EditorApplication.isPaused,master=EditorUtility.audioMasterMute,listenerPause=AudioListener.pause;float volume=AudioListener.volume;var listeners=Object.FindObjectsByType<AudioListener>();var source=Object.FindObjectsByType<AudioSource>().First(s=>s.clip&&s.clip.name=="bgm - Bounce_It");var rows=new List<object>();
+  try{EditorApplication.isPaused=false;double dsp=AudioSettings.dspTime;int first=source.timeSamples;var output=new float[2048];
+   async Task Record(string stage){for(int i=0;i<12;i++){await Harness.Delay(.1f);AudioListener.GetOutputData(output,0);rows.Add(new{stage,frame=Time.frameCount,gameTime=Time.time,dsp=AudioSettings.dspTime,source.isPlaying,source.time,source.timeSamples,rms=Math.Sqrt(output.Select(x=>(double)x*x).Average()),source.volume,source.mute});}}
+   await Record("original Editor audio settings");
+   if(master||listenerPause||volume==0){EditorUtility.audioMasterMute=false;AudioListener.pause=false;AudioListener.volume=1;await Record("temporary unmuted diagnostic; settings restored");}
+   var result=new{sourcePath=AnimationUtility.CalculateTransformPath(source.transform,null),clip=AssetDatabase.GetAssetPath(source.clip),source.loop,length=source.clip.length,loadType=source.clip.loadType.ToString(),nativeClipBytes=UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(source.clip),original=new{masterMute=master,listenerPause,listenerVolume=volume},listeners=listeners.Select(l=>new{path=AnimationUtility.CalculateTransformPath(l.transform,null),l.enabled,active=l.gameObject.activeInHierarchy}).ToArray(),configuration=AudioSettings.GetConfiguration(),dspAdvanced=AudioSettings.dspTime>dsp,samplePositionAdvanced=source.timeSamples!=first,rows,scope="Native final game playback. Any original Editor mute/pause/volume is restored in finally. This is output-signal/progression evidence, not a phone latency/thermal test."};File.WriteAllText(Harness.Doc+"/Evidence/AUDIO_PLAYBACK_VERIFICATION.json",JsonConvert.SerializeObject(result,Formatting.Indented));return result;
+  }finally{EditorUtility.audioMasterMute=master;AudioListener.pause=listenerPause;AudioListener.volume=volume;EditorApplication.isPaused=paused;}
+ }
+}
