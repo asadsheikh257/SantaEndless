@@ -1,0 +1,14 @@
+{
+  "output": "Inspect_Fence_World_Up_UV_Regions.json",
+  "sourceSha256": null,
+  "utc": "2026-12-12T13:52:32.7942740Z",
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.Linq; using UnityEngine; using UnityEditor; using System.IO; using Newtonsoft.Json; var root=AssetDatabase.LoadAssetAtPath<GameObject>(\"Assets/3D Runner Engine/Prefabs/Floor/Fence.prefab\");var r=root.GetComponentsInChildren<MeshRenderer>(true).First();var mesh=r.GetComponent<MeshFilter>().sharedMesh;var v=mesh.vertices;var uv=mesh.uv;var ix=mesh.triangles;var rows=Enumerable.Range(0,ix.Length/3).Select(t=>{int a=ix[t*3],b=ix[t*3+1],c=ix[t*3+2];var local=Vector3.Cross(v[b]-v[a],v[c]-v[a]).normalized;var w=r.localToWorldMatrix;var normal=Vector3.Cross(w.MultiplyVector(v[b]-v[a]),w.MultiplyVector(v[c]-v[a])).normalized;return new{t,localY=local.y,worldY=normal.y,uv=new[]{new[]{uv[a].x,uv[a].y},new[]{uv[b].x,uv[b].y},new[]{uv[c].x,uv[c].y}}};}).ToArray();File.WriteAllText(\"docs/SantaSnowTheme/Evidence/FENCE_WORLD_UV_ROLES.json\",JsonConvert.SerializeObject(rows,Formatting.Indented));return new{rotation=r.transform.rotation.eulerAngles.ToString(\"R\"),worldUp=rows.Count(t=>t.worldY>.4f),localUp=rows.Count(t=>t.localY>.4f),upwardTriangles=rows.Where(t=>t.worldY>.4f).ToArray()};",
+    "--timeout",
+    "60"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "sourceSha256": null,
+  "utc": "2026-12-12T13:02:57.1404102Z",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.IO; using System.Linq; using UnityEngine; using UnityEditor; using Newtonsoft.Json.Linq; var r=JObject.Parse(File.ReadAllText(\"docs/SantaSnowTheme/Evidence/SNOW_ASSET_REGISTER.json\")); return r[\"textures\"].Select(m=>{var a=AssetDatabase.LoadAssetAtPath<Texture2D>((string)m[\"source\"]);var b=AssetDatabase.LoadAssetAtPath<Texture2D>((string)m[\"output\"]);return new {source=(string)m[\"source\"],originalFormat=a.format.ToString(),snowFormat=b.format.ToString(),originalBytes=UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(a),snowBytes=UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(b)};}).ToArray();",
+    "--timeout",
+    "60"
+  ],
+  "output": "Check_New_Texture_Residency_And_Source_Settings.jsonl"
+}

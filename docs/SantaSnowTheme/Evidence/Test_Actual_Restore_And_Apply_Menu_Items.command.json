@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using UnityEditor; using System.IO; using Newtonsoft.Json; bool restore=EditorApplication.ExecuteMenuItem(\"Tools/Santa Endless Runner/Environment Theme/Restore Original\");bool apply=EditorApplication.ExecuteMenuItem(\"Tools/Santa Endless Runner/Environment Theme/Apply Snow\");bool repeat=EditorApplication.ExecuteMenuItem(\"Tools/Santa Endless Runner/Environment Theme/Apply Snow\");var result=new{restore,apply,repeat,sceneSaved=false};File.WriteAllText(\"docs/SantaSnowTheme/Evidence/MENU_OPERATIONS.json\",JsonConvert.SerializeObject(result,Formatting.Indented));return result;",
+    "--timeout",
+    "120"
+  ],
+  "output": "Test_Actual_Restore_And_Apply_Menu_Items.json",
+  "exitCode": 0,
+  "utc": "2026-12-12T13:56:12.1406491Z"
+}

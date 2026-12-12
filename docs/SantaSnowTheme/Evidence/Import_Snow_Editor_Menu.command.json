@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using UnityEditor; AssetDatabase.ImportAsset(\"Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs\",ImportAssetOptions.ForceUpdate); AssetDatabase.Refresh(); return new {EditorApplication.isCompiling, imported=true};",
+    "--timeout",
+    "60"
+  ],
+  "sourceSha256": null,
+  "utc": "2026-12-12T13:00:38.0442288Z",
+  "output": "Import_Snow_Editor_Menu.json"
+}

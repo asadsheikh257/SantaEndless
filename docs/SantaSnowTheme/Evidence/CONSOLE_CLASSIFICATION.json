@@ -1,0 +1,28 @@
+{
+  "originalCursor": 438,
+  "session": "56a414cfddeb4046863c30322ce31981",
+  "newHistoricalErrors": [
+    {
+      "seq": 439,
+      "timestampUtc": "2026-12-12T12:24:02.6361376Z",
+      "level": "error",
+      "logType": "Error",
+      "message": "Multiple managers are loaded of type: TimeManager\n",
+      "stackTrace": "",
+      "seeded": false
+    }
+  ],
+  "firstPlayCommandUtc": "2026-12-12T12:26:55.6741718Z",
+  "errorsAfterFirstPlay": [],
+  "currentNativeConsole": {
+    "sampledUtc": "2026-12-12T14:23:12.5220711Z",
+    "ageMs": 62,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 1,
+    "seeded": true
+  },
+  "interpretation": "One TimeManager manager-load diagnostic was recorded during pre-play Editor audit/preparation. No stack trace identifies its exact internal call. No new errors were recorded during subsequent Play checks. Do not claim zero new historical errors. Current native Console has zero errors and compilation has not failed. The later TimeManager file-format-only change was separately recovered from the fresh backup through Unity FileUtil after proving all native time values unchanged."
+}

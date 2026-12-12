@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "exitCode": 0,
+  "output": "Inspect_Menu_And_Dormant_Special_Road_Consumers.json",
+  "utc": "2026-12-12T13:46:16.0764765Z",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.Linq; using UnityEngine; using UnityEditor; using UnityEngine.SceneManagement; var special=D3PatternSystem.instance.queneFloor[0].floorObj.FloorSpecial; return new {menus=AssetDatabase.FindAssets(\"t:Scene\",new[]{\"Assets/3D Runner Engine/SceneGame\"}).Select(AssetDatabase.GUIDToAssetPath).Where(p=>System.IO.Path.GetFileName(p).StartsWith(\"Title\")).Select(p=>new{scene=p,environmentDependencies=AssetDatabase.GetDependencies(p,true).Where(d=>d.Contains(\"/Model/Building/\")||d.Contains(\"/Model/Floor/\")||d.Contains(\"/Model/Tunnel/\")||d.Contains(\"/SantaSnow/\")).ToArray()}).ToArray(),specialRoadRenderers=special.GetComponentsInChildren<Renderer>(true).Where(r=>r.sharedMaterials.Any(m=>m&&m.mainTexture&&AssetDatabase.GetAssetPath(m.mainTexture).Contains(\"RoadSpecial\"))).Select(r=>new{r.name,r.enabled,activeSelf=r.gameObject.activeSelf,activeHierarchy=r.gameObject.activeInHierarchy,parent=r.transform.parent.name,parentActive=r.transform.parent.gameObject.activeSelf}).ToArray()};",
+    "--timeout",
+    "60"
+  ]
+}

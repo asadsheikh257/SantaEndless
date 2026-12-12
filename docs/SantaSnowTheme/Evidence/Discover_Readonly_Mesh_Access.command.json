@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T12:24:24.6647960Z",
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "return typeof(UnityEditor.MeshUtility).GetMethods(System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Static).Where(m=>m.Name.Contains(\"ReadOnly\")||m.Name.Contains(\"MeshData\")).Select(m=>new{m.Name,signature=m.ToString()});",
+    "--timeout",
+    "60"
+  ],
+  "sourceSha256": null,
+  "output": "Discover_Readonly_Mesh_Access.jsonl"
+}

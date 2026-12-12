@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "output": "Inspect_Editor_Time_Serialization_Change.json",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.Linq; using System.Reflection; using UnityEngine; using UnityEditor; return new{Time.fixedDeltaTime,Time.maximumDeltaTime,Time.maximumParticleDeltaTime,Time.timeScale,serializationMode=EditorSettings.serializationMode.ToString(),replacementAPI=typeof(FileUtil).GetMethods(BindingFlags.Public|BindingFlags.Static).Where(m=>m.Name==\"ReplaceFile\").Select(m=>m.ToString()).ToArray()};",
+    "--timeout",
+    "60"
+  ],
+  "utc": "2026-12-12T14:13:31.8167729Z",
+  "sourceSha256": null
+}

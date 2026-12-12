@@ -1,0 +1,17 @@
+{
+  "fixture": "Temporarily put existing coin material into one task-owned Fence slot, then invoke production Apply API; restore slot in finally",
+  "guarded": {
+    "success": false,
+    "target": "Snow",
+    "mappedSlots": 495,
+    "changedSlots": 0,
+    "savedPrefabs": 0,
+    "alreadyTarget": 0,
+    "conflicts": [
+      "Assets/3D Runner Engine/Prefabs/Floor/Fence.prefab:modelFence1-1[0][material 0] contains an unrelated material (f3cd198e006e2a64fafd7da7d669f924)"
+    ]
+  },
+  "allPrefabBytesUnchangedByRejectedOperation": true,
+  "expectedConflict": "Assets/3D Runner Engine/Prefabs/Floor/Fence.prefab",
+  "passed": true
+}

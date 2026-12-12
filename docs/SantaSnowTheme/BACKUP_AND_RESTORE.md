@@ -1,0 +1,15 @@
+# Backup and restoration
+
+Durable private recovery directory: `D:/Projects/SantaEndless_Backups/BeforeSnow_20261212_1725`.
+
+`Project_Before_Snow.zip` contains 1,889 fresh Assets/Packages/ProjectSettings files. SHA-256: `a4b5fd0530cc69b9bf70baedbcb8c80c4d113dcd10f9c31de4631ab17d8d311d`. ZIP CRC and every archived file hash were checked when created. `Project_Inputs_Before.json` records every original file hash. The directory also contains the native safe copy `Scene_0.unity` of the dirty user scene, fresh UserSettings, original material state, and private typed/raw preference snapshots. None of the private backup or preference contents is committed.
+
+In a stopped Editor, use **Tools > Santa Endless Runner > Environment Theme > Restore Original**. To return to the delivered environment, use **Apply Snow** from the same menu. These operations modify recorded shared prefab slots through Unity APIs and save no gameplay scenes. Original materials/textures remain in their established locations and retain their GUIDs/bytes.
+
+The registry is `Assets/Art/Themes/SantaSnow/Editor/SantaSnowAssignments.json`. It identifies prefab GUID, relative renderer hierarchy/index, renderer component, material slot, original/Snow material GUID and mesh GUID/local ID. Every assignment is preflighted before any write. A later unrelated material, hierarchy or mesh change blocks the operation and reports a conflict. Do not bypass that guard to overwrite later owner work.
+
+Actual tests: all 495 slots restored to original and verified, Snow reapplied and verified, then repeated Apply changed zero slots and created zero materials. Material count stayed 17. The registered menu items themselves all executed successfully. A deliberate foreign material in one task-owned Fence slot caused Apply to refuse without changing any prefab bytes; the fixture was restored. Evidence: `Evidence/RESTORE_REAPPLY_TEST.json`, `MENU_OPERATIONS.json`, `FUTURE_EDIT_GUARD_TEST.json` and the pixel-identical native Original/Restored capture pairs.
+
+For full disaster recovery, extract the archive to a separate empty recovery project directory rather than overwriting later work. Open it with the recorded Unity version, retaining all original metas. The native `Scene_0.unity` safety copy contains the additional unsaved scene state and can be imported/opened as a recovery scene. The final `Scene_After_Snow_Safe_Copy.unity` is byte-identical to that original safe copy. Restore private saves only deliberately from the private recovery directory; they contain real user progress.
+
+The final Editor was stopped/unpaused, the original dirty scene retained, two owned capture sizes removed, original input/GameView/Profiler/audio settings restored, and 13 fresh UserSettings files restored. All 29 raw preference values, types and bytes match; native typed cache readback also matched all 29. The original absence of the three GDKEdition auto-generated SDK files was preserved. No Git reset or old-task temporary snapshot was used.

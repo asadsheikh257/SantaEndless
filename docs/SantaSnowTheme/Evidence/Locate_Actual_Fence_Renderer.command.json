@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T13:47:54.4213912Z",
+  "output": "Locate_Actual_Fence_Renderer.jsonl",
+  "sourceSha256": null,
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.Linq; using UnityEngine; using UnityEditor; using Object=UnityEngine.Object; float z=D3Controller.instace.transform.position.z; return Object.FindObjectsByType<Renderer>().Where(r=>r.enabled&&r.gameObject.activeInHierarchy&&r.sharedMaterials.Any(m=>m&&AssetDatabase.GetAssetPath(m).Contains(\"Tx_modelFence1-1_Snow\"))).OrderBy(r=>Mathf.Abs(r.bounds.center.z-z-5)).Take(4).Select(r=>new{name=AnimationUtility.CalculateTransformPath(r.transform,null),center=r.bounds.center.ToString(\"R\"),size=r.bounds.size.ToString(\"R\"),playerZ=z}).ToArray();",
+    "--timeout",
+    "60"
+  ]
+}

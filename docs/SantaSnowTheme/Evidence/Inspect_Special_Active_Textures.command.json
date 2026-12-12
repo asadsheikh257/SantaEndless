@@ -1,0 +1,14 @@
+{
+  "output": "Inspect_Special_Active_Textures.jsonl",
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "using System.Linq; using UnityEngine; using UnityEditor; using Object=UnityEngine.Object; return Object.FindObjectsByType<Renderer>().Where(r=>r.enabled&&r.gameObject.activeInHierarchy).SelectMany(r=>r.sharedMaterials.Where(m=>m).Select(m=>new{material=AssetDatabase.GetAssetPath(m),texture=m.mainTexture?AssetDatabase.GetAssetPath(m.mainTexture):null})).Distinct().ToArray();",
+    "--timeout",
+    "60"
+  ],
+  "utc": "2026-12-12T12:37:28.4314484Z",
+  "sourceSha256": null
+}
