@@ -1,0 +1,1020 @@
+{
+  "unityVersion": "6000.6.12f1",
+  "companyName": "DefaultCompany",
+  "productName": "Santa Endless Runner",
+  "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+  "scenes": [
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+      "isDirty": true
+    }
+  ],
+  "width": 844,
+  "height": 457,
+  "shadowDistance": 60.0,
+  "quality": "Fantastic",
+  "color": "Gamma",
+  "pipeline": "Built-in",
+  "api": "Direct3D11",
+  "gpu": "Radeon RX 570 Series",
+  "lights": [
+    {
+      "path": "3DRunnerGameScene/Directional Light",
+      "enabled": true,
+      "active": true,
+      "type": "Directional",
+      "intensity": 0.85,
+      "shadows": "Hard",
+      "bake": "Realtime"
+    }
+  ],
+  "materialCount": 164,
+  "instancingEnabled": 98,
+  "materials": [
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Cloud_cumulus.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_cumulonimbus.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_cumulus_puffy.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_Strato.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_stratus.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_Swirls.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_circle_glow02.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Mobile/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_circle_glow03.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Mobile/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/CloudyCrown_Midday.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Skybox/6 Sided"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/CloudyCrown_Evening.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Skybox/6 Sided"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/CloudyCrown_Midnight.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Skybox/6 Sided"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Skybox/6 Sided"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/CloudyCrown_Daybreak.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Skybox/6 Sided"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/CoinCollect.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Double.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Magnet.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Shield.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Shoe.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Special.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Star.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectExplosion/Materials/SpritesheetExplosion.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Particles/Standard Unlit"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-Default.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-Flame.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-ShockWave.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/FlaresColor01-Default.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/StarExplosion.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Default.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Flame.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUp.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive (Soft)"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUpGreen.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive (Soft)"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/Shine.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/RedFireball/Materials/FogCore.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/Flash.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/FlashBlue.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/SparksWall.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/ThunderAround/CircularLightning.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Legacy Shaders/Particles/Additive"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Fonts/FontMain-SA.ttf",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "GUI/Text Shader"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Fonts/FontSub-SA.ttf",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "GUI/Text Shader"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,body texture.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,eye.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,Head, texture.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/02 - Default.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/grap.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/No Name.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/Police texture new,all.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/radiophone texture.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceJump.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 3.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 4.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 5.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 6.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-3.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-4.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-5.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-6.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-3.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/Materials/Coin-Coin Rockect.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/Materials/Coin-Coin.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Material_modelFloor1-1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (1).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (3).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road Special.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Tx_modelFence1-1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Tx_modelFloor1-1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Golden_Wing.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Guitar.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD1.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD2.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD3.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD4.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD5.FBX",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/GlowItemsWhite.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Golden_Wing.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Guitar.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Unlit/Texture"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard3.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard4.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard5.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemHoverbike.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemJetpack.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemMagnet.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Pink_Car_New.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Rabbit.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Red_Car_New.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Pink_Car_New.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Rabbit.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Red_Car_New.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Gravestone02.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Board.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gave 2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gave.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex 1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Board.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_BoardUp.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_BoardUp2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Bridge(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Bridge.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Buss(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Buss.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Car(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Car.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Stone.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Stone2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_TheCube.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBoardUp2.fbx",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "Standard"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player01/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player01/Materials/Player01_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player02/Materials/CG_M_01.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player02/Materials/Player02_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Cos_f02_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Player03_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Male_Mainchar_02.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Player04_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Cute_F01.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Player05_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03_import_Default_Material.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03_import_lambert1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Player06_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Nerd_F01.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Player07_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/Cos_F01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/Player08_Tex.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/StudentBoy01_TEX.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_1(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_2(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_2.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_Long(2).mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_Long.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_TunnelRL01.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunner.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnerlog.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Jump.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Magnet.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Multiply.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Run.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_shield.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurfaceAlpha"
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Zomebie/Materials/Zombie1.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "DenvzlaEstudio/Curved/CurvedSurface"
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Beard and Eyes.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "Runner/Curved Character Transparent"
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Cloth.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "Runner/Curved Character"
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Face and Hands.mat",
+      "enableInstancing": true,
+      "dirty": false,
+      "shader": "Runner/Curved Character"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "GUI/Text Shader"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/Mobile/Distance Field"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/Mobile/Distance Field"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/Mobile/Distance Field"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/Mobile/Distance Field"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/SRP/TMP_SDF-HDRP LIT"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/SRP/TMP_SDF-HDRP UNLIT"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/SRP/TMP_SDF-URP Lit"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph",
+      "enableInstancing": false,
+      "dirty": false,
+      "shader": "TextMeshPro/SRP/TMP_SDF-URP Unlit"
+    }
+  ],
+  "utc": "2026-12-12T11:22:39.4992624Z"
+}

@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "utc": "2026-12-12T11:36:00.6919891Z",
+  "output": "Final_Scene_Verification.json",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene();string p=System.IO.Path.Combine(System.IO.Path.GetTempPath(),\"SantaChaserLightAB_20261212_1617/PrivateRecovery/Scene_After.unity\");bool dirty=s.isDirty;bool saved=UnityEditor.SceneManagement.EditorSceneManager.SaveScene(s,p,true);if(dirty&&!s.isDirty)UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(s);return new{scene=s.path,dirtyBefore=dirty,dirtyAfter=s.isDirty,copiedForPrivateComparison=saved,lights=s.GetRootGameObjects().SelectMany(r=>r.GetComponentsInChildren<UnityEngine.Light>(true)).Where(l=>l.type==UnityEngine.LightType.Directional).Select(l=>new{l.name,l.enabled,l.intensity,shadows=l.shadows.ToString()})};",
+    "--timeout",
+    "60"
+  ],
+  "sourceSha256": null
+}

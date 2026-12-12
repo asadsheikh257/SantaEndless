@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T11:41:43.2386204Z",
+  "sourceSha256": null,
+  "exitCode": 0,
+  "output": "Final_Material_Count_And_Console_Baseline.json",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var m=UnityEditor.AssetDatabase.FindAssets(\"t:Material\",new[]{\"Assets\"}).Select(UnityEditor.AssetDatabase.GUIDToAssetPath).Select(p=>UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>(p)).Where(x=>x).ToArray();return new{materialCount=m.Length,instancingEnabled=m.Count(x=>x.enableInstancing),playing=UnityEditor.EditorApplication.isPlaying};",
+    "--timeout",
+    "60"
+  ]
+}

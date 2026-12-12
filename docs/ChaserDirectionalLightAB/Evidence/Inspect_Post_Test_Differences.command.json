@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "string dir=System.IO.Path.Combine(System.IO.Path.GetTempPath(),\"SantaChaserLightAB_20261212_1617/PrivateRecovery/ChangedOriginals\");var paths=Newtonsoft.Json.Linq.JObject.Parse(System.IO.File.ReadAllText(\"docs/ChaserDirectionalLightAB/Evidence/PRESERVATION.json\"))[\"changedSourceFiles\"].Select(t=>(string)t);var rows=new System.Collections.Generic.List<object>();foreach(string path in paths){var old=UnityEditorInternal.InternalEditorUtility.LoadSerializedFileAndForget(System.IO.Path.Combine(dir,path))[0];var current=UnityEditor.AssetDatabase.LoadAllAssetsAtPath(path)[0];rows.Add(new{path,original=Newtonsoft.Json.Linq.JObject.Parse(UnityEditor.EditorJsonUtility.ToJson(old)),current=Newtonsoft.Json.Linq.JObject.Parse(UnityEditor.EditorJsonUtility.ToJson(current)),modifiedUtc=System.IO.File.GetLastWriteTimeUtc(path).ToString(\"o\")});}return rows;",
+    "--timeout",
+    "60"
+  ],
+  "output": "Inspect_Post_Test_Differences.jsonl",
+  "sourceSha256": null,
+  "utc": "2026-12-12T11:40:19.4683494Z"
+}

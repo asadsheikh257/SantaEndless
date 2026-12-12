@@ -1,0 +1,118 @@
+{
+  "label": "Run0_LightOn",
+  "first": 1,
+  "last": 55,
+  "analyzedFrames": 55,
+  "counterCategories": {
+    "Vertices Count": "Render",
+    "Draw Calls Count": "Render",
+    "GC Allocated In Frame": "Memory",
+    "Shadow Casters Count": "Render",
+    "SetPass Calls Count": "Render",
+    "CPU Render Thread Active Time": "Scripts",
+    "GPU Frame Time": "Render",
+    "CPU Main Thread Active Time": "Scripts",
+    "Total Used Memory": "Memory",
+    "Triangles Count": "Render",
+    "Visible Skinned Meshes Count": "Render"
+  },
+  "metrics": {
+    "EditorFrameMs": {
+      "n": 55,
+      "min": 21.196500778198242,
+      "median": 22.215000152587891,
+      "p95": 25.073099136352539,
+      "max": 29.743200302124023,
+      "mean": 22.848727382313122
+    },
+    "Vertices Count": {
+      "n": 55,
+      "min": 807633.0,
+      "median": 862531.0,
+      "p95": 879814.0,
+      "max": 884963.0,
+      "mean": 853284.490909091
+    },
+    "Draw Calls Count": {
+      "n": 55,
+      "min": 206.0,
+      "median": 241.0,
+      "p95": 245.0,
+      "max": 246.0,
+      "mean": 236.23636363636365
+    },
+    "GC Allocated In Frame": {
+      "n": 55,
+      "min": 1772.0,
+      "median": 2004.0,
+      "p95": 2735.0,
+      "max": 15425.0,
+      "mean": 2329.6909090909089
+    },
+    "Shadow Casters Count": {
+      "n": 55,
+      "min": 493.0,
+      "median": 498.0,
+      "p95": 503.0,
+      "max": 503.0,
+      "mean": 498.65454545454543
+    },
+    "SetPass Calls Count": {
+      "n": 55,
+      "min": 181.0,
+      "median": 213.0,
+      "p95": 218.0,
+      "max": 219.0,
+      "mean": 209.14545454545456
+    },
+    "CPU Render Thread Active Time": {
+      "n": 55,
+      "min": 17.061799999999998,
+      "median": 17.7536,
+      "p95": 20.1527,
+      "max": 23.020899999999997,
+      "mean": 18.221030909090906
+    },
+    "CPU Main Thread Active Time": {
+      "n": 55,
+      "min": 21.192899999999998,
+      "median": 22.2109,
+      "p95": 25.068199999999997,
+      "max": 29.7396,
+      "mean": 22.84453090909091
+    },
+    "Total Used Memory": {
+      "n": 55,
+      "min": 2062341646.0,
+      "median": 2105939087.0,
+      "p95": 2138314041.0,
+      "max": 2142331614.0,
+      "mean": 2106057242.2181818
+    },
+    "Triangles Count": {
+      "n": 55,
+      "min": 593934.0,
+      "median": 639601.0,
+      "p95": 653794.0,
+      "max": 654461.0,
+      "mean": 634042.94545454544
+    },
+    "Visible Skinned Meshes Count": {
+      "n": 55,
+      "min": 11.0,
+      "median": 11.0,
+      "p95": 11.0,
+      "max": 11.0,
+      "mean": 11.0
+    },
+    "GPUAlignedMs": {
+      "n": 51,
+      "min": 5.82064,
+      "median": 6.42948,
+      "p95": 7.9995199999999995,
+      "max": 8.64304,
+      "mean": 6.6242721568627463
+    }
+  },
+  "method": "Native ProfilerDriver.LoadProfile and RawFrameDataView. Exclude partial first frame; GPU aligned +4 native frames; category-specific counter IDs. Editor frame/main/render counters include Editor/pacing/profiling overhead. Not phone performance."
+}

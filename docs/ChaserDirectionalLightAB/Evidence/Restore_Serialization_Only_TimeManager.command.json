@@ -1,0 +1,14 @@
+{
+  "sourceSha256": null,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "string p=\"ProjectSettings/TimeManager.asset\";var guard=Newtonsoft.Json.Linq.JObject.Parse(System.IO.File.ReadAllText(\"docs/ChaserDirectionalLightAB/Evidence/TIME_MANAGER_RESTORE_GUARD.json\"));string original=System.IO.Path.Combine(System.IO.Path.GetTempPath(),\"SantaChaserLightAB_20261212_1617/PrivateRecovery/ChangedOriginals\",p);var before=UnityEditorInternal.InternalEditorUtility.LoadSerializedFileAndForget(original)[0];var current=UnityEditor.AssetDatabase.LoadAllAssetsAtPath(p)[0];if(!Newtonsoft.Json.Linq.JToken.DeepEquals(Newtonsoft.Json.Linq.JObject.Parse(UnityEditor.EditorJsonUtility.ToJson(before)),Newtonsoft.Json.Linq.JObject.Parse(UnityEditor.EditorJsonUtility.ToJson(current))))throw new System.Exception(\"Time setting changed; refuse restore\");using(var sha=System.Security.Cryptography.SHA256.Create()){string hash=System.BitConverter.ToString(sha.ComputeHash(System.IO.File.ReadAllBytes(p))).Replace(\"-\",\"\").ToLowerInvariant();if(hash!=(string)guard[\"currentSha256\"])throw new System.Exception(\"Newer edit; refuse restore\");}UnityEditor.FileUtil.ReplaceFile(original,System.IO.Path.GetFullPath(p));return new{restored=p,logicalSettingsUnchanged=true,materialEditsUntouched=true};",
+    "--timeout",
+    "60"
+  ],
+  "exitCode": 0,
+  "output": "Restore_Serialization_Only_TimeManager.json",
+  "utc": "2026-12-12T11:41:35.5291292Z"
+}
