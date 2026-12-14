@@ -11,7 +11,15 @@ using UnityEngine.UI;
 [System.Serializable]
 public class D3TitleCharacter : MonoBehaviour 
 {
-#if UNITY_EDITOR
+// Santa UI presentation bridge; legacy scenes retain their original path.
+    public SantaEndless.UI.SantaMainUI santaUI;
+    public void InitializeSantaUI()
+    {
+        instance=this;
+        if (PlayerPrefs.GetInt("FirstTime")==0) { PlayerPrefs.SetInt("FirstTime",1); D3GameData.SaveLife(lifeInitial); }
+        UpdateText();
+    }
+    #if UNITY_EDITOR
     [SerializeField, HideInInspector, FormerlySerializedAs("Scene")]
     private UnityEngine.Object editorSceneReference;
 
@@ -70,6 +78,8 @@ public class D3TitleCharacter : MonoBehaviour
 
     public bool EnabledLevelSystem = false;
     void Start(){
+        if (santaUI) return;
+
 
         FirstTime = PlayerPrefs.GetInt("FirstTime");
         if (FirstTime == 1)
@@ -152,6 +162,8 @@ public class D3TitleCharacter : MonoBehaviour
 
     public void UpdateText()
 	{
+        if (santaUI) { santaUI.Refresh(); return; }
+
 
 		GameVersionText.text = GameVersionInfo;
 

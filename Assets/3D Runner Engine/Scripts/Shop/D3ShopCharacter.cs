@@ -13,6 +13,23 @@ using Unity.Services.Core.Environments;
 [System.Serializable]
 public class D3ShopCharacter : MonoBehaviour
 {
+    // Santa UI presentation bridge. Local setup never connects a store or initializes UGS.
+    public SantaEndless.UI.SantaMainUI santaUI;
+    int santaPreviewIndex=-1;
+    public void InitializeSantaUI() { instace=this; selectPlayer=PlayerPrefs.GetInt("SelectPlayer"); selectHoverBoardr=PlayerPrefs.GetInt("selectHoverBoardr"); }
+    public void ShowSantaPreview(int index)
+    {
+        if (PlayerCam && santaPreviewIndex==index) return;
+        santaPreviewIndex=index; InstantiatePlayerCam();
+    }
+    public bool TryGetVerifiedPrice(D3ItemShop item,out string price)
+    {
+        price=null;
+        if (!isIapReady || controller==null || item==null) return false;
+        var product=controller.GetProducts().FirstOrDefault(p=>p.definition.id==item.ProductCode);
+        if(product==null || !product.availableToPurchase || string.IsNullOrEmpty(product.metadata.localizedPriceString)) return false;
+        price=product.metadata.localizedPriceString; return true;
+    }
     public int selectPlayer;
 
     public int selectHoverBoardr;
@@ -56,6 +73,8 @@ public class D3ShopCharacter : MonoBehaviour
 
     async void Start()
     {
+        if (santaUI) return;
+
         try
         {
             var options = new InitializationOptions()
@@ -92,9 +111,10 @@ public class D3ShopCharacter : MonoBehaviour
         {
             if (ListItemShop[i].TypeItem == D3ItemShop.TypeItemShop.Character)
             {
-                if (ListItemShop[i].ID == selectPlayer)
+                if (ListItemShop[i].ID == (santaPreviewIndex >= 0 ? santaPreviewIndex : selectPlayer))
                 {
                     PlayerCam = Instantiate(ListItemShop[i].OnlyForCharacterTypeAddPrefab.gameObject, PlayerView.transform.position, Quaternion.identity);
+                    if (santaUI) PlayerCam.tag = "Untagged";
 
                     if (PlayerCam.GetComponent<D3Controller>())
                     {
@@ -159,6 +179,8 @@ public class D3ShopCharacter : MonoBehaviour
 
     public void UpdateSelectCharacter()
 	{
+        if (santaUI) { selectPlayer=PlayerPrefs.GetInt("SelectPlayer"); selectHoverBoardr=PlayerPrefs.GetInt("selectHoverBoardr"); santaUI.SelectionChanged(); return; }
+
 		selectPlayer = PlayerPrefs.GetInt("SelectPlayer");
 
         selectHoverBoardr = PlayerPrefs.GetInt("selectHoverBoardr");

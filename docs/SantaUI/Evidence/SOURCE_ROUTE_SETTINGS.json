@@ -1,0 +1,277 @@
+[
+  {
+    "scene": "GameSceneinfintyRunner",
+    "render": {
+      "skybox": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat",
+      "ambientMode": 1,
+      "ambientSky": [
+        0.62,
+        0.65,
+        0.72,
+        1.0
+      ],
+      "ambientEquator": [
+        0.52,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "ambientGround": [
+        0.35,
+        0.38,
+        0.46,
+        1.0
+      ],
+      "ambientIntensity": 1.0,
+      "fog": false,
+      "fogColor": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "fogMode": 3,
+      "fogDensity": 0.01,
+      "fogStartDistance": 0.0,
+      "fogEndDistance": 300.0,
+      "reflectionIntensity": 1.0
+    },
+    "starterSpeed": 7.0,
+    "UseRandomScore": false,
+    "UseSpecificScore": false,
+    "MinScoreToWin": 300,
+    "MaxScoreToWin": 600,
+    "UseStartSystem": false,
+    "UseEnemyFollower": true,
+    "speedMax": 18.0,
+    "speedAdd": 0.5,
+    "speedAddEveryDistance": 300.0,
+    "autoRun": false,
+    "itemPatterns": 9,
+    "rocketPatterns": 3,
+    "specialPatterns": 2,
+    "floorPrefab": "Assets/3D Runner Engine/Prefabs/Floor/3DMultiFloor(1).prefab",
+    "distance": 0.0,
+    "timeScale": 0.0
+  },
+  {
+    "scene": "GameSceneNoEnemy",
+    "render": {
+      "skybox": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat",
+      "ambientMode": 0,
+      "ambientSky": [
+        0.212,
+        0.227,
+        0.259,
+        1.0
+      ],
+      "ambientEquator": [
+        0.114,
+        0.125,
+        0.133,
+        1.0
+      ],
+      "ambientGround": [
+        0.047,
+        0.043,
+        0.035,
+        1.0
+      ],
+      "ambientIntensity": 1.0,
+      "fog": false,
+      "fogColor": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "fogMode": 3,
+      "fogDensity": 0.01,
+      "fogStartDistance": 0.0,
+      "fogEndDistance": 300.0,
+      "reflectionIntensity": 1.0
+    },
+    "starterSpeed": 7.0,
+    "UseRandomScore": false,
+    "UseSpecificScore": false,
+    "MinScoreToWin": 300,
+    "MaxScoreToWin": 600,
+    "UseStartSystem": false,
+    "UseEnemyFollower": false,
+    "speedMax": 18.0,
+    "speedAdd": 0.5,
+    "speedAddEveryDistance": 300.0,
+    "autoRun": true,
+    "itemPatterns": 8,
+    "rocketPatterns": 3,
+    "specialPatterns": 2,
+    "floorPrefab": "Assets/3D Runner Engine/Prefabs/Floor/3DMultiFloor(1).prefab",
+    "distance": 0.0,
+    "timeScale": 0.0
+  },
+  {
+    "scene": "GamePlayCurvedVariant1",
+    "render": {
+      "skybox": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat",
+      "ambientMode": 3,
+      "ambientSky": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientEquator": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientGround": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientIntensity": 1.0,
+      "fog": true,
+      "fogColor": [
+        0.607843161,
+        0.407843173,
+        0.6313726,
+        1.0
+      ],
+      "fogMode": 1,
+      "fogDensity": 0.01,
+      "fogStartDistance": 30.0,
+      "fogEndDistance": 60.0,
+      "reflectionIntensity": 1.0
+    },
+    "starterSpeed": 7.0,
+    "UseRandomScore": true,
+    "UseSpecificScore": false,
+    "MinScoreToWin": 300,
+    "MaxScoreToWin": 600,
+    "UseStartSystem": true,
+    "UseEnemyFollower": true,
+    "speedMax": 18.0,
+    "speedAdd": 0.5,
+    "speedAddEveryDistance": 300.0,
+    "autoRun": true,
+    "itemPatterns": 9,
+    "rocketPatterns": 3,
+    "specialPatterns": 2,
+    "floorPrefab": "Assets/3D Runner Engine/Prefabs/Floor/3DMultiFloor(1).prefab",
+    "distance": 0.0,
+    "timeScale": 0.0
+  },
+  {
+    "scene": "GamePlayCurvedVariant2",
+    "render": {
+      "skybox": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/CloudyCrown_Midnight.mat",
+      "ambientMode": 3,
+      "ambientSky": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientEquator": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientGround": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientIntensity": 1.0,
+      "fog": true,
+      "fogColor": [
+        0.121568635,
+        0.09019608,
+        0.160784319,
+        1.0
+      ],
+      "fogMode": 1,
+      "fogDensity": 0.01,
+      "fogStartDistance": 30.0,
+      "fogEndDistance": 60.0,
+      "reflectionIntensity": 1.0
+    },
+    "starterSpeed": 7.0,
+    "UseRandomScore": true,
+    "UseSpecificScore": false,
+    "MinScoreToWin": 600,
+    "MaxScoreToWin": 1200,
+    "UseStartSystem": true,
+    "UseEnemyFollower": true,
+    "speedMax": 18.0,
+    "speedAdd": 0.5,
+    "speedAddEveryDistance": 300.0,
+    "autoRun": true,
+    "itemPatterns": 9,
+    "rocketPatterns": 3,
+    "specialPatterns": 2,
+    "floorPrefab": "Assets/3D Runner Engine/Prefabs/Floor/3DMultiFloor(2).prefab",
+    "distance": 0.0,
+    "timeScale": 0.0
+  },
+  {
+    "scene": "GamePlayCurvedVariant3",
+    "render": {
+      "skybox": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/CloudyCrown_Midday.mat",
+      "ambientMode": 3,
+      "ambientSky": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientEquator": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientGround": [
+        0.7641034,
+        0.7425389,
+        0.9264706,
+        1.0
+      ],
+      "ambientIntensity": 1.0,
+      "fog": true,
+      "fogColor": [
+        0.3803922,
+        0.345098048,
+        0.572549045,
+        1.0
+      ],
+      "fogMode": 1,
+      "fogDensity": 0.01,
+      "fogStartDistance": 30.0,
+      "fogEndDistance": 60.0,
+      "reflectionIntensity": 1.0
+    },
+    "starterSpeed": 7.0,
+    "UseRandomScore": true,
+    "UseSpecificScore": false,
+    "MinScoreToWin": 1000,
+    "MaxScoreToWin": 1800,
+    "UseStartSystem": true,
+    "UseEnemyFollower": false,
+    "speedMax": 18.0,
+    "speedAdd": 0.5,
+    "speedAddEveryDistance": 300.0,
+    "autoRun": true,
+    "itemPatterns": 9,
+    "rocketPatterns": 3,
+    "specialPatterns": 2,
+    "floorPrefab": "Assets/3D Runner Engine/Prefabs/Floor/3DMultiFloor(1).prefab",
+    "distance": 0.0,
+    "timeScale": 0.0
+  }
+]

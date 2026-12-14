@@ -1,0 +1,8 @@
+error: RUNTIME_EXCEPTION: Runtime Error. MissingComponentException: There is no 'Canvas' attached to the "Loading" game object, but a script is trying to access it.
+You probably need to add a Canvas to the game object "Loading". Or your script needs to check if the component is attached before using it.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x000b4] in <ca5ac0d920a5497ba85764de84e79aa1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <ca5ac0d920a5497ba85764de84e79aa1>:0 
+  at UnityEngine.Canvas.get_isRootCanvas () [0x00006] in <0cd0f5426ca948a38e45c025b209ab73>:0 
+  at Script.Snapshot (UnityEngine.SceneManagement.Scene scene) [0x000e0] in eval.cs:16 
+  at Script+<<Initialize>>d__0.MoveNext () [0x00045] in eval.cs:33 
+  at Unity.Pipeline.Compilation.EvalCodeCompiler.Run (Unity.Pipeline.Compilation.CompilationResult compilation, System.Boolean dryRun, System.Diagnostics.Stopwatch stopwatch, Unity.Pipeline.Telemetry.EvalAnalyticsDetails details) [0x00117] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\EvalCodeCompiler.cs:133 

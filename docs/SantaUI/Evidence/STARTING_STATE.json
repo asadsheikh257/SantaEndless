@@ -1,0 +1,58 @@
+{
+  "unityVersion": "6000.6.12f1",
+  "productName": "Santa Endless Runner",
+  "companyName": "DefaultCompany",
+  "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+  "isDirty": true,
+  "shadowDistance": 60.0,
+  "shadowCascades": 4,
+  "pixelLightCount": 4,
+  "quality": "Fantastic",
+  "pipeline": "Built-in",
+  "color": "Gamma",
+  "target": "Android",
+  "api": "Direct3D11",
+  "gpu": "Radeon RX 570 Series",
+  "lights": [
+    {
+      "path": "3DRunnerGameScene/Directional Light",
+      "enabled": true,
+      "intensity": 0.85,
+      "color": "RGBA(0.900, 0.940, 1.000, 1.000)",
+      "shadows": "Hard",
+      "type": "Directional"
+    }
+  ],
+  "cameras": [
+    {
+      "path": "3DRunnerGameScene/Main Camera",
+      "enabled": true,
+      "fieldOfView": 60.0,
+      "nearClipPlane": 0.01,
+      "farClipPlane": 90.0,
+      "allowHDR": true,
+      "allowMSAA": true,
+      "cullingMask": -1
+    },
+    {
+      "path": "3DRunnerGameScene/Main Camera/PlayerView/Camera",
+      "enabled": true,
+      "fieldOfView": 60.0,
+      "nearClipPlane": 0.3,
+      "farClipPlane": 100.0,
+      "allowHDR": true,
+      "allowMSAA": true,
+      "cullingMask": 1024
+    }
+  ],
+  "ambient": {
+    "ambientMode": 1,
+    "ambientIntensity": 1.0,
+    "color": "RGBA(0.620, 0.650, 0.720, 1.000)",
+    "sky": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat"
+  },
+  "materialCount": 181,
+  "instancingEnabled": 121,
+  "backup": "D:/Projects/SantaEndless_Backups/BeforeSantaUI_20261214_104928Z",
+  "utc": "2026-12-14T10:50:40.6058117Z"
+}

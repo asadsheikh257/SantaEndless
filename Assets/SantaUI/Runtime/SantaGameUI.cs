@@ -1,0 +1,252 @@
+using System;
+using System.Collections;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace SantaEndless.UI
+{
+    public sealed class SantaGameUI : SantaScreen
+    {
+        public SantaRouteConfig[] routes;
+        public string[] characterNames;
+        public GameObject readyPrompt;
+        public Button boardButton, reviveButton, nextButton;
+        public TMP_Text distance, runCoins, bankCoins, lives, health, boards, goal;
+        public Image[] stars;
+        public Image[] completeStars;
+        public Sprite starOn, starOff;
+        public TMP_Text[] effectTimes;
+        public GameObject[] effectRoots;
+        public Image[] effectFills;
+        public Image fade;
+        public D3GUIManager gui { get; private set; }
+        public GameObject World { get; private set; }
+        public string Route { get; private set; }
+        bool result, revived;
+        bool priorPause;
+        readonly System.Collections.Generic.List<MonoBehaviour> suspendedScripts=new System.Collections.Generic.List<MonoBehaviour>();
+        readonly System.Collections.Generic.List<GameObject> suspendedPlayers=new System.Collections.Generic.List<GameObject>();
+        float nextRefresh;
+        readonly float[] effectMaximum=new float[6];
+        bool Owns(MonoBehaviour owner)
+        {
+            foreach(var script in suspendedScripts) if(ReferenceEquals(script,owner)) return true;
+            return ReferenceEquals(gui,owner);
+        }
+        void OnDestroy()
+        {
+            if(Owns(D3GUIManager.instance)) D3GUIManager.instance=null;
+            if(Owns(D3GameController.instace)) D3GameController.instace=null;
+            if(Owns(D3GameAttribute.gameAttribute)) D3GameAttribute.gameAttribute=null;
+            if(Owns(D3PatternSystem.instance)) D3PatternSystem.instance=null;
+            if(Owns(D3Controller.instace)) D3Controller.instace=null;
+            if(Owns(D3CameraFollow.instace)) D3CameraFollow.instace=null;
+            if(Owns(D3SoundManager.instance)) D3SoundManager.instance=null;
+            if(Owns(D3EnemyController.instance)) D3EnemyController.instance=null;
+            if(Owns(D3Item.instance)) D3Item.instance=null;
+            if(Owns(D3Building.instance)) D3Building.instance=null;
+        }
+        public override IEnumerator Prepare(string route)
+        {
+            Route=route;
+            SantaRouteConfig config=null;
+            foreach(var candidate in routes) if(candidate.id==route) config=candidate;
+            if(config==null) throw new InvalidOperationException("Unknown route "+route);
+            config.Apply();
+            var load=Resources.LoadAsync<GameObject>(config.resource);
+            yield return load;
+            if(!load.asset) throw new InvalidOperationException("Missing route resource "+config.resource);
+            World=Instantiate((GameObject)load.asset);
+            gui=World.GetComponentInChildren<D3GUIManager>(true); gui.santaUI=this;
+            var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
+            attributes.gateUntilUiReady=true;
+            attributes.pause=true; attributes.isPlaying=false;
+            var controller=World.GetComponentInChildren<D3GameController>(true);
+            var pattern=World.GetComponentInChildren<D3PatternSystem>(true);
+            if(D3LevelSystemManager.Instance)
+            {
+                D3LevelSystemManager.Instance.EnabledLevelSystem=route.StartsWith("Levels");
+                if(route.StartsWith("Levels")) D3LevelSystemManager.Instance.CurrentLevel=int.Parse(route.Substring(6))-1;
+            }
+            World.SetActive(true);
+            float began=Time.realtimeSinceStartup;
+            while(D3GameAttribute.gameAttribute!=attributes || D3GameController.instace!=controller ||
+                D3PatternSystem.instance!=pattern || D3GUIManager.instance!=gui || D3CameraFollow.instace!=controller.cameraFol || !pattern.loadingComplete || !controller.Player ||
+                controller.Player.scene!=gameObject.scene || D3Controller.instace!=controller.Player.GetComponent<D3Controller>() ||
+                !D3Controller.instace || !D3Controller.instace.isActiveAndEnabled || !D3Controller.instace.GetComponent<Animator>() ||
+                controller.cameraFol.target!=controller.Player.transform)
+            { if(Time.realtimeSinceStartup-began>90) throw new TimeoutException("Route pools/player initialization timed out"); yield return null; }
+            yield return null;
+            gui.ConfigureSantaTargets();
+            Show("GameplayHUD"); Refresh(); Ready=true;
+        }
+        public override void Reveal()
+        {
+            result=false;
+            var a=D3GameAttribute.gameAttribute; a.pause=false; a.isPlaying=true;
+            Show("GameplayHUD"); Refresh();
+        }
+        public override void Suspend()
+        {
+            if(!World) return;
+            priorPause=D3GameAttribute.gameAttribute.pause;
+            D3GameAttribute.gameAttribute.pause=true;
+            suspendedScripts.Clear(); suspendedPlayers.Clear();
+            foreach(var root in gameObject.scene.GetRootGameObjects())
+                if(root!=gameObject && !root.GetComponent<SantaFlow>() && root.activeSelf)
+                {
+                    // Preserve coroutine/Animator state for a failed-load return. Global time is frozen by the router.
+                    foreach(var script in root.GetComponentsInChildren<MonoBehaviour>(true))
+                        if(script && script.enabled) { suspendedScripts.Add(script); script.enabled=false; }
+                    foreach(var t in root.GetComponentsInChildren<Transform>(true))
+                        if(t.CompareTag("Player")) { suspendedPlayers.Add(t.gameObject); t.tag="Untagged"; }
+                }
+        }
+        public override void Restore()
+        {
+            if(!World) return;
+            D3GameAttribute.gameAttribute=World.GetComponentInChildren<D3GameAttribute>(true);
+            D3GameController.instace=World.GetComponentInChildren<D3GameController>(true);
+            D3GUIManager.instance=gui;
+            D3PatternSystem.instance=World.GetComponentInChildren<D3PatternSystem>(true);
+            D3CameraFollow.instace=World.GetComponentInChildren<D3CameraFollow>(true);
+            D3SoundManager.instance=World.GetComponentInChildren<D3SoundManager>(true);
+            D3Controller.instace=D3GameController.instace.Player.GetComponent<D3Controller>();
+            D3GameAttribute.gameAttribute.pause=priorPause;
+            foreach(var player in suspendedPlayers) if(player) player.tag="Player";
+            foreach(var script in suspendedScripts) if(script) script.enabled=true;
+            suspendedPlayers.Clear(); suspendedScripts.Clear();
+            base.Restore();
+        }
+        public void OnRunning() { if(readyPrompt) readyPrompt.SetActive(false); }
+        public void EngineTick()
+        {
+            if(!Ready || SantaFlow.Busy || !gui || !D3Controller.instace) return;
+            var a=D3GameAttribute.gameAttribute;
+            if(CurrentPanel!="GameplayHUD") a.pause=true;
+            if(D3InputSystem.PausePressedThisFrame)
+            {
+                if(CurrentPanel=="GameplayHUD" && !result) Pause();
+                else if(CurrentPanel=="PausePanel") Resume();
+                else if(CurrentPanel=="SettingsPanel") Command("settingsDone");
+                else if(CurrentPanel=="UpgradesPanel") Show("PausePanel");
+            }
+            if(!result && a.isPlaying && gui.AutoRun && a.UseStartSystem && (int)a.distance>a.ScoreToWin*4)
+            {
+                a.isPlaying=false; gui.pauseInSpecial();
+                D3GameController.instace.StartCoroutine(D3GameController.instace.ResetGame());
+                D3Controller.instace.GetComponent<Animator>().PlayInFixedTime("WinGameUI");
+                if(D3EnemyController.instance) D3EnemyController.instance.GetComponent<Animator>().PlayInFixedTime("Idle");
+            }
+            if(Time.unscaledTime>=nextRefresh) { nextRefresh=Time.unscaledTime+.15f; Refresh(); }
+        }
+        public void Refresh()
+        {
+            if(!gui || !D3GameAttribute.gameAttribute || !D3Controller.instace) return;
+            var a=D3GameAttribute.gameAttribute; var c=D3Controller.instace;
+            distance.SetText("{0:0} m",Mathf.Floor(a.distance)); runCoins.SetText("RUN  {0:0}",a.coin);
+            bankCoins.SetText("BANK  {0}",D3GameData.LoadCoin()); lives.SetText("LIFE  {0}",D3GameData.LoadLife());
+            health.SetText("HEALTH  {0:0}",a.life); boards.SetText("{0}",a.HoveBoard);
+            bool finite=a.UseRandomScore||a.UseSpecificScore;
+            goal.gameObject.SetActive(finite);
+            if(finite) goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4);
+            for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
+            readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!gui.AutoRun&&!result);
+            boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&a.HoveBoard>0;
+            SetEffect(0,c.timeMagnet); SetEffect(1,c.timeJump); SetEffect(2,c.timeMultiply); SetEffect(3,c._ImmortalityTime); SetEffect(4,c.timeSprint); SetEffect(5,c.timeSpecial);
+        }
+        void SetEffect(int index,float value)
+        {
+            bool active=value>0; if(effectRoots[index].activeSelf!=active) effectRoots[index].SetActive(active);
+            if(active) { effectMaximum[index]=Mathf.Max(effectMaximum[index],value); effectTimes[index].SetText("{0:0.0}s",value); effectFills[index].fillAmount=value/effectMaximum[index]; }
+            else effectMaximum[index]=0;
+        }
+        public void Pause()
+        {
+            if(!Ready||result||CurrentPanel!="GameplayHUD"||D3GameAttribute.gameAttribute.life<=0) return;
+            D3Controller.instace.PauseOn(); D3GameAttribute.gameAttribute.Pause(true);
+            Panel("PausePanel").Put("Summary",Summary()); Show("PausePanel");
+        }
+        public void Resume()
+        {
+            if(!Ready||result||SantaFlow.Busy) return;
+            D3Controller.instace.PauseOff(); D3GameAttribute.gameAttribute.Pause(false); Show("GameplayHUD"); Refresh();
+        }
+        string Summary() => ((int)D3GameAttribute.gameAttribute.distance).ToString("N0")+" m   –   "+((int)D3GameAttribute.gameAttribute.coin)+" run coins\nBEST  "+D3GameData.LoadBestScore().ToString("N0")+" m";
+        public void ShowFail()
+        {
+            result=true; revived=false; var p=Panel("FailPanel");
+            p.Put("Summary",Summary()); p.Put("ReviveCost","REVIVE – 1 LIFE ("+D3GameData.LoadLife()+" available)");
+            reviveButton.interactable=D3GameData.LoadLife()>=1;
+            Show("FailPanel");
+        }
+        public void ShowComplete()
+        {
+            result=true;
+            var a=D3GameAttribute.gameAttribute;
+            int earned=Rating(a.distance,a.ScoreToWin);
+            for(int i=0;i<completeStars.Length;i++) completeStars[i].sprite=i<earned?starOn:starOff;
+            Panel("CompletePanel").Put("Summary","LEVEL "+(D3LevelSystemManager.Instance.CurrentLevel+1)+"\n"+Summary()+"\n"+Rating(a.distance,a.ScoreToWin)+" / 3 STARS");
+            nextButton.gameObject.SetActive(D3LevelSystemManager.Instance.CurrentLevel+1<D3LevelSystemManager.Instance.LevelSystenData.Count);
+            Show("CompletePanel");
+        }
+        public static int Rating(float d,int q) => (int)d>q*4?3:(int)d>q*2&&(int)d<q*4?2:(int)d>q&&(int)d<q*2?1:0;
+        public void Record() { result=true; Feedback("NEW BEST!",Summary(),()=>gui.WinGame()); }
+        public void RefreshUpgrades()
+        {
+            if(!D3GameController.instace) return;
+            int id=D3GameController.instace.selectPlayer;
+            var c=D3GameController.instace.playerPref[id]; upgrades.Refresh(c,characterNames!=null&&id<characterNames.Length?characterNames[id]:c.name);
+        }
+        public void Revived()
+        {
+            string caller=CurrentPanel;
+            bool keepPause=caller=="PausePanel"||caller=="SettingsPanel"||caller=="UpgradesPanel";
+            result=false; gui.santaSettled=false;
+            D3GameAttribute.gameAttribute.Revival(); D3Controller.instace.Revive();
+            if(keepPause) { D3GameAttribute.gameAttribute.pause=true;D3Controller.instace.PauseOn();Show(caller); }
+            else Show("GameplayHUD");
+            Refresh();
+        }
+        public IEnumerator FadeBack()
+        {
+            yield return new WaitForSeconds(gui.TimeFade);
+            if(fade) fade.gameObject.SetActive(false);
+            if(D3Controller.instace) D3Controller.instace.ColActivate=true;
+            if(CurrentPanel=="GameplayHUD" && !SantaFlow.Busy) gui.resumeInSpecial();
+            if(D3EnemyController.instance) { D3EnemyController.instance.statusPlay=true; D3EnemyController.instance.ReStart(); }
+        }
+        public void FadeIn() { if(fade) fade.gameObject.SetActive(true); }
+        public override void Command(string action,int argument=0)
+        {
+            if(Common(action)) { if(CurrentPanel=="GameplayHUD"&&!result) Resume(); return; }
+            switch(action)
+            {
+                case "start": if(!gui.AutoRun && CurrentPanel=="GameplayHUD" && Ready) D3Controller.instace.SendMessage("InitRunFirstTime"); break;
+                case "pause": Pause(); break;
+                case "resume": Resume(); break;
+                case "retry": SantaFlow.RequestGame(Route); break;
+                case "home": SantaFlow.Home(); break;
+                case "board": if(boardButton.interactable) gui.ActivateHoverBoard(); Refresh(); break;
+                case "settings": settings.Bind(gui.SoundManager); Show("SettingsPanel"); break;
+                case "settingsDone": settings.Save(); Show("PausePanel"); break;
+                case "upgrades": RefreshUpgrades(); Show("UpgradesPanel"); break;
+                case "upgradesDone": Show("PausePanel"); break;
+                case "upgrade":
+                    RefreshUpgrades(); if(!upgrades.rows[argument].buy.interactable) return;
+                    if(argument==0) gui.BuySprintTime(); else if(argument==1) gui.BuySpecialTime(); else if(argument==2) gui.BuyMultiplyTime(); else if(argument==3) gui.BuyMagnetTime(); else gui.BuyShieldTime();
+                    PlayerPrefs.Save(); RefreshUpgrades(); break;
+                case "revive":
+                    if(CurrentPanel!="FailPanel"||revived||D3GameData.LoadLife()<1) return;
+                    revived=true; reviveButton.interactable=false;
+                    // Preserve the existing authority, cost and revive policy. Refresh its eligibility cache from the persisted wallet.
+                    D3GameAttribute.gameAttribute.lifeSave=D3GameData.LoadLife(); gui.ClickOnSaveMeButtonUsingCoin(); break;
+                case "next":
+                    var m=D3LevelSystemManager.Instance;
+                    if(m && CurrentPanel=="CompletePanel" && m.CurrentLevel+1<m.LevelSystenData.Count)
+                    { m.CurrentLevel++; SantaFlow.RequestGame("Levels"+(m.CurrentLevel+1)); } break;
+            }
+        }
+    }
+}

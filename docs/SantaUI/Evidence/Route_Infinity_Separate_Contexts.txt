@@ -1,0 +1,8 @@
+error: The entry point threw MissingReferenceException: The object of type 'D3Controller' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x00065] in <ca5ac0d920a5497ba85764de84e79aa1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <ca5ac0d920a5497ba85764de84e79aa1>:0 
+  at UnityEngine.Component.get_transform () [0x00006] in <ca5ac0d920a5497ba85764de84e79aa1>:0 
+  at RouteChecks.Pickup (D3Item+TypeItem type) [0x000a7] in D:\Projects\SheruKiAseiTesi\docs\SantaUI\Tools\RouteChecks.contexts.generated.cs:30 
+  at RouteChecks.Run (System.String id) [0x016ef] in D:\Projects\SheruKiAseiTesi\docs\SantaUI\Tools\RouteChecks.contexts.generated.cs:64 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x0049f] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Editor\Commands\Scripts\RunScriptCommand.cs:224 

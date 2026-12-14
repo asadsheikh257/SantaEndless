@@ -1,0 +1,12 @@
+{
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "return Newtonsoft.Json.JsonConvert.SerializeObject(new { panel=UnityEngine.Object.FindAnyObjectByType<SantaEndless.UI.SantaGameUI>().CurrentPanel, route=UnityEngine.Object.FindAnyObjectByType<SantaEndless.UI.SantaGameUI>().Route,D3GameAttribute.gameAttribute.distance,D3GameAttribute.gameAttribute.ScoreToWin,D3GameAttribute.gameAttribute.isPlaying,D3GameAttribute.gameAttribute.life,D3GameAttribute.gameAttribute.pause,D3GameAttribute.gameAttribute.UseStartSystem,D3GUIManager.instance.santaSettled,level=D3LevelSystemManager.Instance.CurrentLevel });"
+  ],
+  "sourceSha256": null,
+  "exitCode": 0,
+  "output": "Inspect_Finite_Completion.json",
+  "utc": "2026-12-14T12:33:16.3505725Z"
+}

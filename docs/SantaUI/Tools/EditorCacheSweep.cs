@@ -1,0 +1,3 @@
+using System.Linq;using UnityEngine;using UnityEditor;
+string[] Paths()=>Resources.FindObjectsOfTypeAll<Texture2D>().Select(AssetDatabase.GetAssetPath).Where(p=>p.Contains("Santa_roster")||p.Contains("Santa_boards")||p.Contains("New Gui/Player")||p.Contains("New Gui/HoverBoard")).Distinct().ToArray();
+var before=Paths();EditorUtility.UnloadUnusedAssetsImmediate();var after=Paths();var result=new{before,after,scope="Editor cache diagnostic only; default managed-reference-safe EditorUtility sweep, no source asset changes, not a phone memory result"};System.IO.File.WriteAllText("docs/SantaUI/Evidence/EDITOR_CACHE_SWEEP.json",Newtonsoft.Json.JsonConvert.SerializeObject(result,Newtonsoft.Json.Formatting.Indented));return new{before=before.Length,after=after.Length};

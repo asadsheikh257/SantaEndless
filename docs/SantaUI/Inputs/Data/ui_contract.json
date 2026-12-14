@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.0.0",
+  "featureAuditRevision": "53bcd716fdaecc0b7974a7067c4e135e466d88b7",
+  "engineVersion": "6000.6.12f1",
+  "uguiVersion": "2.6.0",
+  "uiSystem": "uGUI + TMP, saved editable prefabs/scenes",
+  "productionScenes": [
+    "LoadingScene",
+    "MainScene",
+    "GameScene"
+  ],
+  "loadingPrefabs": {
+    "InitialLoadingPanel": {
+      "usedBy": [
+        "LoadingScene"
+      ],
+      "independentInspectorDuration": true
+    },
+    "TransitionLoadingPanel": {
+      "usedBy": [
+        "MainScene",
+        "GameScene"
+      ],
+      "independentInspectorDuration": true,
+      "samePrefabAssetInBothScenes": true
+    }
+  },
+  "transitionCompleteWhen": [
+    "destination fully initialized and ready",
+    "minimum configured duration elapsed in unscaled time"
+  ],
+  "stableProductionSceneCount": 1,
+  "stableForegroundPanelCount": 1,
+  "temporaryOverlap": "source and destination coexist only during controlled loading handoff; hidden gameplay, duplicate cameras/audio/input are gated",
+  "plugins": "owner-managed later; add no startup/plugin initialization",
+  "safeArea": "apply Screen.safeArea once, then reserve 90 reference units inside it; full-bleed background remains outside content restriction",
+  "disabledFeatures": [
+    "Daily Rewards",
+    "vibration",
+    "new app quit",
+    "coin store or Home coin plus",
+    "new ad/reward provider"
+  ],
+  "routes": [
+    "Infinity",
+    "NoEnemy",
+    "Levels1",
+    "Levels2",
+    "Levels3"
+  ],
+  "reusableIconRecipes": {
+    "levels": "three UI Images referencing icon_star_on; no duplicate PNG",
+    "dropdown": "rotate icon_chevron_right by -90 degrees",
+    "characters": "icon_santa_portrait; roster uses actual kit portraits",
+    "shop": "icon_shop_bag"
+  },
+  "materialPolicy": "share TMP presets and default UI material; tint for pressed/disabled; no per-widget material clones",
+  "atlasPolicy": "five built-in V2 atlases; source references only; large art separate; two native TMP font pages"
+}

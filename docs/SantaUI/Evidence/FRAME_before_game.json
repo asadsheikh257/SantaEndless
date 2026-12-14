@@ -1,0 +1,1482 @@
+{
+  "label": "before_game",
+  "count": 178,
+  "causes": [
+    "",
+    "Unknown reason.",
+    "An object is affected by multiple forward lights.",
+    "Objects have different materials.",
+    "An object is using a multi-pass shader.",
+    "An object has odd negative scaling.",
+    "Either objects have different \"Receive Shadows\" settings, or some objects are within the shadow distance, while some other objects are not.",
+    "Objects are affected by different forward lights.",
+    "Objects are on different lighting layers.",
+    "Objects have different \"Cast Shadows\" settings.",
+    "Objects either have different shadow caster shaders, or have different shader properties / keywords that affect the output of the shadow caster pass.",
+    "The shader explicitly disables batching with the \"DisableBatching\" tag.",
+    "Objects have different MaterialPropertyBlock set.",
+    "Non-instanced properties set for instanced shader.",
+    "Objects are affected by different lightmap configurations.",
+    "Objects are affected by different light probes.",
+    "Objects are shadowed by baked occlusions and have different occlusion factors.",
+    "Objects are affected by different reflection probes.",
+    "Rendering different meshes or submeshes with GPU instancing.",
+    "Objects have different batching-static settings.",
+    "Objects belong to different static batches.",
+    "This is the first draw call of a new shadow cascade.",
+    "The material doesn't have GPU instancing enabled.",
+    "Objects are rendered using different rendering functions. This can happen if the type of renderer is different (eg Mesh/Skinned Mesh) or when using different settings within the same renderer, such as Sprite Masking.",
+    "Objects have different batching keys. This can be caused by using different vertex streams on Particle Systems, or by mixing Lines and Trails, or by mixing lit and unlit geometry, or when particle Sprites belong to different atlases.",
+    "The previous instanced draw call has reached its maximum instance count.",
+    "Motion Vector rendering doesn't support batching.",
+    "Objects have different bounds and bounds instancing is disabled.",
+    "Nodes have different LOD cross-fade mode",
+    "SRP: Node have different shaders.",
+    "SRP: Node use multi-pass shader",
+    "SRP: Node use different shader keywords",
+    "SRP: End of the batch flush",
+    "SRP: Node is not compatible with SRP batcher",
+    "SRP: Node material requires device state change",
+    "SRP: First call from ScriptableRenderLoopJob",
+    "SRP: This material has custom buffer override",
+    "SRP: GPU Instancing shader variant flip",
+    "UI Toolkit: Draw command uses a different material.",
+    "UI Toolkit: Draw command references a different mesh buffer.",
+    "UI Toolkit: All texture slots are in use; new texture requires a new batch.",
+    "UI Toolkit: Draw command uses a different stencil reference value.",
+    "UI Toolkit: 'Break Batches' debug option is enabled on the Panel.",
+    "UI Toolkit: Batch reached max number of draw ranges.",
+    "UI Toolkit: Immediate-mode command executed (user callback).",
+    "UI Toolkit: New world-space root.",
+    "UI Toolkit: Default material was pushed or popped.",
+    "UI Toolkit: Scissor rectangle was pushed or popped.",
+    "UI Toolkit: View transform was pushed or popped."
+  ],
+  "events": [
+    {
+      "index": 0,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 1,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 2,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 3,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 4,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 5,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelStone2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 6,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelTunnel",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 7,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelC1-2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 8,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelGave (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 9,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 10,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelCar",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 11,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 12,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 13,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelB1-2 (6)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 14,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 15,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 16,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelBridge",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 17,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelB1-1 (2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 18,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Shadows.RenderShadowMap/Shadows.RenderJob/Shadows.RenderJobDir",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 19,
+      "type": "ClearAll",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/Clear",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 20,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 21,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 22,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 23,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 24,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 25,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 26,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave (2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 27,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 28,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 29,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 30,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 31,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 32,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelStone",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 33,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 34,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 35,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 36,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 37,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 38,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 39,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelC1-2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 40,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelCar",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 41,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 42,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 43,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBridge",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 44,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelStone2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 45,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelStone2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 46,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 47,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 48,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 49,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 50,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 51,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 52,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 53,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 54,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 55,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 56,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 57,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 58,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 59,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1 (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 60,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 61,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-2 (6)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 62,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-2 (6)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 63,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 64,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 65,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3 (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 66,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 67,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 68,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 69,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 70,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelC1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 71,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 72,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 73,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1 (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 74,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelC1-2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 75,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelCar",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 76,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelCar",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 77,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 78,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 79,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 80,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 81,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 82,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 83,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 84,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 85,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 86,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 87,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 88,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 89,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 90,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 91,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 92,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 93,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 94,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 95,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-2 (7)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 96,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelTunnel",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 97,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelTunnel",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 98,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelStone2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 99,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 100,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 101,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 102,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1 (2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 103,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-2 (6)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 104,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelGave",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 105,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 106,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelC1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 107,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelC1-2",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 108,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 109,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 110,
+      "type": "InstancedMesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-2 (7)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 111,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 112,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelRoad(2)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 113,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 114,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 115,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 116,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 117,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 118,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 119,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 120,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "Coin",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 121,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 122,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-3",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 123,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 124,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 125,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 126,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 127,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 128,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 129,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 130,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 131,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 132,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 133,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 134,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFence1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 135,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 136,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 137,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 138,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelB1-1",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 139,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelBus",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 140,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 141,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 142,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 143,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 144,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 145,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 146,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 147,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 148,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 149,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 150,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1) (1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 151,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelFloor(1)",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 152,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.OpaqueGeometry/RenderForwardOpaque.Render/RenderForward.RenderLoopJob",
+      "path": "modelTunnel",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 153,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 154,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 155,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 156,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 157,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 158,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Camera.RenderSkybox",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 159,
+      "type": "Mesh",
+      "name": "Camera.Render/Drawing/Render.TransparentGeometry/RenderForwardAlpha.Render/RenderForward.RenderLoopJob",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 160,
+      "type": "ResolveRT",
+      "name": "Camera.Render/Camera.ImageEffects/Graphics.Blit/RenderTexture.ResolveAA",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 161,
+      "type": "DynamicGeometry",
+      "name": "Camera.Render/Camera.ImageEffects/Graphics.Blit",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 162,
+      "type": "ClearDepthStencil",
+      "name": "UI.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 163,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 164,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 165,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 166,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 167,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 168,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 169,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 170,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 171,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 172,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 173,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 174,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 175,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 176,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    },
+    {
+      "index": 177,
+      "type": "Mesh",
+      "name": "UI.RenderOverlays/Canvas.RenderOverlays",
+      "path": "",
+      "got": false,
+      "fields": {}
+    }
+  ],
+  "scope": "Actual local Unity Frame Debugger capture, frozen after comparable live sample; shader and batch-break data read from installed6000.6 API"
+}

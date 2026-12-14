@@ -489,7 +489,9 @@ public class D3Controller : MonoBehaviour {
     }
     private void Update()
 	{
-        if (StopPlayer)
+        if (StopPlayer && D3GUIManager.instance && (!D3GUIManager.instance.santaUI ||
+            (D3GUIManager.instance.santaUI.Ready && !SantaEndless.UI.SantaFlow.Busy &&
+             D3GUIManager.instance.santaUI.CurrentPanel == "GameplayHUD" && !D3GameAttribute.gameAttribute.pause)))
         {
             if (EnableControl)
             {

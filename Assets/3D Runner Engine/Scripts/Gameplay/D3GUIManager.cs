@@ -10,6 +10,10 @@ using Unity.VisualScripting;
 public class D3GUIManager : MonoBehaviour
 {
 
+    // Santa UI presentation bridge. Null in all retained legacy scenes.
+    public SantaEndless.UI.SantaGameUI santaUI;
+    [System.NonSerialized] public bool santaSettled;
+    public void ConfigureSantaTargets() { RestartStart(); }
 	public enum ButtonType
 	{
 		pause, resume, exit, restart, sumExit
@@ -230,6 +234,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void BeginRunning()
     {
+        if (santaUI) santaUI.OnRunning();
+
         AutoRun = true;
         if (ImgInfoToRun != null)
             ImgInfoToRun.SetActive(false);
@@ -237,6 +243,8 @@ public class D3GUIManager : MonoBehaviour
 
     void Start()
     {
+        if (santaUI) { instance=this; D3InputSystem.ConfigureGameplayKeys(this); if (!SoundManager) SoundManager=FindAnyObjectByType<D3SoundManager>(); return; }
+
         instance = this;
         if (ImgInfoToRun != null)
             ImgInfoToRun.SetActive(!AutoRun);
@@ -407,6 +415,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void UpdateText()
     {
+        if (santaUI) { santaUI.RefreshUpgrades(); return; }
+
         NamePlayerText.text = D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].Name;
 
         #region Sprint Time
@@ -826,6 +836,8 @@ public class D3GUIManager : MonoBehaviour
 
 	void Update()
 	{
+        if (santaUI) { santaUI.EngineTick(); return; }
+
 		if (Application.isPlaying == false)
 		{
 			if (calOnGUI == null)
@@ -1197,6 +1209,8 @@ public class D3GUIManager : MonoBehaviour
 	//exit button back to title
 	public void exit()
 	{
+        if (santaUI) { SantaEndless.UI.SantaFlow.Home(); return; }
+
 		if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
         if (D3GameController.instace.EnableADSOnScene)
@@ -1223,6 +1237,8 @@ public class D3GUIManager : MonoBehaviour
     //pause button
     public void pause()
 	{
+        if (santaUI) { santaUI.Pause(); return; }
+
 		if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
 
@@ -1274,6 +1290,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void resumeInSpecial()
     {
+        if (santaUI && (SantaEndless.UI.SantaFlow.Busy || santaUI.CurrentPanel!="GameplayHUD")) return;
+
         D3Controller.instace.PauseOff();
         D3GameAttribute.gameAttribute.Pause(false);
         
@@ -1282,6 +1300,8 @@ public class D3GUIManager : MonoBehaviour
     //restart button
     public void restart()
 	{
+        if (santaUI) { SantaEndless.UI.SantaFlow.RequestGame(santaUI.Route); return; }
+
         if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
         Fade_In();
@@ -1302,6 +1322,8 @@ public class D3GUIManager : MonoBehaviour
 	//resume button
 	public void resume()
 	{
+        if (santaUI) { santaUI.Resume(); return; }
+
 		if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
 		D3Controller.instace.PauseOff();
@@ -1318,6 +1340,8 @@ public class D3GUIManager : MonoBehaviour
 	//exit button in summary screen
 	public void sumExit()
 	{
+        if (santaUI) { SantaEndless.UI.SantaFlow.Home(); return; }
+
 		if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
         if (D3GameController.instace.EnableADSOnScene)
@@ -1374,6 +1398,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void WindowBestScore()
 	{
+        if (santaUI) { santaUI.Record(); return; }
+
         InGameGui.SetActive(false);
         PauseGui.SetActive(false);
         WinGameGui.SetActive(false);
@@ -1396,6 +1422,8 @@ public class D3GUIManager : MonoBehaviour
 	
     public void CloseWindowBestScore()
     {
+        if (santaUI) { WinGame(); return; }
+
         DisappearWindow(BestScoreGUI);
         BestScoreGUI.SetActive(false);
         WinGame();
@@ -1403,6 +1431,17 @@ public class D3GUIManager : MonoBehaviour
 
     public void WinGame()
 	{
+        if (santaUI) {
+            var a=D3GameAttribute.gameAttribute;
+            if (!a.UseRandomScore && !a.UseSpecificScore) { NoWinGame(); return; }
+            if (santaSettled) return; santaSettled=true;
+            D3GameData.SaveCoin((int)a.Totalcoin+(int)a.coin);
+            int rating=SantaEndless.UI.SantaGameUI.Rating(a.distance,a.ScoreToWin);
+            if (rating>0 && D3LevelSystemManager.Instance && D3LevelSystemManager.Instance.EnabledLevelSystem)
+                D3LevelSystemManager.Instance.CompletedLevel(D3LevelSystemManager.Instance.CurrentLevel,rating);
+            santaUI.ShowComplete(); return;
+        }
+
         if (!D3GameAttribute.gameAttribute.UseRandomScore && !D3GameAttribute.gameAttribute.UseSpecificScore)
         {
             NoWinGame();
@@ -1539,6 +1578,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void OpenSettings()
 	{
+        if (santaUI) { santaUI.Command("settings"); return; }
+
 		if (SoundManager != null)
 		{
 			SoundManager.PlayingSound("Button");
@@ -1581,6 +1622,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void CloseSettingsAndSaveChangues(bool Savechangue)
 	{
+        if (santaUI) { santaUI.Command("settingsDone"); return; }
+
 		if (SoundManager != null)
 		{
 			if (Savechangue)
@@ -1595,6 +1638,15 @@ public class D3GUIManager : MonoBehaviour
 	}
 	public void NoWinGame()
 	{
+        if (santaUI) {
+            if (santaSettled) return; santaSettled=true;
+            if (D3GameAttribute.gameAttribute.lifeSave>0) {
+                D3GameData.SaveLife(D3GameAttribute.gameAttribute.lifeSave-1);
+                D3GameAttribute.gameAttribute.lifeSave=D3GameData.LoadLife();
+            }
+            santaUI.ShowFail(); return;
+        }
+
 		InGameGui.SetActive(false);
 		PauseGui.SetActive(false);
 		WinGameGui.SetActive(false);
@@ -1648,6 +1700,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void OpenHeroWindow()
     {
+        if (santaUI) { santaUI.Command("upgrades"); return; }
+
         if (D3SoundManager.instance != null)
             D3SoundManager.instance.PlayingSound("Button");
         D3SoundManager.instance.loadVolumen();
@@ -1658,6 +1712,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void OpenRewardWindow()
     {
+        if (santaUI) return;
+
         if (D3SoundManager.instance != null)
             D3SoundManager.instance.PlayingSound("Button");
         RewardWindow.SetActive(true);
@@ -1666,6 +1722,8 @@ public class D3GUIManager : MonoBehaviour
     }
     public void CloseRewardWindow()
     {
+        if (santaUI) return;
+
         if (D3SoundManager.instance != null)
             D3SoundManager.instance.PlayingSound("Button");
 
@@ -1674,6 +1732,8 @@ public class D3GUIManager : MonoBehaviour
     }
     public void CloseHeroWindow()
     {
+        if (santaUI) { santaUI.Command("upgradesDone"); return; }
+
         if (D3SoundManager.instance != null)
             D3SoundManager.instance.PlayingSound("Button");
         UpdateText();
@@ -1683,6 +1743,8 @@ public class D3GUIManager : MonoBehaviour
 
     public void Reset()
 	{
+        if (santaUI) { santaSettled=false; D3GameAttribute.gameAttribute.showSumGUI=false; D3CameraFollow.instace.Reset(); return; }
+
         distanceTextInitialized = false;
         numberTextInitialized = false;
         boardTextInitialized = false;
@@ -1703,6 +1765,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void NewLevel()
 	{
+        if (santaUI) { santaUI.Command("next"); return; }
+
         if (SoundManager != null)
 			SoundManager.PlayingSound("Button");
         if (D3GameController.instace.EnableADSOnScene)
@@ -1760,6 +1824,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void Revival()
 	{
+        if (santaUI) { santaUI.Revived(); return; }
+
         Fade_In();
         if (D3Controller.instace)
         {
@@ -1781,6 +1847,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void Fade_In()
 	{
+        if (santaUI) { santaUI.FadeIn(); return; }
+
 		
         PanelFade.SetActive(true);
         PanelFade.GetComponent<Image>().enabled = true;
@@ -1788,6 +1856,8 @@ public class D3GUIManager : MonoBehaviour
     }
 	public void Fade_Out()
 	{
+        if (santaUI) { santaUI.StartCoroutine(santaUI.FadeBack()); return; }
+
         PanelFade.SetActive(true);
         PanelFade.GetComponent<Image>().enabled = true;
         StartCoroutine(FadeOut());

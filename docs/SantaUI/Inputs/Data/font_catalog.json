@@ -1,0 +1,51 @@
+{
+  "fonts": [
+    {
+      "name": "Display",
+      "source": "Fonts/Source/LilitaOne-Regular.ttf"
+    },
+    {
+      "name": "Body",
+      "source": "Fonts/Source/Nunito-ExtraBold-Static.ttf"
+    }
+  ],
+  "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×’–…",
+  "optionalUnsupportedSymbolsUseSprites": [
+    "✓",
+    "→",
+    "←"
+  ],
+  "styles": {
+    "heading": {
+      "font": "Display",
+      "size": 54,
+      "italic": true,
+      "topColor": "#FFF0AF",
+      "bottomColor": "#FFB30B",
+      "outline": "#281E1B",
+      "outlineWidth": 0.16
+    },
+    "button": {
+      "font": "Display",
+      "size": 38,
+      "face": "#FFF3D4",
+      "outline": "#452C15",
+      "outlineWidth": 0.13
+    },
+    "body": {
+      "font": "Body",
+      "size": 28,
+      "face": "#FFF3D4",
+      "outline": "#092B35",
+      "outlineWidth": 0.1
+    },
+    "number": {
+      "font": "Display",
+      "size": 42,
+      "face": "#FFF3D4",
+      "outline": "#092B35",
+      "outlineWidth": 0.1
+    }
+  },
+  "nativeDelivery": "Create two TMP_FontAsset assets in the actual Unity 6000.6.12f1 Editor from bundled TTFs; offline SDF proof PNGs are not serialized TMP assets."
+}

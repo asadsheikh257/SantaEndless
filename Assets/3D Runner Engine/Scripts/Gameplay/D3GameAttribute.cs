@@ -39,6 +39,8 @@ public class D3GameAttribute : MonoBehaviour {
     [HideInInspector]
     public int HoveBoard;
 	public static D3GameAttribute gameAttribute;
+    // Santa UI presentation bridge: used only by the saved production route copies.
+    public bool gateUntilUiReady;
     [HideInInspector]
     public string SceneTitleToload = "TitleScene";
     [HideInInspector]
@@ -72,7 +74,8 @@ public class D3GameAttribute : MonoBehaviour {
 		pause = false;
 		deleyDetect = false;
 		ageless = false;
-		isPlaying = true;
+		isPlaying = !gateUntilUiReady;
+        pause = gateUntilUiReady;
 	}
 
 	public void LoadScoreTowin()

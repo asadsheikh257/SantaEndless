@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "command": "command",
+  "data": null,
+  "errors": [
+    {
+      "code": "COMMAND_FAILED",
+      "message": "Pipeline server returned 400 Bad Request: Command Execution Failed. The entry point threw NullReferenceException: Object reference not set to an instance of an object\n  at UiChecks.SmokeGame () [0x0010f] in D:\\Projects\\SheruKiAseiTesi\\docs\\SantaUI\\Tools\\UiChecks.generated.cs:28 \r\n  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x0049f] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Editor\\Commands\\Scripts\\RunScriptCommand.cs:224 "
+    }
+  ],
+  "warnings": []
+}

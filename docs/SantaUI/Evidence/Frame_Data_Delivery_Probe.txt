@@ -1,0 +1,4 @@
+error: The entry point threw IndexOutOfRangeException: Index has to be between upper and lower bound of the array.
+  at System.Array.GetValue (System.Int32 index) [0x0002a] in <30d401bd7c3c4c30a2f2eb323f010622>:0 
+  at ProbeFrameData.Run () [0x00386] in D:\Projects\SheruKiAseiTesi\docs\SantaUI\Tools\ProbeFrameData.cs:20 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x0049f] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Editor\Commands\Scripts\RunScriptCommand.cs:224 

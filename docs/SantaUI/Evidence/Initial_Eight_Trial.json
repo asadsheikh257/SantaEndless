@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script run",
+    "parameters": {
+      "file": "docs/SantaUI/Tools/InitialTrial.generated.cs",
+      "entry": "InitialTrial.Run"
+    },
+    "result": {
+      "result": {
+        "requestedMinimum": "8",
+        "log": [
+          "handoff LoadingScene -> MainScene route=Home elapsed=8.011 min=8.000 ready=True scenes=1 panel=HomePanel input=UIInput"
+        ],
+        "pass": true,
+        "scope": "Five actual seconds on Home; no input, player movement or run scoring; native initial loader duration"
+      },
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "message": "'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'",
+          "line": 13,
+          "column": 135,
+          "id": "CS0618",
+          "source": "public static object Snapshot(){var p=D3Controller.instace;var a=D3GameAttribute.gameAttribute;var g=D3GUIManager.instance;var screen=Object.FindFirstObjectByType<SantaEndless.UI.SantaScreen>();return new{utc=DateTime.UtcNow.ToString(\"o\"),scene=SceneManager.GetActiveScene().path,frame=Time.frameCount,time=Time.time,width=Screen.width,height=Screen.height,player=p?new{entity=p.GetEntityId().ToString(),x=p.transform.position.x,y=p.transform.position.y,z=p.transform.position.z,p.IsHoverboard,p.isSprint,p.IsSpecial,p.isRoll,p.timeMagnet,p.IsImmortality,p.EnableControl}:null,game=a?new{a.distance,a.coin,a.speed,a.starterSpeed,a.ScoreToWin,a.UseRandomScore,a.UseSpecificScore,a.MinScoreToWin,a.MaxScoreToWin,a.pause,a.life,a.lifeSave,a.isPlaying}:null,ui=g?new{ready=!g.AutoRun,pause=g.santaUI?g.santaUI.CurrentPanel==\"PausePanel\":g.PauseGui.activeInHierarchy,loss=g.santaUI?g.santaUI.CurrentPanel==\"FailPanel\":g.GameOverGui.activeInHierarchy,win=g.santaUI?g.santaUI.CurrentPanel==\"CompletePanel\":g.WinGameGui.activeInHierarchy,best=g.santaUI?g.santaUI.CurrentPanel==\"ExistingFeedback\":g.BestScoreGUI.activeInHierarchy}:null,modern=screen?new{screen.CurrentPanel,screen.Ready,SantaEndless.UI.SantaFlow.Busy,scenes=SceneManager.sceneCount}:null};}"
+        }
+      ],
+      "compileMs": 3813,
+      "executeMs": 7724,
+      "assemblyName": "PipelineRunScript_InitialTrial.generated_39b25981ec4e48e1beda2ca875da6dd8"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "D:\\Projects\\SheruKiAseiTesi"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -5,6 +5,8 @@ using UnityEngine.UI;
 public class D3HeroController : MonoBehaviour
 {
     
+    // Santa UI presentation bridge. Native Buy methods remain the transaction authority.
+    public SantaEndless.UI.SantaMainUI santaUI;
     public Text PriceTextSprintTime;
     public Slider ScrollbarAddTimeSprintTime;
     public TextMeshProUGUI TextAddTimeSprintTime;
@@ -51,11 +53,15 @@ public class D3HeroController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        if (santaUI) return;
+
         UpdateText();
     }
 
     public void UpdateText()
     {
+        if (santaUI) { santaUI.RefreshUpgrades(); return; }
+
         for (int i = 0; ShopContoller.ListItemShop.Count > i; i++)
         {
             if (ShopContoller.ListItemShop[i].TypeItem == D3ItemShop.TypeItemShop.Character)

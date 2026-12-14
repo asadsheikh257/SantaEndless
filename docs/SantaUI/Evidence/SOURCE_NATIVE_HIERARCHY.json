@@ -1,0 +1,4503 @@
+[
+  {
+    "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+    "roots": [
+      {
+        "name": "3DRunnerTitleScene",
+        "children": [
+          {
+            "path": "3DRunnerTitleScene",
+            "components": [
+              "Transform",
+              "D3TitleScene"
+            ]
+          },
+          {
+            "path": "GameSingleton",
+            "components": [
+              "Transform",
+              "D3GameAttribute"
+            ]
+          },
+          {
+            "path": "MainCamera",
+            "components": [
+              "Transform",
+              "Camera",
+              "FlareLayer",
+              "AudioListener"
+            ]
+          },
+          {
+            "path": "PlayerView",
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "path": "Camera",
+            "components": [
+              "Transform",
+              "Camera",
+              "SantaPreviewCamera"
+            ]
+          },
+          {
+            "path": "TitleController",
+            "components": [
+              "Transform",
+              "D3TitleCharacter"
+            ]
+          },
+          {
+            "path": "Shop Manager",
+            "components": [
+              "Transform",
+              "D3ShopCharacter"
+            ]
+          },
+          {
+            "path": "SoundManager",
+            "components": [
+              "Transform",
+              "AudioSource",
+              "D3SoundManager"
+            ]
+          },
+          {
+            "path": "AudioSourceSFX",
+            "components": [
+              "Transform",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "Monetization Manager",
+            "components": [
+              "Transform",
+              "D3ADSManager"
+            ]
+          },
+          {
+            "path": "Canvas GUI",
+            "components": [
+              "RectTransform",
+              "Canvas",
+              "CanvasScaler",
+              "GraphicRaycaster"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TopReservedContent90",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "TitleGUI",
+            "components": [
+              "RectTransform",
+              "Animator"
+            ]
+          },
+          {
+            "path": "Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BestText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "bgBestText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ScoreBest",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonPlay",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonHero",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonShop",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonSettings",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Denvzla",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonDEMO",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button",
+              "DemoGotoScene"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "InfoVer. (1)",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Settings",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "SettingsText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MusicText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SliderMusic",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Handle Slide Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "SoundText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SliderSound",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Handle Slide Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonOK",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Shop",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ShopText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "NonConsumableIPanel",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "ContentNonConsumable",
+            "components": [
+              "RectTransform",
+              "ContentSizeFitter",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "TemplateListNonConsumableItems",
+            "components": [
+              "RectTransform",
+              "D3ListItemShop"
+            ]
+          },
+          {
+            "path": "Banner",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Descrip",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Center",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Name",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "TopButton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "ButtonCharater",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonHoverBoard",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonItems",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "TemplateListShopItemHero",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "D3ListItemShop"
+            ]
+          },
+          {
+            "path": "Descrip",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Center",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Statistics",
+            "components": [
+              "RectTransform",
+              "VerticalLayoutGroup"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "SprintTime",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "SpecialTime",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "MultiplyTime",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "MagnetTime",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "ShieldTime",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "HeroPanel",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Scrollbar",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Scrollbar"
+            ]
+          },
+          {
+            "path": "Sliding Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "ContentHero",
+            "components": [
+              "RectTransform",
+              "ContentSizeFitter",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "HoverBoardPanel",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Scrollbar",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Scrollbar"
+            ]
+          },
+          {
+            "path": "Sliding Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "ContentHoverBoard",
+            "components": [
+              "RectTransform",
+              "ContentSizeFitter",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "ItemsBoardPanel",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Scrollbar",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Scrollbar"
+            ]
+          },
+          {
+            "path": "Sliding Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "ContentItems",
+            "components": [
+              "RectTransform",
+              "ContentSizeFitter",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Hero",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator",
+              "D3HeroController"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Label",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "WinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Center",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "Statistics",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "Content",
+            "components": [
+              "RectTransform",
+              "VerticalLayoutGroup"
+            ]
+          },
+          {
+            "path": "SprintTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SpecialTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MultiplyTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MagnetTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ShieldTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Scrollbar Vertical",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Scrollbar"
+            ]
+          },
+          {
+            "path": "Sliding Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonExit",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "WindowNoLife",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator"
+            ]
+          },
+          {
+            "path": "Bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonADSLife",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "ImageADS",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonADSHover",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "ImageADS",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonADSCoin",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "ImageADS",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonShop",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "RewardWindow",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator",
+              "D3RewardWindow"
+            ]
+          },
+          {
+            "path": "Bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ShowReward",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextObject",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "TotalCOIN",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TotalLIFE",
+            "components": [
+              "RectTransform",
+              "Button"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ImageADD",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TotalHoverBoard",
+            "components": [
+              "RectTransform",
+              "Button"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ImageADD",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "EventSystem",
+            "components": [
+              "Transform",
+              "EventSystem",
+              "StandaloneInputModule"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+    "roots": [
+      {
+        "name": "3DRunnerGameScene",
+        "children": [
+          {
+            "path": "3DRunnerGameScene",
+            "components": [
+              "Transform",
+              "D3RunnerGame"
+            ]
+          },
+          {
+            "path": "Directional Light",
+            "components": [
+              "Transform",
+              "Light"
+            ]
+          },
+          {
+            "path": "GameSingleton",
+            "components": [
+              "Transform",
+              "D3GameAttribute"
+            ]
+          },
+          {
+            "path": "GameController",
+            "components": [
+              "Transform",
+              "D3GameController",
+              "D3CalOnGUI"
+            ]
+          },
+          {
+            "path": "CurvedWorld",
+            "components": [
+              "Transform",
+              "D3WorldCurver"
+            ]
+          },
+          {
+            "path": "Main Camera",
+            "components": [
+              "Transform",
+              "Camera",
+              "FlareLayer",
+              "AudioListener",
+              "D3CameraFollow",
+              "D3SetFPS"
+            ]
+          },
+          {
+            "path": "PlayerView",
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "path": "Camera",
+            "components": [
+              "Transform",
+              "Camera",
+              "SantaPreviewCamera"
+            ]
+          },
+          {
+            "path": "SoundManager",
+            "components": [
+              "Transform",
+              "D3SoundManager",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "AudioSourceSFX",
+            "components": [
+              "Transform",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "PatternSystemManager",
+            "components": [
+              "Transform",
+              "D3PatternSystem"
+            ]
+          },
+          {
+            "path": "Monetization Manager",
+            "components": [
+              "Transform",
+              "D3ADSManager"
+            ]
+          },
+          {
+            "path": "EventSystem",
+            "components": [
+              "Transform",
+              "EventSystem",
+              "StandaloneInputModule"
+            ]
+          },
+          {
+            "path": "GUI_Manager",
+            "components": [
+              "Transform",
+              "D3GUIManager"
+            ]
+          },
+          {
+            "path": "Canvas",
+            "components": [
+              "RectTransform",
+              "Canvas",
+              "CanvasScaler",
+              "GraphicRaycaster"
+            ]
+          },
+          {
+            "path": "Loading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "SliderBar",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "TopReservedContent90",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "In-Game",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator"
+            ]
+          },
+          {
+            "path": "CoinCollect",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "CoinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "AddImg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "bgDistance",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "DistanceText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "LevelText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Start(1)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(1)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "Start(2)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(2)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "Start(3)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(3)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator",
+              "AudioSource"
+            ]
+          },
+          {
+            "path": "PauseButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Item-DoubleJump",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-DoubleJump",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Item-Sprint",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-Sprint",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Item-Magnet",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-Magnet",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Item-Multiply",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-Multiply",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Item-Shield",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-Shield",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Item-Special",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Item-Special",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "HoverBoardButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "CantHoverBoard",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "PanelBestScore",
+            "components": [
+              "RectTransform",
+              "Animator",
+              "D3PanelBestScore"
+            ]
+          },
+          {
+            "path": "Content",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "TextCountBestScore",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "PanelRewardAds",
+            "components": [
+              "RectTransform",
+              "D3PanelRewardADS",
+              "Animator"
+            ]
+          },
+          {
+            "path": "ContentButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextReward",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "ImageReward",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ImgInfoTouch",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Pause",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "PauseText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "PauseLevelText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "Text(Do not remove any)",
+            "components": [
+              "RectTransform",
+              "VerticalLayoutGroup"
+            ]
+          },
+          {
+            "path": "PauseScoreText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "PauseTextToWin",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "PauseBestScore",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "ButtonResume",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonHero",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonRestart",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonSettings",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonExit",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "GameOver",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "GameOverText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "GameLevelText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "Text(Do not remove any)",
+            "components": [
+              "RectTransform",
+              "VerticalLayoutGroup"
+            ]
+          },
+          {
+            "path": "GameOverScoreText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "GameOverToWinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "GameOverBestScoreText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "Info",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "ButtonSumExit",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonrRevival",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "WinGame",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Label",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "WinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "WinLevelText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Start(1)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(1)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "Start(2)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(2)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "Start(3)OFF",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Start(3)ON",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "Distance",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "BestDistance",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "CoinCollect",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "AddImg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "CoinCollect",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "Buttons",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "ButtonNewLevel",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonExit",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Hero",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Label",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "WinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Center",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "Statistics",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Scroll View",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "ScrollRect"
+            ]
+          },
+          {
+            "path": "Viewport",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Mask"
+            ]
+          },
+          {
+            "path": "Content",
+            "components": [
+              "RectTransform",
+              "VerticalLayoutGroup"
+            ]
+          },
+          {
+            "path": "SprintTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SpecialTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MultiplyTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MagnetTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ShieldTime",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextTitle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Slider",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Fill Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Fill",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextAdd",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "TextMeshProUGUI"
+            ]
+          },
+          {
+            "path": "Botton",
+            "components": [
+              "RectTransform",
+              "HorizontalLayoutGroup"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Price",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Button",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "TextButton",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Scrollbar Vertical",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Scrollbar"
+            ]
+          },
+          {
+            "path": "Sliding Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonExit",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Settings",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "SettingsText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "MusicText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SliderMusic",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Handle Slide Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "SoundText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "SliderSound",
+            "components": [
+              "RectTransform",
+              "Slider"
+            ]
+          },
+          {
+            "path": "Background",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Handle Slide Area",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "Handle",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "ButtonOK",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "BestScore",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "FullBleedGraphic",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "D3ImageRotate"
+            ]
+          },
+          {
+            "path": "BGLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Label",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "WinText",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "ButtonClose",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Button"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "BestScore",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text",
+              "Shadow"
+            ]
+          },
+          {
+            "path": "RawImage",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "RawImage",
+              "SantaPreviewLayout"
+            ]
+          },
+          {
+            "path": "TotalCOIN",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TotalLIFE",
+            "components": [
+              "RectTransform"
+            ]
+          },
+          {
+            "path": "bg",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "RewardWindow",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Animator",
+              "D3RewardWindow"
+            ]
+          },
+          {
+            "path": "Popup",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Text Title",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Text Reward",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "PanelFade",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "Image",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image",
+              "Animator"
+            ]
+          },
+          {
+            "path": "BG",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Image"
+            ]
+          },
+          {
+            "path": "TextLoading",
+            "components": [
+              "RectTransform",
+              "CanvasRenderer",
+              "Text"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

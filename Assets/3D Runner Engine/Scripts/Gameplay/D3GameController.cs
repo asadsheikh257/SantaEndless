@@ -52,10 +52,11 @@ public class D3GameController : MonoBehaviour {
 		}
 	}
 	
+	// Santa UI presentation bridge: its loader observes pool readiness; legacy references remain optional.
 	//Loading method
 	IEnumerator WaitLoading(){
 		while(patSysm.loadingComplete == false){
-			if(D3GUIManager.instance !=null)
+			if(D3GUIManager.instance !=null && !D3GUIManager.instance.santaUI)
             {
 				percentCount = Mathf.Lerp(percentCount, patSysm.loadingPercent, 5 * Time.deltaTime);
 				D3GUIManager.instance.BGLoading.SetActive(true);
@@ -72,7 +73,7 @@ public class D3GameController : MonoBehaviour {
 			yield return 0;	
 		}
 		StartCoroutine(InitPlayer());
-		if (D3GUIManager.instance != null)
+		if (D3GUIManager.instance != null && D3GUIManager.instance.BGLoading)
 			D3GUIManager.instance.BGLoading.SetActive(false);
 	}
 	

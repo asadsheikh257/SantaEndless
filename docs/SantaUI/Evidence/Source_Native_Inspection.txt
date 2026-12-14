@@ -1,0 +1,6 @@
+error: RUNTIME_EXCEPTION: Runtime Error. ArgumentException: Scene file not found: 'Assets/3D Runner Engine/DemoInfinityRunner/TitleInfintyRunner.unity'.
+  at (wrapper managed-to-native) UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,bool,UnityEngine.SceneManagement.Scene&)
+  at UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene (System.String scenePath, System.Boolean allocateSceneCullingMask) [0x0002a] in <f55519412ee942b8895d185c6d279cf0>:0 
+  at UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene (System.String scenePath) [0x00000] in <f55519412ee942b8895d185c6d279cf0>:0 
+  at Script+<<Initialize>>d__0.MoveNext () [0x0006a] in eval.cs:4 
+  at Unity.Pipeline.Compilation.EvalCodeCompiler.Run (Unity.Pipeline.Compilation.CompilationResult compilation, System.Boolean dryRun, System.Diagnostics.Stopwatch stopwatch, Unity.Pipeline.Telemetry.EvalAnalyticsDetails details) [0x00117] in .\Library\PackageCache\com.unity.pipeline@c0af79690db1\Runtime\Compilation\EvalCodeCompiler.cs:129 

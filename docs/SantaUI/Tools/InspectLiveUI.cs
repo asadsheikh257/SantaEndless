@@ -1,0 +1,4 @@
+using System.Linq; using UnityEngine; using UnityEditor; using UnityEngine.UI;
+var ui=Object.FindAnyObjectByType<SantaEndless.UI.SantaMainUI>();
+return Newtonsoft.Json.JsonConvert.SerializeObject(new{rects=ui.GetComponentsInChildren<Image>(true).Where(i=>i.transform.IsChildOf(ui.Panel("HomePanel").transform)).Select(i=>new{path=AnimationUtility.CalculateTransformPath(i.transform,ui.transform),rect=i.rectTransform.rect.ToString(),scale=i.transform.lossyScale.ToString(),anchors=i.rectTransform.anchorMin.ToString()+"/"+i.rectTransform.anchorMax.ToString(),sprite=i.sprite?i.sprite.name:"none",border=i.sprite?i.sprite.border.ToString():"",type=i.type.ToString()}).ToArray(),cameras=ui.previewRoot.GetComponentsInChildren<Camera>(true).Select(cam=>new{cam.name,cam.enabled,texture=AssetDatabase.GetAssetPath(cam.targetTexture),cam.fieldOfView,pos=cam.transform.position.ToString()}).ToArray()});
+

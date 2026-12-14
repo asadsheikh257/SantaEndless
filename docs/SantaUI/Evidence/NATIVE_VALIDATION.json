@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "sprites": 72,
+  "atlases": 5,
+  "loaders": [
+    {
+      "path": "Assets/SantaUI/Prefabs/InitialLoadingPanel.prefab",
+      "guid": "bd9515c13a99a754799d8ecb246edd02",
+      "minimumDuration": 1.5
+    },
+    {
+      "path": "Assets/SantaUI/Resources/SantaUI/TransitionLoadingPanel.prefab",
+      "guid": "ecb717a7a6fc16548834312927995b74",
+      "minimumDuration": 0.75
+    }
+  ],
+  "fonts": [
+    "Santa_Display",
+    "Santa_Body"
+  ],
+  "requiredGlyphs": 99,
+  "scenes": [
+    {
+      "path": "Assets/SantaUI/Scenes/LoadingScene.unity",
+      "dependencies": 31,
+      "rootCount": 3
+    },
+    {
+      "path": "Assets/SantaUI/Scenes/MainScene.unity",
+      "dependencies": 611,
+      "rootCount": 9
+    },
+    {
+      "path": "Assets/SantaUI/Scenes/GameScene.unity",
+      "dependencies": 97,
+      "rootCount": 3
+    }
+  ],
+  "atlasOwnership": [
+    {
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_boards.spriteatlasv2",
+      "spriteCount": 10,
+      "packables": [
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(0).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(1).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(2).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(3).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(4).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(5).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(6).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(7).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(8).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(9).png"
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_brand.spriteatlasv2",
+      "spriteCount": 3,
+      "packables": [
+        "Assets/SantaUI/Art/Sprites/brand/icon_victory_laurel.png",
+        "Assets/SantaUI/Art/Sprites/brand/logo_full.png",
+        "Assets/SantaUI/Art/Sprites/brand/branding_top.png"
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_core.spriteatlasv2",
+      "spriteCount": 17,
+      "packables": [
+        "Assets/SantaUI/Art/Sprites/core/panel_base.png",
+        "Assets/SantaUI/Art/Sprites/core/title_banner.png",
+        "Assets/SantaUI/Art/Sprites/core/button_primary.png",
+        "Assets/SantaUI/Art/Sprites/core/button_secondary.png",
+        "Assets/SantaUI/Art/Sprites/core/button_square.png",
+        "Assets/SantaUI/Art/Sprites/core/wallet_pill.png",
+        "Assets/SantaUI/Art/Sprites/core/card_inset.png",
+        "Assets/SantaUI/Art/Sprites/core/portrait_selected_border.png",
+        "Assets/SantaUI/Art/Sprites/core/progress_track.png",
+        "Assets/SantaUI/Art/Sprites/core/progress_fill.png",
+        "Assets/SantaUI/Art/Sprites/core/slider_track.png",
+        "Assets/SantaUI/Art/Sprites/core/control_thumb.png",
+        "Assets/SantaUI/Art/Sprites/core/toggle_track_on.png",
+        "Assets/SantaUI/Art/Sprites/core/toggle_track_off.png",
+        "Assets/SantaUI/Art/Sprites/core/level_segment_on.png",
+        "Assets/SantaUI/Art/Sprites/core/level_segment_off.png",
+        "Assets/SantaUI/Art/Sprites/core/solid_white.png"
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_icons.spriteatlasv2",
+      "spriteCount": 34,
+      "packables": [
+        "Assets/SantaUI/Art/Sprites/icons/icon_play.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_pause.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_replay.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_home.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_settings.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_back.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_chevron_right.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_close.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_plus.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_check.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_lock.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_upgrades.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_video.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_trophy.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_distance.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_exit.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_coin.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_coin_stack.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_heart.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_heart_pack.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_hoverboard.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_board_pack.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_magnet.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_shield.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_jetpack.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_sprint.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_music.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_sfx.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_multiplier.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_santa_portrait.png",
+        "Assets/SantaUI/Art/Sprites/icons/icon_shop_bag.png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_StarGrade_l_Off.png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_StarGrade_l_On.png",
+        "Assets/3D Runner Engine/Resources/Img/D3DoubleJump.png"
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_roster.spriteatlasv2",
+      "spriteCount": 8,
+      "packables": [
+        "Assets/Runner/Characters/Santa/SantaPortrait.png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(2).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(3).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(4).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(5).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(6).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(7).png",
+        "Assets/3D Runner Engine/Demo Assets/New Gui/Player(8).psd"
+      ]
+    }
+  ]
+}

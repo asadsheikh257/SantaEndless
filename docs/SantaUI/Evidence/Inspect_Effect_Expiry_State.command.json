@@ -1,0 +1,12 @@
+{
+  "exitCode": 0,
+  "sourceSha256": null,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "return Newtonsoft.Json.JsonConvert.SerializeObject(new { D3Controller.instace.EnableControl,D3Controller.instace.ColActivate,D3Controller.instace.isSprint,D3Controller.instace.IsSpecial,D3Controller.instace.ControlSpecial,position=D3Controller.instace.transform.position.ToString(),D3GameAttribute.gameAttribute.pause,D3GameAttribute.gameAttribute.life,panel=UnityEngine.Object.FindAnyObjectByType<SantaEndless.UI.SantaGameUI>().CurrentPanel });"
+  ],
+  "utc": "2026-12-14T12:06:44.1650389Z",
+  "output": "Inspect_Effect_Expiry_State.json"
+}

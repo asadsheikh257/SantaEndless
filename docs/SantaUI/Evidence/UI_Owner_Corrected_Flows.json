@@ -1,0 +1,88 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script run",
+    "parameters": {
+      "file": "docs/SantaUI/Tools/UiChecks.retry.generated.cs",
+      "entry": "UiChecks.SmokeGame"
+    },
+    "result": {
+      "result": {
+        "state": {
+          "utc": "2026-12-14T11:47:56.7567234Z",
+          "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+          "frame": 4479,
+          "time": 25.366766,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "178838:256",
+            "x": 0,
+            "y": 0.03000009,
+            "z": 47.2834549,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 15.1664839,
+            "coin": 0,
+            "speed": 7,
+            "starterSpeed": 7,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1,
+            "lifeSave": 30,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          },
+          "modern": {
+            "CurrentPanel": "GameplayHUD",
+            "Ready": true,
+            "Busy": false,
+            "scenes": 1
+          }
+        },
+        "log": [
+          "handoff LoadingScene -> MainScene route=Home elapsed=6.042 min=1.500 ready=True scenes=1 panel=HomePanel input=UIInput",
+          "handoff MainScene -> GameScene route=Infinity elapsed=3.392 min=0.750 ready=True scenes=1 panel=GameplayHUD input=UIInput"
+        ]
+      },
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "message": "'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'",
+          "line": 13,
+          "column": 135,
+          "id": "CS0618",
+          "source": "public static object Snapshot(){var p=D3Controller.instace;var a=D3GameAttribute.gameAttribute;var g=D3GUIManager.instance;var screen=Object.FindFirstObjectByType<SantaEndless.UI.SantaScreen>();return new{utc=DateTime.UtcNow.ToString(\"o\"),scene=SceneManager.GetActiveScene().path,frame=Time.frameCount,time=Time.time,width=Screen.width,height=Screen.height,player=p?new{entity=p.GetEntityId().ToString(),x=p.transform.position.x,y=p.transform.position.y,z=p.transform.position.z,p.IsHoverboard,p.isSprint,p.IsSpecial,p.isRoll,p.timeMagnet,p.IsImmortality,p.EnableControl}:null,game=a?new{a.distance,a.coin,a.speed,a.starterSpeed,a.ScoreToWin,a.UseRandomScore,a.UseSpecificScore,a.MinScoreToWin,a.MaxScoreToWin,a.pause,a.life,a.lifeSave,a.isPlaying}:null,ui=g?new{ready=!g.AutoRun,pause=g.santaUI?g.santaUI.CurrentPanel==\"PausePanel\":g.PauseGui.activeInHierarchy,loss=g.santaUI?g.santaUI.CurrentPanel==\"FailPanel\":g.GameOverGui.activeInHierarchy,win=g.santaUI?g.santaUI.CurrentPanel==\"CompletePanel\":g.WinGameGui.activeInHierarchy,best=g.santaUI?g.santaUI.CurrentPanel==\"ExistingFeedback\":g.BestScoreGUI.activeInHierarchy}:null,modern=screen?new{screen.CurrentPanel,screen.Ready,SantaEndless.UI.SantaFlow.Busy,scenes=SceneManager.sceneCount}:null};}"
+        }
+      ],
+      "compileMs": 3592,
+      "executeMs": 31146,
+      "assemblyName": "PipelineRunScript_UiChecks.retry.generated_bf6a355364b646cd81d25c72f78200ec"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "D:\\Projects\\SheruKiAseiTesi"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

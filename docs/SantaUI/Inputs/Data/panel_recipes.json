@@ -1,0 +1,733 @@
+{
+  "status": "implementation mapping, not saved native panels",
+  "referenceResolution": [
+    720,
+    1280
+  ],
+  "panels": [
+    {
+      "name": "InitialLoadingPanel",
+      "scenes": [
+        "LoadingScene"
+      ],
+      "sharedControls": [
+        "solid_white"
+      ],
+      "sprites": [
+        "branding_top",
+        "logo_full",
+        "progress_track",
+        "progress_fill"
+      ],
+      "largeArt": [
+        "background_snow_street",
+        "hero_santa"
+      ],
+      "liveLabels": [
+        "Loading label",
+        "real progress",
+        "Inspector minimum duration"
+      ],
+      "states": [
+        "cold entry only",
+        "duration AND destination readiness",
+        "no plugins"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "TransitionLoadingPanel",
+      "scenes": [
+        "MainScene",
+        "GameScene"
+      ],
+      "sharedControls": [
+        "solid_white"
+      ],
+      "sprites": [
+        "branding_top",
+        "logo_full",
+        "progress_track",
+        "progress_fill"
+      ],
+      "largeArt": [
+        "background_snow_street",
+        "hero_santa"
+      ],
+      "liveLabels": [
+        "Loading label",
+        "real progress",
+        "independent Inspector minimum duration"
+      ],
+      "states": [
+        "shared secondary prefab",
+        "start/retry/next/home",
+        "no duplicate transition"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "HomePanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "logo_full",
+        "branding_top",
+        "wallet_pill",
+        "icon_coin",
+        "icon_heart",
+        "icon_plus",
+        "icon_settings",
+        "icon_trophy",
+        "icon_star_on",
+        "icon_play",
+        "icon_santa_portrait",
+        "icon_shop_bag",
+        "icon_upgrades",
+        "icon_chevron_right"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "bank coins",
+        "saved Life",
+        "best distance",
+        "selected mode"
+      ],
+      "states": [
+        "coin wallet has NO plus",
+        "Life plus opens existing top-up",
+        "Levels shortcut",
+        "explicit Play required"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "CharacterSelectionPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "wallet_pill",
+        "icon_coin",
+        "icon_chevron_right",
+        "portrait_selected_border",
+        "icon_lock",
+        "icon_check",
+        "portrait_character_0",
+        "portrait_character_1",
+        "portrait_character_2",
+        "portrait_character_3",
+        "portrait_character_4",
+        "portrait_character_5",
+        "portrait_character_6",
+        "portrait_character_7"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "8 actual names and prices",
+        "ownership",
+        "browsed vs selected",
+        "localized store price if ready"
+      ],
+      "states": [
+        "horizontal scroll: 4 cards visible at 720x1280",
+        "free claim differs from already owned",
+        "do not buy on browse",
+        "IAP unavailable safely"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "ShopPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_heart",
+        "icon_heart_pack",
+        "icon_hoverboard",
+        "icon_coin",
+        "icon_shop_bag"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "catalog names/prices/quantities",
+        "actual store readiness",
+        "inventory uses"
+      ],
+      "states": [
+        "board use: 1 for 2000",
+        "Life: 3 for 2000",
+        "existing free Life: 1 for 0 through original eligibility",
+        "no Coins tab or new packs"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "BoardSelectionPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "portrait_selected_border",
+        "icon_lock",
+        "icon_check",
+        "portrait_board_0",
+        "portrait_board_1",
+        "portrait_board_2",
+        "portrait_board_3",
+        "portrait_board_4",
+        "portrait_board_5",
+        "portrait_board_6",
+        "portrait_board_7",
+        "portrait_board_8",
+        "portrait_board_9"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "all 10 names and unlock rows",
+        "owned/selected",
+        "store status"
+      ],
+      "states": [
+        "appearance ownership differs from consumable uses",
+        "no new board cosmetics"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "UpgradesPanel",
+      "scenes": [
+        "MainScene",
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_sprint",
+        "icon_jetpack",
+        "icon_multiplier",
+        "icon_magnet",
+        "icon_shield",
+        "icon_coin",
+        "progress_track",
+        "progress_fill"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "five per-character bonuses",
+        "next cost",
+        "real cap",
+        "multiplier strength"
+      ],
+      "states": [
+        "shared prefab",
+        "5 upgrade types does not mean 5 levels",
+        "game caller remains paused",
+        "existing transaction only once"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "SettingsPanel",
+      "scenes": [
+        "MainScene",
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_music",
+        "icon_sfx",
+        "slider_track",
+        "progress_fill",
+        "control_thumb"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "Music",
+        "SFX",
+        "two live values",
+        "Done"
+      ],
+      "states": [
+        "no vibration",
+        "use existing persistence",
+        "return to caller",
+        "game caller remains paused"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "ModeSelectionPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_play",
+        "icon_check",
+        "icon_chevron_right"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "Endless",
+        "No Chaser",
+        "Levels",
+        "selected mode"
+      ],
+      "states": [
+        "map Infinity, NoEnemy, Levels",
+        "selection does not start a run"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "LevelSelectionPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_star_on",
+        "icon_star_off",
+        "icon_lock",
+        "icon_check"
+      ],
+      "largeArt": [
+        "background_snow_street"
+      ],
+      "liveLabels": [
+        "3 actual levels",
+        "real lock/rating/target data"
+      ],
+      "states": [
+        "preserve all 3 configured worlds",
+        "no invented level count",
+        "selection does not cold-start a run"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "GetLivesPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_heart",
+        "icon_heart_pack",
+        "icon_coin"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "actual offers",
+        "balance",
+        "availability",
+        "no-Life context"
+      ],
+      "states": [
+        "reuse Shop offer component",
+        "no regeneration timer",
+        "do not expose disabled rewarded service"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "GetBoardUsesPanel",
+      "scenes": [
+        "MainScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_hoverboard",
+        "icon_coin"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "uses balance",
+        "actual consumable row"
+      ],
+      "states": [
+        "same Shop row",
+        "do not sell cosmetic as consumable"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "GameplayHUD",
+      "scenes": [
+        "GameScene"
+      ],
+      "sharedControls": [
+        "solid_white"
+      ],
+      "sprites": [
+        "wallet_pill",
+        "icon_coin",
+        "icon_heart",
+        "icon_pause",
+        "icon_distance",
+        "icon_hoverboard",
+        "icon_magnet",
+        "icon_double_jump",
+        "icon_multiplier",
+        "icon_shield",
+        "icon_sprint",
+        "icon_jetpack",
+        "icon_star_on",
+        "icon_star_off",
+        "progress_track",
+        "progress_fill"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "run distance",
+        "bank vs run coins",
+        "saved Life vs run health",
+        "board uses",
+        "six effect timers",
+        "finite targets/stars"
+      ],
+      "states": [
+        "world stays visible",
+        "no extra background sprite",
+        "manual Ready state only for Infinity",
+        "HUD hidden under content panels"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "PausePanel",
+      "scenes": [
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_play",
+        "icon_replay",
+        "icon_home",
+        "icon_settings",
+        "icon_upgrades"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "Resume",
+        "Restart",
+        "Home",
+        "Settings",
+        "Hero / Upgrades"
+      ],
+      "states": [
+        "pause gameplay/input",
+        "caller-aware shared Settings and Upgrades",
+        "no app-quit feature"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "FailPanel",
+      "scenes": [
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_replay",
+        "icon_home",
+        "icon_heart",
+        "icon_trophy",
+        "icon_coin",
+        "icon_distance"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "real distance/coins/fresh best",
+        "actual revive cost and eligibility"
+      ],
+      "states": [
+        "single transaction per action",
+        "invalid revive unavailable",
+        "Retry and Home use secondary loader"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "CompletePanel",
+      "scenes": [
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_star_on",
+        "icon_star_off",
+        "icon_victory_laurel",
+        "icon_chevron_right",
+        "icon_replay",
+        "icon_home",
+        "icon_coin",
+        "icon_trophy"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "level number",
+        "earned rating",
+        "coins/distance",
+        "Next availability"
+      ],
+      "states": [
+        "finite levels only",
+        "no Next beyond level 3",
+        "no forced endless completion"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    },
+    {
+      "name": "ExistingFeedback",
+      "scenes": [
+        "MainScene",
+        "GameScene"
+      ],
+      "sharedControls": [
+        "panel_base",
+        "title_banner",
+        "button_primary",
+        "button_secondary",
+        "button_square",
+        "card_inset",
+        "solid_white",
+        "icon_back",
+        "icon_close"
+      ],
+      "sprites": [
+        "icon_check",
+        "icon_trophy",
+        "icon_coin",
+        "icon_heart",
+        "icon_hoverboard"
+      ],
+      "largeArt": [],
+      "liveLabels": [
+        "actual reward receipt",
+        "new record / near best",
+        "transaction feedback"
+      ],
+      "states": [
+        "reuse a generic feedback view",
+        "no daily calendar",
+        "disabled video offers hidden"
+      ],
+      "reservedTopReferenceUnits": 90,
+      "titleStyle": "heading",
+      "labelStyle": "body",
+      "primaryActionStyle": "button",
+      "requiresNativeEditorAuthoring": true
+    }
+  ]
+}
