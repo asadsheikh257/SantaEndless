@@ -1,0 +1,1926 @@
+{
+  "asset": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+  "runtime": true,
+  "missingScripts": 0,
+  "configs": [
+    {
+      "path": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+      "type": "D3GUIManager",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "properties": {
+        "m_ObjectHideFlags": 0,
+        "m_CorrespondingSourceObject": "null",
+        "m_PrefabInstance": "null",
+        "m_PrefabAsset": "null",
+        "m_GameObject": "3DRunnerGameScene/GUI_Manager",
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "",
+        "itemStateSet": "array[6]",
+        "itemStateSet.Array": "array[6]",
+        "itemStateSet.Array.size": "ArraySize",
+        "itemStateSet.Array.data[0]": "GroupGUITexture",
+        "itemStateSet.Array.data[0].name": "Item-DoubleJump",
+        "itemStateSet.Array.data[0].itemType": "ItemJump",
+        "itemStateSet.Array.data[0].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-DoubleJump [Image]",
+        "itemStateSet.Array.data[0].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-DoubleJump/Text Item-DoubleJump [Text]",
+        "itemStateSet.Array.data[1]": "GroupGUITexture",
+        "itemStateSet.Array.data[1].name": "Item-Sprint",
+        "itemStateSet.Array.data[1].itemType": "ItemSprint",
+        "itemStateSet.Array.data[1].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Sprint [Image]",
+        "itemStateSet.Array.data[1].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Sprint/Text Item-Sprint [Text]",
+        "itemStateSet.Array.data[2]": "GroupGUITexture",
+        "itemStateSet.Array.data[2].name": "Item-Magnet",
+        "itemStateSet.Array.data[2].itemType": "ItemMagnet",
+        "itemStateSet.Array.data[2].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Magnet [Image]",
+        "itemStateSet.Array.data[2].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Magnet/Text Item-Magnet [Text]",
+        "itemStateSet.Array.data[3]": "GroupGUITexture",
+        "itemStateSet.Array.data[3].name": "Item-Multiply",
+        "itemStateSet.Array.data[3].itemType": "ItemMultiply",
+        "itemStateSet.Array.data[3].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Multiply [Image]",
+        "itemStateSet.Array.data[3].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Multiply/Text Item-Multiply [Text]",
+        "itemStateSet.Array.data[4]": "GroupGUITexture",
+        "itemStateSet.Array.data[4].name": "Item-Shield",
+        "itemStateSet.Array.data[4].itemType": "ItemShield",
+        "itemStateSet.Array.data[4].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Shield [Image]",
+        "itemStateSet.Array.data[4].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Shield/Text Item-Shield [Text]",
+        "itemStateSet.Array.data[5]": "GroupGUITexture",
+        "itemStateSet.Array.data[5].name": "Item-Special",
+        "itemStateSet.Array.data[5].itemType": "ItemSpecial",
+        "itemStateSet.Array.data[5].guiTexture": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Special [Image]",
+        "itemStateSet.Array.data[5].guiText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/Item-Special/Text Item-Special [Text]",
+        "menuButtonSet": "array[6]",
+        "menuButtonSet.Array": "array[6]",
+        "menuButtonSet.Array.size": "ArraySize",
+        "menuButtonSet.Array.data[0]": "GroupGUIButton",
+        "menuButtonSet.Array.data[0].name": "Pause",
+        "menuButtonSet.Array.data[0].buttonType": "pause",
+        "menuButtonSet.Array.data[0].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PauseButton [Button]",
+        "menuButtonSet.Array.data[1]": "GroupGUIButton",
+        "menuButtonSet.Array.data[1].name": "Resume",
+        "menuButtonSet.Array.data[1].buttonType": "resume",
+        "menuButtonSet.Array.data[1].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonResume [Button]",
+        "menuButtonSet.Array.data[2]": "GroupGUIButton",
+        "menuButtonSet.Array.data[2].name": "Exit",
+        "menuButtonSet.Array.data[2].buttonType": "exit",
+        "menuButtonSet.Array.data[2].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonSettings [Button]",
+        "menuButtonSet.Array.data[3]": "GroupGUIButton",
+        "menuButtonSet.Array.data[3].name": "Restart",
+        "menuButtonSet.Array.data[3].buttonType": "restart",
+        "menuButtonSet.Array.data[3].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonRestart [Button]",
+        "menuButtonSet.Array.data[4]": "GroupGUIButton",
+        "menuButtonSet.Array.data[4].name": "SumExit",
+        "menuButtonSet.Array.data[4].buttonType": "sumExit",
+        "menuButtonSet.Array.data[4].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonSumExit [Button]",
+        "menuButtonSet.Array.data[5]": "GroupGUIButton",
+        "menuButtonSet.Array.data[5].name": "SumExit",
+        "menuButtonSet.Array.data[5].buttonType": "sumExit",
+        "menuButtonSet.Array.data[5].button": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonExit [Button]",
+        "PauseGui": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause",
+        "GameOverGui": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver",
+        "InGameGui": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game",
+        "WinGameGui": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame",
+        "CoinTObj": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/TotalCOIN",
+        "LifeTObj": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/TotalLIFE",
+        "SettingsGUI": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings",
+        "BestScoreGUI": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore",
+        "HeroGui": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero",
+        "RewardWindow": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/RewardWindow",
+        "PanelRandomReward": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds",
+        "BestScoreText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore [Text]",
+        "PauseScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseScoreText [Text]",
+        "PauseToWinScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseTextToWin [Text]",
+        "PauseBestScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore [Text]",
+        "GameOverScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverScoreText [Text]",
+        "GameToWinScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverToWinText [Text]",
+        "GameOverBestScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText [Text]",
+        "TextCoinCollect": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/CoinCollect/CoinText [Text]",
+        "Textdistance": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/DistanceText [Text]",
+        "LevelText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/LevelText [Text]",
+        "GameOverLevelText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/GameLevelText [Text]",
+        "WinLevelText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/WinLevelText [Text]",
+        "PauseLevelText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/PauseLevelText [Text]",
+        "WinScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/CoinCollect/CoinCollect [Text]",
+        "WinDistance": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Distance [Text]",
+        "WinTextBestScore": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/BestDistance [Text]",
+        "CoinT": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/TotalCOIN/Text [Text]",
+        "LifeT": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/TotalLIFE/Text [Text]",
+        "TextScore": "Distance: ",
+        "TextToWinInfo": "To Win: ",
+        "TextBestScore": "Best Distance: ",
+        "ButtonToNewLevel": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonNewLevel",
+        "SoundManager": "3DRunnerGameScene/SoundManager [D3SoundManager]",
+        "ButtonRevival": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonrRevival [Button]",
+        "ButtonHoverBoard": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/HoverBoardButton [Button]",
+        "CantHoverBoard": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/HoverBoardButton/CantHoverBoard [Text]",
+        "BGLoading": "3DRunnerGameScene/GUI_Manager/Canvas/Loading",
+        "StartOFF1": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(1)OFF",
+        "StartON1": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(1)OFF/Start(1)ON",
+        "StartOFF2": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(2)OFF",
+        "StartON2": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(2)OFF/Start(2)ON",
+        "StartOFF3": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(3)OFF",
+        "StartON3": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/bgDistance/Start(3)OFF/Start(3)ON",
+        "StartWinON1": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(1)OFF/Start(1)ON",
+        "StartWinON2": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(2)OFF/Start(2)ON",
+        "StartWinON3": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(3)OFF/Start(3)ON",
+        "StartWinOFF1": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(1)OFF",
+        "StartWinOFF2": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(2)OFF",
+        "StartWinOFF3": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Start(3)OFF",
+        "LoadingBar": "3DRunnerGameScene/GUI_Manager/Canvas/Loading/SliderBar [Slider]",
+        "LoadingBarText": "3DRunnerGameScene/GUI_Manager/Canvas/Loading/SliderBar/TextLoading [Text]",
+        "musicVolumeSlider": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/MusicText/SliderMusic [Slider]",
+        "SFXVolumeSlider": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/SoundText/SliderSound [Slider]",
+        "PriceTextSprintTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Botton/Price/Price [Text]",
+        "ScrollbarAddTimeSprintTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Slider [Slider]",
+        "TextAddTimeSprintTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Slider/TextAdd [TextMeshProUGUI]",
+        "ButtonSprintTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Botton/Button [Button]",
+        "ButtonTextSprintTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Botton/Button/TextButton [Text]",
+        "PriceTextSpecialTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Botton/Price/Price [Text]",
+        "ScrollbarAddTimeSpecialTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Slider [Slider]",
+        "TextAddTimeSpecialTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Slider/TextAdd [TextMeshProUGUI]",
+        "ButtonSpecialTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Botton/Button [Button]",
+        "ButtonTextSpecialTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Botton/Button/TextButton [Text]",
+        "PriceTextMultiplyTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Botton/Price/Price [Text]",
+        "ScrollbarAddTimeMultiplyTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Slider [Slider]",
+        "TextAddTimeMultiplyTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Slider/TextAdd [TextMeshProUGUI]",
+        "ButtonMultiplyTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Botton/Button [Button]",
+        "ButtonTextMultiplyTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Botton/Button/TextButton [Text]",
+        "PriceTextMagnetTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Botton/Price/Price [Text]",
+        "ScrollbarAddTimeMagnetTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Slider [Slider]",
+        "TextAddTimeMagnetTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Slider/TextAdd [TextMeshProUGUI]",
+        "ButtonMagnetTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Botton/Button [Button]",
+        "ButtonTextMagnetTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Botton/Button/TextButton [Text]",
+        "PriceTextShieldTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Botton/Price/Price [Text]",
+        "ScrollbarAddTimeShieldTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Slider [Slider]",
+        "TextAddTimeShieldTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Slider/TextAdd [TextMeshProUGUI]",
+        "ButtonShieldTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Botton/Button [Button]",
+        "ButtonTextShieldTime": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Botton/Button/TextButton [Text]",
+        "MultiplyPriceWhenPurchasing": 2,
+        "ImageButtonBuy": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_Red.Png:Btn_MainButton_Red",
+        "ImageButtonNoCoin": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_Blue.Png:Btn_MainButton_Blue",
+        "NamePlayerText": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/WinText [Text]",
+        "BuyText": "UPGRADE",
+        "NOCoinText": "NO COIN",
+        "FinishUpgradeText": "MAX",
+        "PanelFade": "3DRunnerGameScene/GUI_Manager/Canvas/PanelFade",
+        "TimeFade": 0.0,
+        "KeyInput": true,
+        "TouchInput": true,
+        "AutoRun": true,
+        "KeyInputContinueRun": true,
+        "TouchInputContinueRun": true,
+        "KeyCodeContinueRun": "Space",
+        "KeyCodeUP": "W",
+        "KeyCodeLeft": "A",
+        "KeyCodeRight": "D",
+        "KeyCodeDown": "S",
+        "ImgInfoToRun": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/ImgInfoTouch"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/Loading/SliderBar [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "50%"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PauseButton [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "pause",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/HoverBoardButton [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "3"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "ActivateHoverBoard",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds/ContentButton [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "Life +100"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonResume [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "RESUME"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "resume",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "HERO"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OpenHeroWindow",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonRestart [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "RESTART"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "restart",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonSettings [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "SETTINGS"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OpenSettings",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonExit [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "EXIT"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "exit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonSumExit [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "EXIT"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "sumExit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonrRevival [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "SAVE ME"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "ClickOnSaveMeButtonUsingCoin",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonNewLevel [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "NEW LEVEL"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "NewLevel",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonExit [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "MAIN MENU"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "exit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View [ScrollRect]",
+      "type": "ScrollRect",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "200",
+        "UPGRADE",
+        "350",
+        "UPGRADE",
+        "350",
+        "UPGRADE",
+        "450",
+        "UPGRADE",
+        "500",
+        "UPGRADE",
+        "Add Sprint Time:",
+        "0/10",
+        "Add Special Time:",
+        "0/10",
+        "Add Multiply Time:",
+        "0/10",
+        "0/10",
+        "Add Magnet Time:",
+        "Add Shield Time:",
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Slider [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": false,
+      "labels": [
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Botton/Button [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "UPGRADE"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuySprintTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Slider [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": false,
+      "labels": [
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Botton/Button [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "UPGRADE"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuySpecialTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Slider [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": false,
+      "labels": [
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Botton/Button [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "UPGRADE"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyMultiplyTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Slider [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": false,
+      "labels": [
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Botton/Button [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "UPGRADE"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyMagnetTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Slider [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": false,
+      "labels": [
+        "0/10"
+      ],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Botton/Button [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "UPGRADE"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyShieldTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Scrollbar Vertical [Scrollbar]",
+      "type": "Scrollbar",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/ButtonExit [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "EXIT"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseHeroWindow",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/MusicText/SliderMusic [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [
+        {
+          "eventName": "m_OnValueChanged",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OnMusicVolumeSliderUpdated",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/SoundText/SliderSound [Slider]",
+      "type": "Slider",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [
+        {
+          "eventName": "m_OnValueChanged",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OnSFXVolumeSliderUpdated",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/ButtonClose [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseSettingsAndSaveChangues",
+          "mode": 6,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/ButtonOK [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "ACCEPT"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseSettingsAndSaveChangues",
+          "mode": 6,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": true,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/ButtonClose [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "interactable": true,
+      "labels": [],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseWindowBestScore",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    }
+  ],
+  "panels": [
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "Canvas",
+        "CanvasScaler",
+        "GraphicRaycaster"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/Loading",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/Loading/SliderBar/TextLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PauseButton",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "Animator",
+        "D3PanelBestScore"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelBestScore/Content/TextCountBestScore",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "D3PanelRewardADS",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds/ContentButton",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds/ContentButton/TextReward",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PanelRewardAds/ContentButton/ImageReward",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/PauseText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/PauseLevelText",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseScoreText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseTextToWin",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/Text(Do not remove any)/PauseBestScore",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonSettings",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/GameOverText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverScoreText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverToWinText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/Text(Do not remove any)/GameOverBestScoreText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/WinText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/WinLevelText",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/WinText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/TextTitle",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/SettingsText",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/BGLoading",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/WinText",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/BestScore",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text",
+        "Shadow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/RewardWindow",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Animator",
+        "D3RewardWindow"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/RewardWindow/Popup/Text Title",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/RewardWindow/Popup/Text Reward",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/PanelFade",
+      "activeSelf": false,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/PanelFade/TextLoading",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Text"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/PauseButton [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "pause",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/In-Game/HoverBoardButton [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "ActivateHoverBoard",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonResume [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "resume",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonHero [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OpenHeroWindow",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonRestart [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "restart",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonSettings [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OpenSettings",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Pause/BG/ButtonExit [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "exit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonSumExit [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "sumExit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/GameOver/BG/ButtonrRevival [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "ClickOnSaveMeButtonUsingCoin",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonNewLevel [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "NewLevel",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/WinGame/BG/Buttons/ButtonExit [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "exit",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SprintTime/Botton/Button [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuySprintTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/SpecialTime/Botton/Button [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuySpecialTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MultiplyTime/Botton/Button [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyMultiplyTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/MagnetTime/Botton/Button [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyMagnetTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/Center/Statistics/Scroll View/Viewport/Content/ShieldTime/Botton/Button [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "BuyShieldTime",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Hero/BG/ButtonExit [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseHeroWindow",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/MusicText/SliderMusic [Slider]",
+      "type": "Slider",
+      "persistent": [
+        {
+          "eventName": "m_OnValueChanged",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OnMusicVolumeSliderUpdated",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/SoundText/SliderSound [Slider]",
+      "type": "Slider",
+      "persistent": [
+        {
+          "eventName": "m_OnValueChanged",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "OnSFXVolumeSliderUpdated",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/ButtonClose [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseSettingsAndSaveChangues",
+          "mode": 6,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/Settings/BG/Popup/ButtonOK [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseSettingsAndSaveChangues",
+          "mode": 6,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": true,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "3DRunnerGameScene/GUI_Manager/Canvas/TopReservedContent90/BestScore/BG/ButtonClose [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "3DRunnerGameScene/GUI_Manager [D3GUIManager]",
+          "method": "CloseWindowBestScore",
+          "mode": 1,
+          "state": 2,
+          "stringArg": "",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    }
+  ]
+}

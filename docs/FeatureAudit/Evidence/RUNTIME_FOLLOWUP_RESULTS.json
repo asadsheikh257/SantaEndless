@@ -1,0 +1,318 @@
+{
+  "results": [
+    {
+      "id": "TEST-002",
+      "name": "Settings sliders accept and close",
+      "features": "FEAT-030",
+      "method": "Native open/accept clicks; slider.value fixture calls configured UnityEvent",
+      "status": "PASS",
+      "observation": {
+        "before": {
+          "musicVolume": 1.0,
+          "SFXVolume": 1.0
+        },
+        "after": {
+          "musicVolume": 0.37,
+          "SFXVolume": 0.46
+        },
+        "closed": true
+      }
+    },
+    {
+      "id": "TEST-003",
+      "name": "Hero upgrade purchase and max/insufficient states",
+      "features": "FEAT-024;FEAT-025;FEAT-026;FEAT-027;FEAT-028",
+      "method": "Native Hero/upgrade clicks; explicit temporary affordable, insufficient and max preference fixtures",
+      "status": "PASS",
+      "observation": {
+        "purchase": {
+          "before": 0.0,
+          "after": 4.0,
+          "price": 200,
+          "coinDelta": 200,
+          "nextPrice": 400
+        },
+        "insufficient": true,
+        "max": true,
+        "shot": "Evidence/Screenshots/02_Hero.png"
+      }
+    },
+    {
+      "id": "TEST-004",
+      "name": "Virtual shop free life, priced consumable and owned Santa",
+      "features": "FEAT-019;FEAT-020;FEAT-021;FEAT-022",
+      "method": "Native Shop/tab/item clicks; IAP disabled in-memory, virtual-only generation",
+      "status": "PASS",
+      "observation": {
+        "virtualRows": 48,
+        "freeLifeDelta": 1,
+        "boardDelta": 1,
+        "boardPrice": 2000.0,
+        "owned": true,
+        "shot": "Evidence/Screenshots/03_Shop.png"
+      }
+    },
+    {
+      "id": "TEST-010",
+      "name": "Failure/revive accounting with physical obstacle fixture",
+      "features": "FEAT-006;FEAT-009;FEAT-018",
+      "method": "Native gameplay start; existing pooled obstacle placed in running lane; real trigger collision and native Save Me click. No natural-failure claim",
+      "status": "PASS",
+      "observation": {
+        "initial": 5,
+        "failedSaved": 4,
+        "failedCache": 4,
+        "revivedSaved": 3,
+        "revivedCache": 4,
+        "distance": 5.00245,
+        "snapshot": {
+          "utc": "2026-12-14T06:49:54.2762580Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+          "frame": 33441,
+          "time": 209.450256,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "119058:19712",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 32.50356,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": true,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 5.50600863,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 4,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/07_Failure.png"
+      }
+    },
+    {
+      "id": "TEST-011",
+      "name": "Restart twice",
+      "features": "FEAT-008",
+      "method": "Native pause/restart controls, fresh player and zero Ready distance each time",
+      "status": "PASS",
+      "observation": {
+        "observations": [
+          {
+            "utc": "2026-12-14T06:50:01.5352097Z",
+            "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+            "frame": 33807,
+            "time": 215.8564,
+            "width": 720,
+            "height": 1280,
+            "player": {
+              "entity": "117979:21248",
+              "x": 0.0,
+              "y": 0.0,
+              "z": 32.0,
+              "IsHoverboard": false,
+              "isSprint": false,
+              "IsSpecial": false,
+              "isRoll": false,
+              "timeMagnet": 0.0,
+              "IsImmortality": false,
+              "EnableControl": true
+            },
+            "game": {
+              "distance": 0.0,
+              "coin": 0.0,
+              "speed": 7.0,
+              "starterSpeed": 7.0,
+              "ScoreToWin": 0,
+              "UseRandomScore": false,
+              "UseSpecificScore": false,
+              "MinScoreToWin": 300,
+              "MaxScoreToWin": 600,
+              "pause": true,
+              "life": 1.0,
+              "lifeSave": 3,
+              "isPlaying": true
+            },
+            "ui": {
+              "ready": true,
+              "pause": false,
+              "loss": false,
+              "win": false,
+              "best": false
+            }
+          },
+          {
+            "utc": "2026-12-14T06:50:06.0135748Z",
+            "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+            "frame": 34042,
+            "time": 219.895432,
+            "width": 720,
+            "height": 1280,
+            "player": {
+              "entity": "119956:21760",
+              "x": 0.0,
+              "y": 0.0,
+              "z": 32.0,
+              "IsHoverboard": false,
+              "isSprint": false,
+              "IsSpecial": false,
+              "isRoll": false,
+              "timeMagnet": 0.0,
+              "IsImmortality": false,
+              "EnableControl": true
+            },
+            "game": {
+              "distance": 0.0,
+              "coin": 0.0,
+              "speed": 7.0,
+              "starterSpeed": 7.0,
+              "ScoreToWin": 0,
+              "UseRandomScore": false,
+              "UseSpecificScore": false,
+              "MinScoreToWin": 300,
+              "MaxScoreToWin": 600,
+              "pause": true,
+              "life": 1.0,
+              "lifeSave": 3,
+              "isPlaying": true
+            },
+            "ui": {
+              "ready": true,
+              "pause": false,
+              "loss": false,
+              "win": false,
+              "best": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "TEST-018",
+      "name": "First-time title lives and no-life saved-state refresh",
+      "features": "FEAT-018;FEAT-031",
+      "method": "Isolated cache FirstTime=0 then native title startup, upgrade defaults preseeded; no owner save data",
+      "status": "PASS",
+      "observation": {
+        "FirstTime": 1,
+        "initialLives": 3,
+        "configured": 3
+      }
+    },
+    {
+      "id": "TEST-019",
+      "name": "Pause timer observation",
+      "features": "FEAT-008;FEAT-015",
+      "method": "Magnet(2) fixture then native pause; existing game time continues; report observed countdown",
+      "status": "PASS",
+      "observation": {
+        "before": 1.48391128,
+        "after": 0.483268321,
+        "timerContinued": true,
+        "paused": true,
+        "distanceUnchanged": true
+      }
+    },
+    {
+      "id": "TEST-020",
+      "name": "Runtime ownership migration",
+      "features": "FEAT-032",
+      "method": "Isolated preference fixture, direct existing MigrateLegacyPreferences; no raw private data",
+      "status": "PASS",
+      "observation": {
+        "migrated": true,
+        "copied": true,
+        "protectedDestination": true
+      }
+    },
+    {
+      "id": "TEST-021",
+      "name": "Revive speed-cap branch diagnostic",
+      "features": "FEAT-009;FEAT-010",
+      "method": "Explicit counter fixture 23 increments; direct existing Revival; no natural maximum-speed reach claim",
+      "status": "PASS",
+      "observation": {
+        "countFixture": 23,
+        "starterSpeed": 7.0,
+        "speedAdd": 0.5,
+        "cap": 18.0,
+        "actual": 300.0,
+        "assignmentSource": "D3GameAttribute.Revival speedAddEveryDistance",
+        "exceedsCap": true
+      }
+    }
+  ],
+  "serviceIsolation": [
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    }
+  ]
+}

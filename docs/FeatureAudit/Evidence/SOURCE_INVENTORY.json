@@ -1,0 +1,1738 @@
+[
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "group": "Ads",
+    "lines": 728,
+    "sha256": "33067077be6bab85287f210696512837b017b6520d4f22d142722d15683480de",
+    "methods": [
+      "57: void Start()",
+      "72: private void Update()",
+      "78: public void InitializeAds()",
+      "92: private void AutoLinkSceneRefs()",
+      "104: private void EnforceAdsFlagsOnScenes()",
+      "124: public void AddLife(int cant)",
+      "142: public void ADDCoin(int cant)",
+      "158: public void AddHoverBoard(int cant)",
+      "176: private static void SetRewardWindowTextImage(D3RewardWindow win, string text, Sprite sprite)",
+      "183: private void TryOpenTitleRewardWindow(string text, Sprite sprite)",
+      "196: private void TryOpenGameRewardWindow(string text, Sprite sprite)",
+      "210: private static void SetButtonsInteractable_Title(D3TitleCharacter title, bool interactable)",
+      "220: private static void SetRewardButtonInteractable_Game(bool interactable)",
+      "235: public void OnUnityNoADS(int Id)",
+      "342: public void DisableADS()",
+      "357: public void EnabledADS()",
+      "367: public void OnUnityAdsRewarded(int Id)",
+      "383: public void LoadRewardedUnityVideo()",
+      "395: public void ShowRewardedUnityVideo()",
+      "403: public void LoadInstertialADS()",
+      "418: public void ShowUnityInterstitialADS()",
+      "439: private void TryProceedAfterInterstitial()",
+      "470: public void RequestBanner()",
+      "492: public void DestroyBanner()",
+      "498: private void ShowUnityBanner()",
+      "514: private void OnBannerLoaded() { ShowUnityBanner(); }",
+      "515: private void OnBannerError(string message) { Debug.Log($\"Banner Error: {message}\"); }",
+      "516: private void OnBannerClicked() { }",
+      "517: private void OnBannerShown() { if (ShowCompleteUnityBanner != null) ShowCompleteUnityBanner.Invoke(); }",
+      "518: private void OnBannerHidden() { }",
+      "523: public void OnInitializationComplete()",
+      "563: public void OnInitializationFailed(UnityAdsInitializationError error, string message)",
+      "568: public void OnUnityAdsAdLoaded(string adUnitId)",
+      "582: public void OnUnityAdsFailedToLoad(string adUnitId, UnityAdsLoadError error, string message)",
+      "588: public void OnUnityAdsShowFailure(string adUnitId, UnityAdsShowError error, string message)",
+      "593: public void OnUnityAdsShowStart(string adUnitId) { }",
+      "594: public void OnUnityAdsShowClick(string adUnitId) { }",
+      "596: public void OnUnityAdsShowComplete(string adUnitId, UnityAdsShowCompletionState showCompletionState)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSTypeReward.cs",
+    "group": "Ads",
+    "lines": 35,
+    "sha256": "463648496d4c2aa0b9063327510c4fe97254b66cdc47734d011943dde37c02dc",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSVideoReward.cs",
+    "group": "Ads",
+    "lines": 54,
+    "sha256": "517d78eaa09d666f50a488719304b9501ec9a397c476c216ef3ed7b49c71bcee",
+    "methods": [
+      "14: void Awake()",
+      "26: private void Update()",
+      "42: void ShowRewardedUnityVideo()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3PanelRewardADS.cs",
+    "group": "Ads",
+    "lines": 175,
+    "sha256": "82e95d24c8395f6c58060bcfb00899b59e38ed9a57f2020b4b81f9c2472655dd",
+    "methods": [
+      "19: void Start()",
+      "50: void ShowRewardedUnityVideo()",
+      "60: public void EnabledPanel()",
+      "76: public void DisablePanel()",
+      "81: void SelectRandomReward()",
+      "133: void Update()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+    "group": "Editor tools",
+    "lines": 172,
+    "sha256": "4d228dd3cb40cb27e5458d4653adc45d1c8897e82be063337fc7c0df6a93a49c",
+    "methods": [
+      "18: internal static string Validate(D3Controller template, GameObject model)",
+      "73: internal static int Register(D3GameController manager, D3Controller character)",
+      "96: internal static void ReplaceSkin(GameObject root, GameObject model, Vector3 offset, Vector3 rotation, float scale)",
+      "121: internal static GameObject Create(D3Controller template, GameObject model, string folder, string name,"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreatorWindow.cs",
+    "group": "Editor tools",
+    "lines": 147,
+    "sha256": "227638c3618d79e6dc3f654745a9401925b55db820e7e6520fbe101b545ff399",
+    "methods": [
+      "22: static void OpenMenu() => Open(null);",
+      "23: internal static void Open(D3GameController context)",
+      "33: internal static void Edit(D3Controller character, D3GameController context)",
+      "40: void OnEnable()",
+      "48: void OnDisable()",
+      "53: void Invalidate() { refresh = rebuild = true; Repaint(); }",
+      "54: void ResolveTemplate()",
+      "79: void CreateCharacter()",
+      "99: void OnGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterEditSession.cs",
+    "group": "Editor tools",
+    "lines": 63,
+    "sha256": "701ba4dc2de6828342d20a7461c4032a397848946d0f3a1d5d4f5c79edfc5e3e",
+    "methods": [
+      "20: internal static void Invalidate() { templates = null; keys = null; folders.Clear(); }",
+      "27: internal static bool ValidFolder(string folder, out string reason, D3Controller additional = null)",
+      "36: internal static string ProposedPath(string folder, string name)",
+      "47: internal static string SafeToLoad(GameObject root)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterPreview.cs",
+    "group": "Editor tools",
+    "lines": 107,
+    "sha256": "be15d5e6744737725a03102a5eea315d4d03d7e0256f3c8e2f78244be3a38ec1",
+    "methods": [
+      "15: internal void Build(D3Controller template,GameObject model,Vector3 offset,Vector3 rotation,float scale)",
+      "46: internal void Draw(Rect rect,D3Controller template,Action repaint)",
+      "87: void Wire(Rect rect,Vector3 center,Vector3 size,Color color)",
+      "101: public void Dispose()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DConfigurationUI.cs",
+    "group": "Editor tools",
+    "lines": 104,
+    "sha256": "47f06a824e5de1467d04fe1eb3b6de54c98dd9b077bee1a0d5d5ebb322559674",
+    "methods": [
+      "12: internal static int AudioGroup(string name)",
+      "23: internal static int AudioFilter(int current)",
+      "33: internal static string AudioDescription(D3SoundManager owner, int index)",
+      "50: internal static void ClipInfo(AudioClip clip)",
+      "64: internal static void Field(UnityEngine.Object owner, string path, string label, string tooltip)",
+      "80: internal static void CompletedText(UnityEngine.Object owner)",
+      "85: internal static void CurrencyTexts(D3GUIManager owner)",
+      "94: internal static void AudioMissing(D3SoundManager owner, bool gameplay)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentEditing.cs",
+    "group": "Editor tools",
+    "lines": 100,
+    "sha256": "8d0556f3c02c31635aafdff3e6d07815c6477237c88234de1edd13cb80492f43",
+    "methods": [
+      "14: internal static bool Buildings(int mode) => mode == 3 || mode == 4;",
+      "15: internal static string Library(int mode) => Buildings(mode) ? \"building_Pref\" : mode == 5 ? \"ObjectToInstantiateObject\" : \"item_Pref\";",
+      "16: internal static string Lane(int mode, int patternIndex, int lane)",
+      "21: internal static string Snapshot(UnityEngine.Object owner) => owner ? EditorJsonUtility.ToJson(owner) : null;",
+      "22: internal static bool Editable(UnityEngine.Object owner)",
+      "29: internal static bool Current(UnityEngine.Object owner, string snapshot) => owner && snapshot != null && Snapshot(owner) == snapshot;",
+      "31: internal static bool ApplyCell(D3PatternSystem owner, int mode, string path, string snapshot, int proposed, out string result)",
+      "59: internal static bool CanPrice(D3ItemShop item) => item != null && item.ProductType == D3ItemShop.D3ProductType.VirtualMoney",
+      "61: internal static bool CanQuantity(D3ItemShop item) => item != null",
+      "64: internal static bool ApplyShop(D3ShopCharacter owner, int index, string field, string snapshot, float price, int quantity, out string result)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentViews.cs",
+    "group": "Editor tools",
+    "lines": 220,
+    "sha256": "7c34a0f9963730284105c3b408a8d27f4e6332b20000e2f4ab84e4eeada89902",
+    "methods": [
+      "11: internal static void Preview(UnityEngine.Object value, float height, Action repaint = null)",
+      "19: internal static void Links(UnityEngine.Object value)",
+      "35: internal static void Detail(GameObject go, Action repaint = null, bool thumbnail = true)",
+      "69: internal bool DrawCharacters(UnityEngine.Object owner, IList<D3Controller> entries, Action repaint)",
+      "77: internal bool Draw(UnityEngine.Object owner, IList<GameObject> entries, bool items, Action repaint, bool oneBased = true)",
+      "117: internal void Discard() { selected = -1; snapshot = null; result = null; }",
+      "118: internal bool ConfirmDiscard()",
+      "124: internal static bool Matches(D3ItemShop item, int filter, bool iapEnabled, string search = null)",
+      "138: internal void Row(D3ShopCharacter shop, D3ItemShop item, int index)",
+      "186: internal void Draw(D3LevelSystemManager manager, D3LevelSystem explicitWindow = null)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnostics.cs",
+    "group": "Editor tools",
+    "lines": 299,
+    "sha256": "e1c37d6a24fb67553a375ca4a9615a64b74e2f57d9f23901fd857e297747051b",
+    "methods": [
+      "49: internal void Pulse(string message, float progress)",
+      "53: internal void Add(Object owner, string path, string message, MessageType severity = MessageType.Info, Object resource = null)",
+      "122: internal static void Health(GameObject[] roots, List<MonoBehaviour> components, IRE3DDiagnosticReport report)",
+      "204: internal static void SceneDestination(Object owner, string property, string destination, bool enabled, IRE3DDiagnosticReport report)",
+      "214: internal static void Catalog(List<MonoBehaviour> components, IRE3DDiagnosticReport report, D3GameController comparison)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnosticWindows.cs",
+    "group": "Editor tools",
+    "lines": 271,
+    "sha256": "ef62022437a6dc8f2fc95a86d289b45b2b61709f4278f681779a0da5eb49a5e8",
+    "methods": [
+      "35: protected virtual void OnEnable()",
+      "46: protected virtual void OnDisable()",
+      "56: private void ObjectsChanged(ref ObjectChangeEventStream stream) => Invalidate();",
+      "57: internal void Invalidate()",
+      "65: internal void SetContext(Object context)",
+      "72: internal void AnalyzeNow()",
+      "100: protected virtual void OnGUI()",
+      "167: private void DrawCorrections()",
+      "199: private void DrawFinding(IRE3DFinding finding)",
+      "215: internal static void DrawBasicFinding(IRE3DFinding finding)",
+      "235: internal static void Links(Object context)",
+      "251: public static void ShowWindow() => Open(null);",
+      "252: internal static void Open(Object context, bool resetContext = false)",
+      "263: public static void ShowWindow() => Open(null);",
+      "264: internal static void Open(Object context, bool resetContext = false)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorSafety.cs",
+    "group": "Editor tools",
+    "lines": 335,
+    "sha256": "f0a5276e187b3d468b00396d48062fed9d208c7af5b419a510e2c43eb66327b9",
+    "methods": [
+      "15: internal static bool DrawManagerContext(Object owner)",
+      "78: internal static void Changed(Object obj)",
+      "89: internal static void Apply(string name, Object owner, Action action)",
+      "102: internal static GameObject CreateResource(string path, Object context)",
+      "128: public void Dispose() { GUILayout.EndArea(); }",
+      "131: internal static void Navigation(Object context)",
+      "162: internal static D3PatternSystem PatternContext(D3PatternSystem current)",
+      "171: internal static void InitializePattern(D3PatternSystem pattern)",
+      "234: internal static string ContextMessage(Object owner, string path)",
+      "267: internal static void DrawValidation(Object owner)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+    "group": "Editor tools",
+    "lines": 776,
+    "sha256": "0e2e5e8d366c22677d0ee861836ae05774658d850a07b3e21fa4cacca6117912",
+    "methods": [
+      "70: internal static void Section(string title, string description = null, Texture icon = null)",
+      "84: internal static void EndSection()",
+      "90: internal static bool Foldout(string key, string title, string description = null, bool defaultOpen = true)",
+      "108: internal static int Tabs(string stateKey, string[] labels, int current)",
+      "167: private static string WrapAtWords(string text, float width)",
+      "182: private static float TwoLineTextWidth(string label)",
+      "195: private static string TabDescription(string title)",
+      "225: private static void DrawIconAndText(Rect rect, string label, GUIStyle textStyle, bool centered)",
+      "237: internal static void Intro(string title, string description, string key)",
+      "267: internal static void PanelHeading(string title)",
+      "284: internal static void BeginCard(bool selected = false)",
+      "290: internal static void EndCard()",
+      "296: internal static void Status(string message, MessageType type = MessageType.None)",
+      "307: internal static void ObjectPreview(UnityEngine.Object asset, float height = 118f, System.Action repaint = null)",
+      "322: internal static bool ActionButton(string label, string tooltip = null, params GUILayoutOption[] options)",
+      "339: internal static void Help(string text, MessageType type = MessageType.Info)",
+      "344: internal static void ActivationButton(string label, bool active, params GameObject[] objects)",
+      "387: private static float DrawHeader(string title, string subtitle, float maximumBannerHeight = 0f)",
+      "535: private static void ClearScaledBackgrounds(GUIStyle style)",
+      "560: private static void EnsureStyles()",
+      "601: private static void Cleanup()",
+      "699: public void Dispose()",
+      "747: private void Capture(UnityEngine.Object obj, string name)",
+      "768: public void Dispose()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFindingCache.cs",
+    "group": "Editor tools",
+    "lines": 36,
+    "sha256": "fd4c0cad324d4602ab4ebb249a9f3473944a06726074a384d8ff303cd46cea95",
+    "methods": [
+      "18: internal void Clear() { report = null; text = null; rows = Array.Empty<IRE3DFinding>(); search = null; severity = -1; resource = null; }"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase1Checks.cs",
+    "group": "Editor tools",
+    "lines": 104,
+    "sha256": "4b2b8d9febe7fb6ddcfe87b949365b51b434193ccda49110c31c1945c1a32743",
+    "methods": [
+      "15: private static void Check(bool result, string name)",
+      "20: public static void RunBatch()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+    "group": "Editor tools",
+    "lines": 151,
+    "sha256": "5f4c629b63407f2a9e1ab25c49bed0c4bbebb641b43d2a8aface30fdcb7b216e",
+    "methods": [
+      "14: public static void OpenVisualReadOnly()",
+      "26: private static void Check(bool value, string label)",
+      "31: public static void RunBatch()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+    "group": "Editor tools",
+    "lines": 144,
+    "sha256": "33e1a7fc6c50d4631168bedebe2e2bd6a44f456d9b31c9396c0688b10bd0a14a",
+    "methods": [
+      "13: private static void Check(bool condition, string label)",
+      "18: private static void Isolated()",
+      "22: public static void RunBatch()",
+      "118: public static void OpenVisual()",
+      "129: private static D3CameraFollow CloneCamera(string name)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+    "group": "Editor tools",
+    "lines": 372,
+    "sha256": "b7b0a155b468a78b400a3b70f493f7d214089c3432c7099ee6b1748d8c37b0af",
+    "methods": [
+      "22: private static void Menu() => Open(IRE3DEditorSafety.Unique<D3PatternSystem>(Selection.activeGameObject));",
+      "23: public static void Open(D3PatternSystem owner, int mode = 0, int index = 0)",
+      "36: private void OnEnable()",
+      "43: private void OnDisable()",
+      "49: private void Changed() { if (cellPath != null) result = \"Data may have changed. Apply will revalidate; select the cell again to refresh.\"; Repaint(); }",
+      "50: private void Clear() { cellPath = null; snapshot = null; result = null; proposed = 0; heightProposal.Clear(); }",
+      "51: private bool DiscardProposal() => snapshot == null && !heightProposal.Pending || EditorUtility.DisplayDialog(\"Unapplied cell proposal\",",
+      "53: private void Styles()",
+      "63: private void OnGUI()",
+      "154: private void ChangeMode(int nextMode)",
+      "165: private void DrawHelp()",
+      "179: private float Id(SerializedProperty cell) => IRE3DContentEditing.Buildings(mode) ? cell.intValue : cell.vector2Value.x;",
+      "180: private GameObject Resource(SerializedProperty library, float id)",
+      "182: private string ResourceName(SerializedProperty library, float id)",
+      "189: private void DrawLanes(SerializedObject data, Rect area)",
+      "247: private bool CompactCell(Rect rect, GameObject resource, string name, string id, string info, bool selected, bool enabled)",
+      "271: private bool Card(Rect rect, GameObject resource, string name, string meta, bool selected, bool enabled, string tooltip = null)",
+      "301: private void DrawDetail(SerializedObject data, float width)",
+      "311: private void DrawProposal(SerializedObject data, float width)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+    "group": "Editor tools",
+    "lines": 275,
+    "sha256": "f1fd71894b94e7076e63fef19d170fef68efa8b57ae74a491f82da5cebf8b2cc",
+    "methods": [
+      "11: internal static void Remember(D3PatternSystem owner, int mode, int index)",
+      "15: internal static void Open(D3PatternSystem owner, bool visual)",
+      "23: internal static void Draw(D3PatternSystem owner)",
+      "38: internal static string Key(GameObject resource)",
+      "53: internal static void Set(GameObject resource, Color color)",
+      "60: internal static void Draw(Rect rect, GameObject resource)",
+      "80: internal static void Swatch(Rect rect, Color value)",
+      "85: internal static void DrawResourceColor(Rect rect, D3Item item)",
+      "152: internal static bool DrawRepairIfNeeded(D3PatternSystem pattern, bool instances = false, int mode = -1, bool positions = false)",
+      "177: internal static string List(int mode, int lane)",
+      "189: internal static bool Finite(float value) => !float.IsNaN(value) && !float.IsInfinity(value);",
+      "190: internal static bool Apply(D3PatternSystem owner, int mode, int lane, int row, string snapshot, Vector3 proposal, bool onlyY, out string result)",
+      "205: internal static bool ApplyAll(D3PatternSystem owner, int mode, string snapshot, float y, bool restore, out string result)",
+      "239: internal void Clear() { Owner = null; Snapshot = null; Result = null; }",
+      "240: internal void Select(D3PatternSystem owner, int mode, int lane, int row)",
+      "248: internal void Draw(bool advanced = false)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase1Checks.cs",
+    "group": "Editor tools",
+    "lines": 167,
+    "sha256": "6e4fd30ed184495cfa3bfaba13e10959acb0f5103e21acd6bc6141e7a4b3b049",
+    "methods": [
+      "17: private static void Check(bool ok, string name)",
+      "23: public static void RunBatch()",
+      "136: public static void Observe()",
+      "154: private static void FinishObservation()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase2Checks.cs",
+    "group": "Editor tools",
+    "lines": 145,
+    "sha256": "feab856d5adb1922a66b6f2af8ad01aa30ae41640db15424184ec79ced3ef1e8",
+    "methods": [
+      "17: private static void Check(bool condition, string name)",
+      "22: public static void RunBatch()",
+      "128: private static string Snapshot(params Scene[] scenes)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase3Checks.cs",
+    "group": "Editor tools",
+    "lines": 161,
+    "sha256": "9cf58c528fb945145f6e56740c8ff3cfad94139b639d7a40e670aaa6034a4261",
+    "methods": [
+      "21: private static void Check(bool ok, string label)",
+      "32: public static void RunBatch()",
+      "117: private static void ReviewScenes()",
+      "140: private static void Benchmark(IRE3DDiagnosticReport report, string context)",
+      "158: private static string Hash(string path) { using (var sha = SHA256.Create()) return Convert.ToBase64String(sha.ComputeHash(File.ReadAllBytes(path))); }",
+      "159: private static string Snapshot(params Scene[] scenes) => string.Join(\"\\n\", scenes.SelectMany(s => new[] {s.path + s.isDirty}.Concat(s.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<Component>(true)).Where(c => c).Select(c => EditorJsonUtility.ToJson(c)))));"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+    "group": "Editor tools",
+    "lines": 315,
+    "sha256": "63a22ad0254fd769cc5cc7b792f904dd8a8192bb5ec4479d59a3b0434177cce4",
+    "methods": [
+      "39: internal static string AssetFolder(string folder)",
+      "51: internal static bool ValidFolder(string folder, out string reason, GameObject additionalTemplate = null)",
+      "87: internal static bool ValidContext(Object context)",
+      "94: internal static string ProposedPath(string folder, string name)",
+      "109: internal static void DrawDestination(Action repaint, bool compact = false)",
+      "121: internal static void ChooseDestination(Action repaint)",
+      "133: internal static GameObject Create(Object context, Kind kind, string folder, string name, out string savedPath)",
+      "209: public void Draw(Object context, string group, Action repaint)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DRepairPlan.cs",
+    "group": "Editor tools",
+    "lines": 136,
+    "sha256": "290ee11a6c03e18d958c85422d07396f1cd18d8ceee90c817ecc7c0caba3878a",
+    "methods": [
+      "29: internal static bool Editable(Component owner) => owner && !EditorUtility.IsPersistent(owner) &&",
+      "54: internal bool IsCurrent(out string reason)",
+      "81: internal bool Apply(Action<int> testAfterAction = null)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+    "group": "Editor tools",
+    "lines": 237,
+    "sha256": "5388f60c43467eeaa6ee60d5272a98749fdda80e17894e12e618a44f3d341fa7",
+    "methods": [
+      "45: private static bool Compatible(Component source, Component destination, out string reason)",
+      "58: private static string Value(SerializedProperty p)",
+      "88: internal bool Current(out string reason)",
+      "96: internal bool Apply(out string result)",
+      "145: internal static void Open() => OpenFor(null);",
+      "147: internal static void OpenFor(Component target, Component readSource = null)",
+      "164: private void OnEnable()",
+      "172: private void OnDisable()",
+      "180: private void ObjectsChanged(ref ObjectChangeEventStream stream) => Invalidate();",
+      "181: private void PlayChanged(PlayModeStateChange state) => Invalidate();",
+      "182: private void Invalidate() { stale = proposal != null; Repaint(); }",
+      "184: private void OnGUI()",
+      "233: private static string Location(Component c) => EditorUtility.IsPersistent(c)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIEditing.cs",
+    "group": "Editor tools",
+    "lines": 104,
+    "sha256": "df4414ea8fae118d62179701555838ff1364103998ebb39b6b553741720ce452",
+    "methods": [
+      "23: internal static bool Editable(Component target)",
+      "53: internal static string Restriction(Component target, string property)",
+      "62: internal static bool Write(Component target, string property, Action<SerializedProperty> change)",
+      "96: internal bool Apply(bool resize)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIPreview.cs",
+    "group": "Editor tools",
+    "lines": 225,
+    "sha256": "ecd7b2875c02350730a1cc27ca0fbd411335879ea13934a579b2ee79c2fe10c0",
+    "methods": [
+      "36: internal bool Build(RectTransform screen, Vector2 resolution)",
+      "103: void CopyComponents(RectTransform source, RectTransform destination)",
+      "149: void AddNote(string text) { if(!Notes.Contains(text)) Notes.Add(text); }",
+      "165: static float Scale(CanvasScaler scaler, Vector2 resolution)",
+      "214: public void Dispose()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+    "group": "Editor tools",
+    "lines": 487,
+    "sha256": "bc2cab2c26e9877835e60311da0e93a512d5d093b4d50c0a3366882b8684e6d1",
+    "methods": [
+      "37: public static void Open() { Open(null); }",
+      "38: public static void Open(Component context)",
+      "47: static bool Compatible(Component candidate) => candidate && (candidate is D3GUIManager || candidate is D3TitleCharacter);",
+      "60: void OnEnable()",
+      "69: void OnDisable()",
+      "76: void ReleasePreview() { drag=null; preview?.Dispose(); }",
+      "77: void OnPlayMode(PlayModeStateChange state) { CancelDrag(); ReleasePreview(); pending=true; Repaint(); }",
+      "78: void OnUndo() { CancelDrag(); pending=true; Repaint(); }",
+      "79: void OnInspectorUpdate()",
+      "86: string Fingerprint()",
+      "102: void SetManager(Component next)",
+      "107: void GatherScreens()",
+      "130: void Add(string key,string label,GameObject go)",
+      "132: void Rebuild()",
+      "141: void OnGUI()",
+      "177: void Splitter(bool left,float height)",
+      "197: void ChooseScreen(ScreenEntry screen)",
+      "202: bool NavigationButton(string label,bool active,GUIStyle style=null)",
+      "208: void DrawLeft(float width)",
+      "244: void Select(RectTransform element) { CancelDrag();selected=element;rightScroll=Vector2.zero; message=\"\";Repaint(); }",
+      "246: void DrawCenter(float width,float height)",
+      "290: static void Border(Rect rect,Color color)",
+      "297: void Input(Rect viewport,Rect view)",
+      "346: void CancelDrag()",
+      "350: void OnLostFocus() { CancelDrag(); }",
+      "352: void DrawRight(float width)",
+      "385: void DrawHelp()",
+      "396: bool Restricted(Component component,string property)",
+      "408: void VectorField(RectTransform target,string property,string label,Vector2 value)",
+      "423: void DrawGraphic(Graphic graphic)",
+      "463: void DrawAlignment(Graphic graphic)",
+      "481: void TextField(Component target,string property,string text)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3AnimationManager.cs",
+    "group": "Gameplay",
+    "lines": 234,
+    "sha256": "cbf0e2bcdfb1fe6433c30c774b7ec6161c4bc1628288d298172b62e661598837",
+    "methods": [
+      "14: void Start() {",
+      "23: private void Update()",
+      "45: public void Run() {",
+      "54: void UpdateRunCadence()",
+      "67: public static float EvaluateNormalRunCadence(float speed, float referenceSpeed, float normalCap)",
+      "79: public void Jump() {",
+      "89: public void JumpSecond() {",
+      "93: public void HoverLeft()",
+      "99: public void HoverRight()",
+      "105: public void HoverBoarLeft()",
+      "111: public void HoverBoarRight()",
+      "116: public void HoverBoarJump()",
+      "121: public void HoverBoarRoll()",
+      "129: public void TurnLeft() {",
+      "138: public void TurnRight() {",
+      "147: public void Roll() {",
+      "158: public void Dead()",
+      "176: public void isRum()",
+      "187: public void Floating()",
+      "192: public void PauseOn()",
+      "198: public void PauseOff()",
+      "205: public void IsSpecialLeft()",
+      "211: public void IsSpecialRight()",
+      "216: public void IsSpecialJump()",
+      "221: public void IsSpecialRoll()",
+      "228: public void IsSArrest()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Building.cs",
+    "group": "Gameplay",
+    "lines": 76,
+    "sha256": "278407a8e890278892faef609d93678c7bb8be471531260ac781227710749d30",
+    "methods": [
+      "15: void Start(){",
+      "21: public void ShowMesh()",
+      "30: public void HideMesh()",
+      "40: public void Reset(){",
+      "44: private void Update()",
+      "57: void OnDrawGizmos()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3CalculateAngle.cs",
+    "group": "Gameplay",
+    "lines": 18,
+    "sha256": "7b9b1cb91d8af65514288f85c8d0d22c16cc16846253ff45314e1ea7639b30cd",
+    "methods": [
+      "5: public static float GetAngle(Vector3 form, Vector3 to){",
+      "15: public static float RadToDegree(float radius){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3CalOnGUI.cs",
+    "group": "Gameplay",
+    "lines": 126,
+    "sha256": "4fe6d3cb688ff21de6ff3d3d9d1f85d3b5aa832bc8510a9f21cf6b49040e40e7",
+    "methods": [
+      "107: private Vector2 SetFactor(float _screenX, float _screenY){",
+      "114: private Vector2 SetFactor(){",
+      "121: public Vector2 GetFactor(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3CameraFollow.cs",
+    "group": "Gameplay",
+    "lines": 147,
+    "sha256": "5110182669285e793d7aa4d79bbc6ddfc73f7bb3d73ba2d7a988148e6e082fc4",
+    "methods": [
+      "22: private void Awake()",
+      "27: void Start()",
+      "32: private void FixedUpdate()",
+      "40: void LateUpdate()",
+      "89: public void Reset()",
+      "106: public void ActiveShake()",
+      "115: IEnumerator ShakeCamera()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3CoinRotation.cs",
+    "group": "Gameplay",
+    "lines": 25,
+    "sha256": "aad6053db9b34dfe83361122410c72ba7bb1dd03d95066c4e23ad8010d9b5326",
+    "methods": [
+      "6: void OnTriggerEnter(Collider col){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3ColliderSpawnCheck.cs",
+    "group": "Gameplay",
+    "lines": 23,
+    "sha256": "678e608c69e8d072f8ae2c0a331888a082982b02311e7da4a2c72e77e81aef5c",
+    "methods": [
+      "14: public void Update(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "group": "Gameplay",
+    "lines": 1543,
+    "sha256": "55aee18694a118811e58ef16c7e3076d76f58d70f64aff3477a0fb892a4da80b",
+    "methods": [
+      "14: public Vector3 GetOldPoint()",
+      "154: public void LoadData()",
+      "219: public void SaveData()",
+      "235: public void AddSprintTimeVoid(int multiply)",
+      "252: public void AddSpecialTimeVoid(int multiply)",
+      "267: public void AddMultiplyTimeVoid(int multiply)",
+      "282: public void AddMagnetTimeVoid(int multiply)",
+      "298: public void AddShieldTimeVoid(int multiply)",
+      "314: void OnTriggerEnter(Collider col) {",
+      "353: void Start() {",
+      "407: public void Reset() {",
+      "479: void WaitStart() {",
+      "483: private void FixedUpdate()",
+      "490: private void Update()",
+      "697: void InitRunFirstTime()",
+      "720: IEnumerator UpdateAction() {",
+      "752: void Dead() {",
+      "756: IEnumerator MoveBack() {",
+      "770: public void PauseOn()",
+      "775: public void PauseOff()",
+      "780: private void MoveForward() {",
+      "831: private void CheckSideCollision() {",
+      "876: private void QuickGround() {",
+      "883: public void Revive()",
+      "889: private void Jump() {",
+      "910: private void JumpSeccond() {",
+      "929: public void ActivateHoverboard()",
+      "950: public void DisebleHoverboard()",
+      "969: private void CheckLane() {",
+      "1133: private void KeyInput()",
+      "1179: private void DirectionAngleInput() {",
+      "1302: public void Sprint(float speed, float time) {",
+      "1320: IEnumerator CancelSprint() {",
+      "1369: public void Magnet(float time) {",
+      "1384: public void ActivateImmortality()",
+      "1399: public void ItemImmortality(float time)",
+      "1414: IEnumerator CancleMagnet() {",
+      "1432: public void JumpDouble(float time) {",
+      "1439: IEnumerator CancleJumpDouble() {",
+      "1448: public void Multiply(float time) {",
+      "1455: IEnumerator CancleMultiply() {",
+      "1464: public void InitArrest()",
+      "1471: IEnumerator Arrest()",
+      "1489: public void ItemSpecial(float speed, float time)",
+      "1512: IEnumerator InitSpecial()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3DestroyEffect.cs",
+    "group": "Gameplay",
+    "lines": 10,
+    "sha256": "09277ea7794d648fd09ca8f1a899b30b14da56fa03947504c123371e9898a1e2",
+    "methods": [
+      "7: void Start(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3EnemyController.cs",
+    "group": "Gameplay",
+    "lines": 314,
+    "sha256": "2e6c8ade62a7736b76edff07dae93c3ade11bfa6c8017b36661b1245c07bd760",
+    "methods": [
+      "43: private void BeginChasePresentation(bool catchEvent = false)",
+      "55: private void RestoreRunningCamera()",
+      "61: private void SetPresentationVisible(bool visible)",
+      "71: void Start()",
+      "91: void OnTriggerEnter(Collider col)",
+      "106: public void UpdateResetTime()",
+      "112: public void ReStart()",
+      "132: public void Jump()",
+      "137: public void Idle()",
+      "142: public void TurnLeft()",
+      "148: public void TurnRight()",
+      "153: public void Roll()",
+      "158: public void isRum()",
+      "163: public void ResetHit()",
+      "168: public void IsSArrest()",
+      "173: public void Arrest()",
+      "190: public void ResetCount() {",
+      "239: void Update()",
+      "298: public void ShowMesh()",
+      "309: public void HideMesh()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Floor.cs",
+    "group": "Gameplay",
+    "lines": 73,
+    "sha256": "e46c7fed90e9a5e392c752f184c3657bb5851b7ccb7bb829b4584b75687fbb87",
+    "methods": [
+      "10: private void Start()",
+      "25: public void UseFloorDefault() {",
+      "49: public void UseFloorSpecial()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameAttribute.cs",
+    "group": "Gameplay",
+    "lines": 187,
+    "sha256": "4f0c3840513727ffb1e359157b3753ea5dc6a603a0a3a4e8415a02f4c2832c67",
+    "methods": [
+      "59: void Start(){",
+      "78: public void LoadScoreTowin()",
+      "98: public void CountDistance(float amountCount){",
+      "102: public void ActiveShakeCamera(){",
+      "106: public void Pause(bool isPause)",
+      "112: public void Resume()",
+      "118: public void Reset(){",
+      "148: public void Revival()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameController.cs",
+    "group": "Gameplay",
+    "lines": 204,
+    "sha256": "62a91f1a8dead3b49194c4ba3e7e41f1979928a8d3d13f6b90f376d22524c11a",
+    "methods": [
+      "46: void Start(){",
+      "56: IEnumerator WaitLoading(){",
+      "80: IEnumerator InitPlayer(){",
+      "101: public void InstantiateEnemy()",
+      "106: void InstantiatePlayerCam()",
+      "164: IEnumerator UpdatePerDistance(){",
+      "187: public IEnumerator ResetGame(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "group": "Gameplay",
+    "lines": 46,
+    "sha256": "04d35ec53c3fc27f0c840f86576b2a4d13e6b232ccf67d1291f90ce13a498f70",
+    "methods": [
+      "5: public static void SaveCoin(int coin){",
+      "11: public static int LoadCoin(){",
+      "16: public static void SaveLife(int Life)",
+      "21: public static int LoadLife()",
+      "27: public static void SaveHoveBoard(int HoveBoard)",
+      "32: public static int LoadHoveBoard()",
+      "36: public static void SaveBestScore(int score)",
+      "41: public static int LoadBestScore()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "group": "Gameplay",
+    "lines": 1831,
+    "sha256": "d48e9d493fecd820f8b67960a9121f960b81b99525974e57ece42b87270ace90",
+    "methods": [
+      "191: void SetDistanceText(int distance, int target, bool hasTarget)",
+      "204: void RefreshHudNumbers()",
+      "231: public void BeginRunning()",
+      "238: void Start()",
+      "408: public void UpdateText()",
+      "675: public void BuySprintTime()",
+      "700: public void BuySpecialTime()",
+      "724: public void BuyMultiplyTime()",
+      "747: public void BuyMagnetTime()",
+      "770: public void BuyShieldTime()",
+      "794: private void AppearWindow(GameObject window)",
+      "811: private void DisappearWindow(GameObject window)",
+      "827: void Update()",
+      "1066: void RestartStart()",
+      "1114: public void ActivateHoverBoard()",
+      "1131: private void CheckTypeButtonActive(int i)",
+      "1198: public void exit()",
+      "1224: public void pause()",
+      "1267: public void pauseInSpecial()",
+      "1275: public void resumeInSpecial()",
+      "1283: public void restart()",
+      "1303: public void resume()",
+      "1319: public void sumExit()",
+      "1343: private void ShowGUI(int i, float time)",
+      "1351: public void Gameover()",
+      "1375: public void WindowBestScore()",
+      "1397: public void CloseWindowBestScore()",
+      "1404: public void WinGame()",
+      "1540: public void OpenSettings()",
+      "1552: public void loadVolumen()",
+      "1562: public void OnSFXVolumeSliderUpdated()",
+      "1572: public void OnMusicVolumeSliderUpdated()",
+      "1582: public void CloseSettingsAndSaveChangues(bool Savechangue)",
+      "1596: public void NoWinGame()",
+      "1649: public void OpenHeroWindow()",
+      "1659: public void OpenRewardWindow()",
+      "1667: public void CloseRewardWindow()",
+      "1675: public void CloseHeroWindow()",
+      "1684: public void Reset()",
+      "1704: public void NewLevel()",
+      "1748: public void ClickOnSaveMeButtonUsingCoin()",
+      "1761: public void Revival()",
+      "1782: public void Fade_In()",
+      "1789: public void Fade_Out()",
+      "1797: IEnumerator FadeIn()",
+      "1803: IEnumerator FadeOut()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUI_Calculate.cs",
+    "group": "Gameplay",
+    "lines": 63,
+    "sha256": "23d57d9ad96f8d5c3bb2b1163d0b9c9c283ca22505d8f6ef7266a4d6802b9697",
+    "methods": [
+      "48: public static int FontSize(int _fontSize){",
+      "56: private static Vector2 Factor(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "group": "Gameplay",
+    "lines": 513,
+    "sha256": "53084c491a88a91190f711d111d1afed43b424938552bc70544e3602f236a3c1",
+    "methods": [
+      "52: void Start()",
+      "57: public void UpdateText()",
+      "336: public void BuySprintTime()",
+      "371: public void BuySpecialTime()",
+      "407: public void BuyMultiplyTime()",
+      "441: public void BuyMagnetTime()",
+      "476: public void BuyShieldTime()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3ImageRotate.cs",
+    "group": "Gameplay",
+    "lines": 10,
+    "sha256": "18de04c7be4c9a8b739c42914771d628d5dbebc606668e8ce48c8a619f6996a1",
+    "methods": [
+      "6: void FixedUpdate()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Item.cs",
+    "group": "Gameplay",
+    "lines": 402,
+    "sha256": "27906d0b75d5de5f6600a9756c629791806f1f4402bb00daf1810e5610ee9c51",
+    "methods": [
+      "52: void Start(){",
+      "70: void OnTriggerEnter(Collider col)",
+      "87: public void ItemGet(float AddSprintTime, float AddSpecialTime, float AddMultiplyTime, float AddMagnetTime, float AddShieldTime)",
+      "162: public void UseMovingItem(){",
+      "172: public void ShowMesh()",
+      "181: public void HideMesh()",
+      "190: IEnumerator MovingItem(){",
+      "198: private void FixedUpdate()",
+      "216: private void Update()",
+      "256: private void HitCoin(){",
+      "267: private void HitObstacle(){",
+      "300: private void initEffect(GameObject prefab){",
+      "307: private void initEffectCoin(GameObject prefab)",
+      "343: public IEnumerator UseAbsorb(GameObject targetObj){",
+      "360: public void HideObj(){",
+      "367: public void Reset(){",
+      "385: void OnDrawGizmos()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3ItemCoinRotate.cs",
+    "group": "Gameplay",
+    "lines": 25,
+    "sha256": "85e4d79d65b114b2d4865976b585343b4287f6af838d7dfaf1deeab31791f122",
+    "methods": [
+      "5: public void PlayCoin(){",
+      "18: public void Reset(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Magnet.cs",
+    "group": "Gameplay",
+    "lines": 27,
+    "sha256": "85fa4c05229b9e7d6b128f049c5160a6b67034c5aff2ec2528cb7b320384641b",
+    "methods": [
+      "6: void OnTriggerEnter(Collider col){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3PanelBestScore.cs",
+    "group": "Gameplay",
+    "lines": 75,
+    "sha256": "175d2b1241de0b0a0d7863093b5e6757ec42c5a74df8495a88bfa8c6944b1728",
+    "methods": [
+      "16: void Start()",
+      "30: public void ResetPanel()",
+      "46: void Update()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3PatternSystem.cs",
+    "group": "Gameplay",
+    "lines": 2538,
+    "sha256": "749e205c82a093756f261aef9ed5f8fdd18410cbc3485b409564f24ca8e06a95",
+    "methods": [
+      "252: public void SettingVariableFirst(){",
+      "402: void Start(){",
+      "419: void EnabledInstantiateObject()",
+      "440: public void HidenObjectInPatterSystem() {",
+      "505: public void HidenObjectForInstatiateNew(int NumFloor)",
+      "541: void InstantiateItemsInGame(int NumFloor)",
+      "623: private void Update()",
+      "749: public void GenerateObjectPool()",
+      "768: IEnumerator CalAmountItem(){",
+      "801: private void ConvertPatternToItemTpyeSet()",
+      "869: IEnumerator CalAmountItemRocket()",
+      "908: private void ConvertPatternToItemTpyeSetRocket()",
+      "976: IEnumerator CalAmountItemSpecial()",
+      "1015: private void ConvertPatternToItemTpyeSetSpecial()",
+      "1083: IEnumerator CalAmountBuilding(){",
+      "1117: private void ConvertPatternToBuildingTpyeSet(){",
+      "1160: IEnumerator CalAmountBuildingSpecial()",
+      "1200: private void ConvertPatternToBuildingSpecialTpyeSet()",
+      "1253: IEnumerator InitBuilding(){",
+      "1398: IEnumerator SetPosStarter(){",
+      "1485: IEnumerator WaitCheckFloor(){",
+      "1498: IEnumerator SetPosFloor(){",
+      "1603: IEnumerator AddBuilding() {",
+      "1658: void RemoveInstantiateObject(QueueFloor Floor)",
+      "1683: public void Reseted(){",
+      "1797: void AddBuildingToFloor(QueueFloor floor){",
+      "1840: void ReturnItemWithType(D3Item _item){",
+      "1855: void ReturnItem(D3Item _item, int itemID){",
+      "1861: void ReturnItemWithTypeRocket(D3Item _item)",
+      "1879: void ReturnItemRocket(D3Item _item, int itemID)",
+      "1887: void ReturnItemWithTypeSpecial(D3Item _item)",
+      "1905: void ReturnItemSpecial(D3Item _item, int itemID)",
+      "1913: void CheckTypeItemFormAdd(QueueFloor floor, int i) {",
+      "2149: void AddItemWihtType_Left(QueueFloor floor, int slotIndex,int type){",
+      "2166: void AddItemWihtType_Middle(QueueFloor floor, int slotIndex,int type){",
+      "2183: void AddItemWihtType_Right(QueueFloor floor, int slotIndex,int type){",
+      "2198: void SetPosItem_Left_For_Type(int i, int j, int countItem, QueueFloor floor, float height){",
+      "2207: void SetPosItem_Middle_For_Type(int i, int j, int countItem, QueueFloor floor, float height){",
+      "2217: void SetPosItem_Right_For_Type(int i, int j, int countItem, QueueFloor floor, float height){",
+      "2227: void AddItemWihtType_LeftRocket(QueueFloor floor, int slotIndex, int type)",
+      "2249: void SetPosItem_Left_For_TypeRocket(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2259: void AddItemWihtType_MiddleRocket(QueueFloor floor, int slotIndex, int type)",
+      "2281: void SetPosItem_Middle_For_TypeRocket(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2292: void AddItemWihtType_RightRocket(QueueFloor floor, int slotIndex, int type)",
+      "2313: void SetPosItem_Right_For_TypeRocket(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2324: void AddItemWihtType_LeftSpecial(QueueFloor floor, int slotIndex, int type)",
+      "2346: void SetPosItem_Left_For_TypeSpecial(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2356: void AddItemWihtType_MiddleSpecial(QueueFloor floor, int slotIndex, int type)",
+      "2378: void SetPosItem_Middle_For_TypeSpecial(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2389: void AddItemWihtType_RightSpecial(QueueFloor floor, int slotIndex, int type)",
+      "2410: void SetPosItem_Right_For_TypeSpecial(int i, int j, int countItem, QueueFloor floor, float height)",
+      "2421: void CheckAddBuilding_Left(int i, int j, QueueFloor floor)",
+      "2439: void CheckAddBuilding_Right(int i, int j, QueueFloor floor)",
+      "2459: void SetPosBuilding_Left(int i, int j, QueueFloor floor)",
+      "2469: void SetPosBuilding_Right(int i, int j, QueueFloor floor)",
+      "2479: void CheckAddBuildingSpecial_Left(int i, int j, QueueFloor floor)",
+      "2497: void CheckAddBuildingSpecial_Right(int i, int j, QueueFloor floor)",
+      "2517: void SetPosBuildingSpecial_Left(int i, int j, QueueFloor floor)",
+      "2527: void SetPosBuildingSpecial_Right(int i, int j, QueueFloor floor)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3PatternSystemRocket.cs",
+    "group": "Gameplay",
+    "lines": 9,
+    "sha256": "cbec7112602ecd5088e29bbf51fbb57779c29c7e35f4e6a6517ef2f4d2b8bde3",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3PointSelection.cs",
+    "group": "Gameplay",
+    "lines": 10,
+    "sha256": "e1b0c4a5624024e1f47202f55af50700e18556df56ab1f2d6e72069adda0d300",
+    "methods": [
+      "6: public void OnDrawGizmos(){"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3RunnerGame.cs",
+    "group": "Gameplay",
+    "lines": 15,
+    "sha256": "24d5b08a9dfac57d3153886d02740c93356e293180a0b985f20b2f7ccfa53648",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SetFPS.cs",
+    "group": "Gameplay",
+    "lines": 11,
+    "sha256": "580bd27be57b20dc30920e7f24042853cd2ab224dd6b48a9e6aa710b5236bf1c",
+    "methods": [
+      "8: void Start () {"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "group": "Gameplay",
+    "lines": 135,
+    "sha256": "69733f4ad9333a1860fe4c8edd16c5018fa4a9ed433fea6d8dfb1fc01ffe363f",
+    "methods": [
+      "35: public void Start(){",
+      "57: public void loadVolumen()",
+      "67: public void OnSFXVolumeSliderUpdated()",
+      "74: public void OnMusicVolumeSliderUpdated()",
+      "81: public void OnAudioDataUpdated()",
+      "88: public void PlayingSound(string _soundName){",
+      "91: public void PlayingAudioClip(AudioClip _soundName)",
+      "96: private int FindSound(string _soundName){",
+      "107: public IEnumerator StartBGM()",
+      "121: public IEnumerator StartBGMSpecial()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3TitleScene.cs",
+    "group": "Gameplay",
+    "lines": 6,
+    "sha256": "a7656ef908927a3986d4ea2f87ffa34e72e9d11ef2c0fd8d697bbb5eee3db03b",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3WorldCurver.cs",
+    "group": "Gameplay",
+    "lines": 35,
+    "sha256": "81fd95cd4ba027e65b011b9f26514505b51e5982014b053da943d6ff3cfb1e24",
+    "methods": [
+      "16: void OnEnable()",
+      "24: void Update()",
+      "29: void PushGlobals()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/DemoGotoScene.cs",
+    "group": "Gameplay",
+    "lines": 11,
+    "sha256": "a9d80033b436227086a275466452c5425301bd1d45b3a3cd9921f8e06fd34bfe",
+    "methods": [
+      "7: public void GotoScene(string NameScene)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Input/D3InputSystem.cs",
+    "group": "Input",
+    "lines": 189,
+    "sha256": "b3dd93b19b4ed9496c2889ca84717ce0054f3407709be0e86a2f79b19b53bbd9",
+    "methods": [
+      "46: private static void InitializeBeforeSceneLoad()",
+      "53: private static void EnsureInitialized()",
+      "83: private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)",
+      "96: private static void ConfigureEventSystem(EventSystem eventSystem)",
+      "127: public static void ConfigureGameplayKeys(D3GUIManager gui)",
+      "138: private static void OverrideConfiguredKey(InputAction action, KeyCode keyCode)",
+      "148: private static string KeyControlName(Key key)",
+      "154: public static bool AnyKeyPressedThisFrame()",
+      "161: private static bool TryConvertKey(KeyCode keyCode, out Key key)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3JsonHelper.cs",
+    "group": "Level Manager",
+    "lines": 30,
+    "sha256": "a85e612162a9d8980ba3a77b75b7d1eb4d1ddc267b5d2f62f0ad602fcbdd005e",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelObject.cs",
+    "group": "Level Manager",
+    "lines": 99,
+    "sha256": "5de4d105969cb3feb6e0436910c35bfe9f9c9d83e068fc3d44a474bdefdd2f79",
+    "methods": [
+      "17: public void SetupLevelObject(int level, int rating, bool isLocked)",
+      "32: public void OnClick_LoadLevel()",
+      "58: private void SetupStart(int rating, bool islocked)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystem.cs",
+    "group": "Level Manager",
+    "lines": 36,
+    "sha256": "0a33eeda1f3818a89d1b5efbad3489ed2672df502b24e96f8d3a9eec8a2e221c",
+    "methods": [
+      "9: void Start()",
+      "29: public void CloseWindows()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemData.cs",
+    "group": "Level Manager",
+    "lines": 24,
+    "sha256": "a017f33df0b605e21f845defb80b899106ebcd81170663e53032164c32ef0095",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+    "group": "Level Manager",
+    "lines": 119,
+    "sha256": "6ee7418df8d2f64339f93062d5d84b8a4212cca4792e348c6ca4c625650fc384",
+    "methods": [
+      "21: private void Awake()",
+      "40: public void LoadDataFronMemory()",
+      "60: public void SaveToMemory()",
+      "69: public void ClearMemory()",
+      "74: public void UpdateData(int level, int rating)",
+      "91: public void CompletedLevel(int level, int rating)",
+      "96: public void LoadNewLevel()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ActionBtn.cs",
+    "group": "Shop",
+    "lines": 25,
+    "sha256": "f2f0bf3567863c32d790f96984dc2e4f2048809087b8f17e199b8fba3d14a4ce",
+    "methods": [
+      "13: public void OnPointerDown(PointerEventData eventData)",
+      "19: public void OnPointerUp(PointerEventData eventData)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ItemShop.cs",
+    "group": "Shop",
+    "lines": 58,
+    "sha256": "9525121dbc9d71b378c28ffc9ca505aed7c9153d9e6d1b0b9d61c3e0040f349f",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "group": "Shop",
+    "lines": 477,
+    "sha256": "faa7a9a2486dc25066e2c794c43e9129e6813de63be7aa643d67e7b1aa3ca858",
+    "methods": [
+      "47: void Start()",
+      "85: void Update()",
+      "346: public void BuyOrSelectItem()",
+      "434: public void BuyConsumableOrNoConsumableItem()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3RunnerShopScene.cs",
+    "group": "Shop",
+    "lines": 6,
+    "sha256": "c0c6450831e55d6ad60dd91356df762fe523f502436e964f44202c88c5579639",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "group": "Shop",
+    "lines": 747,
+    "sha256": "3265db93bc2fb5cca8c48573accec18219877cd3551d710bba1700b5aed337b7",
+    "methods": [
+      "57: async void Start()",
+      "75: void Init()",
+      "84: void InstantiatePlayerCam()",
+      "160: public void UpdateSelectCharacter()",
+      "171: void GenerateItems()",
+      "468: public void OnInitiatePurchaseItem(D3ItemShop item)",
+      "487: public void CheckItemPurchase()",
+      "497: public void RestorePurchases()",
+      "509: private static void AddProductDefinition(List<ProductDefinition> definitions, HashSet<string> registeredIds, string productId, ProductType productType)",
+      "523: private async void InitializeIAP(List<ProductDefinition> productDefinitions)",
+      "549: private void OnStoreConnected()",
+      "554: private void OnProductsFetched(List<Product> products)",
+      "560: private void OnProductsFetchFailed(ProductFetchFailed failure)",
+      "566: private void OnPurchasesFetched(Orders orders)",
+      "576: private void OnPurchasesFetchFailed(PurchasesFetchFailureDescription failure)",
+      "581: private void OnPurchasePending(PendingOrder order)",
+      "603: private bool GrantPurchase(D3ItemShop purchasedItem)",
+      "658: private void RestoreNonConsumableEntitlements(Order order)",
+      "670: private void GrantNoAdsEntitlement(D3ItemShop purchasedItem)",
+      "680: private D3ItemShop FindShopItem(string productId)",
+      "685: private void UpdateShopText()",
+      "693: private void OnTransactionsRestored(bool success, string error)",
+      "705: private void OnStoreDisconnected(StoreConnectionFailureDescription failure)",
+      "711: private void OnPurchaseFailed(FailedOrder order)",
+      "716: private void OnPurchaseDeferred(DeferredOrder order)",
+      "721: private void OnPurchaseConfirmed(Order order)",
+      "729: private void OnDestroy()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3ActionBtnPlay.cs",
+    "group": "Title",
+    "lines": 45,
+    "sha256": "b916434054579a6cf8a582c6df91929d3079fddc280a546354bedeb15031bb47",
+    "methods": [
+      "16: public void Start()",
+      "21: private void Update()",
+      "26: public void OnPointerDown(PointerEventData eventData)",
+      "40: public void OnPointerUp(PointerEventData eventData)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3AlphaText.cs",
+    "group": "Title",
+    "lines": 12,
+    "sha256": "84d1d256360c75ed44e461e69804cb5320596cc8f372962903658a1dae53e9ac",
+    "methods": [
+      "8: void Update () {"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3ControlScene.cs",
+    "group": "Title",
+    "lines": 32,
+    "sha256": "7e5779ab7f2c3409bfd73ddb3fced5615eb9e654e12306450f1fed6d3ea922c5",
+    "methods": [
+      "11: void Update () {",
+      "27: void LoadScene()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3RewardWindow.cs",
+    "group": "Title",
+    "lines": 42,
+    "sha256": "5997ee088f20bd27e82f969a8dd00e5b49553486683e6887885c35ca7843e1e1",
+    "methods": [
+      "13: private void Start()",
+      "17: public void Update()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3SimpleAddLife.cs",
+    "group": "Title",
+    "lines": 55,
+    "sha256": "601b2f82e6ab74f518d9f23f3aa8b8788025a23ccc8e9eaa62bd7452636e087f",
+    "methods": [
+      "12: public void AddLife()",
+      "25: public void ADDCoin()",
+      "42: public void AddHoverBoard()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3TitleCharacter.cs",
+    "group": "Title",
+    "lines": 528,
+    "sha256": "f039d6dbcc94cac84c020a006eec01232066eface15a353968b649bfb12bff61",
+    "methods": [
+      "72: void Start(){",
+      "153: public void UpdateText()",
+      "176: private void AppearWindow(GameObject window)",
+      "195: private void DisappearWindow(GameObject window)",
+      "214: public void OpenTitle()",
+      "230: public void OpenSettings()",
+      "238: public void CloseSettings()",
+      "248: public void OpenHeroWindow()",
+      "257: public void CloseHeroWindow()",
+      "268: public void OpenNoLifeWindow()",
+      "300: public void CloseNoLifeWindow()",
+      "310: public void OpenRewardWindow()",
+      "320: public void CloseRewardWindow()",
+      "331: public void StartGame()",
+      "469: public void ShopSceneOpen()",
+      "491: public void ShopSceneClose()",
+      "511: public void OpenLevelSystemWindow()",
+      "520: public void CloseLevelSystemWindow()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3AdsManagerEditor.cs",
+    "group": "Editor tools",
+    "lines": 80,
+    "sha256": "8e413666dc6e3197efcfc5e03234f96a6448dd0c88157201f64e8b66a5420443",
+    "methods": [
+      "9: private void OnEnable()",
+      "14: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3BuildingEditor.cs",
+    "group": "Editor tools",
+    "lines": 152,
+    "sha256": "11bcd93b5c5ff335db8328b7c71847e72d6dd149f7cff28e1088bf30573d20dc",
+    "methods": [
+      "13: void OnEnable()",
+      "20: void OnDisable() { Undo.undoRedoPerformed -= RefreshGuides; }",
+      "21: void RefreshGuides() { Repaint(); SceneView.RepaintAll(); }",
+      "23: public override void OnInspectorGUI()",
+      "69: void OnSceneGUI()",
+      "84: static void DrawZone(Vector3 center, Vector3 size, Color color, IRE3DBuildingGuideMode mode)",
+      "121: internal static void SetMode(D3Building building, IRE3DBuildingGuideMode mode)",
+      "146: static void Cleanup()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+    "group": "Editor tools",
+    "lines": 408,
+    "sha256": "2cfc8af3580c79db4bff62952a2aca38d2c99e27c21afa3e5236d6e516a245d4",
+    "methods": [
+      "22: private void OnEnable()",
+      "33: public override void OnInspectorGUI()",
+      "41: internal void DrawProperties(int tab)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3EnemyEditor.cs",
+    "group": "Editor tools",
+    "lines": 99,
+    "sha256": "a8dcf6743d0fabf6a4676189e6a34edb499b892282d8e786bd5db57be56ca6bc",
+    "methods": [
+      "14: private void OnEnable()",
+      "20: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameControllerEditor.cs",
+    "group": "Editor tools",
+    "lines": 24,
+    "sha256": "301f60bca44be80a26509515af2ab9c758d7bf4815a6b811deb81e100fc123d5",
+    "methods": [
+      "8: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameEditor.cs",
+    "group": "Editor tools",
+    "lines": 2347,
+    "sha256": "34540c60c168b862ed45830d7b47a34486c3c3affdd35b2773629950b421a49b",
+    "methods": [
+      "65: static void DirtyIfNotPlaying()",
+      "70: static void HelpInfo(string text) => EditorGUILayout.HelpBox(text, MessageType.Info);",
+      "73: static void BeginSection(string title = null)",
+      "80: static void EndSection() => GUILayout.EndVertical();",
+      "82: void OnEnable()",
+      "137: private void RefreshEditorContext() { if (target) { OnEnable(); Repaint(); } }",
+      "138: private void DisposeContext()",
+      "146: private void OnDisable() { EditorApplication.hierarchyChanged -= RefreshEditorContext; DisposeContext(); }",
+      "148: public override void OnInspectorGUI()",
+      "198: void RunnerGameEditor()",
+      "276: void Contact()",
+      "292: void GameManager()",
+      "471: void CurvedWorld()",
+      "519: void MainCamera()",
+      "578: void DrawWindowField(ref GameObject go, string label)",
+      "589: void WindowsValidation()",
+      "603: void UIManager()",
+      "1106: void SoundManager()",
+      "1242: void PatternSystem()",
+      "1505: void Collectables()",
+      "1510: void Obstacles()",
+      "1515: void Building()",
+      "1520: void LevelSystem()",
+      "1640: void EnemyEditor()",
+      "1730: void ADSManager()",
+      "2084: void InstantiateObjectInGame()",
+      "2225: void InputManager()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GuiManagerEditor.cs",
+    "group": "Editor tools",
+    "lines": 364,
+    "sha256": "57af77babe044efcbca4e93688cdeda09e3174d1080d5a7629665b5de9afe0c2",
+    "methods": [
+      "15: void OnEnable()",
+      "28: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3HeroControllerEditor.cs",
+    "group": "Editor tools",
+    "lines": 176,
+    "sha256": "53b36fbfb38e52bcae472b63b6a62ae90e94a05715d30bbbe4ae26167e41fe34",
+    "methods": [
+      "15: private void OnEnable()",
+      "24: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3LevelObjectEditor.cs",
+    "group": "Editor tools",
+    "lines": 70,
+    "sha256": "93065469ad210a7924feb5f9eca621729c25367118b9eb185e52c2bda5b9694e",
+    "methods": [
+      "11: private void OnEnable()",
+      "21: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3LevelSystemManagerEditor.cs",
+    "group": "Editor tools",
+    "lines": 29,
+    "sha256": "2b715a1fef89dad313304ab8d1028d2e8e9fafefd4fde514cdff8437abc8a427",
+    "methods": [
+      "9: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelBestScoreEditor.cs",
+    "group": "Editor tools",
+    "lines": 70,
+    "sha256": "e0181a55f7250549fb073175f794e99362437dfafd2f41cdc3e256941e800204",
+    "methods": [
+      "13: private void OnEnable()",
+      "30: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelRewardADSEditor.cs",
+    "group": "Editor tools",
+    "lines": 70,
+    "sha256": "ad0147805716cc810c9d53fa35db7c21c7b1300974975d67beb3ce203bafbefa",
+    "methods": [
+      "13: private void OnEnable()",
+      "29: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PatternSystemEditor.cs",
+    "group": "Editor tools",
+    "lines": 30,
+    "sha256": "b03af165c52a06c890af2bb0cc905aa1b8b4fe038588019bfef081e41f2ddff8",
+    "methods": [
+      "9: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RewardWindowEditor.cs",
+    "group": "Editor tools",
+    "lines": 57,
+    "sha256": "0402669e43c96f51a4ab97617b0c331fcc6adba88f8a29b6c4cc0f007800d4a1",
+    "methods": [
+      "10: private void OnEnable()",
+      "15: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RunnerShopSceneEditor.cs",
+    "group": "Editor tools",
+    "lines": 17,
+    "sha256": "cd4f088b51e524d2af3bbe76cee182ab0d81c5af1e335b8083fd57964995efc9",
+    "methods": [
+      "11: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ShopManagerEditor.cs",
+    "group": "Editor tools",
+    "lines": 23,
+    "sha256": "a0c087efa8a514db92f7f08d808adf3cba8c0b90b094462431282606e7af9ded",
+    "methods": [
+      "8: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3SoundManagerEditor.cs",
+    "group": "Editor tools",
+    "lines": 22,
+    "sha256": "f3f237555e6a651d3b9032bb0b37cccab4ca0ed9c418046e7e118780849a35e9",
+    "methods": [
+      "8: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleCharacterEditor.cs",
+    "group": "Editor tools",
+    "lines": 152,
+    "sha256": "f2c555aee2dacb358ccd25fc04d8e83b59f2b809a073618ae97714e1eafdd563",
+    "methods": [
+      "15: void OnEnable()",
+      "20: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+    "group": "Editor tools",
+    "lines": 1507,
+    "sha256": "34c71c8b06eba0460dadbc3049e12ebe6d59721125d0d83b69fd58f4bf1ac0cf",
+    "methods": [
+      "62: private bool MatchesFilter(D3ItemShop item, ShopFilter filter, bool iapEnabled)",
+      "67: private void OnEnable()",
+      "162: private void RefreshEditorContext() { if (target) { OnEnable(); Repaint(); } }",
+      "163: private void DisposeContext()",
+      "171: private void SyncRelatedContext()",
+      "184: private void OnDisable() { EditorApplication.hierarchyChanged -= RefreshEditorContext; DisposeContext(); }",
+      "186: public override void OnInspectorGUI()",
+      "219: private void DeactivateOrAssign(string propertyName, string uiLabel)",
+      "226: void DrawReference()",
+      "261: private void Separator(float space = 6f)",
+      "266: private void ValidateSceneWiring()",
+      "288: private void TabManager()",
+      "315: private void GameManager()",
+      "338: private void SoundManager()",
+      "432: private void UIManager()",
+      "705: private void WindowsValidation()",
+      "718: private void ShopManager()",
+      "847: private void DrawShopItem(D3ItemShop item, int index, bool iapEnabled)",
+      "928: private void ListOfItems()",
+      "998: private void ADSManager()",
+      "1245: private void LevelSystemManager()",
+      "1476: private void Contact()",
+      "1500: private void DrawSerializedProp(SerializedObject so, string name)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3WindowLevelSystemEditor.cs",
+    "group": "Editor tools",
+    "lines": 41,
+    "sha256": "d0812dab1dfa65c601c9f898bde470638af796be4b5614636cedb8b6512c6883",
+    "methods": [
+      "8: private void OnEnable()",
+      "12: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3InstantiateItemsWindowEditor.cs",
+    "group": "Editor tools",
+    "lines": 282,
+    "sha256": "f80061b67ac7100b6e9b9cf0ad061447e6cb00be67fc118cc4e2eeacf8b8cc93",
+    "methods": [
+      "17: public static void Open(D3PatternSystem context)",
+      "23: public static void Open(D3PatternSystem context, int patternIndex)",
+      "33: public static void Init()",
+      "40: void OnEnable()",
+      "46: void Update()",
+      "58: void OnSelectionChange()",
+      "63: private void GetTarget()",
+      "79: void OnGUI()",
+      "177: private void ButtonActiveIndex()",
+      "196: private void SlotPatternItem()",
+      "257: private void ShowDetial()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3ItemEditor.cs",
+    "group": "Editor tools",
+    "lines": 173,
+    "sha256": "ca24713b6801010196c12a47e3d7cb939b6b32ac02d718502fbeb4df0149293a",
+    "methods": [
+      "15: private void OnEnable()",
+      "21: public override void OnInspectorGUI ()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+    "group": "Editor tools",
+    "lines": 1292,
+    "sha256": "3083ba24177a45e75c32fc49d7474c50c96ad7ca1aace24b6181a888e6a58872",
+    "methods": [
+      "55: public void Dispose() { GUI.EndGroup(); EditorGUILayout.EndScrollView(); }",
+      "58: private bool IRE3DActionButton(Rect rect, string text)",
+      "61: private bool IRE3DActionButton(Rect rect, GUIContent content)",
+      "90: public static void Open(D3PatternSystem context)",
+      "100: public static void Open(D3PatternSystem context, int mode, int patternIndex)",
+      "127: public static void Init()",
+      "133: void OnEnable()",
+      "150: private void ClearNumericSelection() { numericRow = -1; numericY.Clear(); }",
+      "151: private void OnGUI()",
+      "218: private void CreateNumericPattern()",
+      "222: internal static int CreateStoredPattern(D3PatternSystem owner, int mode)",
+      "237: private void DeleteNumericPattern()",
+      "252: private void DrawNumericGrid(SerializedObject data)",
+      "296: private void DrawNumericLegend(SerializedObject data)",
+      "320: void DrawLegacyNumeric(){",
+      "592: void Update(){",
+      "600: void OnSelectionChange(){",
+      "604: private void GetTarget(){",
+      "614: private void ButtonActiveIndex(){",
+      "822: private void SlotPatternItem(){",
+      "882: private void SlotPatternBuilding(){",
+      "899: private void SlotPatternBuildingSpecial()",
+      "920: private void SlotPatternItemRockect()",
+      "981: private void SlotPatternItemSpecial()",
+      "1041: private void ShowDetial(){",
+      "1150: private void OnEnable()",
+      "1165: public static void Open(D3PatternSystem owner, int mode, int lane = 0, int row = 0, int patternIndex = 0)",
+      "1174: void OnGUI()",
+      "1273: void Text()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerGameEditor.cs",
+    "group": "Editor tools",
+    "lines": 9,
+    "sha256": "76e3480f1111c9a204cf74d8cdf0e8050e0b0bf734022bbd2cd4595e1ebbe3f6",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerShopEditor.cs",
+    "group": "Editor tools",
+    "lines": 7,
+    "sha256": "e0f43a4538ee138348fe42c6c9fa38e94c2571a7ce62ecef907d1a7c5fcb596c",
+    "methods": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+    "group": "Editor tools",
+    "lines": 876,
+    "sha256": "ce4ad9fb5fe82572e8767edc14cb038a611d67d6610bcbfbff6111bf1340711a",
+    "methods": [
+      "41: private void OnEnable()",
+      "54: private void OnDisable()",
+      "66: public static void Init()",
+      "75: public static void OpenOnlineManual() =>",
+      "79: public static void OpenOfficialWebsite() =>",
+      "83: public static void OpenOfficialForum() =>",
+      "86: private void RefreshReferences()",
+      "94: private void InvalidateContexts() { contextCacheDirty = true; InvalidateTaskReport(); Repaint(); }",
+      "108: private static string ContextLabel(Component c) => c.gameObject.scene.name + \" / \" + AnimationUtility.CalculateTransformPath(c.transform, null);",
+      "126: private void OnGUI()",
+      "132: private void DrawPreviousHub()",
+      "167: private void DrawContexts()",
+      "187: private static void OpenInspector(Component owner, string key, int section)",
+      "195: private void DrawTools()",
+      "227: private static void ToolCard(string title, string purpose, string scope, string action, System.Action open)",
+      "236: private void DrawWorkflow()",
+      "251: private void DrawAdvanced(GUIStyle styleCenter)",
+      "272: private void DrawGameEditorUI(GUIStyle styleCenter)",
+      "294: private void DrawTitleSceneUI(GUIStyle styleCenter)",
+      "315: private void DrawCreateSceneUI(GUIStyle styleCenter)",
+      "334: private void CreateSceneFromPrefab(string resourcePath, string newName)",
+      "342: private static void PingAndSelect(GameObject obj)",
+      "354: private void DrawShadersUI(GUIStyle styleCenter)",
+      "436: private void DrawShaderPackageRow(string packageFileName, bool curvedWorldHasFiles)",
+      "470: private static void InstallShaderPackage(string projectRelativePath)",
+      "490: private static void SafeDeleteDirectory(string projectRelativeDir)",
+      "500: private static string ToAbsoluteProjectPath(string projectRelativePath)",
+      "506: private static string NormalizeShaderName(string s)",
+      "513: private static bool ShaderNameMatches(string shaderName, string desired)",
+      "666: private int UpdateSceneMaterials(PipelineSet set)",
+      "683: private int UpdateProjectMaterials(PipelineSet set)",
+      "711: private static bool ShouldSkipShaderName(string shaderName)",
+      "725: private static bool ShouldSkipMaterial(Material m)",
+      "747: private static bool ShouldSkipRenderer(Renderer r)",
+      "767: private int UpdateMaterialsCore(IEnumerable<Material> materials, PipelineSet set)",
+      "819: private static bool IsTransparent(Material m)",
+      "838: private static bool IsAdditive(Material m)",
+      "848: private static bool IsUnlit(Material m)",
+      "857: private static void CopyCommonPropsAndSwap(Material m, Shader target)"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3TemplateListEditor.cs",
+    "group": "Editor tools",
+    "lines": 157,
+    "sha256": "be856e732f283fc413734eef6759dc95ac14c6a784d04dd39dff572ae6b15408",
+    "methods": [
+      "13: private void OnEnable()",
+      "18: public override void OnInspectorGUI()"
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/IRE3DWelcomeTasks.cs",
+    "group": "Editor tools",
+    "lines": 314,
+    "sha256": "a92d17557e0aab6fd868a6d085825137caa1653d40a2a1e22c3a51006cb57545",
+    "methods": [
+      "23: private void TaskObjectsChanged(ref ObjectChangeEventStream changes) => InvalidateTaskReport();",
+      "24: private void InvalidateTaskReport() { reportStale = true; Repaint(); }",
+      "25: private bool LeaveProposal() => taskShop.ConfirmDiscard();",
+      "26: private void ResetTaskContext() { resolvedChoice = null; taskReport = null; reportStatus = null; reportStale = true; patternNumber = 0; taskShop.Discard(); }",
+      "29: private static string HierarchyOrder(Component component)",
+      "44: private void EnsureTaskContext()",
+      "49: private bool TaskAvailable(int index)",
+      "62: private string TaskRequirement(int index) => index == 0 ? \"Requires a gameplay scene (D3RunnerGame).\" : index == 1 ? \"Requires a title/shop scene.\" : index == 2 ? \"Requires a D3PatternSystem in this context.\" : index == 3 ? \"Requires a loaded scene object.\" : \"Requires a D3Item or D3CameraFollow in this context.\";",
+      "70: private void SelectCompatibleTask(bool infer)",
+      "80: private void DetectSceneContext(Scene scene, bool preserve)",
+      "91: private void ActiveTaskSceneChanged(Scene previous, Scene next) => DetectSceneContext(next, false);",
+      "92: private void RefreshTaskAvailability()",
+      "98: private void DrawTaskHub()",
+      "149: private void DrawTaskNavigation()",
+      "165: private void DrawTaskContext()",
+      "210: private void DrawRequiredChoice()",
+      "222: private void DrawConfigureGame()",
+      "231: private void DrawConfigureShop()",
+      "256: private void DrawPatternTask()",
+      "271: private void DrawComparisonTask()",
+      "279: private void DrawReviewTask()"
+    ]
+  },
+  {
+    "path": "Assets/Runner/Editor/SantaEditorPreferences.cs",
+    "group": "Editor tools",
+    "lines": 70,
+    "sha256": "50a4be94f03c00a99d0d87e09db2b523037014758ba60d2eddcd65974d4b3da2",
+    "methods": [
+      "17: public static void ImportLegacyEditorPreferences()",
+      "23: public static int Migrate()",
+      "32: public static int CopyMissingValues(string sourcePath, string targetPath)"
+    ]
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaPreviewCamera.cs",
+    "group": "SantaPreviewCamera.cs",
+    "lines": 108,
+    "sha256": "5ec2d3eff802ac3f183bcb10a81ee99f11487a66bfe0967b8ba6c11900a5faa6",
+    "methods": [
+      "32: void Awake()",
+      "48: void LateUpdate()",
+      "103: void OnDisable()"
+    ]
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaPreviewLayout.cs",
+    "group": "SantaPreviewLayout.cs",
+    "lines": 69,
+    "sha256": "e326ae0d8ec81faeeaa0ce814b53c7648862167ff7456c1b4d0e62cdd36a098a",
+    "methods": [
+      "23: void Awake()",
+      "31: void OnEnable() => dirty = true;",
+      "33: void LateUpdate()"
+    ]
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "group": "SantaSaveCompatibility.cs",
+    "lines": 36,
+    "sha256": "93438784c3b2876f1b04fcbc5517d1ec61c69ef089e56dfb4250c4a261343729",
+    "methods": [
+      "9: static void Initialize() => MigrateLegacyPreferences();",
+      "11: public static bool MigrateLegacyPreferences()"
+    ]
+  },
+  {
+    "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+    "group": "Editor tools",
+    "lines": 170,
+    "sha256": "ba72ee0f6c1cdc9de921e3866e5922271754a0a7e8752ae98630015aef288c88",
+    "methods": [
+      "47: public static void ApplySnow() { Report(Apply(true)); }",
+      "50: public static void RestoreOriginal() { Report(Apply(false)); }",
+      "54: static bool CanApply() { return !EditorApplication.isPlayingOrWillChangePlaymode && File.Exists(RegistryPath); }",
+      "56: static void Report(SnowThemeResult result)",
+      "72: static string Guid(UnityEngine.Object asset)",
+      "98: static string Conflict(GameObject root, SnowAssignment entry)"
+    ]
+  }
+]

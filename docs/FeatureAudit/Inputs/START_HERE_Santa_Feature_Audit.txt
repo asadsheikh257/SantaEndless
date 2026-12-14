@@ -1,0 +1,11 @@
+Work in the existing SantaEndless Unity project. Read CODEX_Santa_Feature_And_UI_Audit.md and REPORT_SCHEMAS.md.
+
+Perform a complete read-only feature/functionality audit before we design the new Santa UI. Inspect source, current scenes/prefabs/data, normal startup/navigation, hidden/disabled content, runtime-created UI and callback registration. Verify representative flows in the connected Editor while protecting/restoring the owner's progress and local state.
+
+Catalogue all actual mechanics, modes/levels, characters/equipment, power-ups, upgrades, currencies, lives/revive semantics, shop/rewards, settings, persistence and service integrations. Separate implemented/reachable features from partial, disabled, unwired, demo/editor-only, imported-only, stub and not-found items. Earlier approved UI images do not prove a backend exists.
+
+For every feature provide exact source/data ownership, inputs, gates, rules/costs/timers/rewards, states, persistence, current controls/callbacks and the screen/state/data/action requirements for the new UI. Map every current panel and interactive control, including runtime listeners. Report bugs without fixing them.
+
+Write the specified reports under docs/FeatureAudit. No UI implementation, new features, gameplay/art/settings/SDK changes, APK builds or real purchases/live-ad tests. Verify game files are unchanged and restore test progress/state.
+
+Commit and push only audit reports/tools/evidence, verify remote reachability, and return the full commit SHA plus links to README.md, FEATURE_REGISTER.csv and UI_FEATURE_REQUIREMENTS.md for ChatGPT review.

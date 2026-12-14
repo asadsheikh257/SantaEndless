@@ -1,0 +1,1238 @@
+[
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreatorWindow.cs",
+    "sites": [
+      {
+        "line": 21,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Character Creator\")]"
+      },
+      {
+        "line": 38,
+        "code": "EditorApplication.ExecuteMenuItem(\"Window/General/Inspector\");"
+      },
+      {
+        "line": 95,
+        "code": "EditorApplication.ExecuteMenuItem(\"Window/General/Inspector\");"
+      },
+      {
+        "line": 136,
+        "code": "if (GUILayout.Button(\"Create Character\", GUILayout.Height(30))) CreateCharacter();"
+      },
+      {
+        "line": 139,
+        "code": "if (GUILayout.Button(\"Locate Prefab\", GUILayout.Height(30))) { Selection.activeGameObject = created; EditorGUIUtility.PingObject(created); }"
+      },
+      {
+        "line": 140,
+        "code": "if (GUILayout.Button(\"Open Prefab\", GUILayout.Height(30))) AssetDatabase.OpenAsset(created);"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterEditSession.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterPreview.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DConfigurationUI.cs",
+    "sites": [
+      {
+        "line": 55,
+        "code": "if (GUILayout.Button(new GUIContent(\"Open clip Inspector / native preview\", \"Use Unity's native AudioClip preview to listen and stop. No scene AudioSource or manager is executed.\")))"
+      },
+      {
+        "line": 59,
+        "code": "EditorApplication.ExecuteMenuItem(\"Window/General/Inspector\");"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentEditing.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentViews.cs",
+    "sites": [
+      {
+        "line": 25,
+        "code": "if (GUILayout.Button(\"Locate\")) EditorGUIUtility.PingObject(value);"
+      },
+      {
+        "line": 26,
+        "code": "if (GUILayout.Button(\"Select\")) Selection.activeObject = value;"
+      },
+      {
+        "line": 31,
+        "code": "if (GUILayout.Button(\"Open asset\")) AssetDatabase.OpenAsset(AssetDatabase.LoadMainAssetAtPath(path));"
+      },
+      {
+        "line": 95,
+        "code": "if (GUILayout.Button(\"[\" + i + \"] \" + (resource ? resource.name : \"Missing reference\") + (selected == i ? \" \u2022 Selected\" : \"\"))) { selected = i; selectedObject = resource; }"
+      },
+      {
+        "line": 97,
+        "code": "if (ReferenceEquals(entries, characters) && resource && resource.GetComponent<D3Controller>() && GUILayout.Button(\"Edit Character\"))"
+      },
+      {
+        "line": 150,
+        "code": "if (GUILayout.Button(selected == index ? \"Refresh selected entry / discard proposal\" : \"Select for individual edit\"))"
+      },
+      {
+        "line": 163,
+        "code": "if (GUILayout.Button(\"Apply price only\")) { IRE3DContentEditing.ApplyShop(shop, index, \"Price\", snapshot, price, quantity, out result); snapshot = null; }"
+      },
+      {
+        "line": 169,
+        "code": "if (GUILayout.Button(\"Apply quantity only\")) { IRE3DContentEditing.ApplyShop(shop, index, \"Cant\", snapshot, price, quantity, out result); snapshot = null; }"
+      },
+      {
+        "line": 173,
+        "code": "if (GUILayout.Button(\"Cancel selection / proposal\")) { selected = -1; snapshot = null; }"
+      },
+      {
+        "line": 205,
+        "code": "using (new EditorGUI.DisabledScope(!entry.Scene)) if (GUILayout.Button(\"Locate scene asset (do not load)\")) EditorGUIUtility.PingObject(entry.Scene);"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnostics.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnosticWindows.cs",
+    "sites": [
+      {
+        "line": 137,
+        "code": "if (GUILayout.Button(\"Analyze selected scope\", GUILayout.Height(28))) AnalyzeNow();"
+      },
+      {
+        "line": 157,
+        "code": "using (new EditorGUI.DisabledScope(page == 0)) if (GUILayout.Button(\"Previous\")) page--;"
+      },
+      {
+        "line": 159,
+        "code": "using (new EditorGUI.DisabledScope((page + 1) * size >= rows.Length)) if (GUILayout.Button(\"Next\")) page++;"
+      },
+      {
+        "line": 171,
+        "code": "if (GUILayout.Button(\"Preview compatible corrections\"))"
+      },
+      {
+        "line": 185,
+        "code": "if (GUILayout.Button(\"Cancel preview\")) { repairPlan = null; operationSummary = \"Preview cancelled. No data changed.\"; }"
+      },
+      {
+        "line": 187,
+        "code": "if (GUILayout.Button(\"Apply selected\"))"
+      },
+      {
+        "line": 208,
+        "code": "if (GUILayout.Button(\"Locate resource\")) { Selection.activeObject = finding.Resource; EditorGUIUtility.PingObject(finding.Resource); }"
+      },
+      {
+        "line": 209,
+        "code": "if (IsCatalog && GUILayout.Button(\"Where used\")) { resourceFilter = finding.Resource; page = 0; }"
+      },
+      {
+        "line": 224,
+        "code": "if (GUILayout.Button(\"Locate\")) EditorGUIUtility.PingObject(finding.ResolveOwner());"
+      },
+      {
+        "line": 225,
+        "code": "if (GUILayout.Button(\"Inspector\"))"
+      },
+      {
+        "line": 229,
+        "code": "EditorApplication.ExecuteMenuItem(\"Window/General/Inspector\");"
+      },
+      {
+        "line": 240,
+        "code": "if (GUILayout.Button(\"Scene Health\", GUILayout.Height(24))) IRE3DSceneHealthWindow.Open(context);"
+      },
+      {
+        "line": 241,
+        "code": "if (GUILayout.Button(\"Catalog Links\", GUILayout.Height(24))) IRE3DCatalogLinksWindow.Open(context);"
+      },
+      {
+        "line": 250,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Scene Health\")]"
+      },
+      {
+        "line": 262,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Catalog Links\")]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorSafety.cs",
+    "sites": [
+      {
+        "line": 141,
+        "code": "if (GUILayout.Button(new GUIContent(\"Patterns\", \"Open the pattern editor for this context. Ambiguous contexts require selecting a Pattern System.\")))"
+      },
+      {
+        "line": 146,
+        "code": "if (GUILayout.Button(\"Save this scene's changes\"))"
+      },
+      {
+        "line": 147,
+        "code": "EditorSceneManager.SaveScene(go.scene);"
+      },
+      {
+        "line": 155,
+        "code": "if (GUILayout.Button(new GUIContent(label, \"Select the unique manager in this hierarchy or scene. No data is changed.\")))"
+      },
+      {
+        "line": 176,
+        "code": "if (GUILayout.Button(new GUIContent(\"Initialize missing pattern defaults\", \"Fill empty default position lists and empty pattern groups only. Existing entries are preserved. Undo is supported.\")))"
+      },
+      {
+        "line": 273,
+        "code": "if (GUILayout.Button(\"Validate References\"))"
+      },
+      {
+        "line": 292,
+        "code": "if (GUILayout.Button(new GUIContent(\"Validate References\", \"Scan nested lists and structures without changing data.\")))"
+      },
+      {
+        "line": 314,
+        "code": "if (GUILayout.Button(\"Locate candidate\")) EditorGUIUtility.PingObject(candidate);"
+      },
+      {
+        "line": 316,
+        "code": "if (GUILayout.Button(\"Assign \" + candidate.name))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+    "sites": [
+      {
+        "line": 250,
+        "code": "if (GUILayout.Button(\"Online Manual\", GUILayout.Height(24f)))"
+      },
+      {
+        "line": 325,
+        "code": "return GUILayout.Button(content, options);"
+      },
+      {
+        "line": 357,
+        "code": "if (!GUILayout.Button(label)) return;"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFindingCache.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase1Checks.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+    "sites": [
+      {
+        "line": 98,
+        "code": "EditorSceneManager.SaveScene(scene, scenePath); // Test fixture only; no production scene is saved."
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+    "sites": [
+      {
+        "line": 21,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Visual Pattern Lanes\")]"
+      },
+      {
+        "line": 109,
+        "code": "if (mode < 5 && GUILayout.Button(\"+ Create pattern\")) patternIndex = PaternWindowEditor.CreateStoredPattern(context, mode);"
+      },
+      {
+        "line": 116,
+        "code": "if (GUILayout.Button(new GUIContent(\"\u2039\", \"Previous pattern\"), GUILayout.Width(32)) && DiscardProposal()) { patternIndex--; Clear(); scroll = Vector2.zero; }"
+      },
+      {
+        "line": 119,
+        "code": "if (GUILayout.Button(new GUIContent(\"\u203a\", \"Next pattern\"), GUILayout.Width(32)) && DiscardProposal()) { patternIndex++; Clear(); scroll = Vector2.zero; }"
+      },
+      {
+        "line": 122,
+        "code": "if (GUILayout.Button(\"+ Create\", GUILayout.Width(80)) && DiscardProposal())"
+      },
+      {
+        "line": 124,
+        "code": "if (GUILayout.Button(\"Delete in editor\u2026\", GUILayout.Width(120)))"
+      },
+      {
+        "line": 176,
+        "code": "if (GUILayout.Button(\"Open original numeric editor\", EditorStyles.miniButton))"
+      },
+      {
+        "line": 332,
+        "code": "if (GUILayout.Button(\"Open Position Editor\", GUILayout.Height(26)))"
+      },
+      {
+        "line": 346,
+        "code": "if (GUILayout.Button(\"Apply to selected cell\", GUILayout.Height(28)))"
+      },
+      {
+        "line": 351,
+        "code": "if (GUILayout.Button(\"Cancel selection / proposal\")) { Clear(); return; }"
+      },
+      {
+        "line": 354,
+        "code": "if (GUILayout.Button(\"Choose empty cell (0)\")) proposed = 0;"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+    "sites": [
+      {
+        "line": 261,
+        "code": "if (GUILayout.Button(\"Apply Y\", GUILayout.Height(28)))"
+      },
+      {
+        "line": 263,
+        "code": "if (GUILayout.Button(\"Refresh / cancel Y proposal\")) Select(Owner, Mode, Lane, Row);"
+      },
+      {
+        "line": 269,
+        "code": "if (GUILayout.Button(\"Apply selected XYZ\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase1Checks.cs",
+    "sites": [
+      {
+        "line": 135,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Validation/Observe read-only editing (20 seconds)\")]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase2Checks.cs",
+    "sites": [
+      {
+        "line": 49,
+        "code": "EditorSceneManager.SaveScene(first, fixture.Replace(\"Temporary\", \"ContextA\"));"
+      },
+      {
+        "line": 53,
+        "code": "EditorSceneManager.SaveScene(second, fixture.Replace(\"Temporary\", \"ContextB\"));"
+      },
+      {
+        "line": 98,
+        "code": "EditorSceneManager.SaveScene(temporary, fixture);"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase3Checks.cs",
+    "sites": [
+      {
+        "line": 79,
+        "code": "EditorSceneManager.SaveScene(scene, Prefix + \"A.unity\");"
+      },
+      {
+        "line": 82,
+        "code": "EditorSceneManager.SaveScene(additive, Prefix + \"B.unity\"); SceneManager.SetActiveScene(scene);"
+      },
+      {
+        "line": 96,
+        "code": "EditorSceneManager.SaveScene(closedFixture, Prefix + \"C.unity\"); EditorSceneManager.CloseScene(closedFixture, true);"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+    "sites": [
+      {
+        "line": 115,
+        "code": "if (GUILayout.Button(\"Choose Folder\", compact ? new[] { GUILayout.Width(120) } : Array.Empty<GUILayoutOption>())) ChooseDestination(repaint);"
+      },
+      {
+        "line": 117,
+        "code": "if (GUILayout.Button(\"Locate Folder\", compact ? new[] { GUILayout.Width(120) } : Array.Empty<GUILayoutOption>())) EditorGUIUtility.PingObject(AssetDatabase.LoadAssetAtPath<DefaultAsset>(Folder));"
+      },
+      {
+        "line": 220,
+        "code": "if (GUILayout.Button(\"Choose Folder\"))"
+      },
+      {
+        "line": 226,
+        "code": "if (GUILayout.Button(\"Locate Folder\")) EditorGUIUtility.PingObject(AssetDatabase.LoadAssetAtPath<DefaultAsset>(folder));"
+      },
+      {
+        "line": 278,
+        "code": "if (GUILayout.Button(pending ? \"Creating prefab...\" : \"Create Prefab\", GUILayout.Height(28)))"
+      },
+      {
+        "line": 306,
+        "code": "if (GUILayout.Button(\"Cancel / Back to types\", GUILayout.Height(28)))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DRepairPlan.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+    "sites": [
+      {
+        "line": 144,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Settings Comparison\")]"
+      },
+      {
+        "line": 206,
+        "code": "if (GUILayout.Button(\"Compare / refresh preview\")) { proposal = IRE3DSettingsProposal.Compare(source, destination, out status); stale = false; }"
+      },
+      {
+        "line": 207,
+        "code": "if (GUILayout.Button(\"Cancel / clear preview\")) { proposal = null; status = \"Preview cleared. No data changed.\"; stale = false; }"
+      },
+      {
+        "line": 224,
+        "code": "if (GUILayout.Button(\"Apply selected fields to destination\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIEditing.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIPreview.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+    "sites": [
+      {
+        "line": 36,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/UI Visual Editor\")]"
+      },
+      {
+        "line": 152,
+        "code": "if(GUILayout.Button(\"Change\",EditorStyles.miniButton,GUILayout.Width(58))) changeContext=!changeContext;"
+      },
+      {
+        "line": 206,
+        "code": "bool clicked=GUILayout.Button(new GUIContent(label,label),buttonStyle,GUILayout.MinWidth(0),GUILayout.Height(25)); GUI.backgroundColor=old; return clicked;"
+      },
+      {
+        "line": 219,
+        "code": "if(GUILayout.Button(\"Detect active scene\")) SetManager(FirstManager());"
+      },
+      {
+        "line": 220,
+        "code": "if(GUILayout.Button(\"Refresh\")) { CancelDrag(); pending=true; }"
+      },
+      {
+        "line": 259,
+        "code": "if(GUILayout.Button(\"Fit\",GUILayout.Width(35))) { zoom=1;pan=Vector2.zero; }"
+      },
+      {
+        "line": 362,
+        "code": "if(GUILayout.Button(\"Locate in Hierarchy\",EditorStyles.miniButton)) { Selection.activeGameObject=selected.gameObject;EditorGUIUtility.PingObject(selected.gameObject); }"
+      },
+      {
+        "line": 380,
+        "code": "if(GUILayout.Button(\"Open Prefab\",EditorStyles.miniButton)) AssetDatabase.OpenAsset(AssetDatabase.LoadAssetAtPath<GameObject>(path));"
+      },
+      {
+        "line": 404,
+        "code": "if(GUILayout.Button(\"Locate \"+controller.GetType().Name,GUILayout.Height(20))) {Selection.activeObject=controller;EditorGUIUtility.PingObject(controller);}"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3AdsManagerEditor.cs",
+    "sites": [
+      {
+        "line": 5,
+        "code": "[CustomEditor(typeof(D3ADSManager))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3BuildingEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3Building))]"
+      },
+      {
+        "line": 41,
+        "code": "if (GUILayout.Button(\"Open Prefab\")) AssetDatabase.OpenAsset(AssetDatabase.LoadMainAssetAtPath(path));"
+      },
+      {
+        "line": 43,
+        "code": "if (GUILayout.Button(\"Frame Building\"))"
+      },
+      {
+        "line": 54,
+        "code": "if (GUILayout.Button(new GUIContent(\"Flatten Preview (Temporary)\","
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+    "sites": [
+      {
+        "line": 9,
+        "code": "[CustomEditor(typeof(D3Controller))]"
+      },
+      {
+        "line": 53,
+        "code": "if (GUILayout.Button(\"Open Animator in Inspector\") && animationManager.m_Animator) Selection.activeObject = animationManager.m_Animator;"
+      },
+      {
+        "line": 73,
+        "code": "if (itemTarget.GetComponents<Animator>().Length <= 1 && GUILayout.Button(\"Configure Animator\"))"
+      },
+      {
+        "line": 183,
+        "code": "if (itemTarget.ImmortalityTimeWhenRevived != 0 && GUILayout.Button(\"Set disabled initial shield duration to 0\"))"
+      },
+      {
+        "line": 217,
+        "code": "if (GUILayout.Button(\"Magnet Detect not found, Click to add\"))"
+      },
+      {
+        "line": 251,
+        "code": "if (GUILayout.Button(\"Coin Detect not found, Click to add\"))"
+      },
+      {
+        "line": 354,
+        "code": "if (GUILayout.Button(\"Remove Last HoverBoard Prefab\"))"
+      },
+      {
+        "line": 376,
+        "code": "if (GUILayout.Button(\"Remove Last HoverBoard Prefab\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3EnemyEditor.cs",
+    "sites": [
+      {
+        "line": 5,
+        "code": "[CustomEditor(typeof(D3EnemyController))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameControllerEditor.cs",
+    "sites": [
+      {
+        "line": 3,
+        "code": "[CustomEditor(typeof(D3GameController))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameEditor.cs",
+    "sites": [
+      {
+        "line": 17,
+        "code": "[CustomEditor(typeof(D3RunnerGame))]"
+      },
+      {
+        "line": 160,
+        "code": "if (GUILayout.Button(\"Online Manual\"))"
+      },
+      {
+        "line": 171,
+        "code": "if (GUILayout.Button(\"UI manager not found, Click to add\"))"
+      },
+      {
+        "line": 348,
+        "code": "if (GUILayout.Button(\"Set recommended maximum (18)\"))"
+      },
+      {
+        "line": 360,
+        "code": "if (GUILayout.Button(\"Set recommended Z position (32)\"))"
+      },
+      {
+        "line": 374,
+        "code": "if (GUILayout.Button(\"Create Character\")) InfiniteRunnerEngine3D.EditorTools.IRE3DCharacterCreatorWindow.Open(Gamec);"
+      },
+      {
+        "line": 375,
+        "code": "if (GUILayout.Button(\"Add Existing Character\")) ire3dAddExisting = !ire3dAddExisting;"
+      },
+      {
+        "line": 384,
+        "code": "if (GUILayout.Button(\"Add to end of character list\"))"
+      },
+      {
+        "line": 433,
+        "code": "if (GUILayout.Button(\"Remove Last Player Prefabs\"))"
+      },
+      {
+        "line": 451,
+        "code": "if (Gamec.playerPref[i] && GUILayout.Button(\"Edit Character\"))"
+      },
+      {
+        "line": 495,
+        "code": "if (GUILayout.Button(\"See Curve Applied to this Scene\"))"
+      },
+      {
+        "line": 504,
+        "code": "if (GUILayout.Button(\"Disabled Curve\"))"
+      },
+      {
+        "line": 547,
+        "code": "if (GUILayout.Button(\"Compare camera configuration settings\"))"
+      },
+      {
+        "line": 609,
+        "code": "if (GUILayout.Button(\"Open UI Visual Editor\")) InfiniteRunnerEngine3D.EditorTools.IRE3DUIVisualEditorWindow.Open(GameGui);"
+      },
+      {
+        "line": 1143,
+        "code": "if (GUILayout.Button(\"Assign this UI's music slider\"))"
+      },
+      {
+        "line": 1149,
+        "code": "if (GUILayout.Button(\"Assign this UI's SFX slider\"))"
+      },
+      {
+        "line": 1170,
+        "code": "if (GUILayout.Button(\"Add New Custom Sound\"))"
+      },
+      {
+        "line": 1178,
+        "code": "if (GUILayout.Button(\"Remove Last Custom Sound\"))"
+      },
+      {
+        "line": 1222,
+        "code": "if (grp.soundName != defaults[i] && GUILayout.Button(\"Use default sound name: \" + defaults[i])) grp.soundName = defaults[i];"
+      },
+      {
+        "line": 1371,
+        "code": "if (GUILayout.Button(\"Remove Last Building Prefab\"))"
+      },
+      {
+        "line": 1388,
+        "code": "if (GUILayout.Button(\"Remove Last Building Prefab\"))"
+      },
+      {
+        "line": 1446,
+        "code": "if (GUILayout.Button(\"Remove Last Item Prefab\"))"
+      },
+      {
+        "line": 1464,
+        "code": "if (GUILayout.Button(\"Remove Last Item Prefab\"))"
+      },
+      {
+        "line": 1742,
+        "code": "if (GUILayout.Button(\"Monetization Manager not found, Click to add\"))"
+      },
+      {
+        "line": 1808,
+        "code": "if (AdsManager.GameScene != Gamec && GUILayout.Button(\"Link Ads to this gameplay context\"))"
+      },
+      {
+        "line": 1907,
+        "code": "if (GUILayout.Button(\"Add Random Reward\"))"
+      },
+      {
+        "line": 1915,
+        "code": "if (GUILayout.Button(\"Remove Random Reward\"))"
+      },
+      {
+        "line": 1933,
+        "code": "if (Gamec.ListRandomRewardedAD[i].IdButton != i && GUILayout.Button(\"Assign reward index \" + i))"
+      },
+      {
+        "line": 1953,
+        "code": "if (GUILayout.Button(\"Remove Random Reward\"))"
+      },
+      {
+        "line": 2036,
+        "code": "if (GUILayout.Button(\"Disable Unity ADS\"))"
+      },
+      {
+        "line": 2052,
+        "code": "if (GUILayout.Button(\"Enable Unity ADS\"))"
+      },
+      {
+        "line": 2122,
+        "code": "if (GUILayout.Button(\"Modify Distribution Pattern To Instantiate Items\"))"
+      },
+      {
+        "line": 2178,
+        "code": "if (GUILayout.Button(\"Remove Last Item Prefab\"))"
+      },
+      {
+        "line": 2283,
+        "code": "if (Gamec.posStart.y != 0 && GUILayout.Button(\"Set start Y to 0 for manual start\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GuiManagerEditor.cs",
+    "sites": [
+      {
+        "line": 7,
+        "code": "[CustomEditor(typeof(D3GUIManager))]"
+      },
+      {
+        "line": 31,
+        "code": "if (GUILayout.Button(\"Open UI Visual Editor\")) InfiniteRunnerEngine3D.EditorTools.IRE3DUIVisualEditorWindow.Open(GuiComponent);"
+      },
+      {
+        "line": 64,
+        "code": "if (GUILayout.Button(\"Assign this context's Sound Manager\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3HeroControllerEditor.cs",
+    "sites": [
+      {
+        "line": 7,
+        "code": "[CustomEditor(typeof(D3HeroController))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3LevelObjectEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3LevelObject))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3LevelSystemManagerEditor.cs",
+    "sites": [
+      {
+        "line": 4,
+        "code": "[CustomEditor(typeof(D3LevelSystemManager))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelBestScoreEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3PanelBestScore))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelRewardADSEditor.cs",
+    "sites": [
+      {
+        "line": 7,
+        "code": "[CustomEditor(typeof(D3PanelRewardADS))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PatternSystemEditor.cs",
+    "sites": [
+      {
+        "line": 4,
+        "code": "[CustomEditor(typeof(D3PatternSystem))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RewardWindowEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3RewardWindow))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RunnerShopSceneEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3RunnerShopScene))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ShopManagerEditor.cs",
+    "sites": [
+      {
+        "line": 5,
+        "code": "[CustomEditor(typeof(D3ShopCharacter))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3SoundManagerEditor.cs",
+    "sites": [
+      {
+        "line": 5,
+        "code": "[CustomEditor(typeof(D3SoundManager))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleCharacterEditor.cs",
+    "sites": [
+      {
+        "line": 6,
+        "code": "[CustomEditor(typeof(D3TitleCharacter))]"
+      },
+      {
+        "line": 58,
+        "code": "if (GUILayout.Button(\"Use selected scene name: \" + TitleSceneTC.Scene.name)) TitleSceneTC.GameScene = TitleSceneTC.Scene.name;"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+    "sites": [
+      {
+        "line": 12,
+        "code": "[CustomEditor(typeof(D3TitleScene))]"
+      },
+      {
+        "line": 211,
+        "code": "if (GUILayout.Button(\"Online Manual\", GUILayout.Width(120f), GUILayout.Height(24f)))"
+      },
+      {
+        "line": 240,
+        "code": "if (GUILayout.Button(\"Deactivate\", GUILayout.Width(92f)))"
+      },
+      {
+        "line": 369,
+        "code": "if (GUILayout.Button(\"Add New Custom Sound\"))"
+      },
+      {
+        "line": 377,
+        "code": "if (GUILayout.Button(\"Remove Last Custom Sound\"))"
+      },
+      {
+        "line": 409,
+        "code": "if (sg.soundName != \"Button\" && GUILayout.Button(\"Use default Button sound name\")) sg.soundName = \"Button\";"
+      },
+      {
+        "line": 436,
+        "code": "if (GUILayout.Button(\"Open UI Visual Editor\")) InfiniteRunnerEngine3D.EditorTools.IRE3DUIVisualEditorWindow.Open(TitleSceneTC);"
+      },
+      {
+        "line": 792,
+        "code": "if (GUILayout.Button(\"Add Item Shop\"))"
+      },
+      {
+        "line": 886,
+        "code": "if (GUILayout.Button(\"Apply item name to character prefab\"))"
+      },
+      {
+        "line": 917,
+        "code": "if (GUILayout.Button(\"Remove Item\"))"
+      },
+      {
+        "line": 985,
+        "code": "if (GUILayout.Button(\"Add Item Shop\"))"
+      },
+      {
+        "line": 1006,
+        "code": "if (GUILayout.Button(\"Monetization Manager not found, Click to add\"))"
+      },
+      {
+        "line": 1058,
+        "code": "if (AdsManager.TitleScene != TitleSceneTC && GUILayout.Button(\"Link Ads to this title context\"))"
+      },
+      {
+        "line": 1130,
+        "code": "if (GUILayout.Button(\"Add Reward button\"))"
+      },
+      {
+        "line": 1149,
+        "code": "if (b.IdButton != i && GUILayout.Button(\"Assign reward button index \" + i)) b.IdButton = i;"
+      },
+      {
+        "line": 1160,
+        "code": "if (GUILayout.Button(\"Remove Reward button\"))"
+      },
+      {
+        "line": 1170,
+        "code": "if (GUILayout.Button(\"Add Reward button\"))"
+      },
+      {
+        "line": 1217,
+        "code": "if (GUILayout.Button(\"Disable Unity ADS\"))"
+      },
+      {
+        "line": 1231,
+        "code": "if (GUILayout.Button(\"Enable Unity ADS\")) AdsManager.EnableUnityADS = true;"
+      },
+      {
+        "line": 1291,
+        "code": "if (GUILayout.Button(\"Level Manager not found, Click to add\"))"
+      },
+      {
+        "line": 1348,
+        "code": "if (GUILayout.Button(\"Delete Save Unlocked Levels\"))"
+      },
+      {
+        "line": 1358,
+        "code": "if (GUILayout.Button(\"Add New Level\"))"
+      },
+      {
+        "line": 1371,
+        "code": "if (GUILayout.Button(\"Template Level Object not found, Click to add\"))"
+      },
+      {
+        "line": 1404,
+        "code": "if (data.IDLevel != i + 1 && GUILayout.Button(\"Assign expected level ID \" + (i + 1))) entry.FindPropertyRelative(\"IDLevel\").intValue = i + 1;"
+      },
+      {
+        "line": 1412,
+        "code": "if (GUILayout.Button(\"Use selected level scene: \" + sceneProperty.objectReferenceValue.name)) entry.FindPropertyRelative(\"LevelScene\").stringValue = sceneProperty.objectReferenceValue.name;"
+      },
+      {
+        "line": 1415,
+        "code": "if (GUILayout.Button(\"Remove Level\", GUILayout.Width(100)))"
+      },
+      {
+        "line": 1448,
+        "code": "if (GUILayout.Button(\"Remove Disabled Level System Objects\"))"
+      },
+      {
+        "line": 1464,
+        "code": "if (GUILayout.Button(\"Use selected scene name: \" + TitleSceneTC.Scene.name)) TitleSceneTC.GameScene = TitleSceneTC.Scene.name;"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3WindowLevelSystemEditor.cs",
+    "sites": [
+      {
+        "line": 4,
+        "code": "[CustomEditor(typeof(D3LevelSystem))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3InstantiateItemsWindowEditor.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3ItemEditor.cs",
+    "sites": [
+      {
+        "line": 7,
+        "code": "[CustomEditor(typeof(D3Item))]"
+      },
+      {
+        "line": 106,
+        "code": "if (GUILayout.Button(\"Set recommended maximum (20)\"))"
+      },
+      {
+        "line": 167,
+        "code": "if (GUILayout.Button(itemTarget.isEditing ? \"Apply\" : \"Setting Item\"))"
+      },
+      {
+        "line": 170,
+        "code": "if (GUILayout.Button(\"Compare selected configuration settings\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+    "sites": [
+      {
+        "line": 173,
+        "code": "using (new EditorGUI.DisabledScope(NumericIndex == 0)) if (GUILayout.Button(\"\u2039\", GUILayout.Width(30))) { NumericIndex--; ClearNumericSelection(); }"
+      },
+      {
+        "line": 175,
+        "code": "using (new EditorGUI.DisabledScope(NumericIndex >= count - 1)) if (GUILayout.Button(\"\u203a\", GUILayout.Width(30))) { NumericIndex++; ClearNumericSelection(); }"
+      },
+      {
+        "line": 181,
+        "code": "if (GUILayout.Button(\"+ Create pattern\", GUILayout.Width(130))) { CreateNumericPattern(); data.Update(); ClearNumericSelection(); }"
+      },
+      {
+        "line": 183,
+        "code": "if (GUILayout.Button(new GUIContent(\"Delete last\u2026\", \"Deletes the last stored entry, not necessarily the selected one. The original protection while index 0 is selected is retained. Undo is available.\"), GUILayout.Width(100)) && EditorUtility.DisplayDialog(\"Delete last pattern\", \"Delete the last pattern of this collection? No asset or scene will be saved.\", \"Delete last\", \"Cancel\"))"
+      },
+      {
+        "line": 200,
+        "code": "if (GUILayout.Button(\"Open Position Editor\", GUILayout.Height(28))) WindowEditPositionItems.Open(pattern, NumericMode, numericLane, Mathf.Max(0, numericRow), NumericIndex);"
+      },
+      {
+        "line": 201,
+        "code": "if (GUILayout.Button(\"Open complementary visual lanes\")) IRE3DPatternLanesWindow.Open(pattern, NumericMode, NumericIndex);"
+      },
+      {
+        "line": 1222,
+        "code": "if (GUILayout.Button(active ? \"\u25cf\" : \"\u25cb\", selectStyle, GUILayout.Width(22), GUILayout.Height(20)))"
+      },
+      {
+        "line": 1247,
+        "code": "if (GUILayout.Button(\"Prepare / refresh global proposal\")) allSnapshot = InfiniteRunnerEngine3D.EditorTools.IRE3DContentEditing.Snapshot(pattern);"
+      },
+      {
+        "line": 1249,
+        "code": "if (GUILayout.Button(\"Apply Y to all positions\"))"
+      },
+      {
+        "line": 1253,
+        "code": "if (GUILayout.Button(\"Open Visual Pattern Lanes\")) InfiniteRunnerEngine3D.EditorTools.IRE3DPatternLanesWindow.Open(pattern, mode, sourcePatternIndex);"
+      },
+      {
+        "line": 1254,
+        "code": "if (GUILayout.Button(\"Open Pattern Editor\"))"
+      },
+      {
+        "line": 1263,
+        "code": "if (GUILayout.Button(\"Load Default Changes\") && EditorUtility.DisplayDialog(\"Restore shared positions\", mode == 2 ? \"Reset Y to 0 for every stored Special position? All Special patterns are affected.\" : \"Replace X/Y/Z of every stored position in this mode? All patterns of this mode are affected. Undo is available.\", \"Restore\", \"Cancel\"))"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerGameEditor.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerShopEditor.cs",
+    "sites": []
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+    "sites": [
+      {
+        "line": 65,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Welcome Window\", false, 1)]"
+      },
+      {
+        "line": 74,
+        "code": "[MenuItem(\"Denvzla Estudio/3D Infinity Runner Engine/Online Manual\", false, 0)]"
+      },
+      {
+        "line": 78,
+        "code": "[MenuItem(\"Denvzla Estudio/Official Website\", false, 2)]"
+      },
+      {
+        "line": 82,
+        "code": "[MenuItem(\"Denvzla Estudio/Forum Oficial\", false, 1)]"
+      },
+      {
+        "line": 160,
+        "code": "if (GUILayout.Button(\"Visit Infinite Runner Engine 3D in Unity Asset Store\"))"
+      },
+      {
+        "line": 174,
+        "code": "if (GUILayout.Button(\"Open Title / Shop section in Inspector\")) OpenInspector(titleScene, \"TitleScene\", titleSection);"
+      },
+      {
+        "line": 182,
+        "code": "if (GUILayout.Button(\"Open Game section in Inspector\")) OpenInspector(gameM, \"GameScene\", gameSection);"
+      },
+      {
+        "line": 192,
+        "code": "EditorApplication.ExecuteMenuItem(\"Window/General/Inspector\");"
+      },
+      {
+        "line": 200,
+        "code": "if (GUILayout.Button(\"Use selected Title / Shop root\")) diagnosticContext = titleScene.transform.root.gameObject;"
+      },
+      {
+        "line": 202,
+        "code": "if (GUILayout.Button(\"Use selected Game root\")) diagnosticContext = gameM.transform.root.gameObject;"
+      },
+      {
+        "line": 217,
+        "code": "if (GUILayout.Button(\"Open Settings Comparison\")) IRE3DSettingsComparisonWindow.OpenFor(comparisonContext);"
+      },
+      {
+        "line": 223,
+        "code": "if (GUILayout.Button(\"Open Visual Pattern Lanes\")) IRE3DPatternLanesWindow.Open(patternContext);"
+      },
+      {
+        "line": 232,
+        "code": "if (GUILayout.Button(action)) open();"
+      },
+      {
+        "line": 245,
+        "code": "if (GUILayout.Button(\"Open Online Manual\")) OpenOnlineManual();"
+      },
+      {
+        "line": 246,
+        "code": "if (GUILayout.Button(\"Open Official Website\")) OpenOfficialWebsite();"
+      },
+      {
+        "line": 247,
+        "code": "if (GUILayout.Button(\"Open Support Forum\")) OpenOfficialForum();"
+      },
+      {
+        "line": 263,
+        "code": "if (GUILayout.Button(\"Open Scene Health for selected diagnostic scope\")) IRE3DSceneHealthWindow.Open(diagnosticContext, true);"
+      },
+      {
+        "line": 265,
+        "code": "if (GUILayout.Button(\"Start 20-second read-only navigation observation\")) IRE3DPhase1Checks.Observe();"
+      },
+      {
+        "line": 280,
+        "code": "if (GUILayout.Button(\"Edit in the Inspector Window\"))"
+      },
+      {
+        "line": 286,
+        "code": "if (GUILayout.Button(\"Remove selected Game manager hierarchy (Undo)\"))"
+      },
+      {
+        "line": 302,
+        "code": "if (GUILayout.Button(\"Edit in the Inspector Window\"))"
+      },
+      {
+        "line": 307,
+        "code": "if (GUILayout.Button(\"Remove selected Title / Shop hierarchy (Undo)\"))"
+      },
+      {
+        "line": 321,
+        "code": "if (GUILayout.Button(\"Instantiate Title / Shop template in active scene\"))"
+      },
+      {
+        "line": 327,
+        "code": "if (GUILayout.Button(\"Instantiate Game template in active scene\"))"
+      },
+      {
+        "line": 372,
+        "code": "if (GUILayout.Button(\"Open Folder\"))"
+      },
+      {
+        "line": 378,
+        "code": "if (GUILayout.Button(\"Clean Folder (Reset)\"))"
+      },
+      {
+        "line": 409,
+        "code": "if (GUILayout.Button(\"Update Scene Materials\"))"
+      },
+      {
+        "line": 414,
+        "code": "if (GUILayout.Button(\"Update All Project Materials\"))"
+      },
+      {
+        "line": 449,
+        "code": "GUILayout.Button(\"Install\");"
+      },
+      {
+        "line": 457,
+        "code": "if (GUILayout.Button(\"Install\")) { }"
+      },
+      {
+        "line": 463,
+        "code": "if (GUILayout.Button(\"Install\"))"
+      },
+      {
+        "line": 810,
+        "code": "AssetDatabase.SaveAssets();"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3TemplateListEditor.cs",
+    "sites": [
+      {
+        "line": 9,
+        "code": "[CustomEditor(typeof(D3ListItemShop))]"
+      }
+    ]
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Editor/Window/IRE3DWelcomeTasks.cs",
+    "sites": [
+      {
+        "line": 141,
+        "code": "if (GUILayout.Button(\"Manual\")) OpenOnlineManual();"
+      },
+      {
+        "line": 142,
+        "code": "if (GUILayout.Button(\"Support\")) OpenOfficialForum();"
+      },
+      {
+        "line": 143,
+        "code": "if (GUILayout.Button(\"Website\")) OpenOfficialWebsite();"
+      },
+      {
+        "line": 144,
+        "code": "if (GUILayout.Button(\"Asset Store\")) Application.OpenURL(\"https://assetstore.unity.com/packages/templates/systems/infinite-runner-engine-3d-60326\");"
+      },
+      {
+        "line": 146,
+        "code": "if (GUILayout.Button(\"Workflow guidance\", EditorStyles.linkLabel)) EditorUtility.DisplayDialog(\"Workflow\", \"Configure existing objects in their Inspectors. Edit individual products here; review each proposal before Apply. Choose a pattern before opening the visual lane editor. Analyze the intended scope to review references and relationships. Compare only compatible components. Save changes yourself after reviewing them. Keep the template updated; the manual and support links remain available.\", \"Close\");"
+      },
+      {
+        "line": 190,
+        "code": "if (candidate && GUILayout.Button(\"Use \" + other.name + \" / \" + candidate.name)) DetectSceneContext(other, false);"
+      },
+      {
+        "line": 196,
+        "code": "if (GUILayout.Button(\"Locate selected context\")) EditorGUIUtility.PingObject(taskRoot);"
+      },
+      {
+        "line": 199,
+        "code": "if (GUILayout.Button(\"Refresh context in selected scene\")) DetectSceneContext(taskScene.IsValid() ? taskScene : SceneManager.GetActiveScene(), true);"
+      },
+      {
+        "line": 228,
+        "code": "if (GUILayout.Button(gameSections[i])) OpenInspector(owner, \"GameScene\", i);"
+      },
+      {
+        "line": 241,
+        "code": "using (new EditorGUI.DisabledScope(!owner)) if (GUILayout.Button(\"Open selected section in Inspector\")) OpenInspector(owner, \"TitleScene\", sections[shopPage]);"
+      },
+      {
+        "line": 253,
+        "code": "using (new EditorGUI.DisabledScope(!title)) if (GUILayout.Button(\"Open full Shop configuration in Inspector\") && LeaveProposal()) OpenInspector(title, \"TitleScene\", 4);"
+      },
+      {
+        "line": 267,
+        "code": "if (GUILayout.Button(\"Edit selected pattern\")) IRE3DPatternLanesWindow.Open(patterns, patternMode, patternNumber);"
+      },
+      {
+        "line": 268,
+        "code": "if (GUILayout.Button(\"Open numeric pattern editor\")) { if (patternMode == 5) D3InstantiateItemsWindowEditor.Open(patterns); else PaternWindowEditor.Open(patterns); }"
+      },
+      {
+        "line": 276,
+        "code": "using (new EditorGUI.DisabledScope(!destination)) if (GUILayout.Button(\"Compare settings for selected destination\")) IRE3DSettingsComparisonWindow.OpenFor(destination);"
+      },
+      {
+        "line": 285,
+        "code": "if (GUILayout.Button(\"Analyze selected context\"))"
+      },
+      {
+        "line": 310,
+        "code": "if (GUILayout.Button(\"Open Scene Health \u2014 advanced review / repairs\")) IRE3DSceneHealthWindow.Open(taskRoot, true);"
+      },
+      {
+        "line": 311,
+        "code": "if (GUILayout.Button(\"Open Catalog Links \u2014 full relationship view\")) IRE3DCatalogLinksWindow.Open(taskRoot, true);"
+      }
+    ]
+  }
+]

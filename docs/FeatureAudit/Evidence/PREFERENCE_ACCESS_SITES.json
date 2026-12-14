@@ -1,0 +1,1178 @@
+[
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "line": 80,
+    "code": "Unlocked = PlayerPrefs.GetInt(\"EnableUnityADS\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "line": 130,
+    "code": "int lifesave = PlayerPrefs.GetInt(\"Life\") + cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "line": 148,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") + cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "line": 164,
+    "code": "int Hoversave = PlayerPrefs.GetInt(\"HoveBoard\") + cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+    "line": 170,
+    "code": "int Hoversave = PlayerPrefs.GetInt(\"HoveBoard\") + cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 167,
+    "code": "FirstLaunchData = PlayerPrefs.GetInt(gameObject.name + \"FirstLaunchData\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 182,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"SprintTime\", CurrentAddSprintTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 183,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"SpecialTime\", CurrentAddSpecialTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 184,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"MultiplyTime\", CurrentAddMultiplyTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 185,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"MagnetTime\", CurrentAddMagnetTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 186,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"ShieldTime\", CurrentAddShieldTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 188,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceSprintTime\", CurrentPriceSprintTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 189,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceSpecialTime\", CurrentPriceSpecialTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 190,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceMultiplyTime\", CurrentPriceMultiplyTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 191,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceMagnetTime\", CurrentPriceMagnetTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 192,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceShieldTime\", CurrentPriceShieldTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 199,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"FirstLaunchData\", 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 203,
+    "code": "CurrentAddSprintTime = PlayerPrefs.GetFloat(gameObject.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 204,
+    "code": "CurrentAddSpecialTime = PlayerPrefs.GetFloat(gameObject.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 205,
+    "code": "CurrentAddMultiplyTime = PlayerPrefs.GetFloat(gameObject.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 206,
+    "code": "CurrentAddMagnetTime = PlayerPrefs.GetFloat(gameObject.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 207,
+    "code": "CurrentAddShieldTime = PlayerPrefs.GetFloat(gameObject.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 209,
+    "code": "CurrentPriceSprintTime = PlayerPrefs.GetInt(gameObject.name + \"CurrentPriceSprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 210,
+    "code": "CurrentPriceSpecialTime = PlayerPrefs.GetInt(gameObject.name + \"CurrentPriceSpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 211,
+    "code": "CurrentPriceMultiplyTime = PlayerPrefs.GetInt(gameObject.name + \"CurrentPriceMultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 212,
+    "code": "CurrentPriceMagnetTime = PlayerPrefs.GetInt(gameObject.name + \"CurrentPriceMagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 213,
+    "code": "CurrentPriceShieldTime = PlayerPrefs.GetInt(gameObject.name + \"CurrentPriceShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 221,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceSprintTime\", CurrentPriceSprintTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 222,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceSpecialTime\", CurrentPriceSpecialTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 223,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceMultiplyTime\", CurrentPriceMultiplyTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 224,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceMagnetTime\", CurrentPriceMagnetTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 225,
+    "code": "PlayerPrefs.SetInt(gameObject.name + \"CurrentPriceShieldTime\", CurrentPriceShieldTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 227,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"SprintTime\", CurrentAddSprintTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 228,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"SpecialTime\", CurrentAddSpecialTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 229,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"MultiplyTime\", CurrentAddMultiplyTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 230,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"MagnetTime\", CurrentAddMagnetTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 231,
+    "code": "PlayerPrefs.SetFloat(gameObject.name + \"ShieldTime\", CurrentAddShieldTime);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+    "line": 391,
+    "code": "selectHoverBoardr = PlayerPrefs.GetInt(\"selectHoverBoardr\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameController.cs",
+    "line": 48,
+    "code": "selectPlayer = PlayerPrefs.GetInt(\"SelectPlayer\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 7,
+    "code": "PlayerPrefs.SetInt (\"Coin\", coin);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 13,
+    "code": "return PlayerPrefs.GetInt (\"Coin\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 18,
+    "code": "PlayerPrefs.SetInt(\"Life\", Life);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 23,
+    "code": "return PlayerPrefs.GetInt(\"Life\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 29,
+    "code": "PlayerPrefs.SetInt(\"HoveBoard\", HoveBoard);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 34,
+    "code": "return PlayerPrefs.GetInt(\"HoveBoard\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 38,
+    "code": "PlayerPrefs.SetInt(\"BestScore\", score);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs",
+    "line": 43,
+    "code": "return PlayerPrefs.GetInt(\"BestScore\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 417,
+    "code": "if (!PlayerPrefs.HasKey(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SprintTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 424,
+    "code": "ScrollbarAddTimeSprintTime.value = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 425,
+    "code": "TextAddTimeSprintTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SprintTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 456,
+    "code": "TextAddTimeSprintTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SprintTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 467,
+    "code": "if (!PlayerPrefs.HasKey(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SpecialTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 474,
+    "code": "ScrollbarAddTimeSpecialTime.value = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 475,
+    "code": "TextAddTimeSpecialTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SpecialTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 506,
+    "code": "TextAddTimeSpecialTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"SpecialTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 520,
+    "code": "if (!PlayerPrefs.HasKey(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MultiplyTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 527,
+    "code": "ScrollbarAddTimeMultiplyTime.value = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 528,
+    "code": "TextAddTimeMultiplyTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MultiplyTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 559,
+    "code": "TextAddTimeMultiplyTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MultiplyTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 572,
+    "code": "if (!PlayerPrefs.HasKey(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MagnetTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 579,
+    "code": "ScrollbarAddTimeMagnetTime.value = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 580,
+    "code": "TextAddTimeMagnetTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MagnetTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 611,
+    "code": "TextAddTimeMagnetTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"MagnetTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 624,
+    "code": "if (!PlayerPrefs.HasKey(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"ShieldTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 631,
+    "code": "ScrollbarAddTimeShieldTime.value = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 632,
+    "code": "TextAddTimeShieldTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"ShieldTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 663,
+    "code": "TextAddTimeShieldTime.text = PlayerPrefs.GetFloat(D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].gameObject.name + \"ShieldTime\") + \"/\" + D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 682,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].CurrentPriceSprintTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 707,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].CurrentPriceSpecialTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 731,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].CurrentPriceMultiplyTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 754,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].CurrentPriceMagnetTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "line": 777,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - D3GameController.instace.playerPref[D3GameController.instace.selectPlayer].CurrentPriceShieldTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 76,
+    "code": "if (!PlayerPrefs.HasKey(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 83,
+    "code": "ScrollbarAddTimeSprintTime.value = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 84,
+    "code": "TextAddTimeSprintTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 114,
+    "code": "TextAddTimeSprintTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 125,
+    "code": "if (!PlayerPrefs.HasKey(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 132,
+    "code": "ScrollbarAddTimeSpecialTime.value = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 133,
+    "code": "TextAddTimeSpecialTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 164,
+    "code": "TextAddTimeSpecialTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 178,
+    "code": "if (!PlayerPrefs.HasKey(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 185,
+    "code": "ScrollbarAddTimeMultiplyTime.value = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 186,
+    "code": "TextAddTimeMultiplyTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 216,
+    "code": "TextAddTimeMultiplyTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 229,
+    "code": "if (!PlayerPrefs.HasKey(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 236,
+    "code": "ScrollbarAddTimeMagnetTime.value = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 237,
+    "code": "TextAddTimeMagnetTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 268,
+    "code": "TextAddTimeMagnetTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 281,
+    "code": "if (!PlayerPrefs.HasKey(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 288,
+    "code": "ScrollbarAddTimeShieldTime.value = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 289,
+    "code": "TextAddTimeShieldTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 320,
+    "code": "TextAddTimeShieldTime.text = PlayerPrefs.GetFloat(ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\") + \"/\" + ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 351,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.CurrentPriceSprintTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 386,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.CurrentPriceSpecialTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 422,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.CurrentPriceMultiplyTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 456,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.CurrentPriceMagnetTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3HeroController.cs",
+    "line": 491,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - ShopContoller.ListItemShop[i].OnlyForCharacterTypeAddPrefab.CurrentPriceShieldTime;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 37,
+    "code": "FirstLaunch = PlayerPrefs.GetInt(\"FirstLaunch\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 42,
+    "code": "PlayerPrefs.SetFloat(\"SFXVolume\", SFXVolume);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 43,
+    "code": "PlayerPrefs.SetFloat(\"musicVolume\", musicVolume);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 45,
+    "code": "PlayerPrefs.SetInt(\"FirstLaunch\", 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 49,
+    "code": "SFXVolume = PlayerPrefs.GetFloat(\"SFXVolume\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 50,
+    "code": "musicVolume = PlayerPrefs.GetFloat(\"musicVolume\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 83,
+    "code": "PlayerPrefs.SetFloat(\"SFXVolume\", SFXVolume);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3SoundManager.cs",
+    "line": 84,
+    "code": "PlayerPrefs.SetFloat(\"musicVolume\", musicVolume);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+    "line": 42,
+    "code": "if (PlayerPrefs.HasKey(LevelDataKey))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+    "line": 44,
+    "code": "string json = PlayerPrefs.GetString(LevelDataKey);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+    "line": 67,
+    "code": "PlayerPrefs.SetString(LevelDataKey, json);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+    "line": 71,
+    "code": "PlayerPrefs.DeleteKey(LevelDataKey);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 61,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(Item.Name + Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 80,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(\"EnableUnityADS\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 127,
+    "code": "if (!PlayerPrefs.HasKey(Item.OnlyForCharacterTypeAddPrefab.name + \"SprintTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 133,
+    "code": "ScrollbarAddSprintTime.value = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 134,
+    "code": "TextAddSprintTime.text = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"SprintTime\") + \"/\" + Item.OnlyForCharacterTypeAddPrefab.AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 139,
+    "code": "if (!PlayerPrefs.HasKey(Item.OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 146,
+    "code": "ScrollbarAddSpecialTime.value = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 147,
+    "code": "TextAddSpecialTime.text = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\") + \"/\" + Item.OnlyForCharacterTypeAddPrefab.AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 152,
+    "code": "if (!PlayerPrefs.HasKey(Item.OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 159,
+    "code": "ScrollbarAddMultiplyTime.value = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 160,
+    "code": "TextAddMultiplyTime.text = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\") + \"/\" + Item.OnlyForCharacterTypeAddPrefab.AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 165,
+    "code": "if (!PlayerPrefs.HasKey(Item.OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 172,
+    "code": "ScrollbarAddMagnetTime.value = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 173,
+    "code": "TextAddMagnetTime.text = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\") + \"/\" + Item.OnlyForCharacterTypeAddPrefab.AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 178,
+    "code": "if (!PlayerPrefs.HasKey(Item.OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 185,
+    "code": "ScrollbarAddShieldTime.value = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 186,
+    "code": "TextAddShieldTime.text = PlayerPrefs.GetFloat(Item.OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\") + \"/\" + Item.OnlyForCharacterTypeAddPrefab.AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 216,
+    "code": "if (Item.Unlocked != PlayerPrefs.GetInt(\"EnableUnityADS\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 218,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(\"EnableUnityADS\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 267,
+    "code": "if (Item.Unlocked != PlayerPrefs.GetInt(\"EnableUnityADS\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 269,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(\"EnableUnityADS\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 356,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - (int)Item.Price;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 359,
+    "code": "int lifesave = PlayerPrefs.GetInt(\"Life\") + Item.Cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 371,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - (int)Item.Price;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 374,
+    "code": "int Hoversave = PlayerPrefs.GetInt(\"HoveBoard\") + Item.Cant;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 389,
+    "code": "PlayerPrefs.SetInt(Item.Name + Item.ID,1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 390,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(Item.Name + Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 391,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - (int)Item.Price;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 400,
+    "code": "PlayerPrefs.SetInt(\"SelectPlayer\", Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 415,
+    "code": "PlayerPrefs.SetInt(Item.Name + Item.ID, 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 416,
+    "code": "Item.Unlocked = PlayerPrefs.GetInt(Item.Name + Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 417,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") - (int)Item.Price;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 426,
+    "code": "PlayerPrefs.SetInt(\"selectHoverBoardr\", Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 457,
+    "code": "PlayerPrefs.SetInt(\"SelectPlayer\", Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+    "line": 465,
+    "code": "PlayerPrefs.SetInt(\"selectHoverBoardr\", Item.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 162,
+    "code": "selectPlayer = PlayerPrefs.GetInt(\"SelectPlayer\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 164,
+    "code": "selectHoverBoardr = PlayerPrefs.GetInt(\"selectHoverBoardr\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 207,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 215,
+    "code": "item_go.ScrollbarAddSprintTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 216,
+    "code": "item_go.TextAddSprintTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 221,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 228,
+    "code": "item_go.ScrollbarAddSpecialTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 229,
+    "code": "item_go.TextAddSpecialTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 234,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 241,
+    "code": "item_go.ScrollbarAddMultiplyTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 242,
+    "code": "item_go.TextAddMultiplyTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 247,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 254,
+    "code": "item_go.ScrollbarAddMagnetTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 255,
+    "code": "item_go.TextAddMagnetTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 260,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 267,
+    "code": "item_go.ScrollbarAddShieldTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 268,
+    "code": "item_go.TextAddShieldTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 353,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 361,
+    "code": "item_go.ScrollbarAddSprintTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 362,
+    "code": "item_go.TextAddSprintTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SprintTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSprintTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 367,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 374,
+    "code": "item_go.ScrollbarAddSpecialTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 375,
+    "code": "item_go.TextAddSpecialTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"SpecialTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddSpecialTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 380,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 387,
+    "code": "item_go.ScrollbarAddMultiplyTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 388,
+    "code": "item_go.TextAddMultiplyTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MultiplyTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMultiplyTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 393,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 400,
+    "code": "item_go.ScrollbarAddMagnetTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 401,
+    "code": "item_go.TextAddMagnetTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"MagnetTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddMagnetTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 406,
+    "code": "if (!PlayerPrefs.HasKey(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 413,
+    "code": "item_go.ScrollbarAddShieldTime.value = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 414,
+    "code": "item_go.TextAddShieldTime.text = PlayerPrefs.GetFloat(ListItemShop[i].OnlyForCharacterTypeAddPrefab.name + \"ShieldTime\") + \"/\" + ListItemShop[i].OnlyForCharacterTypeAddPrefab.AddShieldTimeMax;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 573,
+    "code": "PlayerPrefs.Save();",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 599,
+    "code": "PlayerPrefs.Save();",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 621,
+    "code": "D3GameData.SaveLife(PlayerPrefs.GetInt(\"Life\") + purchasedItem.Cant);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 627,
+    "code": "D3GameData.SaveHoveBoard(PlayerPrefs.GetInt(\"HoveBoard\") + purchasedItem.Cant);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 634,
+    "code": "PlayerPrefs.SetInt(purchasedItem.Name + purchasedItem.ID, 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 638,
+    "code": "PlayerPrefs.SetInt(\"SelectPlayer\", purchasedItem.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 646,
+    "code": "PlayerPrefs.SetInt(purchasedItem.Name + purchasedItem.ID, 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 650,
+    "code": "PlayerPrefs.SetInt(\"selectHoverBoardr\", purchasedItem.ID);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Shop/D3ShopCharacter.cs",
+    "line": 673,
+    "code": "PlayerPrefs.SetInt(\"EnableUnityADS\", 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3SimpleAddLife.cs",
+    "line": 18,
+    "code": "int lifesave = PlayerPrefs.GetInt(\"Life\") + CantLifeAdd;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3SimpleAddLife.cs",
+    "line": 33,
+    "code": "int Coinsave = PlayerPrefs.GetInt(\"Coin\") + Coin;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3SimpleAddLife.cs",
+    "line": 49,
+    "code": "int Hoversave = PlayerPrefs.GetInt(\"HoveBoard\") + CantHoverAdd;",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3TitleCharacter.cs",
+    "line": 74,
+    "code": "FirstTime = PlayerPrefs.GetInt(\"FirstTime\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/3D Runner Engine/Scripts/Title/D3TitleCharacter.cs",
+    "line": 82,
+    "code": "PlayerPrefs.SetInt(\"FirstTime\", 1);",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 15,
+    "code": "if (!PlayerPrefs.HasKey(\"Santa0\") && PlayerPrefs.HasKey(\"Karl0\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 17,
+    "code": "PlayerPrefs.SetInt(\"Santa0\", PlayerPrefs.GetInt(\"Karl0\"));",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 22,
+    "code": "if (PlayerPrefs.HasKey(\"SelectPlayer\"))",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 24,
+    "code": "int selected = PlayerPrefs.GetInt(\"SelectPlayer\");",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 27,
+    "code": "PlayerPrefs.SetInt(\"SelectPlayer\", 0);",
+    "editor": false
+  },
+  {
+    "path": "Assets/Runner/Scripts/SantaSaveCompatibility.cs",
+    "line": 32,
+    "code": "if (changed) PlayerPrefs.Save();",
+    "editor": false
+  }
+]

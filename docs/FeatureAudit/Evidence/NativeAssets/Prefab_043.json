@@ -1,0 +1,40 @@
+{
+  "asset": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+  "runtime": false,
+  "missingScripts": 0,
+  "configs": [
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab:PoliceStartEnemy [D3EnemyController]",
+      "type": "D3EnemyController",
+      "activeSelf": true,
+      "activeInHierarchy": false,
+      "enabled": true,
+      "properties": {
+        "m_ObjectHideFlags": 0,
+        "m_CorrespondingSourceObject": "null",
+        "m_PrefabInstance": "null",
+        "m_PrefabAsset": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab:",
+        "m_GameObject": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab:PoliceStartEnemy",
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "",
+        "decreaseLife": 1,
+        "DistanceEnemy": 1.5,
+        "FirsHitPlayerDistanceEnemy": 1.5,
+        "SecondHitPlayerDistanceEnemy": 0.5,
+        "ThirdHitPlayerDistanceEnemy": -1.0,
+        "DistanceAnimationCamera": -5.0,
+        "PosEnemyWhenArrestPlayer": "(0.4, 0, 0)",
+        "FarPolice": "Assets/3D Runner Engine/Audio/YouLittle.wav:YouLittle",
+        "ArrestPlayer": "Assets/3D Runner Engine/Audio/YouLittle.wav:YouLittle",
+        "mesh": true,
+        "statusPlay": true,
+        "ResetTime": 10.0
+      }
+    }
+  ],
+  "controls": [],
+  "panels": [],
+  "events": []
+}

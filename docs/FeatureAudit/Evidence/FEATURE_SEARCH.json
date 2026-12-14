@@ -1,0 +1,888 @@
+{
+  "daily": [],
+  "streak": [],
+  "mission": [],
+  "achievement": [],
+  "leaderboard": [],
+  "gem": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+      "line": 3,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentEditing.cs",
+      "line": 27,
+      "code": "&& UnityEditor.SceneManagement.PrefabStageUtility.GetPrefabStage(component.gameObject) == null;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnostics.cs",
+      "line": 6,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnostics.cs",
+      "line": 8,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnosticWindows.cs",
+      "line": 4,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnosticWindows.cs",
+      "line": 6,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorSafety.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase1Checks.cs",
+      "line": 6,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+      "line": 6,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+      "line": 100,
+      "code": "UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(destination.gameObject, additive);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+      "line": 131,
+      "code": "var destination = UnityEngine.SceneManagement.SceneManager.GetActiveScene();",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+      "line": 138,
+      "code": "UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(clone, destination);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 82,
+      "code": "ChangeMode(nextFamily == 1 ? 1 : IRE3DContentEditing.Buildings(mode) ? nextFamily == 2 ? 4 : 3 : nextFamily == 2 ? 2 : 0);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 86,
+      "code": "ChangeMode(mode == 4 ? 2 : 0);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 89,
+      "code": "ChangeMode(mode == 2 ? 4 : 3);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 93,
+      "code": "if (instances != (mode == 5)) ChangeMode(instances ? 5 : 0);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 154,
+      "code": "private void ChangeMode(int nextMode)",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase1Checks.cs",
+      "line": 6,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase1Checks.cs",
+      "line": 8,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase2Checks.cs",
+      "line": 6,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase2Checks.cs",
+      "line": 8,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase3Checks.cs",
+      "line": 8,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase3Checks.cs",
+      "line": 10,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DRepairPlan.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DRepairPlan.cs",
+      "line": 7,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+      "line": 22,
+      "code": "private UnityEngine.SceneManagement.Scene sourceScene, destinationScene;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIEditing.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+      "line": 8,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+      "line": 6,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/DemoGotoScene.cs",
+      "line": 2,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Input/D3InputSystem.cs",
+      "line": 7,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelObject.cs",
+      "line": 2,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+      "line": 4,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Shop/D3ActionBtn.cs",
+      "line": 3,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Title/D3ActionBtnPlay.cs",
+      "line": 3,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Title/D3ControlScene.cs",
+      "line": 2,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Title/D3TitleCharacter.cs",
+      "line": 7,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3AdsManagerEditor.cs",
+      "line": 2,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3EnemyEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GuiManagerEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3HeroControllerEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3LevelObjectEditor.cs",
+      "line": 2,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelBestScoreEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3PanelRewardADSEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RewardWindowEditor.cs",
+      "line": 2,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3RunnerShopSceneEditor.cs",
+      "line": 2,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleCharacterEditor.cs",
+      "line": 2,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3InstantiateItemsWindowEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3ItemEditor.cs",
+      "line": 3,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3ItemEditor.cs",
+      "line": 4,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 5,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 8,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3TemplateListEditor.cs",
+      "line": 3,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/IRE3DWelcomeTasks.cs",
+      "line": 4,
+      "code": "using UnityEditor.SceneManagement;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/IRE3DWelcomeTasks.cs",
+      "line": 6,
+      "code": "using UnityEngine.SceneManagement;",
+      "editor": true
+    }
+  ],
+  "diamond": [],
+  "language": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+      "line": 10,
+      "code": "/// Shared visual language for every Infinite Runner Engine 3D editor.",
+      "editor": true
+    }
+  ],
+  "accessibility": [],
+  "vibrat": [],
+  "haptic": [],
+  "share": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+      "line": 42,
+      "code": "if (!original || !replacement || !original.sharedMesh || !replacement.sharedMesh)",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+      "line": 46,
+      "code": "var oldBind=original.sharedMesh.bindposes; var newBind=replacement.sharedMesh.bindposes;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+      "line": 57,
+      "code": "return \"Bind pose differs for '\"+newBones[i].name+\"'. Choose a model exported for the template's skeleton; its Avatar and shared animations will not be modified.\";",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+      "line": 100,
+      "code": "target.sharedMesh=source.sharedMesh;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterCreation.cs",
+      "line": 101,
+      "code": "target.sharedMaterials=source.sharedMaterials;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterEditSession.cs",
+      "line": 12,
+      "code": "// has been removed; these creation-only guards are shared by validation and the creator.",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterPreview.cs",
+      "line": 32,
+      "code": "skin.sharedMesh=source.sharedMesh;skin.sharedMaterials=source.sharedMaterials;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DConfigurationUI.cs",
+      "line": 46,
+      "code": "(sameClip > 1 ? \"\\nClip shared by \" + sameClip + \" entries; replacing this reference does not replace the others.\" : \"\") +",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentEditing.cs",
+      "line": 55,
+      "code": "result = \"Applied to \" + path + \". Other cells, Vector2.y and shared positions were preserved. No save performed.\";",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentViews.cs",
+      "line": 39,
+      "code": "EditorGUILayout.LabelField(EditorUtility.IsPersistent(go) ? \"Shared asset \u2014 read-only detail\" : \"Scene / Prefab Mode object \u2014 read-only detail\", EditorStyles.wordWrappedLabel);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentViews.cs",
+      "line": 47,
+      "code": "EditorGUILayout.HelpBox(\"This detail never edits the shared prefab. Open asset uses the existing Prefab Mode workflow; save explicitly there. Selecting or locating does not save anything.\", MessageType.None);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DContentViews.cs",
+      "line": 155,
+      "code": "if (!IRE3DContentEditing.Editable(shop)) EditorGUILayout.HelpBox(\"Individual edits require an Edit Mode scene instance. Shared assets and Prefab Mode remain read-only in this compact view.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DDiagnostics.cs",
+      "line": 242,
+      "code": "report.Add(shop, path + \".ProductCode\", \"Real-money product code is empty or shared with another entry in this shop (including virtual products). Runtime registration deduplicates codes and purchase lookup uses the first matching item.\", MessageType.Error);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+      "line": 10,
+      "code": "/// Shared visual language for every Infinite Runner Engine 3D editor.",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+      "line": 696,
+      "code": "EditorGUILayout.HelpBox(\"Editing \" + _targets.Length + \" objects. Shared serialized values are supported; actions that require one object are disabled by their editor.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase1Checks.cs",
+      "line": 66,
+      "code": "Check(source == EditorJsonUtility.ToJson(prefab.GetComponentInChildren<D3GUIManager>(true)), \"Shared prefab remains unchanged\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+      "line": 90,
+      "code": "Check(!IRE3DContentEditing.ApplyCell(pattern, 0, \"defaultPosItem_Left.Array.data[0]\", before, 1, out result), \"Shared positions cannot be edited by cell action\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+      "line": 103,
+      "code": "Check(prefabBefore == IRE3DContentEditing.Snapshot(prefab.GetComponent<D3PatternSystem>()), \"Shared prefab not edited\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase2Checks.cs",
+      "line": 112,
+      "code": "Check(sourceShop == IRE3DContentEditing.Snapshot(originalShop), \"Shared shop prefab unchanged\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DFunctionalPhase3Checks.cs",
+      "line": 94,
+      "code": "Check(prefabBefore == IRE3DContentEditing.Snapshot(prefab.GetComponent<D3Item>()), \"Shared prefab unchanged\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 92,
+      "code": "bool instances = GUILayout.Toggle(mode == 5, new GUIContent(\"Instantiated items\", \"Existing instantiated-item collection; default shared item positions.\"));",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 173,
+      "code": "EditorGUILayout.LabelField(\"Rows follow the stored array order from index 0 downward. This is a stored distribution, not a spatial scale or a runtime simulation. Resource selection does not edit shared positions or Vector2.y. Apply Y is a separate explicit edit of shared positions. Choose a cell again after Apply or Undo to refresh its proposal.\", EditorStyles.wordWrappedLabel);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternLanesWindow.cs",
+      "line": 344,
+      "code": "if (!IRE3DContentEditing.Editable(context)) EditorGUILayout.HelpBox(\"Index edits require an Edit Mode scene instance. Shared assets and Prefab Mode are read-only here, avoiding Prefab Mode auto-save.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 171,
+      "code": "// Editor-only access to the existing shared position arrays. No list resizing,",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 176,
+      "code": "internal const string SharedHelp = \"SHARED POSITIONS: this lane/row is used by every pattern of this mode, not only the selected pattern. Default positions are also used by instantiated items. Resource IDs and Vector2.y are separate and remain unchanged.\";",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 202,
+      "code": "result = \"Applied to shared \" + Lanes[lane] + \" position \" + row + \". No save performed.\";",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 251,
+      "code": "? \"SHARED BUILDING POSITIONS: this lane/row is shared by all building patterns of this mode. Items positions and resource IDs are not edited by Apply Y.\"",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 252,
+      "code": ": IRE3DPositionEditing.SharedHelp, MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPatternSafety.cs",
+      "line": 266,
+      "code": "EditorGUILayout.HelpBox(\"Advanced X/Z edits change the shared distribution. Do not change Z unless you understand the runtime placement; invalid spacing can destroy the game layout. Undo is available.\", MessageType.Warning);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+      "line": 51,
+      "code": "reason = \"Edit Mode only. Destination must be a loaded scene instance, not a shared prefab or Prefab Mode object.\";",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+      "line": 191,
+      "code": "EditorGUILayout.HelpBox(\"Scene-instance destination only. Shared prefabs may be read as sources, never edited here. No content is created or saved. Compare and Cancel do not change data.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DSettingsComparison.cs",
+      "line": 234,
+      "code": "? AssetDatabase.GetAssetPath(c) + \" (shared asset, read only)\"",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIPreview.cs",
+      "line": 127,
+      "code": "if(tmp.fontSharedMaterial)",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIPreview.cs",
+      "line": 129,
+      "code": "var mat = Object.Instantiate(tmp.fontSharedMaterial); mat.hideFlags=HideFlags.HideAndDontSave;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIPreview.cs",
+      "line": 131,
+      "code": "ownedResources.Add(mat); tmp.fontSharedMaterial=mat;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+      "line": 116,
+      "code": "Add(\"CoinTObj\",\"Shared \u00b7 Coins\",g.CoinTObj); Add(\"LifeTObj\",\"Shared \u00b7 Lives\",g.LifeTObj);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+      "line": 125,
+      "code": "Add(\"TextObject\",\"Shared \u00b7 Currency / Text\",t.TextObject);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DUIVisualEditorWindow.cs",
+      "line": 392,
+      "code": "EditorGUILayout.HelpBox(\"This is the stored UI, not a running game. Scripts, animations, button events and generated shop/level entries are not executed. Runtime counters and prices may replace initial text during play. Shared HUD groups are listed separately. Preview resolution never changes the original Canvas. Edits affect one scene component; save manually in Unity when ready. Prefab sources and Prefab Mode are read-only here.\",MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3AnimationManager.cs",
+      "line": 52,
+      "code": "// Only the controller's normal Rum state consumes this parameter. Shared clips in",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+      "line": 47,
+      "code": "EditorGUILayout.HelpBox(\"The Animator must match this character's skeleton. Editing its reference does not change shared Avatars or animation controllers.\", MessageType.None);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+      "line": 65,
+      "code": "if (!local) EditorGUILayout.HelpBox(\"Shared Animator: read-only. Choose an Animator belonging to this character.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+      "line": 206,
+      "code": "using var sharedGuard = new EditorGUI.DisabledScope(!magnet.transform.IsChildOf(itemTarget.transform));",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+      "line": 391,
+      "code": "EditorGUILayout.HelpBox(\"Keep existing character object names and library order unchanged: saved upgrades use the GameObject name and Shop uses the library index. Movement speed is replaced by Game Attributes when gameplay starts. Detector and equipment references belong to this character; changes never apply themselves to a shared prefab.\", MessageType.Info);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameEditor.cs",
+      "line": 67,
+      "code": "// The shared change scope marks only objects whose serialized data changed.",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 46,
+      "code": "// shared window's fixed-size canvas or overlap the context controls above it.",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 199,
+      "code": "else EditorGUILayout.LabelField(\"Select a cell to inspect its shared height. Edit its numeric resource ID directly in the grid.\", EditorStyles.wordWrappedLabel);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 1186,
+      "code": "if (!pattern) { EditorGUILayout.HelpBox(\"Choose the Pattern System whose shared positions you want to edit.\", MessageType.Info); return; }",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 1262,
+      "code": "EditorGUILayout.HelpBox(mode == 2 ? \"Load Default Changes: reset shared Special Y to 0, preserving X/Z and list sizes.\" : \"Load Default Changes: replace shared X/Y/Z with the default lane spacing and row positions. Existing list sizes are preserved.\", MessageType.Warning);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3PaternWindowEditor.cs",
+      "line": 1263,
+      "code": "if (GUILayout.Button(\"Load Default Changes\") && EditorUtility.DisplayDialog(\"Restore shared positions\", mode == 2 ? \"Reset Y to 0 for every stored Special position? All Special patterns are affected.\" : \"Replace X/Y/Z of every stored position in this mode? All patterns of this mode are affected. Undo is available.\", \"Restore\", \"Cancel\"))",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 212,
+      "code": "EditorGUILayout.LabelField(\"Needs two D3Items with the same typeItem, or two D3CameraFollow components. Compare is read-only; Apply changes selected destination fields with Undo. Shared prefab destinations are excluded.\", EditorStyles.wordWrappedLabel);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 673,
+      "code": "var shared = r.sharedMaterials;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 674,
+      "code": "if (shared == null) continue;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 675,
+      "code": "foreach (var m in shared)",
+      "editor": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+      "line": 40,
+      "code": "/// <summary>Editor-only, persisted shared assignments. No runtime scanner or theme preload.</summary>",
+      "editor": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+      "line": 92,
+      "code": "var mesh = renderer is SkinnedMeshRenderer skinned ? skinned.sharedMesh : filter ? filter.sharedMesh : null;",
+      "editor": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+      "line": 103,
+      "code": "var materials = renderer.sharedMaterials;",
+      "editor": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+      "line": 148,
+      "code": "var materials = renderer.sharedMaterials;",
+      "editor": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Editor/EnvironmentTheme.cs",
+      "line": 152,
+      "code": "renderer.sharedMaterials = materials;",
+      "editor": true
+    }
+  ],
+  "rateus": [],
+  "moregames": [],
+  "account": [],
+  "login": [],
+  "cloud": [],
+  "AnalyticsService": [],
+  "Analytics.Custom": [],
+  "UnityWebRequest": [],
+  "DateTime": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPhase1Checks.cs",
+      "line": 162,
+      "code": "File.AppendAllText(\"Logs/IRE3D-Phase1-Observation.txt\", DateTime.Now.ToString(\"O\") + \" \" + result + \"\\n\");",
+      "editor": true
+    }
+  ],
+  "TimeSpan": [],
+  "DontDestroyOnLoad": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+      "line": 63,
+      "code": "DontDestroyOnLoad(gameObject);",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+      "line": 33,
+      "code": "DontDestroyOnLoad(gameObject);",
+      "editor": false
+    }
+  ],
+  "Resources.Load": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DCharacterEditSession.cs",
+      "line": 15,
+      "code": "internal static GameObject TemplateRoot => Resources.Load<GameObject>(\"Game/3DRunnerGameScene\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorSafety.cs",
+      "line": 104,
+      "code": "var prefab = Resources.Load<GameObject>(path);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+      "line": 333,
+      "code": "texture = Resources.Load<Texture>(resourcePath);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DEditorTheme.cs",
+      "line": 390,
+      "code": "_logo ??= Resources.Load<Texture2D>(\"Img/D3Icon\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+      "line": 58,
+      "code": "var template = Resources.Load<GameObject>(kind.resource);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+      "line": 140,
+      "code": "var template = Resources.Load<GameObject>(kind.resource);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/IRE3DPrefabCreation.cs",
+      "line": 257,
+      "code": "var template = Resources.Load<GameObject>(kind.resource);",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Input/D3InputSystem.cs",
+      "line": 58,
+      "code": "actions = Resources.Load<InputActionAsset>(ActionsResourcePath);",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+      "line": 72,
+      "code": "if (s_Logo == null) s_Logo = Resources.Load<Texture2D>(\"Img/D3Icon\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+      "line": 1294,
+      "code": "var managerPrefab = Resources.Load<GameObject>(\"Game/LevelSystemManager\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+      "line": 1295,
+      "code": "var windowPrefab = Resources.Load<GameObject>(\"Game/WindowLevelSystem\");",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3TitleEsceneEditor.cs",
+      "line": 1373,
+      "code": "var tpl = Resources.Load(\"Game/TemplateLevelObject\") as GameObject;",
+      "editor": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Window/D3RunnerTitleSceneEditor.cs",
+      "line": 336,
+      "code": "GameObject obj = Instantiate(Resources.Load<GameObject>(resourcePath));",
+      "editor": true
+    }
+  ],
+  "AddListener": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSVideoReward.cs",
+      "line": 20,
+      "code": "GetComponent<Button>().onClick.AddListener(ShowRewardedUnityVideo);",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Ads/D3PanelRewardADS.cs",
+      "line": 45,
+      "code": "RewardButton.onClick.AddListener(ShowRewardedUnityVideo);",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelObject.cs",
+      "line": 26,
+      "code": "LevelButton.onClick.AddListener(() =>",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+      "line": 65,
+      "code": "Button.onClick.AddListener(BuyConsumableOrNoConsumableItem);",
+      "editor": false
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Shop/D3ListItemShop.cs",
+      "line": 71,
+      "code": "Button.onClick.AddListener(BuyOrSelectItem);",
+      "editor": false
+    }
+  ],
+  "RemoveAllListeners": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelObject.cs",
+      "line": 25,
+      "code": "LevelButton.onClick.RemoveAllListeners();",
+      "editor": false
+    }
+  ]
+}

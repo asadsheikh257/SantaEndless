@@ -1,0 +1,250 @@
+{
+  "asset": "Assets/_Recovery/0.unity",
+  "runtime": false,
+  "missingScripts": 0,
+  "configs": [
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay [DemoGotoScene]",
+      "type": "DemoGotoScene",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "properties": {
+        "m_ObjectHideFlags": 0,
+        "m_CorrespondingSourceObject": "null",
+        "m_PrefabInstance": "null",
+        "m_PrefabAsset": "null",
+        "m_GameObject": "Menu/Canvas GUI/TitleGUI/ButtonPlay",
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": ""
+      }
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonHero [DemoGotoScene]",
+      "type": "DemoGotoScene",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "properties": {
+        "m_ObjectHideFlags": 0,
+        "m_CorrespondingSourceObject": "null",
+        "m_PrefabInstance": "null",
+        "m_PrefabAsset": "null",
+        "m_GameObject": "Menu/Canvas GUI/TitleGUI/ButtonHero",
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": ""
+      }
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay2 [DemoGotoScene]",
+      "type": "DemoGotoScene",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "properties": {
+        "m_ObjectHideFlags": 0,
+        "m_CorrespondingSourceObject": "null",
+        "m_PrefabInstance": "null",
+        "m_PrefabAsset": "null",
+        "m_GameObject": "Menu/Canvas GUI/TitleGUI/ButtonPlay2",
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": ""
+      }
+    }
+  ],
+  "controls": [
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "PLAY DEMO INFINITE RUNNER AND AUTO RUNNER DISABLED"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonPlay [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleInfintyRunner",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonHero [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "PLAY DEMO WITH LEVEL SYSTEM AND AUTO RUNNER ENABLED"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonHero [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleScene",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay2 [Button]",
+      "type": "Button",
+      "context": "",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "enabled": true,
+      "interactable": true,
+      "labels": [
+        "PLAY DEMO WITHOUT ENEMY FOLLOWER AND AUTO RUNNER ENABLED"
+      ],
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonPlay2 [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleNoEnemy",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ],
+      "runtime": []
+    }
+  ],
+  "panels": [
+    {
+      "path": "Menu/Canvas GUI",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "Canvas",
+        "CanvasScaler",
+        "GraphicRaycaster"
+      ]
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "Animator"
+      ]
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/Title",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ]
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonHero",
+      "activeSelf": true,
+      "activeInHierarchy": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "DemoGotoScene",
+        "Button"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonPlay [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleInfintyRunner",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonHero [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonHero [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleScene",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    },
+    {
+      "path": "Menu/Canvas GUI/TitleGUI/ButtonPlay2 [Button]",
+      "type": "Button",
+      "persistent": [
+        {
+          "eventName": "m_OnClick",
+          "index": 0,
+          "target": "Menu/Canvas GUI/TitleGUI/ButtonPlay2 [DemoGotoScene]",
+          "method": "GotoScene",
+          "mode": 5,
+          "state": 2,
+          "stringArg": "TitleNoEnemy",
+          "intArg": 0,
+          "floatArg": 0.0,
+          "boolArg": false,
+          "objectArg": "null"
+        }
+      ]
+    }
+  ]
+}

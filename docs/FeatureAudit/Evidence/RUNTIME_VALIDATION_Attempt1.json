@@ -1,0 +1,999 @@
+{
+  "results": [
+    {
+      "id": "TEST-001",
+      "name": "Build-index-zero startup and route selection",
+      "features": "FEAT-001",
+      "method": "Unmodified Menu startup; native mouse UI click; service guard only affects subsequent scenes",
+      "status": "PASS",
+      "observation": {
+        "route": "TitleInfintyRunner",
+        "shot": "Evidence/Screenshots/01_Menu.png",
+        "snapshot": {
+          "utc": "2026-12-14T06:45:29.7789351Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+          "frame": 25453,
+          "time": 75.3777,
+          "width": 720,
+          "height": 1280,
+          "player": null,
+          "game": {
+            "distance": 0.0,
+            "coin": 0.0,
+            "speed": 9.0,
+            "starterSpeed": 9.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 0,
+            "MaxScoreToWin": 0,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": null
+        }
+      }
+    },
+    {
+      "id": "TEST-002",
+      "name": "Settings sliders accept and close",
+      "features": "FEAT-030",
+      "method": "Native open/accept clicks; slider.value fixture calls configured UnityEvent",
+      "status": "FAIL",
+      "error": "System.Exception: Unavailable button\r\n  at Harness.Click (UnityEngine.UI.Button button) [0x00082] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:10 \r\n  at FeatureRuntime+<>c.<Run>b__10_1 () [0x00053] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:178 \r\n  at FeatureRuntime.Check (System.String id, System.String name, System.String features, System.String method, System.Func`1[TResult] test) [0x00029] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:158 ",
+      "snapshot": {
+        "utc": "2026-12-14T06:45:29.8190842Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+        "frame": 25453,
+        "time": 75.3777,
+        "width": 720,
+        "height": 1280,
+        "player": null,
+        "game": {
+          "distance": 0.0,
+          "coin": 0.0,
+          "speed": 9.0,
+          "starterSpeed": 9.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 5,
+          "isPlaying": true
+        },
+        "ui": null
+      }
+    },
+    {
+      "id": "TEST-003",
+      "name": "Hero upgrade purchase and max/insufficient states",
+      "features": "FEAT-024;FEAT-025;FEAT-026;FEAT-027;FEAT-028",
+      "method": "Native Hero/upgrade clicks; explicit temporary affordable, insufficient and max preference fixtures",
+      "status": "FAIL",
+      "error": "System.Exception: Unavailable button\r\n  at Harness.Click (UnityEngine.UI.Button button) [0x00082] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:10 \r\n  at FeatureRuntime+<>c.<Run>b__10_2 () [0x00053] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:181 \r\n  at FeatureRuntime.Check (System.String id, System.String name, System.String features, System.String method, System.Func`1[TResult] test) [0x00029] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:158 ",
+      "snapshot": {
+        "utc": "2026-12-14T06:45:29.8268723Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+        "frame": 25453,
+        "time": 75.3777,
+        "width": 720,
+        "height": 1280,
+        "player": null,
+        "game": {
+          "distance": 0.0,
+          "coin": 0.0,
+          "speed": 9.0,
+          "starterSpeed": 9.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 5,
+          "isPlaying": true
+        },
+        "ui": null
+      }
+    },
+    {
+      "id": "TEST-004",
+      "name": "Virtual shop free life, priced consumable and owned Santa",
+      "features": "FEAT-019;FEAT-020;FEAT-021;FEAT-022",
+      "method": "Native Shop/tab/item clicks; IAP disabled in-memory, virtual-only generation",
+      "status": "FAIL",
+      "error": "System.Exception: Unavailable button\r\n  at Harness.Click (UnityEngine.UI.Button button) [0x00082] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:10 \r\n  at FeatureRuntime+<>c.<Run>b__10_3 () [0x00080] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:188 \r\n  at FeatureRuntime.Check (System.String id, System.String name, System.String features, System.String method, System.Func`1[TResult] test) [0x00029] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:158 ",
+      "snapshot": {
+        "utc": "2026-12-14T06:45:29.8368879Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner.unity",
+        "frame": 25453,
+        "time": 75.3777,
+        "width": 720,
+        "height": 1280,
+        "player": null,
+        "game": {
+          "distance": 0.0,
+          "coin": 0.0,
+          "speed": 9.0,
+          "starterSpeed": 9.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": true,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 0,
+          "MaxScoreToWin": 0,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 5,
+          "isPlaying": true
+        },
+        "ui": null
+      }
+    },
+    {
+      "id": "TEST-005",
+      "name": "No-life title gate and currency-plus semantics",
+      "features": "FEAT-018;FEAT-019",
+      "method": "Temporary Life=0; native Play then close shop; no live rewarded ads",
+      "status": "PASS",
+      "observation": {
+        "noLifeFallback": "Shop",
+        "rewardedEnabled": false
+      }
+    },
+    {
+      "id": "TEST-006",
+      "name": "Infinity Ready remains zero and start prompt transition",
+      "features": "FEAT-002;FEAT-010",
+      "method": "Native title Play and Space; wait 3 advancing game seconds in Ready",
+      "status": "PASS",
+      "observation": {
+        "before": 0.0,
+        "after": 0.0,
+        "frames": 207,
+        "prompt": true,
+        "snapshot": {
+          "utc": "2026-12-14T06:45:46.7435157Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+          "frame": 26192,
+          "time": 83.89103,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "142461:256",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 35.3609657,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 3.268322,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/04_Ready.png"
+      }
+    },
+    {
+      "id": "TEST-007",
+      "name": "Lanes jump and roll",
+      "features": "FEAT-003;FEAT-004;FEAT-005",
+      "method": "Native A/D/W/S keyboard input; no transform/health/speed mutation",
+      "status": "PASS",
+      "observation": {
+        "x": 0.0,
+        "left": -1.83284569,
+        "centre": -0.008008628,
+        "y": 1.52921748,
+        "roll": true,
+        "snapshot": {
+          "utc": "2026-12-14T06:45:49.1219451Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+          "frame": 26334,
+          "time": 86.5758,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "142461:256",
+            "x": -7.381042E-05,
+            "y": 0.03000009,
+            "z": 54.1542931,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": true,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 22.0616589,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        }
+      }
+    },
+    {
+      "id": "TEST-008",
+      "name": "Pause/resume freezes distance and keeps progress",
+      "features": "FEAT-008;FEAT-010",
+      "method": "Native pause/resume clicks; wait 2 advancing game seconds",
+      "status": "PASS",
+      "observation": {
+        "before": 25.08445,
+        "after": 25.08445,
+        "resumed": 28.47504,
+        "shot": "Evidence/Screenshots/05_Pause.png"
+      }
+    },
+    {
+      "id": "TEST-009",
+      "name": "Board inventory activation",
+      "features": "FEAT-023",
+      "method": "Native rocket-looking board button; saved inventory from isolated profile",
+      "status": "PASS",
+      "observation": {
+        "before": 3,
+        "after": 2,
+        "active": true,
+        "shot": "Evidence/Screenshots/06_Board.png"
+      }
+    },
+    {
+      "id": "TEST-010",
+      "name": "Natural failure and revive credit accounting",
+      "features": "FEAT-006;FEAT-007;FEAT-009;FEAT-018",
+      "method": "No gameplay mutation; wait for actual collision/failure; native best-close and Save Me clicks",
+      "status": "FAIL",
+      "error": "System.TimeoutException: Condition not reached within 65s\r\n  at Harness.Until (System.Func`1[TResult] test, System.Double seconds) [0x000e5] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:4 \r\n  at FeatureRuntime+<>c.<Run>b__10_9 () [0x00080] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:210 \r\n  at FeatureRuntime.Check (System.String id, System.String name, System.String features, System.String method, System.Func`1[TResult] test) [0x00029] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:158 ",
+      "snapshot": {
+        "utc": "2026-12-14T06:47:05.2635451Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 30463,
+        "time": 155.9323,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "142461:256",
+          "x": 0.0,
+          "y": 0.03000009,
+          "z": 215.500641,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": true,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 486.043152,
+          "coin": 2.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 5,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": false,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "id": "TEST-011",
+      "name": "Restart twice",
+      "features": "FEAT-008",
+      "method": "Native pause/restart controls, fresh player and zero Ready distance each time",
+      "status": "FAIL",
+      "error": "System.TimeoutException: Condition not reached within 6s\r\n  at Harness.Until (System.Func`1[TResult] test, System.Double seconds) [0x000e5] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:4 \r\n  at Harness.Click (UnityEngine.UI.Button button) [0x00528] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:10 \r\n  at FeatureRuntime+<>c.<Run>b__10_10 () [0x0010c] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:214 \r\n  at FeatureRuntime.Check (System.String id, System.String name, System.String features, System.String method, System.Func`1[TResult] test) [0x00029] in D:\\Projects\\SheruKiAseiTesi\\docs\\FeatureAudit\\Tools\\RuntimeAudit.generated.cs:158 ",
+      "snapshot": {
+        "utc": "2026-12-14T06:47:12.4404513Z",
+        "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+        "frame": 30875,
+        "time": 163.107788,
+        "width": 720,
+        "height": 1280,
+        "player": {
+          "entity": "142461:256",
+          "x": 0.0,
+          "y": 0.030000031,
+          "z": 81.69513,
+          "IsHoverboard": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "isRoll": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "EnableControl": true
+        },
+        "game": {
+          "distance": 538.973145,
+          "coin": 2.0,
+          "speed": 7.5,
+          "starterSpeed": 7.0,
+          "ScoreToWin": 0,
+          "UseRandomScore": false,
+          "UseSpecificScore": false,
+          "MinScoreToWin": 300,
+          "MaxScoreToWin": 600,
+          "pause": false,
+          "life": 1.0,
+          "lifeSave": 5,
+          "isPlaying": true
+        },
+        "ui": {
+          "ready": false,
+          "pause": true,
+          "loss": false,
+          "win": false,
+          "best": false
+        }
+      }
+    },
+    {
+      "id": "TEST-012",
+      "name": "GameSceneNoEnemy representative navigation/run/pause",
+      "features": "FEAT-011;FEAT-012;FEAT-013;FEAT-014",
+      "method": "Normal title/level controls; isolated level-unlock fixture only; short advancing run, no goal forcing",
+      "status": "PASS",
+      "observation": {
+        "route": "GameSceneNoEnemy",
+        "before": {
+          "utc": "2026-12-14T06:47:17.2160459Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+          "frame": 31096,
+          "time": 166.9824,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "124994:18688",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 40.87333,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 10.0998821,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "after": {
+          "utc": "2026-12-14T06:47:25.8795757Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+          "frame": 31205,
+          "time": 168.801285,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "124994:18688",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 46.5832634,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 15.8098211,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/Route_GameSceneNoEnemy.png",
+        "fullProductionGoal": "NOT_RUN; thresholds source/config verified"
+      }
+    },
+    {
+      "id": "TEST-013",
+      "name": "GamePlayCurvedVariant1 representative navigation/run/pause",
+      "features": "FEAT-011;FEAT-012;FEAT-013;FEAT-014",
+      "method": "Normal title/level controls; isolated level-unlock fixture only; short advancing run, no goal forcing",
+      "status": "PASS",
+      "observation": {
+        "route": "GamePlayCurvedVariant1",
+        "before": {
+          "utc": "2026-12-14T06:47:33.0819005Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+          "frame": 31452,
+          "time": 173.762985,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "140748:1280",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 40.64323,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 9.930039,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 372,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "after": {
+          "utc": "2026-12-14T06:47:41.9708892Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1.unity",
+          "frame": 31560,
+          "time": 175.56424,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "140748:1280",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 46.2519226,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 15.5387287,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 372,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/Route_GamePlayCurvedVariant1.png",
+        "fullProductionGoal": "NOT_RUN; thresholds source/config verified"
+      }
+    },
+    {
+      "id": "TEST-014",
+      "name": "GamePlayCurvedVariant2 representative navigation/run/pause",
+      "features": "FEAT-011;FEAT-012;FEAT-013;FEAT-014",
+      "method": "Normal title/level controls; isolated level-unlock fixture only; short advancing run, no goal forcing",
+      "status": "PASS",
+      "observation": {
+        "route": "GamePlayCurvedVariant2",
+        "before": {
+          "utc": "2026-12-14T06:47:49.1793074Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+          "frame": 31803,
+          "time": 180.395935,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "133977:19200",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 40.4117241,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 9.662208,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 608,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 600,
+            "MaxScoreToWin": 1200,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "after": {
+          "utc": "2026-12-14T06:47:55.4989177Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2.unity",
+          "frame": 31915,
+          "time": 182.264053,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "133977:19200",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 46.2406158,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 15.4911,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 608,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 600,
+            "MaxScoreToWin": 1200,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/Route_GamePlayCurvedVariant2.png",
+        "fullProductionGoal": "NOT_RUN; thresholds source/config verified"
+      }
+    },
+    {
+      "id": "TEST-015",
+      "name": "GamePlayCurvedVariant3 representative navigation/run/pause",
+      "features": "FEAT-011;FEAT-012;FEAT-013;FEAT-014",
+      "method": "Normal title/level controls; isolated level-unlock fixture only; short advancing run, no goal forcing",
+      "status": "PASS",
+      "observation": {
+        "route": "GamePlayCurvedVariant3",
+        "before": {
+          "utc": "2026-12-14T06:48:03.9115924Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+          "frame": 32161,
+          "time": 187.3052,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "71167:120064",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 40.5141869,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 9.709434,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 1538,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 1000,
+            "MaxScoreToWin": 1800,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "after": {
+          "utc": "2026-12-14T06:48:12.6567719Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3.unity",
+          "frame": 32270,
+          "time": 189.122391,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "71167:120064",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 46.1223526,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 15.3175993,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 1538,
+            "UseRandomScore": true,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 1000,
+            "MaxScoreToWin": 1800,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        },
+        "shot": "Evidence/Screenshots/Route_GamePlayCurvedVariant3.png",
+        "fullProductionGoal": "NOT_RUN; thresholds source/config verified"
+      }
+    },
+    {
+      "id": "TEST-016",
+      "name": "Pickup branches and expiry",
+      "features": "FEAT-015;FEAT-016;FEAT-017",
+      "method": "Fixture invokes ItemGet on consumed pool objects; duration shortened in runtime instance only; no natural pickup-reachability claim",
+      "status": "PASS",
+      "observation": {
+        "observations": [
+          {
+            "type": "Coin",
+            "coinDelta": 1.0,
+            "timeMagnet": 0.0,
+            "timeJump": 0.0,
+            "timeMultiply": 0.0,
+            "_ImmortalityTime": 0.0,
+            "multiplyValue": 0.0
+          },
+          {
+            "type": "ItemMagnet",
+            "coinDelta": 0.0,
+            "timeMagnet": 0.9264297,
+            "timeJump": 0.0,
+            "timeMultiply": 0.0,
+            "_ImmortalityTime": 0.0,
+            "multiplyValue": 0.0
+          },
+          {
+            "type": "ItemJump",
+            "coinDelta": 0.0,
+            "timeMagnet": 0.8996486,
+            "timeJump": 0.9550166,
+            "timeMultiply": 0.0,
+            "_ImmortalityTime": 0.0,
+            "multiplyValue": 0.0
+          },
+          {
+            "type": "ItemMultiply",
+            "coinDelta": 0.0,
+            "timeMagnet": 0.870311439,
+            "timeJump": 0.925679445,
+            "timeMultiply": 0.956132948,
+            "_ImmortalityTime": 0.0,
+            "multiplyValue": 2.0
+          },
+          {
+            "type": "ItemShield",
+            "coinDelta": 0.0,
+            "timeMagnet": 0.835580945,
+            "timeJump": 0.890948951,
+            "timeMultiply": 0.921402454,
+            "_ImmortalityTime": 0.9652695,
+            "multiplyValue": 2.0
+          }
+        ],
+        "expired": true,
+        "snapshot": {
+          "utc": "2026-12-14T06:48:17.0069697Z",
+          "scene": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy.unity",
+          "frame": 32494,
+          "time": 193.3095,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "100847:30464",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 46.9417229,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": -0.0148268938,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 16.1729183,
+            "coin": 1.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 5,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          }
+        }
+      }
+    },
+    {
+      "id": "TEST-017",
+      "name": "Results/star boundary accounting",
+      "features": "FEAT-013;FEAT-014;FEAT-029",
+      "method": "Explicit results fixture: known score/coins/goal; invokes existing WinGame; does NOT complete a level through gameplay",
+      "status": "PASS",
+      "observation": {
+        "goal": 478,
+        "distance": 479.0,
+        "rating": 0,
+        "nextUnlocked": true,
+        "first": 10007,
+        "second": 10007,
+        "repeatedHandlerCredit": 0,
+        "shot": "Evidence/Screenshots/08_Win_Fixture.png",
+        "fixture": true
+      }
+    }
+  ],
+  "serviceIsolation": [
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleInfintyRunner",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GameSceneinfintyRunner",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleNoEnemy",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleNoEnemy",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GameSceneNoEnemy",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GamePlayCurvedVariant1",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GamePlayCurvedVariant2",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GamePlayCurvedVariant3",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "GameSceneNoEnemy",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    },
+    {
+      "scene": "TitleScene",
+      "type": "D3ShopCharacter",
+      "method": "Start disabled before execution; private Init invoked for local virtual shop only; UnityServices.InitializeAsync and InitializeIAP bypassed"
+    },
+    {
+      "scene": "GamePlayCurvedVariant1",
+      "type": "D3ADSManager",
+      "method": "disabled before Start; InitializeAds never invoked"
+    }
+  ]
+}

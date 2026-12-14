@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TEST-023",
+    "status": "PASS",
+    "fixture": "Pooled obstacle collision fixture; wait for actual result panel animation before native capture",
+    "best": "Evidence/Screenshots/09_BestScore.png",
+    "failure": "Evidence/Screenshots/10_Failure_Settled.png",
+    "snapshot": {
+      "utc": "2026-12-14T06:56:48.8237377Z",
+      "scene": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner.unity",
+      "frame": 46432,
+      "time": 428.418732,
+      "width": 720,
+      "height": 1280,
+      "player": {
+        "entity": "104837:13568",
+        "x": 0.0,
+        "y": 0.03000009,
+        "z": 36.0763435,
+        "IsHoverboard": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "isRoll": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "EnableControl": true
+      },
+      "game": {
+        "distance": 4.427902,
+        "coin": 0.0,
+        "speed": 7.0,
+        "starterSpeed": 7.0,
+        "ScoreToWin": 0,
+        "UseRandomScore": false,
+        "UseSpecificScore": false,
+        "MinScoreToWin": 300,
+        "MaxScoreToWin": 600,
+        "pause": true,
+        "life": 0.0,
+        "lifeSave": 4,
+        "isPlaying": false
+      },
+      "ui": {
+        "ready": false,
+        "pause": false,
+        "loss": true,
+        "win": false,
+        "best": false
+      }
+    }
+  },
+  {
+    "id": "TEST-024",
+    "status": "PASS",
+    "input": "Native GameOver Exit",
+    "actual": "TitleInfintyRunner"
+  }
+]
