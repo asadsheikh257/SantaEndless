@@ -1,0 +1,9 @@
+# Tools / replay scope
+
+All C# probes run through the connected Unity Pipeline `script eval/run`; native assets were authored with ModelImporter, AnimatorController, PrefabUtility and EditorSceneManager APIs. Generated harness files stay outside Assets and are not shipped runtime code.
+
+`ConfigureImports`, `InstallAnimations`, `GuardNormalActions`, `CorrectRouteStrideCap`, `SaveLiveEnvelopes` are native authoring helpers. Live measured bounds supersede initial Edit-mode envelope estimates. `RetainPrefabSerialization` preserves original YAML prefab format only after exact cache equality, without overwriting components; restore captured ProjectSettings bytes after its temporary format switch. Helpers referencing the private restore point are specific to this task, not general reset utilities. Do not rerun intake snapshot tools over an existing checkpoint or use historical baseline probes as final evidence.
+
+`VerifiedSpeedMatrix` uses the saved controller. `LiveRosterMotion` covers full retarget poses/loops; its posed-view captures reset source speed to 1 for visual inspection. `GameplayChecks`, `MenuChecks`, `RouteSmokes`, `FinalLayouts`, `FinalPortrait`, `MotionViews` and `LegacyCameraProbe` identify their real versus controlled contexts in outputs. Temporary buffers/actors are outside performance windows and final scenes. Source-model repair in Blender was unnecessary.
+
+Raw profiler `.data` files are published in verified ZIPs. Exact final native RGB frames are available through lossless videos/manifests; extract original PNG containers from the local recovery archive if rerunning encoders. `encode_final_evidence.py` uses the pre-existing FFmpeg binary and verifies all decoded RGB frames; it installs nothing. `curate_evidence.py` preserves native PNGs before reducing duplicate publication storage. Build/report helpers aggregate recorded checks and refuse known failed required evidence; they do not simulate gameplay.

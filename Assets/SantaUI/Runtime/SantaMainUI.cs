@@ -22,6 +22,12 @@ namespace SantaEndless.UI
         public Button[] levelButtons;
         public TMP_Text[] levelLabels;
         int browsed;
+        SantaEndlessRunner.SantaPreviewCamera[] previewCameras;
+        void Awake()
+        {
+            previewCameras = previewRoot ? previewRoot.GetComponentsInChildren<SantaEndlessRunner.SantaPreviewCamera>(true)
+                : new SantaEndlessRunner.SantaPreviewCamera[0];
+        }
         void OnDestroy()
         {
             // A destroyed MonoBehaviour wrapper can still retain its managed catalog and sprites through a static field.
@@ -52,6 +58,7 @@ namespace SantaEndless.UI
             if(previewRoot) previewRoot.SetActive(home||character);
             if(shop && (home||character)) shop.ShowSantaPreview(character?browsed:shop.selectPlayer);
             if(shop && shop.PlayerCam) shop.PlayerCam.SetActive(home||character);
+            if(home||character) foreach(var camera in previewCameras) if(camera) camera.RefreshMenuIdle();
         }
         public void Refresh()
         {

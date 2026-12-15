@@ -8,21 +8,54 @@ public class D3AnimationManager : MonoBehaviour {
     static readonly int NormalRunCadenceId = Animator.StringToHash(NormalRunCadenceParameter);
     bool supportsRunCadence;
     float appliedRunCadence = float.NaN;
+    [Tooltip("Measured source-stride calibration, used only by Rum's normal locomotion branch.")]
+    public float normalRunStrideScale = 1f;
+    public AnimationClip normalJumpMotion, secondJumpMotion;
+    static readonly int StrideId=Animator.StringToHash("GroundedRunStride");
+    static readonly int GroundedId=Animator.StringToHash("AnimationGrounded");
+    static readonly int JumpRateId=Animator.StringToHash("JumpSpeed");
+    static readonly int ActionId=Animator.StringToHash("NormalActionActive");
+    static readonly int JumpStateId=Animator.StringToHash("Jump");
+    static readonly int SecondStateId=Animator.StringToHash("JumpSecond");
+    static readonly int SlideStateId=Animator.StringToHash("Sliding");
+    CharacterController capsule;
+    bool supportsGrounded, grounded, pausedAction;
+    int pausedState;
+    float pausedTime, groundY;
+    int actionStartedFrame = -10;
 	[HideInInspector] public float timesliding = 1f;
 	[HideInInspector] public bool IsSliding = false;
 
 	void Start() {
         controller = GetComponent<D3Controller>();
+        capsule = GetComponent<CharacterController>(); groundY=transform.position.y;
         if (m_Animator)
             foreach (var parameter in m_Animator.parameters)
+            {
                 if (parameter.nameHash == NormalRunCadenceId && parameter.type == AnimatorControllerParameterType.Float)
                     supportsRunCadence = true;
+                if(parameter.nameHash==GroundedId) supportsGrounded=true;
+                if(parameter.nameHash==StrideId) m_Animator.SetFloat(StrideId,normalRunStrideScale);
+            }
+        if(normalJumpMotion && D3GUIManager.instance && !D3GUIManager.instance.AutoRun)
+        { m_Animator.SetBool("IsPause",true); m_Animator.Play("Idle",0,0); }
         UpdateRunCadence();
 	}
 
 	private void Update()
 	{
         UpdateRunCadence();
+        if(supportsGrounded && capsule && !(D3GameAttribute.gameAttribute && D3GameAttribute.gameAttribute.pause))
+        {
+            bool value=capsule.isGrounded;
+            if(Time.frameCount<=actionStartedFrame+1) value=false;
+            if(value) groundY=transform.position.y;
+            if(value!=grounded){grounded=value;m_Animator.SetBool(GroundedId,value);}
+            var state=m_Animator.GetCurrentAnimatorStateInfo(0).shortNameHash;
+            var next=m_Animator.GetNextAnimatorStateInfo(0).shortNameHash;
+            bool action=IsNormalAction(state)||(m_Animator.IsInTransition(0)&&IsNormalAction(next))||Time.frameCount<=actionStartedFrame+1;
+            m_Animator.SetBool(ActionId,action);
+        }
 		if (IsSliding)
 		{
 			if (timesliding > 0)
@@ -44,7 +77,7 @@ public class D3AnimationManager : MonoBehaviour {
 	//Run State
 	public void Run() {
         m_Animator.SetBool("IsPause", false);
-        m_Animator.PlayInFixedTime("Rum");
+        m_Animator.CrossFadeInFixedTime("Rum",.06f);
         UpdateRunCadence();
 
 	}
@@ -77,7 +110,8 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Jump State
 	public void Jump() {
-		m_Animator.PlayInFixedTime("Jump");
+        FitJump(normalJumpMotion,1f);
+		m_Animator.CrossFadeInFixedTime("Jump",.035f);
 		if (D3EnemyController.instance)
 		{
 			D3EnemyController.instance.Jump();
@@ -87,8 +121,23 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Double Jump State
 	public void JumpSecond() {
-		m_Animator.PlayInFixedTime("JumpSecond");
+        FitJump(secondJumpMotion,1.6f);
+		m_Animator.CrossFadeInFixedTime("JumpSecond",.035f);
 	}
+
+    void FitJump(AnimationClip motion,float impulse)
+    {
+        if(!motion || !controller || controller.gravity<=0) return;
+        float velocity=controller.AnimationVerticalVelocity+controller.jumpValue*impulse;
+        float height=Mathf.Max(0,transform.position.y-groundY);
+        float duration=(velocity+Mathf.Sqrt(velocity*velocity+2*controller.gravity*height))/controller.gravity;
+        m_Animator.SetFloat(JumpRateId,motion.length/Mathf.Clamp(duration,.15f,3f));
+        MarkNormalAction();
+        if(supportsGrounded){grounded=false;m_Animator.SetBool(GroundedId,false);}
+    }
+
+    static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId;
+    void MarkNormalAction(){ if(supportsGrounded){actionStartedFrame=Time.frameCount;m_Animator.SetBool(ActionId,true);} }
 
 	public void HoverLeft()
 	{
@@ -145,7 +194,12 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Roll State
 	public void Roll() {
-		m_Animator.PlayInFixedTime("Sliding");
+        // Repeated down input retains the authoritative timer and its visual phase.
+        if(!IsSliding || (m_Animator.GetCurrentAnimatorStateInfo(0).shortNameHash!=SlideStateId && m_Animator.GetNextAnimatorStateInfo(0).shortNameHash!=SlideStateId))
+        {
+            MarkNormalAction();
+		    m_Animator.CrossFadeInFixedTime("Sliding",.035f);
+        }
 		if (D3EnemyController.instance)
 		{
 			D3EnemyController.instance.Roll();
@@ -191,14 +245,23 @@ public class D3AnimationManager : MonoBehaviour {
 
 	public void PauseOn()
 	{
+        var state=m_Animator.IsInTransition(0)?m_Animator.GetNextAnimatorStateInfo(0):m_Animator.GetCurrentAnimatorStateInfo(0);
+        pausedState=state.shortNameHash;pausedTime=state.normalizedTime;pausedAction=true;
 		m_Animator.SetBool("IsPause", true);
-		m_Animator.PlayInFixedTime("Idle");
+		m_Animator.CrossFadeInFixedTime("Idle",.06f);
 	}
 
 	public void PauseOff()
 	{
 		m_Animator.SetBool("IsPause", false);
-		m_Animator.PlayInFixedTime("Rum");
+        bool aerial=pausedState==JumpStateId||pausedState==SecondStateId;
+        bool slide=pausedState==SlideStateId;
+        if(pausedAction && ((aerial&&capsule&&!capsule.isGrounded)||(slide&&controller&&controller.isRoll)))
+            m_Animator.CrossFade(pausedState,.04f,0,slide?Mathf.Clamp01(1f-timesliding):pausedTime);
+        else if(pausedAction && controller && (controller.IsHoverboard||controller.IsSpecial||controller.isSprint))
+            m_Animator.Play(pausedState,0,pausedTime);
+        else m_Animator.CrossFadeInFixedTime("Rum",.06f);
+        pausedAction=false;
 	}
 
 

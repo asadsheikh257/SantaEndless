@@ -1,0 +1,34 @@
+# Santa animation refresh — 15 December 2026
+
+Implemented against clean `main` at `991d325ce083c6d84a1a1191a5a911f50ac5e590` in the real connected Unity 6000.6.12f1 Editor. All six supplied FBX bytes and all approved character model/texture bytes are preserved. [Acceptance matrix](EDITOR_TEST_RESULTS.csv), [48 target/motion mappings](ANIMATION_MAPPING.csv), [movement review](MOVEMENT_QUALITY_REVIEW.md), [performance](PERFORMANCE_COMPARISON.csv), [evidence index](EVIDENCE_INDEX.md).
+
+## Changes and causes
+
+- Six native importers now use their own generated Humanoid Avatars. Idle/run/walk loop; travel is extracted independently from root orientation and height. Grounded clips retain bob/crouch Y, aerial root Y is extracted so script physics supplies the jump. Original orientation fixes diagonal extraction; feet-based projection is avoided for the inverted flip. Apply Root Motion stays off. Compression remains off for full pose fidelity.
+- The existing controller GUID and every state name remain, including `Rum`, `Jump`, `Sliding`, `JumpSecond`. Happy Idle drives `Idle`/`PauseUI`; new Running, Jump and Slide replace only the normal branches. Original magnet/equipment/shared clip assets are retained. Flip drives JumpSecond after all-eight retarget inspection. Walking is Editor-only.
+- Native source root-stride calibration is stored per target. Rum retains the original bounded NormalRunCadence function and parameter (1/1.4/1.8). Its normal branch compensates for target proportions at the verified production speeds 7/12.5/18; all 24 actual-controller tests completed ten cycles, maximum calibration error 0.100%. Global Animator.speed remains 1. Initial 13.5/20 fixtures used an incorrect cap assumption; the final controller and acceptance use the verified 18 cap. No route speed/cap changed.
+- Live testing reproduced an existing Any State→Rum transition interrupting actions at 75% and restarting Rum itself. A normal-action guard and disabled self-transition prevent that preemption. Jump playback uses pre-impulse vertical velocity, height and existing gravity to fit the motion; actual grounding governs recovery. Short blends preserve action response.
+- Sliding plays the 1.533333s clip at state-local 1.533333 speed within the original one-second timer/isRoll window. No collider/physics/timer changes. Repeat down input retains visual phase; pause return follows the authoritative timer's remaining phase. Existing timer behavior during pause is preserved.
+- Baseline menu re-entry genuinely reproduced MaxFree-Run at speed 0. Visibility/actor re-entry now starts animated Happy Idle once, with cached camera references and full-cycle live-measured bounds for all eight Avatars. Runtime mesh baking was removed from menu setup. UI layout/art and production lighting remain unchanged.
+
+## Preservation and tests
+
+Eight playable targets use their own unchanged Avatars. All eight completed ten idle/walk cycles and full six-motion ranges from front/side/rear, plus actual integrated run/jump/slide. Santa passed repeated actions, lanes, mid-action pause/resume, real pickup/equipment expiry, actual collision/fail/revive and two restarts. All five routes passed entry/input/navigation smokes. Existing goals were not fully replayed; controlled result-state playback is labeled separately. Three-resolution strict UI checks passed.
+
+The seven original YAML roster prefabs add exactly three animation fields each. Santa's native prefab adds the corresponding calibration/clip references. No model, rig, Avatar, material, texture, equipment mount, collision dimension, save identity, economy, route/world/UI-layout/atlas/font/loader asset, pipeline, shader, package or SDK implementation changed. The D3Controller change is a read-only animation velocity accessor. [Exact preservation evidence](Evidence/PRESERVATION_SOURCE_HASHES.json).
+
+Native Console finished with 0 errors/no compilation failure. Legacy player-FBX external-material warnings and Unity AI account/network warnings were observed; they were not silently fixed. Harness failures included an invalid-member compile, transient post-Play HTTP 400, delayed serialization of disposed Playables, an action sequence that correctly hit a real obstacle, and a null-focus restoration guard. Each affected tool was corrected/re-run; those attempts are not passed evidence. Early Edit-mode blank/bind-pose captures are not live proof. A whole-component restoration was rejected by automatic review; read-only comparison proved all ten caches already identical, so no component values were overwritten during final restoration.
+
+## Limits / remaining issue
+
+High double-jumps can crop Santa or move the unchanged production camera through the chaser. This was reproduced with the original MaxFree-JumpA clip using a temporary runtime-only override; [A/B metadata](Evidence/LEGACY_SECOND_JUMP_CAMERA_AB.json) and native images are retained. Camera/chaser movement was preserved. This is an unresolved existing presentation limitation, not a claim of a clean double-jump camera view. Bounds, body opacity and motion timing checks are distinct from that obstruction.
+
+Grounding review records centimetre-scale sole extrema, including about 2cm intersection at some phases; no persistent whole-body drift/hover was seen. This is not a promise of perfect per-vertex ground contact. Editor performance and warm-history memory are reported honestly; phone/GPU performance is unverified. No Android build/device work, package installation, re-rig, detail cut or environment/UI redesign was performed.
+
+## Delivery / recovery
+
+The fresh recoverable checkpoint is `D:/Projects/SantaEndless_Backups/BeforeSmoothAnimation_20261215_1226Z`. Its inherited filename `Project_Before_UI.zip` contains this task's fresh 2,229-file snapshot, SHA-256 `ec6f5b290a4d6b0c81f0738538760f8f1e083f84a9a8521dfa543fdd68353c55`; every entry was verified. This is not reuse of an older UI backup.
+
+Original 41 raw typed save values, 10 source caches/dirty flags, selection, original clean Loading scene, Editor input/clock/curved globals/quality/Profiler/Game-view/cache settings and ticking were restored. The temporary native serialization-mode switch also rewrote 191 unrelated binary native files as YAML. Their changed copies were archived, then every unrelated file was restored byte-for-byte from the fresh checkpoint. A focused real Editor smoke and preservation checks were rerun. ProjectSettings/cache files were restored exactly. All original native PNG containers are durably archived locally; selected PNGs, exact full final RGB motion videos, metadata/hashes and verified raw Profiler ZIPs are published. [Storage map](EVIDENCE_STORAGE.csv).
+
+Publication is recorded after the real push in `PUBLICATION.json`; the final delivered full SHA and remote verification are returned in the delivery message. [Changed paths](CHANGED_PATHS.txt).

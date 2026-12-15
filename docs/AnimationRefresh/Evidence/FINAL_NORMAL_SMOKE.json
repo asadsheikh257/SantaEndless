@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "ready": true,
+  "paused": true,
+  "clean": true,
+  "owners": {
+    "events": 1,
+    "listeners": 1,
+    "cameras": [
+      {
+        "name": "Main Camera",
+        "scene": "GameScene",
+        "enabled": true
+      }
+    ]
+  },
+  "running": {
+    "utc": "2026-12-15T14:36:02.9468061Z",
+    "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+    "frame": 19235,
+    "time": 68.85234,
+    "width": 720,
+    "height": 1280,
+    "player": {
+      "entity": "108505:29440",
+      "x": 0.0,
+      "y": 0.03000009,
+      "z": 51.11082,
+      "IsHoverboard": false,
+      "isSprint": false,
+      "IsSpecial": false,
+      "isRoll": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "EnableControl": true
+    },
+    "game": {
+      "distance": 18.9966145,
+      "coin": 0.0,
+      "speed": 7.0,
+      "starterSpeed": 7.0,
+      "ScoreToWin": 0,
+      "UseRandomScore": false,
+      "UseSpecificScore": false,
+      "MinScoreToWin": 300,
+      "MaxScoreToWin": 600,
+      "pause": false,
+      "life": 1.0,
+      "lifeSave": 20,
+      "isPlaying": true
+    },
+    "ui": {
+      "ready": false,
+      "pause": false,
+      "loss": false,
+      "win": false,
+      "best": false
+    },
+    "modern": {
+      "CurrentPanel": "GameplayHUD",
+      "Ready": true,
+      "Busy": false,
+      "scenes": 1
+    }
+  },
+  "home": {
+    "utc": "2026-12-15T14:36:06.1595386Z",
+    "scene": "Assets/SantaUI/Scenes/MainScene.unity",
+    "frame": 19414,
+    "time": 71.23572,
+    "width": 720,
+    "height": 1280,
+    "player": null,
+    "game": null,
+    "ui": null,
+    "modern": {
+      "CurrentPanel": "HomePanel",
+      "Ready": true,
+      "Busy": false,
+      "scenes": 1
+    }
+  },
+  "scope": "Final compiled/saved production files, ordinary cold Home and real input roundtrip; no failure injection or model/controller/quality fixture"
+}

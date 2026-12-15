@@ -1,0 +1,1205 @@
+{
+  "scope": "Controlled runtime-only override of the new flip with the original MaxFree-JumpA second-jump clip, fitted to the same unchanged physics. Original camera/chaser/rendering left untouched. Tests camera obstruction independent of new flip; not a full checkout reset or claim of original Animator transition behavior.",
+  "rows": [
+    {
+      "phase": 0,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_00",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12962,
+        "requestedRender": 12962,
+        "frame": 12965,
+        "renderedFrame": 12965,
+        "time": 104.256165,
+        "frameAfter": 12965,
+        "renderAfter": 12965,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_00.png",
+        "sha256": "cf270c1c49ce18da97fd4515c50d3aa24e50373e93bddfa459e095c813d97994",
+        "bytes": 1373801,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 125937960,
+      "normalizedTime": 0.0431547537,
+      "clips": [
+        "Santa_Running_Jump"
+      ],
+      "player": "(0.00000, 0.43110, 33.69669)",
+      "camera": "(0.00000, 2.29126, 29.49669)",
+      "enemy": "(0.00000, 0.09810, 21.05639)"
+    },
+    {
+      "phase": 1,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_01",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12969,
+        "requestedRender": 12969,
+        "frame": 12972,
+        "renderedFrame": 12972,
+        "time": 104.341957,
+        "frameAfter": 12972,
+        "renderAfter": 12972,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_01.png",
+        "sha256": "64509d996ef002ddf3f584ff491ad0b31f795ee0c097dad2df6ad5feabd15133",
+        "bytes": 1392803,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 125937960,
+      "normalizedTime": 0.139957368,
+      "clips": [
+        "Santa_Running_Jump"
+      ],
+      "player": "(0.00000, 1.13982, 34.29725)",
+      "camera": "(0.00000, 2.54709, 30.09725)",
+      "enemy": "(0.00000, 0.45668, 25.15959)"
+    },
+    {
+      "phase": 2,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_02",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12976,
+        "requestedRender": 12976,
+        "frame": 12979,
+        "renderedFrame": 12979,
+        "time": 104.42955,
+        "frameAfter": 12979,
+        "renderAfter": 12979,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_02.png",
+        "sha256": "8da0c8bde0c85e58a2acc8978f968a8c5026e624b99174be8ed7f0730ea49cf0",
+        "bytes": 1473748,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.0467476323,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 2.62481, 34.91039)",
+      "camera": "(0.00000, 3.18038, 30.71039)",
+      "enemy": "(0.00000, 1.32967, 28.05406)"
+    },
+    {
+      "phase": 3,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_03",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12984,
+        "requestedRender": 12984,
+        "frame": 12987,
+        "renderedFrame": 12987,
+        "time": 104.532608,
+        "frameAfter": 12987,
+        "renderAfter": 12987,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_03.png",
+        "sha256": "c3f10ec3192ba674809161075734243e92b9ac35def22982ad3facd901dd27fd",
+        "bytes": 1518270,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.101750121,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 4.17558, 35.63180)",
+      "camera": "(0.00000, 4.26689, 31.43180)",
+      "enemy": "(0.00000, 2.75246, 30.41614)"
+    },
+    {
+      "phase": 4,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_04",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12991,
+        "requestedRender": 12991,
+        "frame": 12994,
+        "renderedFrame": 12994,
+        "time": 104.625191,
+        "frameAfter": 12994,
+        "renderAfter": 12994,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_04.png",
+        "sha256": "9715071ac371f7951bd5b0dc9a3075ec8cf5fc8b77d352facb3035c6b1d41279",
+        "bytes": 1545681,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.151161611,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 5.38696, 36.27988)",
+      "camera": "(0.00000, 5.36882, 32.07988)",
+      "enemy": "(0.00000, 4.04686, 31.94993)"
+    },
+    {
+      "phase": 5,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_05",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 12998,
+        "requestedRender": 12998,
+        "frame": 13001,
+        "renderedFrame": 13001,
+        "time": 104.709229,
+        "frameAfter": 13001,
+        "renderAfter": 13001,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_05.png",
+        "sha256": "d48ade65b3133cb7ea590096178a56fd12340a236a115c314d54b6cc0c264183",
+        "bytes": 1545378,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.196012422,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 6.33911, 36.86814)",
+      "camera": "(0.00000, 6.36674, 32.66814)",
+      "enemy": "(0.00000, 5.13042, 33.04367)"
+    },
+    {
+      "phase": 6,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_06",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13005,
+        "requestedRender": 13005,
+        "frame": 13008,
+        "renderedFrame": 13008,
+        "time": 104.798248,
+        "frameAfter": 13008,
+        "renderAfter": 13008,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_06.png",
+        "sha256": "b027c92535a391eaf07e0471a6e5c0f13cbc7edfbed06d06e7e09d23c14da404",
+        "bytes": 1527290,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.243523285,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 7.19314, 37.49129)",
+      "camera": "(0.00000, 7.37376, 33.29129)",
+      "enemy": "(0.00000, 6.14800, 34.00930)"
+    },
+    {
+      "phase": 7,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_07",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13012,
+        "requestedRender": 13012,
+        "frame": 13015,
+        "renderedFrame": 13015,
+        "time": 104.88868,
+        "frameAfter": 13015,
+        "renderAfter": 13015,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_07.png",
+        "sha256": "c43b0261442cfeb39c088614878bfa2e7ef74de9d14694db187224bf84b4b140",
+        "bytes": 1085161,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.291785538,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 7.89771, 38.12430)",
+      "camera": "(0.00000, 8.30328, 33.92430)",
+      "enemy": "(0.00000, 7.02875, 34.86094)"
+    },
+    {
+      "phase": 8,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_08",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13019,
+        "requestedRender": 13019,
+        "frame": 13022,
+        "renderedFrame": 13022,
+        "time": 104.976311,
+        "frameAfter": 13022,
+        "renderAfter": 13022,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_08.png",
+        "sha256": "0d022be6f70b3cb571c9fcda29f377cbe19e1d0222388c3f700d2212a8e9d812",
+        "bytes": 1100212,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.338557661,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 8.42494, 38.73776)",
+      "camera": "(0.00000, 9.08558, 34.53776)",
+      "enemy": "(0.00000, 7.72893, 35.60743)"
+    },
+    {
+      "phase": 9,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_09",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13026,
+        "requestedRender": 13026,
+        "frame": 13029,
+        "renderedFrame": 13029,
+        "time": 105.062195,
+        "frameAfter": 13029,
+        "renderAfter": 13029,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_09.png",
+        "sha256": "20f55a7401b2d8e903d64084bdcb34cde41625265cda3a96435489c537a24756",
+        "bytes": 1078627,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.38439244,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 8.79324, 39.33893)",
+      "camera": "(0.00000, 9.72594, 35.13893)",
+      "enemy": "(0.00000, 8.26708, 36.29144)"
+    },
+    {
+      "phase": 10,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_10",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13034,
+        "requestedRender": 13034,
+        "frame": 13037,
+        "renderedFrame": 13037,
+        "time": 105.1645,
+        "frameAfter": 13037,
+        "renderAfter": 13037,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_10.png",
+        "sha256": "f4360dcd63675358fe3174fbe90addbaefe869fa05433e805409ec1273b204fb",
+        "bytes": 1114871,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.438992172,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 9.03901, 40.05505)",
+      "camera": "(0.00000, 10.31796, 35.85505)",
+      "enemy": "(0.00000, 8.71719, 37.06839)"
+    },
+    {
+      "phase": 11,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_11",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13041,
+        "requestedRender": 13041,
+        "frame": 13044,
+        "renderedFrame": 13044,
+        "time": 105.252625,
+        "frameAfter": 13044,
+        "renderAfter": 13044,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_11.png",
+        "sha256": "ccd29cad10b7d9007b1472fb16be0f960a59e592ef84f203bc4b1656431b2a2a",
+        "bytes": 1191492,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.486024171,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 9.08280, 40.67192)",
+      "camera": "(0.00000, 10.67093, 36.47192)",
+      "enemy": "(0.00000, 8.93726, 37.71711)"
+    },
+    {
+      "phase": 12,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_12",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13048,
+        "requestedRender": 13048,
+        "frame": 13051,
+        "renderedFrame": 13051,
+        "time": 105.339928,
+        "frameAfter": 13051,
+        "renderAfter": 13051,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_12.png",
+        "sha256": "f3f839412c4667398a965e8890bd447a503cca9cc348cd47d5fae2e089f54e28",
+        "bytes": 1245446,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.532619238,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 8.97278, 41.28307)",
+      "camera": "(0.00000, 10.87332, 37.08307)",
+      "enemy": "(0.00000, 9.00251, 38.34826)"
+    },
+    {
+      "phase": 13,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_13",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13055,
+        "requestedRender": 13055,
+        "frame": 13058,
+        "renderedFrame": 13058,
+        "time": 105.426338,
+        "frameAfter": 13058,
+        "renderAfter": 13058,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_13.png",
+        "sha256": "d573449272c84f28ea861adf72885fa6e57a4edfd7c36f70996b18fd0fb9482a",
+        "bytes": 1310894,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.5787359,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 8.71442, 41.88793)",
+      "camera": "(0.00000, 10.92762, 37.68793)",
+      "enemy": "(0.00000, 8.91583, 38.96570)"
+    },
+    {
+      "phase": 14,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_14",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13063,
+        "requestedRender": 13063,
+        "frame": 13066,
+        "renderedFrame": 13066,
+        "time": 105.531433,
+        "frameAfter": 13066,
+        "renderAfter": 13066,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_14.png",
+        "sha256": "6bfc642a23560bf53e6347ef71fbb403d58c1c14afe9bd4366b5dde19209bdcb",
+        "bytes": 1369924,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.634824038,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 8.19795, 42.62358)",
+      "camera": "(0.00000, 10.79398, 38.42358)",
+      "enemy": "(0.00000, 8.61089, 39.71072)"
+    },
+    {
+      "phase": 15,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_15",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13068,
+        "requestedRender": 13068,
+        "frame": 13071,
+        "renderedFrame": 13071,
+        "time": 105.6105,
+        "frameAfter": 13071,
+        "renderAfter": 13071,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_15.png",
+        "sha256": "5bdda9ab5a25cf13696e0b721e9aca561d2bf6016384935189ed3f8434b567d2",
+        "bytes": 1412704,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.6770216,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 7.65895, 43.17704)",
+      "camera": "(0.00000, 10.53652, 38.97704)",
+      "enemy": "(0.00000, 8.23872, 40.26859)"
+    },
+    {
+      "phase": 16,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_16",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13075,
+        "requestedRender": 13075,
+        "frame": 13078,
+        "renderedFrame": 13078,
+        "time": 105.682121,
+        "frameAfter": 13078,
+        "renderAfter": 13078,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_16.png",
+        "sha256": "ed60c968db0694b06e1bf22bf6454dd1abea18d91f4d7c56f6f8562574c5ec45",
+        "bytes": 1462511,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.71524775,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 7.06933, 43.67842)",
+      "camera": "(0.00000, 10.21628, 39.47842)",
+      "enemy": "(0.00000, 7.78470, 40.77258)"
+    },
+    {
+      "phase": 17,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_17",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13083,
+        "requestedRender": 13083,
+        "frame": 13086,
+        "renderedFrame": 13086,
+        "time": 105.787323,
+        "frameAfter": 13086,
+        "renderAfter": 13086,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_17.png",
+        "sha256": "79a7445499cf8d3e28d38085f9973acd71f540b6c5dcf9f7cac460cb90df8077",
+        "bytes": 1503630,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.771392941,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 6.01357, 44.41481)",
+      "camera": "(0.00000, 9.54571, 40.21481)",
+      "enemy": "(0.00000, 6.93979, 41.51144)"
+    },
+    {
+      "phase": 18,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_18",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13090,
+        "requestedRender": 13090,
+        "frame": 13093,
+        "renderedFrame": 13093,
+        "time": 105.87455,
+        "frameAfter": 13093,
+        "renderAfter": 13093,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_18.png",
+        "sha256": "af43b6565dd01a60c0081f45143a7f7036ee0c1921e9c9f42c1c443c8e8ef3c6",
+        "bytes": 1547883,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.817945957,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 4.97157, 45.02540)",
+      "camera": "(0.00000, 8.82836, 40.82540)",
+      "enemy": "(0.00000, 6.07033, 42.12326)"
+    },
+    {
+      "phase": 19,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_19",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13097,
+        "requestedRender": 13097,
+        "frame": 13100,
+        "renderedFrame": 13100,
+        "time": 105.971085,
+        "frameAfter": 13100,
+        "renderAfter": 13100,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_19.png",
+        "sha256": "8cb4b0a4c684df7fba5ff0cf14407ec1d415d5420f6691deb7f6591d63fa6aca",
+        "bytes": 1580104,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.8694659,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 3.63821, 45.70113)",
+      "camera": "(0.00000, 7.84432, 41.50113)",
+      "enemy": "(0.00000, 4.93184, 42.79984)"
+    },
+    {
+      "phase": 20,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_20",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13103,
+        "requestedRender": 13103,
+        "frame": 13106,
+        "renderedFrame": 13106,
+        "time": 106.048569,
+        "frameAfter": 13106,
+        "renderAfter": 13106,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_20.png",
+        "sha256": "befbe7b06dee11d61e261fdf02e0b9181c246de8e8bc5416d1345c1618d4ec5b",
+        "bytes": 1601423,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.9108223,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 2.43401, 46.24356)",
+      "camera": "(0.00000, 6.92615, 42.64357)",
+      "enemy": "(0.00000, 3.88193, 43.34270)"
+    },
+    {
+      "phase": 21,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_21",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13111,
+        "requestedRender": 13111,
+        "frame": 13114,
+        "renderedFrame": 13114,
+        "time": 106.151405,
+        "frameAfter": 13114,
+        "renderAfter": 13114,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_21.png",
+        "sha256": "b5d482abf2e54d1b16ad905a9d72f20c5acc308377fd5ff8d8464d3386312caa",
+        "bytes": 1611258,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 0.9657046,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 0.65178, 46.96340)",
+      "camera": "(0.00000, 5.52637, 43.36340)",
+      "enemy": "(0.00000, 2.30470, 44.06289)"
+    },
+    {
+      "phase": 22,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_22",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13117,
+        "requestedRender": 13117,
+        "frame": 13120,
+        "renderedFrame": 13120,
+        "time": 106.221565,
+        "frameAfter": 13120,
+        "renderAfter": 13120,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_22.png",
+        "sha256": "b2bf4320977357e0dfc658d7f3e0fc3632bf9d104d05a59f1a984370ee4153e8",
+        "bytes": 1598286,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": 2010229048,
+      "normalizedTime": 1.00314713,
+      "clips": [
+        "MaxFree-JumpA"
+      ],
+      "player": "(0.00000, 0.03000, 47.45449)",
+      "camera": "(0.00000, 4.54163, 43.85450)",
+      "enemy": "(0.00000, 1.18595, 44.55414)"
+    },
+    {
+      "phase": 23,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_23",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13125,
+        "requestedRender": 13125,
+        "frame": 13128,
+        "renderedFrame": 13128,
+        "time": 106.32885,
+        "frameAfter": 13128,
+        "renderAfter": 13128,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_23.png",
+        "sha256": "926358efcfbed1737297493dd6ac5d86f0464c1f00261ed7bd711797062c8000",
+        "bytes": 1553568,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": -248335462,
+      "normalizedTime": 0.37532872,
+      "clips": [
+        "Santa_Running"
+      ],
+      "player": "(0.00000, 0.03000, 48.20550)",
+      "camera": "(0.00000, 3.55136, 44.60550)",
+      "enemy": "(0.00000, 0.38856, 45.30529)"
+    },
+    {
+      "phase": 24,
+      "capture": {
+        "label": "LegacyCamera_OriginalSecondJump_24",
+        "expectedPanel": "GameplayHUD",
+        "actualPanel": "GameplayHUD",
+        "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+        "route": "Infinity",
+        "requestedFrame": 13132,
+        "requestedRender": 13132,
+        "frame": 13135,
+        "renderedFrame": 13135,
+        "time": 106.412186,
+        "frameAfter": 13135,
+        "renderAfter": 13135,
+        "width": 720,
+        "height": 1280,
+        "safeArea": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 720.0,
+          "height": 1280.0
+        },
+        "safeAreaFixture": "Native Screen.safeArea",
+        "reservedReferenceUnits": 90.0,
+        "contentTop": 1190.0,
+        "safeAnchorMin": "(0.00, 0.00)",
+        "safeAnchorMax": "(1.00, 1.00)",
+        "clock": {
+          "timeScale": 1.0,
+          "editorPaused": true,
+          "gamePaused": false
+        },
+        "foregroundPanels": 1,
+        "image": "Evidence/Screenshots/LegacyCamera_OriginalSecondJump_24.png",
+        "sha256": "3422bd484230cd22308c3fb61914c59b89c587f4158794294c13b1f9da09b1a4",
+        "bytes": 1533220,
+        "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+      },
+      "state": -248335462,
+      "normalizedTime": 0.6262167,
+      "clips": [
+        "Santa_Running"
+      ],
+      "player": "(0.00000, 0.03000, 48.78887)",
+      "camera": "(0.00000, 3.08712, 45.18887)",
+      "enemy": "(0.00000, 0.17550, 45.88874)"
+    }
+  ]
+}

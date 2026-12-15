@@ -20,6 +20,8 @@ namespace SantaEndlessRunner
         public string menuPoseState = "PauseUI";
         [Range(0, 1)] public float menuPoseTime = .18f;
         [Range(0, 31)] public int menuLayer = 31;
+        [System.Serializable] public struct MenuEnvelope { public Avatar avatar; public Bounds bounds; }
+        public MenuEnvelope[] menuEnvelopes;
 
         static readonly int BestScore = Animator.StringToHash("BestScoreUI");
         static readonly int Loss = Animator.StringToHash("GameOverUI");
@@ -34,6 +36,9 @@ namespace SantaEndlessRunner
         RawImage[] previewImages;
         bool originalEnabled;
         bool menuPoseHeld;
+
+        public void RefreshMenuIdle() { if (santaMenuPreview) menuPoseHeld = false; }
+        void OnEnable() { menuPoseHeld = false; }
 
         void Awake()
         {
@@ -122,26 +127,21 @@ namespace SantaEndlessRunner
             actorAnimator.enabled = true;
             actorAnimator.Play(pose, 0, menuPoseTime);
             actorAnimator.Update(.001f);
-            actorAnimator.speed = 0;
+            actorAnimator.speed = 1;
             foreach (var child in actor.GetComponentsInChildren<Transform>(true)) child.gameObject.layer = menuLayer;
-            // Gameplay's expanded curved-world bounds are unsuitable for a portrait.
-            // Bake once per visible actor to measure the existing posed mesh, then release.
-            var measured = new Mesh();
+            // Full-cycle bounds are authored in the Editor; no runtime mesh baking.
+            Bounds envelope = idleEnvelope;
+            if (menuEnvelopes != null)
+                foreach (var entry in menuEnvelopes)
+                    if (entry.avatar == actorAnimator.avatar) { envelope = entry.bounds; break; }
             Bounds bounds = default; bool found = false;
-            foreach (var renderer in actor.GetComponentsInChildren<SkinnedMeshRenderer>())
+            for (int i = 0; i < 8; i++)
             {
-                if (!renderer.enabled || !renderer.sharedMesh) continue;
-                renderer.BakeMesh(measured);
-                var b = measured.bounds;
-                for (int i = 0; i < 8; i++)
-                {
-                    var corner = b.center + Vector3.Scale(b.extents, new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1));
-                    var world = renderer.transform.TransformPoint(corner);
-                    if (!found) { bounds = new Bounds(world, Vector3.zero); found = true; }
-                    else bounds.Encapsulate(world);
-                }
+                var corner = envelope.center + Vector3.Scale(envelope.extents, new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1));
+                var world = actor.transform.TransformPoint(corner);
+                if (!found) { bounds = new Bounds(world, Vector3.zero); found = true; }
+                else bounds.Encapsulate(world);
             }
-            Destroy(measured);
             if (!found) return;
             transform.localRotation = originalRotation;
             float tangent = Mathf.Tan(previewCamera.fieldOfView * Mathf.Deg2Rad * .5f);
@@ -154,6 +154,7 @@ namespace SantaEndlessRunner
 
         void OnDisable()
         {
+            menuPoseHeld = false;
             if (previewCamera) previewCamera.enabled = originalEnabled;
         }
     }

@@ -1,0 +1,12 @@
+{
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var s=UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene(\"Assets/SantaUI/Scenes/GameScene.unity\");try { var ui=s.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<SantaEndless.UI.SantaGameUI>(true)).Single();return UnityEditor.EditorJsonUtility.ToJson(ui); }finally{UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(s);}"
+  ],
+  "exitCode": 0,
+  "sourceSha256": null,
+  "output": "Verify_Current_Five_Route_Speed_Caps.json",
+  "utc": "2026-12-15T13:47:03.0140339Z"
+}

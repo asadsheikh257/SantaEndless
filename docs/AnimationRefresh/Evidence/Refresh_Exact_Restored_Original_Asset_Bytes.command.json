@@ -1,0 +1,14 @@
+{
+  "output": "Refresh_Exact_Restored_Original_Asset_Bytes.json",
+  "exitCode": 0,
+  "utc": "2026-12-15T14:33:17.0939175Z",
+  "sourceSha256": null,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "UnityEditor.AssetDatabase.Refresh(UnityEditor.ImportAssetOptions.ForceSynchronousImport);return new { mode=UnityEditor.EditorSettings.serializationMode.ToString(), scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene().path, playing=UnityEditor.EditorApplication.isPlaying};",
+    "--timeout",
+    "120"
+  ]
+}

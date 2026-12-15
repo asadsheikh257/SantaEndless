@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-15T14:19:54.7668193Z",
+  "output": "Inspect_Actual_Chaser_Controller_And_Camera_Contact.json",
+  "sourceSha256": null,
+  "exitCode": 0,
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "var e=D3EnemyController.instance;var a=e?e.GetComponent<UnityEngine.Animator>():null;return new {enemy=e?e.name:null,controller=a?UnityEditor.AssetDatabase.GetAssetPath(a.runtimeAnimatorController):null,state=a?a.GetCurrentAnimatorStateInfo(0).shortNameHash:0,clips=a?a.GetCurrentAnimatorClipInfo(0).Select(c=>c.clip.name).ToArray():null,player=D3Controller.instace?D3Controller.instace.transform.position.ToString():null,camera=UnityEngine.Camera.main?UnityEngine.Camera.main.transform.position.ToString():null};"
+  ]
+}

@@ -1,0 +1,9 @@
+using System;using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using Newtonsoft.Json.Linq;using Newtonsoft.Json;
+if(EditorApplication.isPlaying)throw new Exception("Edit-mode preservation operation only");
+const string backup="D:/Projects/SantaEndless_Backups/BeforeSmoothAnimation_20261215_1226Z";
+foreach(var row in JArray.Parse(File.ReadAllText(backup+"/Controllers_Before.json"))){var root=AssetDatabase.LoadAssetAtPath<GameObject>((string)row["path"]);var h=(string)row["hierarchy"];var c=(string.IsNullOrEmpty(h)?root.transform:root.transform.Find(h)).GetComponent<D3Controller>();if(!JToken.DeepEquals(JObject.Parse((string)row["json"]),JObject.Parse(EditorJsonUtility.ToJson(c))))throw new Exception("Source-cache differs: "+(string)row["path"]);}
+
+var paths=Enumerable.Range(2,7).Select(i=>"Assets/3D Runner Engine/Prefabs/Character/Player("+i+").prefab").ToArray();var original=EditorSettings.serializationMode;
+var before=paths.ToDictionary(p=>p,p=>EditorJsonUtility.ToJson(AssetDatabase.LoadAssetAtPath<GameObject>(p)));
+try{EditorSettings.serializationMode=SerializationMode.ForceText;AssetDatabase.ForceReserializeAssets(paths,ForceReserializeAssetsOptions.ReserializeAssets);}finally{EditorSettings.serializationMode=original;}
+var report=new{originalSerializationMode=original.ToString(),paths,rootNativeJsonUnchanged=paths.All(p=>EditorJsonUtility.ToJson(AssetDatabase.LoadAssetAtPath<GameObject>(p))==before[p]),scope="Retain the seven input prefabs' original YAML format; read-only exact source-cache equality is required before targeted reserialization; project serialization preference restored."};File.WriteAllText("docs/AnimationRefresh/Evidence/PREFAB_SERIALIZATION_PRESERVATION.json",JsonConvert.SerializeObject(report,Formatting.Indented));return report;

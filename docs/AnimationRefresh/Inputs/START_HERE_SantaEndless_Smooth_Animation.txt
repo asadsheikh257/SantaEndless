@@ -1,0 +1,15 @@
+Use the attached full task and acceptance checklist in the local SantaEndless project.
+
+Implement the six FBXs already in Assets/SantaUI/Animation, published at 991d325ce083c6d84a1a1191a5a911f50ac5e590. Do the work now; preserve later local changes.
+
+Retarget Happy Idle, Running, Walking, Running Jump, Running Slide and the Forward Flip candidate onto Santa and verify the complete existing roster. Keep existing state interfaces, including Rum, Jump, Sliding and JumpSecond. Test Walking in an Editor preview if the game has no walk control.
+
+Fix floating, foot skating, root drift, twisted joints, clipping, opaque-body transparency, duplicate character rendering and abrupt transitions. Check the actual mesh, collider, Avatar, materials and preview RenderTexture. Preserve the intended chaser and transparent effects.
+
+The moving sources contain forward travel. The slide source lasts about 1.53 seconds while the existing action defaults to one second. Resolve these through correct animation/root/state timing while preserving world speed, physics, lane behavior and collision windows.
+
+Fix the frozen-run preview after Settings/Shop/Upgrades return. Verify normal idle playback while visible and inactive hidden previews.
+
+Test every character, full motions and repeated loops, all existing routes/levels 1–3, equipment and pause/revive/restart in the Editor. Retain fresh native motion evidence, quality findings and matched performance measurements. Preserve Santa's detail, gameplay, approved UI, environment and saves.
+
+Follow CODEX_SantaEndless_Smooth_Character_Animation_Full_Prompt.md and complete EDITOR_ACCEPTANCE_CHECKLIST.csv. Commit, push, verify publication, and return the full 40-character hash, commit link, reports, evidence and unresolved issues.

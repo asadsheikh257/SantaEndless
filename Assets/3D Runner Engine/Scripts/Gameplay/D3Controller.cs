@@ -116,6 +116,8 @@ public class D3Controller : MonoBehaviour {
 	private bool jumpSecond;
 
 	private Vector3 moveDir;
+    // Read-only presentation input; translation and impulses remain authoritative here.
+    internal float AnimationVerticalVelocity => moveDir.y;
 	private Vector2 currentPos;
 
 	private Position positionStand;

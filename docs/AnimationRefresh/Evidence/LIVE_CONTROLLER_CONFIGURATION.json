@@ -1,0 +1,269 @@
+{
+  "playing": true,
+  "parameters": [
+    "isSprint",
+    "IsHoverBoard",
+    "IsDead",
+    "IsPause",
+    "ForRocket",
+    "IsMagnet",
+    "GetItemSpecial",
+    "IsSpecial",
+    "IsUIManger",
+    "IsCatch",
+    "NormalRunCadence",
+    "GroundedRunStride",
+    "AnimationGrounded",
+    "JumpSpeed"
+  ],
+  "states": [
+    {
+      "name": "Rum",
+      "speed": 1.0,
+      "speedParameter": "NormalRunCadence",
+      "speedParameterActive": true,
+      "iKOnFeet": true,
+      "transitions": [
+        {
+          "to": "HoverBoardRum",
+          "exitTime": 0.6319906,
+          "hasExitTime": true,
+          "duration": 0.156578,
+          "conditions": [
+            {
+              "parameter": "IsHoverBoard",
+              "mode": 1,
+              "threshold": 0.0
+            },
+            {
+              "parameter": "IsCatch",
+              "mode": 2,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "Dead",
+          "exitTime": 9.856735E-10,
+          "hasExitTime": true,
+          "duration": 0.0278734639,
+          "conditions": [
+            {
+              "parameter": "IsDead",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "Idle",
+          "exitTime": 0.01,
+          "hasExitTime": true,
+          "duration": 0.218260944,
+          "conditions": [
+            {
+              "parameter": "IsPause",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "TransitionForRocket",
+          "exitTime": 0.0217747837,
+          "hasExitTime": true,
+          "duration": 0.08212252,
+          "conditions": [
+            {
+              "parameter": "ForRocket",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "GetItemSpecial",
+          "exitTime": 0.0,
+          "hasExitTime": true,
+          "duration": 0.111885846,
+          "conditions": [
+            {
+              "parameter": "GetItemSpecial",
+              "mode": 1,
+              "threshold": 0.0
+            },
+            {
+              "parameter": "IsCatch",
+              "mode": 2,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "IsSpecialRum",
+          "exitTime": 2.901834E-10,
+          "hasExitTime": true,
+          "duration": 0.025500901,
+          "conditions": [
+            {
+              "parameter": "IsSpecial",
+              "mode": 1,
+              "threshold": 0.0
+            },
+            {
+              "parameter": "IsCatch",
+              "mode": 2,
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "to": "IsCatch",
+          "exitTime": 0.5833333,
+          "hasExitTime": true,
+          "duration": 0.25,
+          "conditions": [
+            {
+              "parameter": "IsCatch",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jump",
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": true,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "exitTime": 0.5833334,
+          "hasExitTime": false,
+          "duration": 0.065,
+          "conditions": [
+            {
+              "parameter": "AnimationGrounded",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sliding",
+      "speed": 1.53333342,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": false,
+      "iKOnFeet": true,
+      "transitions": [
+        {
+          "to": "Rum",
+          "exitTime": 0.95,
+          "hasExitTime": true,
+          "duration": 0.05,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "name": "JumpSecond",
+      "speed": 1.0,
+      "speedParameter": "JumpSpeed",
+      "speedParameterActive": true,
+      "iKOnFeet": false,
+      "transitions": [
+        {
+          "to": "Rum",
+          "exitTime": 0.75,
+          "hasExitTime": false,
+          "duration": 0.065,
+          "conditions": [
+            {
+              "parameter": "AnimationGrounded",
+              "mode": 1,
+              "threshold": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "any": [
+    {
+      "to": "Rum",
+      "exitTime": 0.75,
+      "hasExitTime": true,
+      "duration": 0.25,
+      "conditions": [
+        {
+          "parameter": "isSprint",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsHoverBoard",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsDead",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsPause",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "ForRocket",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsSpecial",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "GetItemSpecial",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsUIManger",
+          "mode": 2,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsCatch",
+          "mode": 2,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "to": "HoverLoop",
+      "exitTime": 0.75,
+      "hasExitTime": false,
+      "duration": 0.25,
+      "conditions": [
+        {
+          "parameter": "isSprint",
+          "mode": 1,
+          "threshold": 0.0
+        },
+        {
+          "parameter": "IsCatch",
+          "mode": 2,
+          "threshold": 0.0
+        }
+      ]
+    }
+  ]
+}

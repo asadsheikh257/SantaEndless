@@ -1,0 +1,34 @@
+{
+  "scope": "Observed unmodified runtime reproduction, no success assertion based merely on a log",
+  "before": {
+    "CurrentPanel": "HomePanel",
+    "actor": "Player",
+    "activeInHierarchy": true,
+    "state": -1283861739,
+    "time": 0.18,
+    "speed": 0.0,
+    "clips": [
+      "MaxIdle-TypeA"
+    ],
+    "producer": "PlayerView/Camera",
+    "enabled": true,
+    "texture": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "frame": 34830
+  },
+  "after": {
+    "CurrentPanel": "HomePanel",
+    "actor": "Player",
+    "activeInHierarchy": true,
+    "state": -248335462,
+    "time": 0.00484734029,
+    "speed": 0.0,
+    "clips": [
+      "MaxFree-Run"
+    ],
+    "producer": "PlayerView/Camera",
+    "enabled": true,
+    "texture": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+    "frame": 35115
+  },
+  "expected": "Menu must animate the intended idle after re-entry"
+}

@@ -1,0 +1,12 @@
+{
+  "sourceSha256": null,
+  "exitCode": 0,
+  "output": "Native_Editor_Settings_Mode_And_Console_Warnings.json",
+  "utc": "2026-12-15T13:45:34.6899926Z",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "return new { mode=UnityEditor.EditorSettings.serializationMode.ToString(), playing=UnityEditor.EditorApplication.isPlaying, active=UnityEngine.SceneManagement.SceneManager.GetActiveScene().path, dirty=UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty};"
+  ]
+}

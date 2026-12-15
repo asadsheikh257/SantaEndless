@@ -1,0 +1,5 @@
+error: The entry point threw Exception: Repeated_Jump_1
+  at GameplayChecks.Check (System.String id, System.Boolean pass, System.Object detail) [0x00037] in D:\Projects\SheruKiAseiTesi\docs\AnimationRefresh\Tools\GameplayChecks.generated.cs:66 
+  at GameplayChecks.Action (System.String label, UnityEngine.InputSystem.Key key, System.Boolean capture) [0x00387] in D:\Projects\SheruKiAseiTesi\docs\AnimationRefresh\Tools\GameplayChecks.generated.cs:77 
+  at GameplayChecks.Lifecycle () [0x00b39] in D:\Projects\SheruKiAseiTesi\docs\AnimationRefresh\Tools\GameplayChecks.generated.cs:89 
+  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (Unity.Pipeline.Commands.CommandContext cmd, System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x0049f] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Editor\Commands\Scripts\RunScriptCommand.cs:224 

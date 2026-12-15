@@ -1,0 +1,255 @@
+{
+  "label": "after_Home",
+  "frame": 21986,
+  "scene": "Assets/SantaUI/Scenes/MainScene.unity",
+  "panel": "HomePanel",
+  "scenes": 1,
+  "activePlayerRoots": 0,
+  "activePreviewRoots": 1,
+  "character": "Player",
+  "animators": [
+    {
+      "name": "Player",
+      "enabled": true,
+      "speed": 1.0,
+      "applyRootMotion": false,
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller"
+    }
+  ],
+  "skinned": [
+    {
+      "name": "santa",
+      "enabled": true,
+      "active": true,
+      "mesh": "Assets/Ergin3d/Santa Claus/Mesh/SantaClaus.FBX",
+      "propertyBlock": false,
+      "materials": [
+        {
+          "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Cloth.mat",
+          "enableInstancing": true,
+          "renderQueue": 2000,
+          "shader": "Runner/Curved Character",
+          "renderType": "Opaque",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "blendMode": null,
+          "alphaClip": 0.5
+        },
+        {
+          "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Face and Hands.mat",
+          "enableInstancing": true,
+          "renderQueue": 2000,
+          "shader": "Runner/Curved Character",
+          "renderType": "Opaque",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "blendMode": null,
+          "alphaClip": 0.5
+        },
+        {
+          "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Beard and Eyes.mat",
+          "enableInstancing": true,
+          "renderQueue": 3000,
+          "shader": "Runner/Curved Character Transparent",
+          "renderType": "Transparent",
+          "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+          "blendMode": null,
+          "alphaClip": null
+        }
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "name": "Camera",
+      "enabled": true,
+      "scene": "MainScene",
+      "texture": "PlayerView"
+    }
+  ],
+  "renderTextures": [
+    {
+      "name": "PlayerView",
+      "width": 512,
+      "height": 512,
+      "antiAliasing": 4,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 1680,
+      "height": 36,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 1680,
+      "height": 20,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 268,
+      "height": 911,
+      "antiAliasing": 4,
+      "created": true
+    },
+    {
+      "name": "UIR Dynamic Atlas Page 6",
+      "width": 64,
+      "height": 64,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal2",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal1",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "UIR Dynamic Atlas Page 1",
+      "width": 256,
+      "height": 256,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GameView RT",
+      "width": 720,
+      "height": 1280,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "UIR Dynamic Atlas Page 0",
+      "width": 128,
+      "height": 64,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal7",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal3",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "EditorAtlasMonitorRT",
+      "width": 1,
+      "height": 1,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "UIR Dynamic Atlas Page 5",
+      "width": 512,
+      "height": 256,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 243,
+      "height": 911,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal0",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFull",
+      "width": 720,
+      "height": 1280,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "",
+      "width": 100,
+      "height": 100,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal6",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 1006,
+      "height": 911,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal4",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal8",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "ProfilerScreenshotFinal5",
+      "width": 80,
+      "height": 144,
+      "antiAliasing": 1,
+      "created": true
+    },
+    {
+      "name": "GUIViewHDRRT",
+      "width": 163,
+      "height": 911,
+      "antiAliasing": 1,
+      "created": true
+    }
+  ],
+  "uiAlpha": [],
+  "rawImages": [
+    {
+      "name": "SelectedCharacterPreview",
+      "active": true,
+      "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "texture": "PlayerView"
+    },
+    {
+      "name": "BrowsedCharacterPreview",
+      "active": false,
+      "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "texture": "PlayerView"
+    }
+  ],
+  "scope": "Checkpoint outside profiling window; grouped intended character and separate native cameras/RT ownership. Intentional shield/particle transparency is not body opacity."
+}

@@ -1,0 +1,12 @@
+{
+  "output": "Inspect_Lifecycle_Failure_State.json",
+  "exitCode": 0,
+  "sourceSha256": null,
+  "utc": "2026-12-15T13:22:49.3372613Z",
+  "arguments": [
+    "script",
+    "eval",
+    "--code",
+    "return new { frame=UnityEngine.Time.frameCount, paused=UnityEditor.EditorApplication.isPaused,panel=UnityEngine.Object.FindAnyObjectByType<SantaEndless.UI.SantaScreen>().CurrentPanel,life=D3GameAttribute.gameAttribute.life,player=D3Controller.instace.transform.position.ToString(),state=D3Controller.instace.GetComponent<UnityEngine.Animator>().GetCurrentAnimatorStateInfo(0).shortNameHash};"
+  ]
+}

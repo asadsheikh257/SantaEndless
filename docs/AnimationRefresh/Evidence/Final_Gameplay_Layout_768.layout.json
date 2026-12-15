@@ -1,0 +1,123 @@
+{
+  "label": "Final_Gameplay_Layout_768",
+  "expected": "GameplayHUD",
+  "actual": "GameplayHUD",
+  "width": 768,
+  "height": 1024,
+  "foreground": 1,
+  "reserved": 90.0,
+  "content": {
+    "xMin": 1.25249244E-05,
+    "xMax": 768.0,
+    "yMin": -2.21649789E-05,
+    "yMax": 927.999939
+  },
+  "failures": [],
+  "ignored": [],
+  "texts": [
+    {
+      "name": "Distance",
+      "text": "0 m",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 42.0,
+      "width": 233.599976,
+      "height": 48.19995
+    },
+    {
+      "name": "RunCoins",
+      "text": "RUN  0",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 27.0,
+      "width": 118.399994,
+      "height": 39.5
+    },
+    {
+      "name": "BankCoins",
+      "text": "BANK  10000",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 26.0,
+      "width": 237.199982,
+      "height": 35.1500244
+    },
+    {
+      "name": "Lives",
+      "text": "LIFE  20",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 26.0,
+      "width": 197.599945,
+      "height": 35.1500244
+    },
+    {
+      "name": "Health",
+      "text": "HEALTH  1",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 26.0,
+      "width": 222.799957,
+      "height": 35.1500244
+    },
+    {
+      "name": "Caption",
+      "text": "TAP TO RUN",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 31.0,
+      "width": 385.663971,
+      "height": 79.53798
+    },
+    {
+      "name": "Boards",
+      "text": "20",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 26.9,
+      "width": 104.0,
+      "height": 30.7999878
+    }
+  ],
+  "controls": [
+    {
+      "name": "Pause",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": true,
+      "width": 97.28003,
+      "height": 58.56006
+    },
+    {
+      "name": "StartRun",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": true,
+      "width": 577.28,
+      "height": 114.23999
+    },
+    {
+      "name": "Board",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": false,
+      "width": 120.319946,
+      "height": 100.32
+    }
+  ],
+  "sliders": [],
+  "status": "PASS"
+}

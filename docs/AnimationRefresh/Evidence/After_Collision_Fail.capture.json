@@ -1,0 +1,36 @@
+{
+  "label": "After_Collision_Fail",
+  "expectedPanel": "FailPanel",
+  "actualPanel": "FailPanel",
+  "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+  "route": "Infinity",
+  "requestedFrame": 17255,
+  "requestedRender": 17255,
+  "frame": 17258,
+  "renderedFrame": 17258,
+  "frameAfter": 17258,
+  "renderAfter": 17258,
+  "width": 720,
+  "height": 1280,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 720.0,
+    "height": 1280.0
+  },
+  "safeAreaFixture": "Native Screen.safeArea",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 1190.0,
+  "safeAnchorMin": "(0.00, 0.00)",
+  "safeAnchorMax": "(1.00, 1.00)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": true
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/After_Collision_Fail.png",
+  "sha256": "3f62454d52dc7b9e443c04459b51c15cba687af5cba07c3a644e359426d81adf",
+  "bytes": 657944,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

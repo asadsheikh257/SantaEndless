@@ -1,0 +1,4446 @@
+{
+  "checks": [
+    {
+      "id": "Enter_0_Infinity",
+      "status": "PASS",
+      "detail": {
+        "route": "Infinity",
+        "character": 0,
+        "game": {
+          "utc": "2026-12-15T13:22:10.9446069Z",
+          "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+          "frame": 4215,
+          "time": 42.55659,
+          "width": 720,
+          "height": 1280,
+          "player": {
+            "entity": "107064:11520",
+            "x": 0.0,
+            "y": 0.03000009,
+            "z": 33.90155,
+            "IsHoverboard": false,
+            "isSprint": false,
+            "IsSpecial": false,
+            "isRoll": false,
+            "timeMagnet": 0.0,
+            "IsImmortality": false,
+            "EnableControl": true
+          },
+          "game": {
+            "distance": 1.79426229,
+            "coin": 0.0,
+            "speed": 7.0,
+            "starterSpeed": 7.0,
+            "ScoreToWin": 0,
+            "UseRandomScore": false,
+            "UseSpecificScore": false,
+            "MinScoreToWin": 300,
+            "MaxScoreToWin": 600,
+            "pause": false,
+            "life": 1.0,
+            "lifeSave": 20,
+            "isPlaying": true
+          },
+          "ui": {
+            "ready": false,
+            "pause": false,
+            "loss": false,
+            "win": false,
+            "best": false
+          },
+          "modern": {
+            "CurrentPanel": "GameplayHUD",
+            "Ready": true,
+            "Busy": false,
+            "scenes": 1
+          }
+        },
+        "owners": {
+          "players": 1,
+          "playerAnimators": 1,
+          "playerSkinned": 1,
+          "previews": 0,
+          "cameras": [
+            {
+              "name": "Main Camera",
+              "scene": "GameScene",
+              "rt": null
+            }
+          ],
+          "events": 1,
+          "listeners": 1
+        }
+      }
+    },
+    {
+      "id": "Both_Lanes",
+      "status": "PASS",
+      "detail": {
+        "left": -1.87553263,
+        "right": 1.84735167
+      }
+    },
+    {
+      "id": "Pause_Holds_W",
+      "status": "PASS",
+      "detail": {
+        "distance": 14.70892,
+        "y": 1.315192,
+        "state": {
+          "label": "Paused",
+          "frame": 4339,
+          "render": 4339,
+          "time": 44.6679039,
+          "root": {
+            "x": 0.00543945,
+            "y": 1.315192,
+            "z": 46.8162079
+          },
+          "grounded": false,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 2081823275,
+          "normalizedTime": 0.124413446,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Happy_Idle",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 14.70892
+        }
+      }
+    },
+    {
+      "id": "Resume_Action_W",
+      "status": "PASS",
+      "detail": {
+        "before": {
+          "label": "BeforePause",
+          "frame": 4323,
+          "render": 4323,
+          "time": 44.4015427,
+          "root": {
+            "x": 0.00543945,
+            "y": 1.315192,
+            "z": 46.8162079
+          },
+          "grounded": false,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 125937960,
+          "normalizedTime": 0.2520101,
+          "speedMultiplier": 1.125,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Running_Jump",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 14.70892
+        },
+        "after": {
+          "label": "Resume",
+          "frame": 4345,
+          "render": 4345,
+          "time": 44.78597,
+          "root": {
+            "x": 0.002535009,
+            "y": 1.54064727,
+            "z": 47.642662
+          },
+          "grounded": false,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 125937960,
+          "normalizedTime": 0.379989862,
+          "speedMultiplier": 1.125,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Running_Jump",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 15.5353718
+        },
+        "remaining": 1.0
+      }
+    },
+    {
+      "id": "Recovered_W",
+      "status": "PASS",
+      "detail": {
+        "label": "Recovered",
+        "frame": 4418,
+        "render": 4418,
+        "time": 46.0045433,
+        "root": {
+          "x": 8.31415746E-05,
+          "y": 0.03000009,
+          "z": 56.1726837
+        },
+        "grounded": true,
+        "isRoll": false,
+        "IsHoverboard": false,
+        "IsSpecial": false,
+        "isSprint": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "state": -248335462,
+        "normalizedTime": 2.26006126,
+        "speedMultiplier": 1.0,
+        "globalAnimatorSpeed": 1.0,
+        "clips": [
+          {
+            "clip": "Santa_Running",
+            "weight": 1.0
+          }
+        ],
+        "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+        "capsule": {
+          "height": 0.9,
+          "radius": 0.24,
+          "center": "(0.00, 0.50, 0.00)",
+          "gravity": 20.0,
+          "jumpValue": 8.0
+        },
+        "distance": 24.0653954
+      }
+    },
+    {
+      "id": "Pause_Holds_S",
+      "status": "PASS",
+      "detail": {
+        "distance": 25.7005482,
+        "y": 0.03000009,
+        "state": {
+          "label": "Paused",
+          "frame": 4448,
+          "render": 4448,
+          "time": 46.5036469,
+          "root": {
+            "x": 8.31415746E-05,
+            "y": 0.03000009,
+            "z": 57.8078346
+          },
+          "grounded": true,
+          "isRoll": true,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 2081823275,
+          "normalizedTime": 0.12448211,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Happy_Idle",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 25.7005482
+        }
+      }
+    },
+    {
+      "id": "Resume_Action_S",
+      "status": "PASS",
+      "detail": {
+        "before": {
+          "label": "BeforePause",
+          "frame": 4432,
+          "render": 4432,
+          "time": 46.2381363,
+          "root": {
+            "x": 8.31415746E-05,
+            "y": 0.03000009,
+            "z": 57.8078346
+          },
+          "grounded": true,
+          "isRoll": true,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": -1078995872,
+          "normalizedTime": 0.198000014,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Running_Slide",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 25.7005482
+        },
+        "after": {
+          "label": "Resume",
+          "frame": 4453,
+          "render": 4453,
+          "time": 46.5878143,
+          "root": {
+            "x": 8.31415746E-05,
+            "y": 0.03000009,
+            "z": 58.397
+          },
+          "grounded": true,
+          "isRoll": true,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": -1078995872,
+          "normalizedTime": 0.5485832,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Running_Slide",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 26.289711
+        },
+        "remaining": 0.4336811
+      }
+    },
+    {
+      "id": "Recovered_S",
+      "status": "PASS",
+      "detail": {
+        "label": "Recovered",
+        "frame": 4526,
+        "render": 4526,
+        "time": 47.8034935,
+        "root": {
+          "x": 8.31415746E-05,
+          "y": 0.03000009,
+          "z": 66.90676
+        },
+        "grounded": true,
+        "isRoll": false,
+        "IsHoverboard": false,
+        "IsSpecial": false,
+        "isSprint": false,
+        "timeMagnet": 0.0,
+        "IsImmortality": false,
+        "state": -248335462,
+        "normalizedTime": 2.45962453,
+        "speedMultiplier": 1.0,
+        "globalAnimatorSpeed": 1.0,
+        "clips": [
+          {
+            "clip": "Santa_Running",
+            "weight": 1.0
+          }
+        ],
+        "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+        "capsule": {
+          "height": 0.9,
+          "radius": 0.24,
+          "center": "(0.00, 0.50, 0.00)",
+          "gravity": 20.0,
+          "jumpValue": 8.0
+        },
+        "distance": 34.7994843
+      }
+    },
+    {
+      "id": "Repeated_Jump_0",
+      "status": "PASS",
+      "detail": {
+        "seen": true,
+        "airRun": false,
+        "landed": true,
+        "isRoll": false,
+        "state": {
+          "label": "end",
+          "frame": 4606,
+          "render": 4606,
+          "time": 49.1371078,
+          "root": {
+            "x": 7.2961855E-05,
+            "y": 0.030000031,
+            "z": 76.24207
+          },
+          "grounded": true,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": -248335462,
+          "normalizedTime": 1.50807989,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "Santa_Running",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 44.1347961
+        }
+      }
+    },
+    {
+      "id": "Repeated_Slide_0",
+      "status": "PASS",
+      "detail": {
+        "seen": true,
+        "airRun": false,
+        "landed": true,
+        "isRoll": false,
+        "state": {
+          "label": "end",
+          "frame": 4686,
+          "render": 4686,
+          "time": 50.4720955,
+          "root": {
+            "x": 7.2961855E-05,
+            "y": 0.03000009,
+            "z": 81.64017
+          },
+          "grounded": true,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 62993350,
+          "normalizedTime": 0.0289631337,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "MaxFeel-Lose",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 49.8583641
+        }
+      }
+    },
+    {
+      "id": "Repeated_Jump_1",
+      "status": "FAIL",
+      "detail": {
+        "seen": false,
+        "airRun": false,
+        "landed": false,
+        "isRoll": false,
+        "state": {
+          "label": "end",
+          "frame": 4766,
+          "render": 4766,
+          "time": 51.8036,
+          "root": {
+            "x": 7.2961855E-05,
+            "y": 0.03000009,
+            "z": 81.51558
+          },
+          "grounded": true,
+          "isRoll": false,
+          "IsHoverboard": false,
+          "IsSpecial": false,
+          "isSprint": false,
+          "timeMagnet": 0.0,
+          "IsImmortality": false,
+          "state": 62993350,
+          "normalizedTime": 0.1621796,
+          "speedMultiplier": 1.0,
+          "globalAnimatorSpeed": 1.0,
+          "clips": [
+            {
+              "clip": "MaxFeel-Lose",
+              "weight": 1.0
+            }
+          ],
+          "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+          "capsule": {
+            "height": 0.9,
+            "radius": 0.24,
+            "center": "(0.00, 0.50, 0.00)",
+            "gravity": 20.0,
+            "jumpValue": 8.0
+          },
+          "distance": 49.8583641
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4538,
+      "render": 4538,
+      "time": 48.0054626,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.20357347,
+        "z": 68.3205643
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.2126481,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 36.2132874
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4540,
+      "render": 4540,
+      "time": 48.0386353,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.31844246,
+        "z": 68.5527649
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.2546977,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 36.445488
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4542,
+      "render": 4542,
+      "time": 48.0702667,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.407648,
+        "z": 68.77417
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.293344468,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 36.666893
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4544,
+      "render": 4544,
+      "time": 48.1048927,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.4819212,
+        "z": 69.01655
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.3365617,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 36.9092751
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4546,
+      "render": 4546,
+      "time": 48.13825,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.53095627,
+        "z": 69.25004
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.377598733,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 37.142765
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4548,
+      "render": 4548,
+      "time": 48.17162,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.55774522,
+        "z": 69.4836349
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.419323862,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 37.37636
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4550,
+      "render": 4550,
+      "time": 48.20368,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.56275725,
+        "z": 69.70805
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.4614355,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 37.60078
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4552,
+      "render": 4552,
+      "time": 48.23804,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.54489279,
+        "z": 69.94859
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.5051795,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 37.84132
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4554,
+      "render": 4554,
+      "time": 48.2710724,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.50570083,
+        "z": 70.1798248
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.5461948,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 38.0725441
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4556,
+      "render": 4556,
+      "time": 48.30486,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.442912,
+        "z": 70.41632
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.588124037,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 38.3090439
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4558,
+      "render": 4558,
+      "time": 48.3370857,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.36195421,
+        "z": 70.6419144
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.630698442,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 38.53464
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4560,
+      "render": 4560,
+      "time": 48.3706474,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.25538707,
+        "z": 70.87684
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.6705008,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 38.7695656
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4562,
+      "render": 4562,
+      "time": 48.4051552,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 1.12216377,
+        "z": 71.11839
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.7128606,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 39.011116
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4564,
+      "render": 4564,
+      "time": 48.43564,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 0.9852433,
+        "z": 71.33177
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.7549415,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 39.2244949
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4566,
+      "render": 4566,
+      "time": 48.4736671,
+      "root": {
+        "x": 8.31415746E-05,
+        "y": 0.7869774,
+        "z": 71.5979843
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.7955903,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 39.4907074
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4568,
+      "render": 4568,
+      "time": 48.5046463,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.6047081,
+        "z": 71.81483
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.832995534,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 39.7075577
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4570,
+      "render": 4570,
+      "time": 48.5385666,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.383138478,
+        "z": 72.05228
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.8797598,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 39.9450073
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4572,
+      "render": 4572,
+      "time": 48.57146,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.146471679,
+        "z": 72.28253
+      },
+      "grounded": false,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.9211458,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 40.1752625
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4574,
+      "render": 4574,
+      "time": 48.60443,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 72.51331
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 0.9595549,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 40.406044
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4576,
+      "render": 4576,
+      "time": 48.63822,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 72.749855
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 1.00419056,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 40.6425858
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4578,
+      "render": 4578,
+      "time": 48.6707726,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 72.97771
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 125937960,
+      "normalizedTime": 1.04569268,
+      "speedMultiplier": 1.125,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Jump",
+          "weight": 0.4892046
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 40.8704338
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4580,
+      "render": 4580,
+      "time": 48.704567,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 73.21428
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.200487763,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 41.10701
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4582,
+      "render": 4582,
+      "time": 48.7379532,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.030000031,
+        "z": 73.44798
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.3020891,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 41.34071
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4584,
+      "render": 4584,
+      "time": 48.77084,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 73.6781845
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.400723279,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 41.5709076
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4586,
+      "render": 4586,
+      "time": 48.80553,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 73.9210358
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.5014052,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 41.81376
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4588,
+      "render": 4588,
+      "time": 48.8389473,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 74.1549454
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.6022575,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 42.0476723
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4590,
+      "render": 4590,
+      "time": 48.8721581,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 74.3874054
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.705057263,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 42.2801361
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4592,
+      "render": 4592,
+      "time": 48.9052658,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 74.61917
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.805425167,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 42.511898
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4594,
+      "render": 4594,
+      "time": 48.9387474,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 74.85355
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.9006491,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 42.7462769
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4596,
+      "render": 4596,
+      "time": 48.97143,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 75.08232
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.00452745,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 42.97504
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4598,
+      "render": 4598,
+      "time": 49.0054474,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 75.32044
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.10548508,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 43.21316
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4600,
+      "render": 4600,
+      "time": 49.0381851,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 75.549614
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.2011981,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 43.4423332
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4602,
+      "render": 4602,
+      "time": 49.0721321,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 75.7872238
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.30635786,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 43.6799469
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4604,
+      "render": 4604,
+      "time": 49.1048927,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 76.01656
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.40346539,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 43.9092827
+    },
+    {
+      "label": "Repeated_Jump_0",
+      "frame": 4606,
+      "render": 4606,
+      "time": 49.1371078,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.030000031,
+        "z": 76.24207
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.50807989,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 44.1347961
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4618,
+      "render": 4618,
+      "time": 49.3369637,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 77.64105
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.16983369,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 45.53378
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4620,
+      "render": 4620,
+      "time": 49.37077,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 77.87771
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.202220082,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 45.7704353
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4622,
+      "render": 4622,
+      "time": 49.4051628,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 78.118454
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.236651391,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 46.0111847
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4624,
+      "render": 4624,
+      "time": 49.43757,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 78.34529
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.2705844,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 46.23802
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4626,
+      "render": 4626,
+      "time": 49.4713135,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 78.5815048
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.3030256,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 46.47424
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4628,
+      "render": 4628,
+      "time": 49.5054665,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 78.82058
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.337112516,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 46.71331
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4630,
+      "render": 4630,
+      "time": 49.5372734,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 79.0432358
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.369224221,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 46.9359665
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4632,
+      "render": 4632,
+      "time": 49.5709152,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 79.27872
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.402536422,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 47.1714478
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4634,
+      "render": 4634,
+      "time": 49.6045837,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 79.51439
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.436015546,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 47.40712
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4636,
+      "render": 4636,
+      "time": 49.6385956,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 79.7524643
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.470367551,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 47.645195
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4638,
+      "render": 4638,
+      "time": 49.67216,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 79.98744
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.503793538,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 47.8801765
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4640,
+      "render": 4640,
+      "time": 49.70469,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 80.215126
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.5363891,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 48.10786
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4642,
+      "render": 4642,
+      "time": 49.73888,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.030000031,
+        "z": 80.4544754
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.5698693,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 48.3472061
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4644,
+      "render": 4644,
+      "time": 49.77005,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 80.67266
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.602348745,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 48.5653954
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4646,
+      "render": 4646,
+      "time": 49.80398,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 80.91017
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.6354175,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 48.802906
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4648,
+      "render": 4648,
+      "time": 49.8383751,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.15094
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.669161141,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.0436745
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4650,
+      "render": 4650,
+      "time": 49.8715248,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.38298
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.703020155,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.27571
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4652,
+      "render": 4652,
+      "time": 49.9053154,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.030000031,
+        "z": 81.6195145
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.736495256,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.51224
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4654,
+      "render": 4654,
+      "time": 49.9380341,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.030000031,
+        "z": 81.84854
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.768745065,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.7412643
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4656,
+      "render": 4656,
+      "time": 49.9719429,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.9484558
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.803092062,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4658,
+      "render": 4658,
+      "time": 50.0041656,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.91782
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -1078995872,
+      "normalizedTime": 0.833046854,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running_Slide",
+          "weight": 0.5007532
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4660,
+      "render": 4660,
+      "time": 50.03831,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.88747
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.148958266,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4662,
+      "render": 4662,
+      "time": 50.0703545,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.86087
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.251121044,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4664,
+      "render": 4664,
+      "time": 50.1051521,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.83384
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.349902451,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4666,
+      "render": 4666,
+      "time": 50.13759,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.81033
+      },
+      "grounded": true,
+      "isRoll": true,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.452347875,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4668,
+      "render": 4668,
+      "time": 50.1720123,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.78701
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.551302969,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4670,
+      "render": 4670,
+      "time": 50.20463,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.76639
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.647614241,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.9145905
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4672,
+      "render": 4672,
+      "time": 50.23885,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.7461548
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.751726031,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.7762581
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4674,
+      "render": 4674,
+      "time": 50.2707863,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.7285156
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.848689735,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.647423267
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4676,
+      "render": 4676,
+      "time": 50.30392,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.71138
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 0.9508552,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.5116769
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4678,
+      "render": 4678,
+      "time": 50.3383064,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.69477
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.05023754,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.379628479
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4680,
+      "render": 4680,
+      "time": 50.36954,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.68068
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.15798593,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.236464083
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4682,
+      "render": 4682,
+      "time": 50.404068,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.66608
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": -248335462,
+      "normalizedTime": 1.25487435,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "Santa_Running",
+          "weight": 0.107729316
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4684,
+      "render": 4684,
+      "time": 50.4378967,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.65275
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.0255169943,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Slide_0",
+      "frame": 4686,
+      "render": 4686,
+      "time": 50.4720955,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.64017
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.0289631337,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4698,
+      "render": 4698,
+      "time": 50.670826,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.58214
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.0488297231,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4700,
+      "render": 4700,
+      "time": 50.7051773,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.57427
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.05221876,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4702,
+      "render": 4702,
+      "time": 50.7386665,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.56712
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.05554908,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4704,
+      "render": 4704,
+      "time": 50.77052,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.56076
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.05892311,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4706,
+      "render": 4706,
+      "time": 50.8053665,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.554245
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.06215768,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4708,
+      "render": 4708,
+      "time": 50.8386459,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.54845
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.06539996,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4710,
+      "render": 4710,
+      "time": 50.87133,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.54312
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.06899041,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4712,
+      "render": 4712,
+      "time": 50.9038544,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.53817
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.07209545,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4714,
+      "render": 4714,
+      "time": 50.938446,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.53324
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.07559125,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4716,
+      "render": 4716,
+      "time": 50.9722137,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.5287552
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.0789729357,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4718,
+      "render": 4718,
+      "time": 51.0058746,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.5245743
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.08203555,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4720,
+      "render": 4720,
+      "time": 51.0375557,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.5209
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.08571788,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4722,
+      "render": 4722,
+      "time": 51.07208,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51714
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.08896342,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4724,
+      "render": 4724,
+      "time": 51.10521,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.09215769,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4726,
+      "render": 4726,
+      "time": 51.13733,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.09564332,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4728,
+      "render": 4728,
+      "time": 51.17106,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.09884655,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4730,
+      "render": 4730,
+      "time": 51.2042961,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.102249123,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4732,
+      "render": 4732,
+      "time": 51.23673,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.105576627,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4734,
+      "render": 4734,
+      "time": 51.27088,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.108989581,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4736,
+      "render": 4736,
+      "time": 51.3036041,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.112323985,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4738,
+      "render": 4738,
+      "time": 51.3383369,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.115531176,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4740,
+      "render": 4740,
+      "time": 51.37051,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.119012,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4742,
+      "render": 4742,
+      "time": 51.4047661,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.122217111,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4744,
+      "render": 4744,
+      "time": 51.43825,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.125623375,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4746,
+      "render": 4746,
+      "time": 51.47211,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.128982753,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4748,
+      "render": 4748,
+      "time": 51.5042839,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.1323028,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4750,
+      "render": 4750,
+      "time": 51.53832,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.135537237,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4752,
+      "render": 4752,
+      "time": 51.5704842,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.138964623,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4754,
+      "render": 4754,
+      "time": 51.60534,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.142136574,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4756,
+      "render": 4756,
+      "time": 51.6372757,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.145415738,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4758,
+      "render": 4758,
+      "time": 51.6715164,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.148894325,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4760,
+      "render": 4760,
+      "time": 51.704277,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.152174026,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4762,
+      "render": 4762,
+      "time": 51.7378464,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.155593246,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4764,
+      "render": 4764,
+      "time": 51.77266,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.15897736,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    },
+    {
+      "label": "Repeated_Jump_1",
+      "frame": 4766,
+      "render": 4766,
+      "time": 51.8036,
+      "root": {
+        "x": 7.2961855E-05,
+        "y": 0.03000009,
+        "z": 81.51558
+      },
+      "grounded": true,
+      "isRoll": false,
+      "IsHoverboard": false,
+      "IsSpecial": false,
+      "isSprint": false,
+      "timeMagnet": 0.0,
+      "IsImmortality": false,
+      "state": 62993350,
+      "normalizedTime": 0.1621796,
+      "speedMultiplier": 1.0,
+      "globalAnimatorSpeed": 1.0,
+      "clips": [
+        {
+          "clip": "MaxFeel-Lose",
+          "weight": 1.0
+        }
+      ],
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "capsule": {
+        "height": 0.9,
+        "radius": 0.24,
+        "center": "(0.00, 0.50, 0.00)",
+        "gravity": 20.0,
+        "jumpValue": 8.0
+      },
+      "distance": 49.8583641
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+error: RUNTIME_EXCEPTION: Runtime Error. ArgumentNullException: Value cannot be null.
+Parameter name: typeName
+  at System.RuntimeType.GetType (System.String typeName, System.Boolean throwOnError, System.Boolean ignoreCase, System.Boolean reflectionOnly, System.Threading.StackCrawlMark& stackMark) [0x00003] in <30d401bd7c3c4c30a2f2eb323f010622>:0 
+  at System.Type.GetType (System.String typeName, System.Boolean throwOnError) [0x00002] in <30d401bd7c3c4c30a2f2eb323f010622>:0 
+  at Script+<<Initialize>>d__0.MoveNext () [0x0017a] in eval.cs:2 
+  at Unity.Pipeline.Compilation.EvalCodeCompiler.Run (Unity.Pipeline.Compilation.CompilationResult compilation, System.Boolean dryRun, System.Diagnostics.Stopwatch stopwatch, Unity.Pipeline.Telemetry.EvalAnalyticsDetails details) [0x00117] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\EvalCodeCompiler.cs:133 
