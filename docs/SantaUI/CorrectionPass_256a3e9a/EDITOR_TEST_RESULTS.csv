@@ -21,7 +21,7 @@ PROFILE-03,Memory retention,PASS,Evidence/after_Cycle3_Game.memory.json,"Three b
 PROFILE-04,Transition/UI spikes,PASS,Evidence/Profiler/TRANSITION_RAW_MARKERS.json,"Both actual handoffs, UI/Canvas/managed GC and asset collector markers; sweep retained, harness spikes distinguished."
 FINAL-01,Final normal Editor checks,PASS,Evidence/Final_Normal_And_Failure_Window_Errors.json,Final compiled normal roundtrip and rerun failure paths: zero new errors; account-service warnings separately retained.
 FINAL-02,Owner restoration,PASS,Evidence/SAVE_RESTORATION_FINAL_READBACK.json,"41 exact raw typed values, 10 full caches, original clean Loading scene, material flags and Editor/display restoration."
-GIT-01,Published delivery,DELIVERY_STEP,PUBLICATION.md (written after first verified push),Commit/push/reachability are final delivery steps; never count as an Editor test. Full delivered tip is returned after remote verification.
+GIT-01,Published delivery,PASS,PUBLICATION.md; Evidence/IMPLEMENTATION_REMOTE_VERIFICATION.json,Implementation commit 540261a04a1022c702a71b53579ea49b7959e70d pushed and equals remote main; final documentation-only delivered tip is independently verified after this receipt commit.
 ANDROID_DEVICE,Excluded,EXCLUDED,PROFILING.md,No APK/build/device work authorized or run.
 OLD_GAMEPLAY_BUGS,Preservation,EXCLUDED,IMPLEMENTATION_REPORT.md,Revive over-cap speed/Life policy/upgrade increments/star boundaries/pause-effect clocks not rebalanced.
 INVALID_BASELINE_WINDOWS,Historical failed harness attempts,EXCLUDED,PROFILING.md,"Two mislabeled/failed running attempts retained, excluded from measurements."
