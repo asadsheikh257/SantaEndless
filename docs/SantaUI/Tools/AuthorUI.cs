@@ -135,10 +135,19 @@ public static class AuthorUI
  static Slider Slider(Transform p,string name,float y)
  {
   var g=GO(name,p,typeof(Slider));Region(g,.23f,y,.85f,y+.075f);
-  Image(g.transform,"slider_track",0,.3f,1,.7f,true);
-  var fill=Image(g.transform,"progress_fill",0,.3f,1,.7f,true);var handle=Image(g.transform,"control_thumb",0,0,0,1);
+  var hit=g.AddComponent<UnityEngine.UI.Image>();hit.sprite=art.Find("solid_white");hit.color=Color.clear;hit.raycastTarget=true;
+  var track=Image(g.transform,"slider_track",0,.5f,1,.5f,true);track.rectTransform.sizeDelta=new Vector2(0,20);
+  var area=GO("FillArea",g.transform);Region(area,0,.5f,1,.5f).sizeDelta=new Vector2(0,20);
+  var fill=Image(area.transform,"progress_fill",0,0,1,1,true);
+  var handles=GO("HandleArea",g.transform);Region(handles,0,.5f,1,.5f).sizeDelta=new Vector2(-52,52);
+  var handle=Image(handles.transform,"control_thumb",0,0,0,1);
   ((RectTransform)handle.transform).sizeDelta=new Vector2(52,0);handle.raycastTarget=true;
   var s=g.GetComponent<Slider>();s.fillRect=(RectTransform)fill.transform;s.handleRect=(RectTransform)handle.transform;s.targetGraphic=handle;s.minValue=0;s.maxValue=1;return s;
+ }
+ static UnityEngine.UI.Image SlicedBar(Transform parent,float x0,float y0,float x1,float y1)
+ {
+  var area=GO("FillArea",parent);Region(area,x0,y0,x1,y1);
+  var image=Image(area.transform,"progress_fill",0,0,1,1,true);image.gameObject.AddComponent<SantaSlicedFill>().image=image;return image;
  }
  static GameObject Settings()
  {
@@ -158,7 +167,7 @@ public static class AuthorUI
    var row=GO("Upgrade"+i,c);var rt=Region(row,0,1,1,1);rt.pivot=new Vector2(.5f,1);rt.anchoredPosition=new Vector2(0,-i*142);rt.sizeDelta=new Vector2(0,134);
    Image(row.transform,"card_inset",0,0,1,1,true);Image(row.transform,icons[i],.015f,.15f,.16f,.9f);
    var description=Text(row.transform,"Description","BONUS",.18f,.57f,.98f,.95f,26,true);
-   Image(row.transform,"progress_track",.19f,.35f,.64f,.5f,true);var fill=Image(row.transform,"progress_fill",.19f,.35f,.64f,.5f);fill.type=UnityEngine.UI.Image.Type.Filled;fill.fillMethod=UnityEngine.UI.Image.FillMethod.Horizontal;
+   Image(row.transform,"progress_track",.19f,.35f,.64f,.5f,true);var fill=SlicedBar(row.transform,.19f,.35f,.64f,.5f);
    var price=Text(row.transform,"Price","0",.2f,.04f,.6f,.32f,26);
    var buy=Button(row.transform,"BuyUpgrade"+i,"UPGRADE","upgrade",i,.65f,.04f,.99f,.53f,null,true);buy.GetComponentInChildren<TMP_Text>().fontSize=24;
    u.rows[i]=new SantaUpgrades.Row{description=description,price=price,fill=fill,buy=buy,caption=buy.GetComponentInChildren<TMP_Text>()};
@@ -174,7 +183,7 @@ public static class AuthorUI
  {
   Canvas cv;RectTransform safe,c;var root=CanvasRoot(name,true,out cv,out safe,out c);cv.sortingOrder=1000;var loader=root.gameObject.AddComponent<SantaLoader>();loader.minimumDuration=minimum;
   Image(c,"logo_full",.13f,.67f,.87f,.9f);var hero=Image(c,"solid_white",.14f,.17f,.86f,.71f);hero.name="SantaCutout";hero.sprite=art.santaCutout;
-  Image(c,"progress_track",.12f,.075f,.88f,.11f,true);var fill=Image(c,"progress_fill",.135f,.08f,.865f,.105f);fill.type=UnityEngine.UI.Image.Type.Filled;fill.fillMethod=UnityEngine.UI.Image.FillMethod.Horizontal;loader.progressFill=fill;
+  Image(c,"progress_track",.12f,.075f,.88f,.11f,true);var fill=SlicedBar(c,.135f,.08f,.865f,.105f);loader.progressFill=fill;
   loader.progressText=Text(c,"Progress","LOADING  0%",.15f,.02f,.85f,.07f,32);loader.retry=Button(c,"RetryLoading","RETRY","",0,.25f,.12f,.75f,.2f,null,true);loader.retry.gameObject.SetActive(false);return Save(root.gameObject,path);
  }
  static void ClearSceneRefs(Component c)
@@ -214,7 +223,8 @@ public static class AuthorUI
    var oldcamera=sr.GetComponentsInChildren<Camera>(true).First(cam=>cam.name=="MainCamera");var camera=Clone(oldcamera.gameObject);ui.previewRoot=camera;
    var viewPath=AnimationUtility.CalculateTransformPath(oldshop.PlayerView.transform,oldcamera.transform);ui.shop.PlayerView=camera.transform.Find(viewPath).gameObject;
    camera.GetComponent<Camera>().enabled=false;
-   foreach(var previewCamera in camera.GetComponentsInChildren<SantaEndlessRunner.SantaPreviewCamera>(true)){previewCamera.shop=ui.shop;previewCamera.game=null;}
+   foreach(var previewCamera in camera.GetComponentsInChildren<SantaEndlessRunner.SantaPreviewCamera>(true)){previewCamera.shop=ui.shop;previewCamera.game=null;previewCamera.santaMenuPreview=true;previewCamera.GetComponent<Camera>().cullingMask=1<<31;}
+   var key=new GameObject("PreviewKeyLight",typeof(Light));SceneManager.MoveGameObjectToScene(key,work);key.transform.SetParent(camera.transform,false);key.transform.localEulerAngles=new Vector3(30,180,0);var light=key.GetComponent<Light>();light.type=LightType.Directional;light.shadows=LightShadows.None;light.intensity=.25f;light.color=new Color(1,.94f,.86f);light.cullingMask=1<<31;
   }finally{EditorSceneManager.ClosePreviewScene(source);}
   var level=EditorSceneManager.OpenPreviewScene(Source("DemoRunnerLevelSystem/TitleScene"));
   try{var manager=level.GetRootGameObjects().SelectMany(r=>r.GetComponentsInChildren<D3LevelSystemManager>(true)).First();Copy(manager,"LevelSystemData");}finally{EditorSceneManager.ClosePreviewScene(level);}
@@ -304,9 +314,9 @@ public static class AuthorUI
   var ready=GO("ReadyPrompt",hud.transform);Region(ready,.12f,.26f,.88f,.39f);Button(ready.transform,"StartRun","TAP TO RUN","start",0,0,0,1,1,"icon_play",true).GetComponentInChildren<TMP_Text>().fontSize=31;
   IconButton(hud.transform,"Board","board","icon_hoverboard",.81f,.035f,.975f,.15f);Text(hud.transform,"Boards","0",.82f,.005f,.97f,.045f,32);
   string[] icons={"icon_magnet","icon_double_jump","icon_multiplier","icon_shield","icon_sprint","icon_jetpack"};
-  for(int i=0;i<6;i++){var e=GO("Effect"+i,hud.transform);Region(e,.025f+i*.125f,.035f,.145f+i*.125f,.16f);Image(e.transform,icons[i],.1f,.4f,.9f,1);Text(e.transform,"Timer","0s",0,.1f,1,.4f,22);var fill=Image(e.transform,"progress_fill",0,0,1,.08f);fill.type=UnityEngine.UI.Image.Type.Filled;fill.fillMethod=UnityEngine.UI.Image.FillMethod.Horizontal;}
+  for(int i=0;i<6;i++){var e=GO("Effect"+i,hud.transform);Region(e,.025f+i*.125f,.035f,.145f+i*.125f,.16f);Image(e.transform,icons[i],.1f,.4f,.9f,1);Text(e.transform,"Timer","0s",0,.1f,1,.4f,22);SlicedBar(e.transform,0,0,1,.08f);}
   var hp=PutPanel(SavePanel(hud),c,list,true);Func<string,TMP_Text> value=n=>hp.values.First(t=>t.name==n);ui.distance=value("Distance");ui.runCoins=value("RunCoins");ui.bankCoins=value("BankCoins");ui.lives=value("Lives");ui.health=value("Health");ui.goal=value("Goals");ui.boards=value("Boards");ui.readyPrompt=hp.transform.Find("ReadyPrompt").gameObject;ui.boardButton=hp.transform.Find("Board").GetComponent<Button>();ui.stars=hp.GetComponentsInChildren<UnityEngine.UI.Image>(true).Where(i=>i.name.StartsWith("GoalStar")).ToArray();ui.starOn=art.Find("icon_star_on");ui.starOff=art.Find("icon_star_off");
-  ui.effectRoots=Enumerable.Range(0,6).Select(i=>hp.transform.Find("Effect"+i).gameObject).ToArray();ui.effectTimes=ui.effectRoots.Select(g=>g.GetComponentInChildren<TMP_Text>(true)).ToArray();ui.effectFills=ui.effectRoots.Select(g=>g.transform.Find("progress_fill").GetComponent<UnityEngine.UI.Image>()).ToArray();foreach(var e in ui.effectRoots)e.SetActive(false);
+  ui.effectRoots=Enumerable.Range(0,6).Select(i=>hp.transform.Find("Effect"+i).gameObject).ToArray();ui.effectTimes=ui.effectRoots.Select(g=>g.GetComponentInChildren<TMP_Text>(true)).ToArray();ui.effectFills=ui.effectRoots.Select(g=>g.GetComponentInChildren<SantaSlicedFill>(true).image).ToArray();foreach(var e in ui.effectRoots)e.SetActive(false);
   var pause=Panel("PausePanel","PAUSED","Take a breath");Text(pause.transform,"Summary","0 m",.1f,.65f,.9f,.77f,32,true);Button(pause.transform,"Resume","RESUME","resume",0,.13f,.49f,.87f,.63f,"icon_play",true);Button(pause.transform,"Retry","RESTART","retry",0,.13f,.34f,.87f,.47f,"icon_replay");Button(pause.transform,"Home","HOME","home",0,.13f,.2f,.87f,.33f,"icon_home");IconButton(pause.transform,"Settings","settings","icon_settings",.24f,.055f,.44f,.18f);IconButton(pause.transform,"Upgrades","upgrades","icon_upgrades",.56f,.055f,.76f,.18f);PutPanel(SavePanel(pause),c,list);
   var fail=Panel("FailPanel","RUN FINISHED","A new run is one tap away");Text(fail.transform,"Summary","0 m",.1f,.56f,.9f,.76f,34,true);Text(fail.transform,"ReviveCost","REVIVE – 1 LIFE",.1f,.47f,.9f,.55f,28);Button(fail.transform,"Revive","REVIVE","revive",0,.13f,.32f,.87f,.46f,"icon_heart",true);Button(fail.transform,"Retry","RETRY","retry",0,.13f,.17f,.87f,.3f,"icon_replay");Button(fail.transform,"Home","HOME","home",0,.13f,.035f,.87f,.16f,"icon_home");var fp=PutPanel(SavePanel(fail),c,list);ui.reviveButton=fp.transform.Find("Revive").GetComponent<Button>();
   var complete=Panel("CompletePanel","LEVEL COMPLETE","Keep the good run going");for(int i=0;i<3;i++){var star=Image(complete.transform,"icon_star_off",.33f+i*.12f,.6f,.43f+i*.12f,.67f);star.name="EarnedStar"+i;}Image(complete.transform,"icon_victory_laurel",.37f,.68f,.63f,.8f);Text(complete.transform,"Summary","LEVEL 1",.09f,.37f,.91f,.61f,31,true);Button(complete.transform,"Next","NEXT LEVEL","next",0,.13f,.245f,.87f,.37f,"icon_chevron_right",true);Button(complete.transform,"Retry","REPLAY","retry",0,.13f,.115f,.87f,.24f,"icon_replay");Button(complete.transform,"Home","HOME","home",0,.13f,.015f,.87f,.115f,"icon_home");var comp=PutPanel(SavePanel(complete),c,list);ui.nextButton=comp.transform.Find("Next").GetComponent<Button>();ui.completeStars=comp.GetComponentsInChildren<UnityEngine.UI.Image>(true).Where(image=>image.name.StartsWith("EarnedStar")).ToArray();

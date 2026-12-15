@@ -1,0 +1,3292 @@
+{
+  "status": "PASS",
+  "baseline": "256a3e9a61a5a202b35bc9a768897a57c4a38917",
+  "freshOriginalFiles": 2212,
+  "changed": [
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3Controller.cs",
+      "before": "79bfa6c1469caf1c69c643e7b9d4b955fbb455853285c8e3c168cc3a0210cae9",
+      "after": "ad607e56ec03933f9f8a5f7f944b9724891cbb6fe661903ecaeea434bd40bf4e",
+      "authorized": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Level Manager/D3LevelSystemManager.cs",
+      "before": "6ee7418df8d2f64339f93062d5d84b8a4212cca4792e348c6ca4c625650fc384",
+      "after": "3a0d0896bbfa26319da73060c027e3f3db2e969e5e55b24796fd4a1043b87e13",
+      "authorized": true
+    },
+    {
+      "path": "Assets/Runner/Scripts/SantaPreviewCamera.cs",
+      "before": "5ec2d3eff802ac3f183bcb10a81ee99f11487a66bfe0967b8ba6c11900a5faa6",
+      "after": "9fa79a306b80bc2c92f75c6f6d1811d39537e79d873a2212cf7b3d743ba31954",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Prefabs/InitialLoadingPanel.prefab",
+      "before": "cd22cce2343e98a0cda7cd5bf0d35560b5a994a039316412251b82cf361aee45",
+      "after": "afdc40bb50c0469bf32f6fb9329e3ddaa3e71e4dc5283080715462f6e23a4734",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaFlow.cs",
+      "before": "dcf58b03639dcc552721259e8ab990a3d10b10ecad1d52a2474625a80145346f",
+      "after": "9e9469650ded65ed3f310aaf17cac7d8c9831894002997d5456eee24664b8b30",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaGameUI.cs",
+      "before": "c7557030a550692dabdd83aba4a2390d2f3827fefb554e1be9178cffceaaaf64",
+      "after": "ed0e64c43c17fe590464d3d12228678e1a32c78c1c4e5aa7cb06427019199739",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaLoader.cs",
+      "before": "398955287e560e299e28af6bd50ba0222f0420f9f0c9dd6c38e97f453e176388",
+      "after": "1d969352c8aac80c1a2a5b695d5c7e7fdc54ff231ba26d36cc1035af8f9ea04e",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaMainUI.cs",
+      "before": "5690847b3327ae99003678da79927a7b81b5e84c5f0dabd0d1a7876afb70ecf1",
+      "after": "ab118c5bbab19483068dfbfaccd50148343a433f95391efa4e49b462feb9534c",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaSettings.cs",
+      "before": "1967d35374801ad95a075a5018cc24fcc948eff001e4ab0a4f3b01b7b9fda465",
+      "after": "fb31f0bdc56eacc32ddfc7df12c97fc3194f08ba64cbe4ee15210bdb0074e6bf",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Runtime/SantaUpgrades.cs",
+      "before": "35c20b6806582add42ee98b9fccaac4a4716ec96ac798d11823863c4051a1648",
+      "after": "1f454b3cbef42815152a9dfe4eb1b8f80d2833fc5ec55c689111b99be863cc6f",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Scenes/MainScene.unity",
+      "before": "4b85ca090dc75090ecc1ea63e540bcfb0dd5f16e7e08f301dd862719bd8b3ab4",
+      "after": "1aad5491d490d7e57c84bb3662697ddaa6b67b7753d29785e1f5b57e104233a5",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Prefabs/Panels/GameplayHUD.prefab",
+      "before": "b2405e407bfb29e41968ee6c52a8bf5bcbab69f16c2fdae01b247b9f9da7d7a2",
+      "after": "891b9ba7b9a1c1b64d6f2024913a05350e303989db89ba3c24f83a18d49b4a28",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Prefabs/Panels/SettingsPanel.prefab",
+      "before": "8344cf9a095abad4ed016299b89cd3f7046dfb04ef48c2444d4b35eb0fd12def",
+      "after": "28a04204d6420c5793795c04f0876e427840dcdade475d479a60ff57504c3103",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Prefabs/Panels/UpgradesPanel.prefab",
+      "before": "6b9c417df277ea7f8b2de3120eb5ca2603bd87371026883289828701a1b19850",
+      "after": "8a39f82944a6bc22dd58690f70a3315d78312eb313fe691410ddb95a2df7fb07",
+      "authorized": true
+    },
+    {
+      "path": "Assets/SantaUI/Resources/SantaUI/TransitionLoadingPanel.prefab",
+      "before": "94061516cdaae0a3660d172b3435442ffcddc130beec4f052676a7e8d18a7451",
+      "after": "a72f8996a13256e0d5c09978a34cabd1443a3e28ad746f6bdd7f323f7b75e5d8",
+      "authorized": true
+    }
+  ],
+  "unexpectedChanges": [],
+  "newFiles": [
+    "Assets/SantaUI/Runtime/SantaOwnerState.cs",
+    "Assets/SantaUI/Runtime/SantaOwnerState.cs.meta",
+    "Assets/SantaUI/Runtime/SantaSlicedFill.cs",
+    "Assets/SantaUI/Runtime/SantaSlicedFill.cs.meta"
+  ],
+  "unexpectedNewFiles": [],
+  "protectedFiles": 636,
+  "protectedMismatches": [],
+  "protected": [
+    {
+      "path": "Assets/DefaultVolumeProfile.asset",
+      "sha256": "70e9ed4656132bf185009cb47db521fdeece0b1f4d464a73cb9d0bd04fe3bda5",
+      "same": true
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset",
+      "sha256": "fcf3ce8ea6e9241221230386840743c5ecb84ab572615280616ec0a1f0e8eaca",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Button (Play).controller",
+      "sha256": "36f93195390904e39c3874dd70535ba4c5fa5f4d549e8c83c0a643180e34a3a5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Button.anim",
+      "sha256": "dcaffdb4f9b715a3e275d5e15158a1923530a58d25defec1fcb6af0c8140705f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "sha256": "e9873ad18038a85b800edc282bdce62a3917014a691e73c51422f247d538daf6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/EnabledPanel.anim",
+      "sha256": "7999c68f6b617d390068123f84c7b0131c6d81577f73218d78e14458c9bf38ea",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/ExitPanel.anim",
+      "sha256": "b6b684f2fbc641519fa7f0da05502123de92316f9d7465af48283d7c31a62594",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/ExitPanelBestScore.anim",
+      "sha256": "775e0858daef35ba9df636a59b6cfe62a774fe3360b9669f9f90976a55f429af",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Image 1.controller",
+      "sha256": "d705ab0b98b8180bf0ec28dbc7fee6ac8a65a91eca0d2514665bb2c3a88ae498",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Image.controller",
+      "sha256": "ee9836cfd8f79bb89d868e3b1cd7603e0c7a2687c3c972116ccc47702a73519f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/LayerAnimator.controller",
+      "sha256": "1111f468c6f03a39ddb8b9a8eb2e4b41ff4ff998f63ce6df8db37a709233d504",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/LayerAppear.anim",
+      "sha256": "9f35f1e16a09e06f4c5435fd4027cbce508982349b51bf6d86acac3fef78550c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/LayerDisappear.anim",
+      "sha256": "808f8c1f10f802f5b0bbe087a7eccf0e39f86a89b5a0adb6a60112b0cf475965",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PanelBestScore.anim",
+      "sha256": "5c61f8d9f746a063bc7205e8626d506f147131c14e046be077e414b484a37e8e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PanelBestScore.controller",
+      "sha256": "3e7430a3192b1c2feb61ce2fbf2a0cb5dee42f9ee11d23f5f774d0773fd680a4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PanelRewardADS.anim",
+      "sha256": "9d18d286b6cc943e01f327c109498beebce401c8883f1cf6743596b3dc5cb2fc",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PanelRewardAds.controller",
+      "sha256": "c2f98df1d1db17862149245984aecc12a35e80b601a277814e1c1e54eb321aba",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PlayerEnemy.controller",
+      "sha256": "c284fbc1fdc96e7fa02de9b27c324878487e5392b3c9cf190eee8773045ce91f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/PngWin.anim",
+      "sha256": "0b970649d9a23e4d025ee4c5a75587e1ff156292105feac2cc3cc97a67e1f572",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Repeat.anim",
+      "sha256": "2f57d23fb8581b3240c3d15811e50bddfa9b5ad803febbfcef376cb82c795b7c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/StartOn.anim",
+      "sha256": "952c3f40f131539c833558ef9a5f98b7ff2921873c87ed87ab17ea13cc6aedf7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/Zomebie.controller",
+      "sha256": "16088fdf37af2dcae3d0fafe719b9f4fe42e1e543e176bd7e1ec97ce37d900b0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/AudioSurprise.wav",
+      "sha256": "6f7fd8af8f3ec15cd9754dd77a2ef883dbc7fae7eeb719fcea15ce35b694bd54",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/bgm - Bounce_It.wav",
+      "sha256": "c2665a67b54de2c230ae9b3deb81f4f654457b0a0e6f5f278223344c329be7c7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/BonusBackground.wav",
+      "sha256": "bb892213447bd5e448701803c8a90e7ff0e6d24b54b61155a186534ac51fcc16",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/Bus-Horn-Sound.wav",
+      "sha256": "737537592322b600827f76b0ea605c132d1bdcbe8335f513ff7c2ad5c201f08b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/button.wav",
+      "sha256": "efc15068a3ab8622482c6addf2211c2a21895ac34df3ae10283067c5df823a5d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/coin.wav",
+      "sha256": "382b2f8e41f7c673721f36f17e032de4b1f3d227d0ed4c7b1c3efa5d651c9133",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/getitem.wav",
+      "sha256": "f07ad52f1a3ac9a4c3302e991536543d956ab6e5bed407bfe11f6b2d827815dc",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/hit.wav",
+      "sha256": "503cb8919b15eaf9d7ad96aa0dd9d77e856d923485c046ff90278ac7e1320d35",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/PoliceNearCharacter.wav",
+      "sha256": "f875c98ab3fc5131a30e2c6b5f6f9224e287da73c0125b9fd1a6423bdcce43ac",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/slide.wav",
+      "sha256": "a71f288cc72950ed2a8fa50ee282ffda8b117e52a4c4116d475791c3c5014679",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Audio/YouLittle.wav",
+      "sha256": "650777fabf35f7dd9eaced13a150b99674b252e973c9ba2b5d7dd4811fc2f919",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/VisualizeSettings/LayerAppear [VS].anim",
+      "sha256": "65cf47533a70c28cbc16420abdd981fcbf2de1741d44e2348d2feab4cff156c8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/VisualizeSettings/LayerDisappear [VS].anim",
+      "sha256": "45e93cffb4eedb5bcc20dc722511da9dd8b6602cfc9e958bb60d1f61ec789910",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/CurvedWorld/Shaders Build-In/Curved/CurvedSurface.shader",
+      "sha256": "53692b3061a36dea94085719524626b528f51863d352aca56e7b9032ce67cda4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/CurvedWorld/Shaders Build-In/Curved/CurvedSurfaceAdditive.shader",
+      "sha256": "4dad900d6fe98a3fdb7888cc742e2cdd9c022c4ef4ad9451ade232ee2601c32e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/CurvedWorld/Shaders Build-In/Curved/CurvedSurfaceAlpha.shader",
+      "sha256": "88ad6d1844a66efed65a25741a6090feb5b18d91dd8f0e433969ff29270fff6d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/CurvedWorld/Shaders Build-In/Curved/CurvedSurfaceCore.cginc",
+      "sha256": "49fef83f61a32d202d68086f439975be288ddaeaf6d6c2871472b459f5a6d07b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/CurvedWorld/Shaders Build-In/Curved/CurvedSurfaceUnlitAlpha.shader",
+      "sha256": "fa2363cea503e9be125844cf49294b6799666f12061bff38ac9ed32fb4220b8b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/7672274.png",
+      "sha256": "d04a30c5febe632f8702b692eb453d70ea600f01ce24002d1125c4bd8834e468",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/ADS.png",
+      "sha256": "a26fda3a457d6e8a4af28ce1612b2c992b8e4487a2ad686f114391d8fde21a7f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Background_ScreenDimed_Black.png",
+      "sha256": "ef4beb7f9fabd8eefb46b55ed2de383eb60b5aa7d3891c5fbd0ede31b718f6ed",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Background_ScreenGlow.png",
+      "sha256": "8f3b05b58248728f58a1a01aea4d1813eea855e307e72eb81a5471b9353753b4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/BG2.png",
+      "sha256": "b2d5950f1251020975dd43e602b94adbf503c1185ed49be6d07eb8973154e11d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/BGLight.png",
+      "sha256": "c43ae8405ca77e029d18f5636c5e178c48e6db891efba5dd9dbbd6a54b15863e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/BGPURPLE.png",
+      "sha256": "54f0646bd078f4a6a167acfb0d1461405d6dd3ae7aa6d50eaecfbbb3b101f10c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_Blue.Png",
+      "sha256": "e895ab0d0b66131b64c8375a7faa950c62d36f77873cae3022dd056a74d264e1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_Red.Png",
+      "sha256": "170f74e6094f05eaaa254b007a9bd11e5545338522fd878c8af368892e14f69e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_White.Png",
+      "sha256": "203360513f7178ef3ddcc8467983afb042a13745a1bff05012a9bf1c918ed136",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_MainButton_Yellow.Png",
+      "sha256": "8221f5929ab9028aa1520af916a9c6c6bbfdfb90bf808117d7f28231f1468a03",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_OtherButton_Circle01_n.png",
+      "sha256": "0f280296a593c67b5da94590468409eb37737ee31d09c0f7bc804a5dde9195dd",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Btn_OtherButton_Square05.png",
+      "sha256": "80c2d7fde966b5c54d542c75fa7223c6e7dd83df0775e23f07c1b24775bb5ad6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/D3jetpack.png",
+      "sha256": "21679825e4a0220983fc3aca32a8e2ca47fb84905a05f6d97909391a6d80713a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Frame_BasicFrame_Square022.png",
+      "sha256": "fe7cef7c0ce3abca88ff1ee60c6946961f0b001d8d2d134accc85e004ccf6596",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Frame_ListFrame01_00.png",
+      "sha256": "fb3d922cb2f63e824dd5d81d4a3726d7cfb47958994c05a4999d5d6d364d717e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_circle_glow.png",
+      "sha256": "99d4f3ca90d22f327d3d0e9fe5cc85f0fdba9db358b72d3639f8150e757fec86",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_circle_glow02.mat",
+      "sha256": "e9f9b61fc07d23c1639584a301b483981cde69de05286a60ec14eb3c132404d4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_circle_glow03.mat",
+      "sha256": "039e2cad5323b231c290cbed65f0283fc1856530dcbd8acdde46726db3e7faa0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/fx_glow.png",
+      "sha256": "597e8cf3f16e124c58aee967cb6ab562753405c5f1e238afcf04d72cd65bd695",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Hand.png",
+      "sha256": "c3fdf4c62f8229b82f41d1859253d8b0f1a3e88d64730bd6eee13e8f84a5c0d1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(0).png",
+      "sha256": "266abcc4a42e9467ca45c50814e6b74e8ff086f8598e5e61ec0bfea821fb4383",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(1).png",
+      "sha256": "979b43ba9ea4576f6e7d4f67a725f847d95a87027025d49eda34f345d1e8645f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(2).png",
+      "sha256": "2ed91fe53c246af64e53be45108659b0a8cfc11ab9179ef376837ded0390d586",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(2).psd",
+      "sha256": "7eda53224fba12c4a1f36a5f40853cd31e2796429344d7ad52d03c2e0a91ddab",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(3).png",
+      "sha256": "7781b4c69644538e7c17577cb506d3dbf65b034ed3465ea2553f5937dfce7a59",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(4).png",
+      "sha256": "4acf3671555bc3ebdd0df1eab68bbe003390b25db4241b60611438e68f67c285",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(5).png",
+      "sha256": "d3640291c395edd089ada5ca11dd8a368b60dc1cce3f6b929045c0bc6ca1815f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(6).png",
+      "sha256": "abd2df57036f2b89273f745b3238314a76abbb475d54bda72c65828a6c0c654e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(7).png",
+      "sha256": "bd12de96c4a38aea66e71ae0f5b1a304eee26712fbb3ed18470618889e843da2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(8).png",
+      "sha256": "265314ac4163cc93056c7cfeee6f6991bb3ffe0e11baa62704dfe1848acfb910",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(9).png",
+      "sha256": "28a325b39d6dea4586348a81715697620771a22004eb8cb859d3a0c62c103c3b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Boots.Png",
+      "sha256": "bea8702e390d58f5fa9ba90d0049a33c433d75b978633fea20d89cb62a8a67c8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Gold.Png",
+      "sha256": "44e6f340a51b74f099d657907c9691a3cd84e7c0c4d3ca6248d14a7f45a4143b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Golds.Png",
+      "sha256": "8ff9e71f6e54073aa16be041e0ecfeec3434f5286e4640a07e363589741e4537",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Goldx2.png",
+      "sha256": "fc96f9b55b6cbc5c9487c7c0650d7b33dceb771aa3460b035307433192083127",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Heart.Png",
+      "sha256": "5861252544188f9d494629c9cbae8eb7318b546c714f7f802d23c58bdee6186a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_Ad_01_s.png",
+      "sha256": "8484bf658b30ba77ffb01b84542cec77013c2acf140a706443622587685145ff",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_StarGrade_l_Off.png",
+      "sha256": "60b6de0f777067b46d03c9250b9d37d5a322ef5be8c38ac7740057128adb0abc",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_StarGrade_l_On.png",
+      "sha256": "173e2a0504251628bda279d47c8e350e707004c2f41492238748a7522def6304",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_ImageIcon_Trophy_m.png",
+      "sha256": "580605d73e0e6b303835e87e4882329129ff6dcba58fb417367bfba8bc84aefb",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Magnetic.Png",
+      "sha256": "4b25b3f80b7e8f417f376c7ebee5da49c43faf1b7f1e64ffbf95c78e714c6512",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_MenuIcon02_Shop.Png",
+      "sha256": "9126f5f095fb71f425ac7aa1e3320d6ef2b0b3d29b23810b9e3db928dfaca73b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Missile.Png",
+      "sha256": "7181a93d7fb36419b6fd86f672667ed2d995846b43e643356df160575185aaa0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_PictoIcon_Close01.png",
+      "sha256": "91307cf6366f8149d1f750449cd65e1c376c447b23582e15099119401dd74cf2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_PictoIcon_Music_on.png",
+      "sha256": "0d594fdde611b32b736ad479cbdfe2624108e941a83292ce103770b4ac9f438a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_PictoIcon_Pause.png",
+      "sha256": "a7e118da19266c95b935d3c24fd79acd554ade2af65c5d1af82ea7f2b98535a1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_PictoIcon_Sound_on.png",
+      "sha256": "3072d8caf0c0a8cb5f4c08fe851c692c118c70045c8e062fa4dd154179e663da",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Shop.Png",
+      "sha256": "cf0782cd4e3f7219455ff3942942a6cfd397910ea71e07dc5d579f5bb0a5bb85",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Icon_Star.Png",
+      "sha256": "24a0b261f0b7d4e67bebb832ace1695d65be387c136ed4a713d2cde529018e11",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Label_TitleRibbon_Green.png",
+      "sha256": "9f350f86ba8e6e027372492ad006ce1702bf5d3982260cef9f71db75d4b9ed50",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Lock.png",
+      "sha256": "e99bea0bbb238912ca584567c9929e0a8fcd801f5313c6bbc0949aac543afaef",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Money.png",
+      "sha256": "e1d08f6cb6bd57962b9527f209226672aa71cbc1483e02283fdb5a234572b290",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/No-ADS.png",
+      "sha256": "f1829eaa73c676ba2e31200bf242a60c8dbb24a760c167a836b835c67a59394c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(1).png",
+      "sha256": "e8289b6a50ac808d7738ff8577ed26ac5cccf31645052aa22abfa9d3af070293",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(2).png",
+      "sha256": "fc3bd88c538224c6d9ffaee4785066e6301da464f7573757bcd3ec0b98e42e01",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(3).png",
+      "sha256": "e94270833745fd5dba6f58fc736ca8201a82bd32156cbcc466b6edb6d986dc2d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(4).png",
+      "sha256": "afd69e2894edf3e29afc2b9ba04e0781a3badf92617acdc5e2690c635ee6b1f7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(5).png",
+      "sha256": "8056616c70a3c9677b592dc7d88afdb975c24d610e8383026208525b053c5660",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(6).png",
+      "sha256": "eae4649fa894bdccc3a67c8757af86637d4d4e0fa2b756a0d785b68af5aebaeb",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(7).png",
+      "sha256": "4bafd36eddbdcfe1a8884994b82a45db7c8575d165be7697fb2afef2a9a2de72",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(8).psd",
+      "sha256": "33e9dfb54c26c973d1f254f702ac4dea663eb7baf1c5ef3bf9eacda9213efce6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Plus.png",
+      "sha256": "ef70aad36fa7712cef092931c5e7560f67b578e5fb05b553bc005f65cd93d0d6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/pngwing.com.png",
+      "sha256": "28985cfd81d1a2d836b6f1d7495f2766201f58a97f1b518b65158531ef922668",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Popup_Frame01_Navy.png",
+      "sha256": "780365b5714f5f9ee9169fbcfc1c2557ef65a3fd0e7aa7d81893283236c36228",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Repeat.png",
+      "sha256": "c5a4be69221fc452df76013f51e7151d258c3438e98b63e271ae6df313534d3f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/rm398-10.png",
+      "sha256": "e77197b5e16d20df168b1b4aa1399c42c6d351b90fb46fd1a92d8ad08b7d7ce4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Rocket (Border).png",
+      "sha256": "1ea1cb93a990573afa1400e9d8ba588b3e9dfded4b0366d4d4048920fb9af017",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Rounded Rectangle - 256px.png",
+      "sha256": "a7e4c7dcb60d521564ce857db6aa10b1d55f3604b788a60bafb8c4bac307c8c2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Shield.png",
+      "sha256": "953a87cca20338063a0a8045e35070fde61655493a099c0e5f9f0ccd15fed5df",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Slider12_Handle.png",
+      "sha256": "d4bd508af895ea6f9a771893b9cc49b70eb023b60dfe91fa1795a6121fb6866e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Slider17_Fill.png",
+      "sha256": "d4a2af72c9c48f0c7afd2b73505fd4d195438945973dd843fff0702546179669",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Slider17_Frame.png",
+      "sha256": "2cdb1962a8d8526ced5747c586276b9c3243c0f4b5e83339e9c84a3d5452ae0f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/StatusBarBtn_Add_Green.png",
+      "sha256": "a349f7e34f4516746fd9f4f93419779fea63dbbe1875494a24c70ea7744fb5a7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Tap.png",
+      "sha256": "27826762aae798a3a25035980926958cc66c23b05a922f07b998a3ecd825c60a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Clouds_stratus.fbx",
+      "sha256": "ae4109cd02352cb5879bea4d1d9ed87064aaa831cb0774e2fda1862d07930356",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Cumulus.fbx",
+      "sha256": "8b7ad2e5c2cd5d0b9435efe385fc533278dacb54eca7b86b69dc8a2efa8e510e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Cumulus_Fluffy.fbx",
+      "sha256": "8a7f8ac1056cef0b5782e0b1bf1fe5c6e1a176e78286e7a0c77eb8f2c3c9efc2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Cumulus_Med.fbx",
+      "sha256": "1169a3864c92cfecf6bfa755fc60a3c50540b285035681d9330a5a3f0a9cb428",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Strato.fbx",
+      "sha256": "59a1a4c9998d16ac7996afbb369c1a54128f6beb6f59907a1954613436e04535",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Swirls.fbx",
+      "sha256": "9c911568e27eb148a4834b696239d6663e202a7039d5b14d99a1a9757d9ab9db",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Cloud_Swirls_Small.fbx",
+      "sha256": "9d4d00482587cc0387b1a37ac15cdc7bb54cdecc5e4f6cf54ea811a2dfd71c24",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_cumulonimbus.mat",
+      "sha256": "918f8e04afd6b2e5c93a6df99b9270b0013d878b1272f07e29df18028f12d5e9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_cumulus_puffy.mat",
+      "sha256": "7dba4025b315e30da064c03513b631f4f9f796478a85edbc082a4d029685ac49",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_Strato.mat",
+      "sha256": "ff4b3ea5e9cbd91f7e16a053bd593ae5581136297e936281af4f20e7dad538f7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_stratus.mat",
+      "sha256": "56f2cc1092981c187de7230cf62490888ea750769369323b780fd551f1ed8d32",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Clouds_Swirls.mat",
+      "sha256": "f7c32fb39bb3c1efaab8609f7d0614bc9f77dcb47cde64c9025eba8eb1f1a5b7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/3LE Low Poly Cloud Pack/Models/Materials/Cloud_cumulus.mat",
+      "sha256": "1da7eaf6579bd3c1fa05edc285ddea9c4e819d2b5c47f83eb1b081982d640aa5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/CloudyCrown_Midday.mat",
+      "sha256": "daa0d6fb017efad5007282f2c46ee57129d9fd50ca556860cf9abfe69da42a1f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/CloudyCrown_Evening.mat",
+      "sha256": "af769d4c5bd4e2346c792572b8c9b49089fb88093cc24cca6fad67e50ac0b88e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/CloudyCrown_Midnight.mat",
+      "sha256": "c0a342941a2a7bf749e2ccf06de047fb990c1affc2777f52357031ebb2e1ed0d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/CloudyCrown_Sunset.mat",
+      "sha256": "9d1dc636b19110e8c3298454ceb841b00001b49ee351466195c85e5d1472a9c5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/CloudyCrown_Daybreak.mat",
+      "sha256": "c68960934e1eeb17dc35109da156a06e5ab1660e97bcc80602e4f337fac76433",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Back.png",
+      "sha256": "16c748f4ea038b8a870608fb2e414ee53b4b731b55a17c6f9306af27e76a0430",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Down.png",
+      "sha256": "af9ad7dacd9af58cf1047bf2bbd62b319d65b2059e44d075a5ef56c69bb6b769",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Front.png",
+      "sha256": "8a17018ed8b0214766511bfb0826d53b94bcfd288674e8be8b60656bcfc76558",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Left.png",
+      "sha256": "5fcc03c4c8c168908c3fedfa3d0a02a0a5f51d630ffe4c85a7261ba279dee86b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Right.png",
+      "sha256": "25e478c305e46190975dee32e482576471cd51f4d10727c330b5bf1f16e5a508",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_01_Midday/Textures/CloudyCrown_Midday_Up.png",
+      "sha256": "c7173dff84743f37ede59922459b7a3c0d1740a7725c42d1b11cb38d4f60a96c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Back.png",
+      "sha256": "fcb21747fa7e35943351a6cde4f6ceb54b91997839330ce266a8862aafcd44c1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Down.png",
+      "sha256": "d8e05ac2c28bc9c0e89279bc2fd7ca3b0bb753bf4beaad302b88f3ad7efd76a5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Front.png",
+      "sha256": "4831e1fecc30047ed65027adc1dac1e7b1af250f2e800be691c0b5d725e8ad1e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Left.png",
+      "sha256": "90c351ed551b1b5ff72f22fb1138638b1ac996eaca0fb7adf036c2e3bf5a93e9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Right.png",
+      "sha256": "b77f549c27ee617a219e7a5da83e9aea3a487c432ae67775342f70538a52ff59",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_02_Evening/Textures/CloudyCrown_Evening_Up.png",
+      "sha256": "d96e72c60b69e32c4b34614487995314fe4aa9e19f90cc51eed0e99809cff26e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Back.png",
+      "sha256": "5bb53f76216cea57ee5c7dbf61f13ffa079dec3a6fc07e4247ecba5a5497873c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Down.png",
+      "sha256": "e5a3204833a30a253c661aaa5c0f31135780c21fb58cae243a653859bea3d4f4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Front.png",
+      "sha256": "c0d0ea875bcad366f3558b49d93fb1bad423924d0cb13392325ddb2241063a9b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Left.png",
+      "sha256": "4dd4bdad5eac5b82576247b4580dcb8d2fa0680c4a81ac5b35da823e60d83bde",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Right.png",
+      "sha256": "2de6314bac4ca878ac0b01d9084e6b7074192995bee0c266a87b9e2115aa1bb6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_03_Midnight/Textures/CloudyCrown_Midnight_Up.png",
+      "sha256": "a429fa1632b4164705944208a0ab5cc8931ba6a5de762e2f028473c5f00b5309",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Back.png",
+      "sha256": "d8c9cac779980d168aa2f28999017df393929a4a16b4ea837180ce17353457ff",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Down.png",
+      "sha256": "d0a89d79c2a34b020d0fcda02c41d28ebbd8fae02cc1d2216badea1a30d4adad",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Front.png",
+      "sha256": "774f45ec3208aff25d3c08f3eb16b03199f1751de68c56b8e8da458c83af24f3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Left.png",
+      "sha256": "a2b77409e18cbbc1910df8d8319e8e505c4ecb418438416073b9976f1fbeb480",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Right.png",
+      "sha256": "374dbd61d3986a240fcf20b7926a8dedf5cee565c3dbd510c439ee323fb3e080",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_04_Sunset/Textures/CloudyCrown_Sunset_Up.png",
+      "sha256": "1c376f6a6569482fce93602ba4aab351a0f6d8d34fcd6843528e7a91097c59e6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Back.png",
+      "sha256": "27d66ba619ebace9f8dad7a880ae3d480f3e22e12b063499f0597aaa449a6fa5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Down.png",
+      "sha256": "356ab77ff66c46db69603fda1376e999a8adaf1ced5ddca6758054082de89457",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Front.png",
+      "sha256": "17e04547b2d883bfc7ea722de996ff54d1be56ea1e53cfb79503dd3a4c6a3b1c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Left.png",
+      "sha256": "0f0521e0e0a699a36cf7ea6918bca3747c09ea6df30f6e9cc300a3f91278069f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Right.png",
+      "sha256": "f1551145d77a7b38b99b5a435b27d2df6213c2824532d868e7783f957e347b3e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Demo Assets/Skyboxes/CloudyCrown_05_Daybreak/Textures/CloudyCrown_Daybreak_Up.png",
+      "sha256": "ec71aac4a19b84372650f68206282a3c28bbd6dcd7a3c516abdde46d9444c0b6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Documentation/images/character-creator.png",
+      "sha256": "745a77a5dc1c7c84c2d6c615359e97f3ab5768b522fb340247be0fefb9a8ce5d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Documentation/images/menu.png",
+      "sha256": "bb1f81decea70d304ab3ba69cb8c785546ee3d99b26a8c22b280ec72cc220afd",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Documentation/images/pattern-buildings.png",
+      "sha256": "0b149634d8db34754062a98bc818e7c614a9037809503d35ffcefad081491c06",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Documentation/images/positions.png",
+      "sha256": "902f0c7486c030f8f6c066395340f7d003aeca9217c04d6b87ae113e91a55da3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/CoinCollect.mat",
+      "sha256": "781f19897f5335991223ff64311d465b0a3894693706a7c62a98bd7b1bf501f0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Double.mat",
+      "sha256": "411a073ea6a1adb32598561e6731f2795fb3c38349c8481a9a1b5822dbde51d6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Magnet.mat",
+      "sha256": "8485c2015a29d278eb34838a6417854d0fdec1fec3d3ee3edb819ee507a0cb4f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Shield.mat",
+      "sha256": "69859a59801393ef22efc0fe856593911114465f92df88fe1a70bec052c118e7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Shoe.mat",
+      "sha256": "c30c3df96993fe77983d5f4bacd62be33bc2dfd6984fa8969b532f828358b1c4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Special.mat",
+      "sha256": "6a10ed9ae2ffe4346ceef404de871108f60fc83033673485d5bec5d363278b80",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Material/TheCube_Star.mat",
+      "sha256": "3a146cc0f3a2012e6d191b3cd76143bab0f77c56e8a8c13bf06c934145558743",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/CoinCollect.png",
+      "sha256": "38926c45e178c3d3b81b51d74c46c6b944ddd21c83a95bc7d5917d21f6ebf4c6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/TheCube_Double.png",
+      "sha256": "4d0a0996f6fe424defd5ca57d42de3aa8e48e06c8800a8b2839be915e83f2e7b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/TheCube_Magnet.png",
+      "sha256": "811f9d1b07e35a050ec679a55525cb096f1c2561001a37a09c84ec19f1d5a6a4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/TheCube_Shield.png",
+      "sha256": "df7834741f2c2f453fb187c00bb7c38a0307e50d738f3c2d369be189c43e10f4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/TheCube_Shoes.png",
+      "sha256": "cf3ed861a3f3da61a979b4ca32cf27294ce8fe23e36cb710223e1c1f24775154",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/Effect_Texture/TheCube_Star.png",
+      "sha256": "6cc562321c36fcb517ca7f1efc3accaa92e35ece58fb65bd7dc04df89e67b082",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/ThunderAround/CircularLightning.mat",
+      "sha256": "7f5049d0603cc84868113846c858a6f397263ff7e6607ac073bea5a63fe70c0e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/ThunderAround/CircularLightnings.png",
+      "sha256": "9a1158d2f87e4591cad05b96e4ede5cfda7c3d3f82df76ef21e2e18625954a3f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectExplosion/Materials/SpritesheetExplosion.mat",
+      "sha256": "f8e2c9924e0112aaba47cfc16028263acfc366e87d5feb4d100194254036ea90",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectExplosion/Textures/SpritesheetExplosion.png",
+      "sha256": "74e123e437e6151d75525763678d120041071556bb944aa8af0a03048f8f19af",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-Default.mat",
+      "sha256": "0eeab71770bffa247cca745d4f40a1b9ddc8bcb4bd91aee230e96c38f4a63ce3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-Flame.mat",
+      "sha256": "a80b4628ad41990b2171cda0c1f07121a32c14cfbb5572af403549c9910efa0e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/ExplosionMini01-ShockWave.mat",
+      "sha256": "1364bf7205717678b8a7e538721cc66806f9231e1f3511b842aca651b124abec",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/FlaresColor01-Default.mat",
+      "sha256": "78c45a6b7cfe53edba88428334651f94a9dfed724fbc795e1b9f579d738dfcb9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Materials/StarExplosion.mat",
+      "sha256": "e526541c5f369e7c0d1220763fd208209bcf07b78a08ff1d40e6e0ebd5369eaf",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Textures/ExplosionMini01-Default.png",
+      "sha256": "62bf3b64645a65cdd810c85fc68daf64c15a051ad6b39bcbf0723c8d994fe59e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Textures/ExplosionMini01-Flame.png",
+      "sha256": "d6fb587a4ea035c802c5b28b243d611345b567d99229199ef4bc6df4dcf5a980",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Textures/ExplosionMini01-ShockWave.png",
+      "sha256": "931f0309a91960d3e8a3894a7efebdff2370dc379a43f75d37614b50c63490df",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Textures/FlaresColor01-Defalut.png",
+      "sha256": "62bf3b64645a65cdd810c85fc68daf64c15a051ad6b39bcbf0723c8d994fe59e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/EffectInGame/Textures/StarExplosion.png",
+      "sha256": "b4d9596b849da7eb8d234d5555c040c90d2909aa147e0b6be6d6de190252a0a0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Default.mat",
+      "sha256": "f519d5230f29cecb6c978b32c36d10437f0050b84591303f5adaba914193b7c2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Materials/FlameColor01-Flame.mat",
+      "sha256": "89a8e8ad5b8f60a711bd04792174365f202343aa67a55f8b4f70ba1512bf1910",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Textures/FlameColor01-Default.png",
+      "sha256": "62bf3b64645a65cdd810c85fc68daf64c15a051ad6b39bcbf0723c8d994fe59e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/FlameColor01/Textures/FlameColor01-Flame.png",
+      "sha256": "d6fb587a4ea035c802c5b28b243d611345b567d99229199ef4bc6df4dcf5a980",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUp.mat",
+      "sha256": "02c448e8f29fb17de78b2f3ec4e2dd25ca49f02e7bba534a422bc1c90dadb6c8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/ExternPowerUpGreen.mat",
+      "sha256": "c5e03ce2e4bfc37c6142cbaf587ae55b91c7efbc4a5d44b926c5e8820572b1a3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Materials/Shine.mat",
+      "sha256": "ad6b611f1891943dec012b43909520ccf3fc7b43276b8dadafb820552f3a1a38",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Prefabs/PowerUP.anim",
+      "sha256": "f29ba967b3c5962a2edcdd728c34441fc13d050ab625b20f2add194249e8f0b8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/PowerUp/Prefabs/PowerUpContainerGreen.controller",
+      "sha256": "5e8b2b6f6cb1303f553eac292efcff75c8baf526bcfac7ed02c489740ec0fef4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/RedFireball/Materials/FogCore.mat",
+      "sha256": "6db413cc4f18b008c1674112206cff0f17e22f8a675765c071b678d8fa42599b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/RedFireball/Textures/SmokeTileAlpha2.png",
+      "sha256": "a3f3a15c0f35597069af61f6b24fbb9559089f89f8608490c313bc20ac0e1d81",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/Flash.mat",
+      "sha256": "d3632cd3d98a94b1a5d549346359676bcc7fe094fa550344735b0e608255dfc7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/FlashBlue.mat",
+      "sha256": "409ae75b629060af68fb0ab21ad3fec27296a6304069ac6b15f58c2d1ed036e6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Materials/SparksWall.mat",
+      "sha256": "9436b1b1be1330c9cb2ba280515db9926ce9c0974b1e3a1b7d57c82f4991c987",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Models/Flash.fbx",
+      "sha256": "4006205a8cdf83ba04bd9adb2071430fe536b1f4f18a4e76e45654f4876b699a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Textures/Flash.png",
+      "sha256": "3cad20ab759d69db115704fcf10b4f80c45a137a454e9261e0450a0434c125f3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Effect/SparksWall/Textures/Spark.png",
+      "sha256": "6f23bcb626672163e660350866a31c06df0d5e793831ca80693b5dd3f3cab45d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/modelB1-1.fbx",
+      "sha256": "8e24ecc75ae33c2eca888687d15670fd19e42403b3c6b17440767bae7e9d533a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/modelB1-2.fbx",
+      "sha256": "ed011c19439e53c9be8afabce9363e9dd21b722448519a1b8684ffe238e3c059",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/modelC1-1.fbx",
+      "sha256": "1df3515399e6d00dd068fb411446eee5e2cc328b59d9aec969153a0b938bff44",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/modelC1-2.fbx",
+      "sha256": "abd2678667dc5f3cc0aef01f8e60107b98067c4e98366ded6e3422aa65dcea7f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/modelC1-3.fbx",
+      "sha256": "fc83a29dab03acc452ce2f08d01e216d234acfa252c86d23905bfcbf2491da20",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/Coin.FBX",
+      "sha256": "bd31d7676589ba756abaad40235e8e4c3a304a0b965ec5ea6c116eeae26e7459",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/CoinTexture.png",
+      "sha256": "80d43be145ffcf5a02e82d6b841d1928678d23e4beeccd31f45621f9e0f39f27",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/modelFence1-1.fbx",
+      "sha256": "81b8f7cfab22eaf74435b6c2786db82f432f8abb9b108e7bac3022253ccd7ef3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/modelFloor1-1.fbx",
+      "sha256": "0f186ec407caa9df1118e9b5d3fed9cb6c40a3ab7cd501b40b1ae91f5100f5f0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/modelRoad(1).fbx",
+      "sha256": "1e693e3dc7727a8a0146a787b3685818496c81c496da5ed1b505bae59d6e92c2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/modelRoad(2).fbx",
+      "sha256": "1e693e3dc7727a8a0146a787b3685818496c81c496da5ed1b505bae59d6e92c2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/modelRoad(3).fbx",
+      "sha256": "1e693e3dc7727a8a0146a787b3685818496c81c496da5ed1b505bae59d6e92c2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Golden_Wing.fbx",
+      "sha256": "c91914bc68dd1b1697133b99d9a899b4716a36909e34745cb627b0feab50e36c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Guitar.fbx",
+      "sha256": "11a1af73b37c7b95cfcfdc7efcb98d1f7d022c39ffc0127c65748b16708a6ae6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBIKE.FBX",
+      "sha256": "5b6bd09bfcbf65b8d2b2364a33a69c2955601efbe698cff973aef74ff7063e8d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD1.FBX",
+      "sha256": "6fd7271e0e54a832eb37f8e2aa80f659d4aa209f838960ff531245035e735889",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD2.FBX",
+      "sha256": "d2107ceb680baba0596353deb54d7f430a8a8b554693e430eae444416185a9f6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD3.FBX",
+      "sha256": "b015041b660a2cbff5de6f883f0feaa5cfcab1f0ea25e98059f8f89e90419c14",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD4.FBX",
+      "sha256": "da8d7f956bf09bd8216bba3d2a129aeddaac854fc84c8cb42ebd658e3dbcf6f3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/HOVERBOARD5.FBX",
+      "sha256": "c434eab301d05efc10eb9fbe735ae820ef4f3dcf00ea1444ede25d8413b3aa4e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/JETPACK.FBX",
+      "sha256": "2eebfd8608ff3729f410f5d91da351345c60961d75bbd6c1f80d9abb89f76a1e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/MAGNET.FBX",
+      "sha256": "755e990c015dcabe1a208385f814ff69719cf86b184a888b749d301d7e5c039c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Pink_Car_New.fbx",
+      "sha256": "68b19d12c8fe5a3b28f8591af6b5d161a5ce40c67a14db611eee2a11434d7f45",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Rabbit.fbx",
+      "sha256": "b4ee01f79341cce78789a98b4eed2c651e2a52724200402744eba4792b805b69",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Red_Car_New.fbx",
+      "sha256": "fd86c3069985a2c8dd60235cf648c9fd56657639cbde523059a9973faeebd419",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/CoinAnimation.anim",
+      "sha256": "eba402d4f7691b8133c79291aeae79abdf00a49fd65b70602e3e55ba5bddc305",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Gravestone02.fbx",
+      "sha256": "0023ccc71c635e571d3d11e22c8c00780271400026f1b66edb9f7d4dd5cc858a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBoard.fbx",
+      "sha256": "367a5a2a6fea9ea29e626a192d4c07c113c150663c6fb9aa702ab00947798b74",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBoardUp.fbx",
+      "sha256": "84eedff3151059c6c9db11727871ac6206fb50e20462b23a503e38f4a9cc5d7e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBoardUp2.fbx",
+      "sha256": "8cf2df126a9789cd0bb2e50a636804bfb0324b46929f6d52be18a6f280edbb15",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBridge(2).fbx",
+      "sha256": "a1618339096fe5349491c9c6a3fd4326dad52accf82b70e3345cc03e263fa217",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBridge.fbx",
+      "sha256": "331ec29152b70b36878d0c31cd17f8ae49b28f344c20ebfecb6041ee095a985e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBus(2).fbx",
+      "sha256": "92fedddac103669101821450402371c281a5aed7cb4473ced18db45caaf1b469",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelBus.fbx",
+      "sha256": "87b27e9537abf6221689a89c54771d0e784f1074f1ed7299fc12acd47356bd75",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelCar(2).fbx",
+      "sha256": "f67b1317bee18f3a50a6eace91452a7502509e74df175ef45908ead5aa66feb3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelCar.fbx",
+      "sha256": "4ae15016fb69131ffec6bd5451e7717800df0192164b11bcf5728e098c142bd4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelGave.fbx",
+      "sha256": "e4bb8bd3e936e2615ef8860df63f9b42fbb885b41d6ea91471ff89c575e4b276",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelStone.fbx",
+      "sha256": "3e052fce043cedd51b8c4dbf397a8f0de8e6f6407ea923679fae577956b245ae",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelStone2.fbx",
+      "sha256": "2d154f22d41b749aee97393302a189d68e518cc3f49e8ff2073573124f5284d5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/modelTheCube.fbx",
+      "sha256": "1cce453f646dd8fe1f41f3a9a0062309b027f4359134619872c45664e91a285a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/RotateAnimation.anim",
+      "sha256": "d3648f61170f019fbc95915ffda94e9bf766f6f16512d358b8df523d5bad675d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnel(2).fbx",
+      "sha256": "364dcc53ad359611bf7a44cf8b9405538af5cd906399fbf1607e274ab58f7a69",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnel.fbx",
+      "sha256": "542f1a47814809dc88c5b036c1a45b33c36cf6598db0fe3b27da727e4cfa8ea7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnelL(2).fbx",
+      "sha256": "3d78f14e247a28314b7bc4301b754d7653b5ac5e069b6a1f1393a9086111669d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnelL.fbx",
+      "sha256": "e94df20f6fbee48eac1241be23402329b9ed94064e6e906478292d4c2324d508",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnelR(2).fbx",
+      "sha256": "f5c840ac39a52dbe42674a60ad3144c34ba23dc351947c78e427695c87705d31",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/modelTunnelR.fbx",
+      "sha256": "b6a7c2071ce06972acce47af64d0191a49408c606d623f49d9fbe1368aba741e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Jump.mat",
+      "sha256": "e8ef1aed88ab22965087bde0ad77c71b9f982e84a2df67b534ea18b28583f2f9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Magnet.mat",
+      "sha256": "d4a364e07ceafa4d1838e0b1539e47c8cefdd72b88d8f798d4502d9ffc091ecb",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Multiply.mat",
+      "sha256": "fef96dddbcdcdf8908878609fd050c56af4bb9d46398fda5ed0b4745a60536d4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_Run.mat",
+      "sha256": "08e4da3268f54b91a02d991088602debed0342c4ef40fa14ccd86563b0440d74",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/TheCube_shield.mat",
+      "sha256": "99a55e98a745acb590d4e69cfd8741cb4943ba63e68f7333dbc050fc1b5248bf",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Tx_Tunnel(2).png",
+      "sha256": "fbc4f151febc502ff1f9d25d172d208bc53744a9192b06e88e8c14dd29c7c8cd",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Tx_Tunnel.png",
+      "sha256": "60a69d06692a0b0a5b9a6dbdc52dcb1d8facd7d5df90a30af184ed72b3789c1b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Tx_TunnelRL01(2).png",
+      "sha256": "229b751be93feebbebe5cd15e7ce34cf7ab43e67bbdcedeeeb165811d697e995",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Tx_TunnelRL01.png",
+      "sha256": "486ff91d4bf5276c2e535df51b2fba48f20bc1132047078f721a823050f8d169",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Tx_TunnelRL02.png",
+      "sha256": "df8be7fba5c8c4e63a57fa2dee48cf907732ab61f195dd2fd5f9af46a8526146",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Zomebie/Zombie_01_TEX.png",
+      "sha256": "002eee2f984224f39257b8b5e4ae257cc737a9c962e5c0ecac31e0a52d19c6dc",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Zomebie/Zomebie_01_motion.fbx",
+      "sha256": "fde6dc7a4bc58c393b083952c53ef1c294cd11f953c92634fe9c715a209fd016",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+      "sha256": "7251edc7470f66932bde3c6fe5aaa33aee96ea47fa7663b941ae9ab488b5a2a7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+      "sha256": "ad0db50db31407b2b1229a645a4ea8e33bba56d7a411f973691e040d85da242a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+      "sha256": "3a63cebb46faede657048877b0d98a099b3c3c037cdf2d8c62cdb2922298d47a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+      "sha256": "dd24970e74cc4378d54df73ae65fee1e639781b0bbf001d8cb00b33c549af6a5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxExtra.FBX",
+      "sha256": "e6a94ee9487ac50c337a6ee8b809939c34b822d42d520638f2ff6ca57c7e6b69",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFallA.FBX",
+      "sha256": "201762c6450ddd15f7c47e2a85209358cb679d26ca0ab0cae98fb9d71dfe2b1c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFallB.FBX",
+      "sha256": "3899be2cf1e0b78af6175228cef6bbf8b6bf7627f9a3e2d2de954011f47fcf47",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFallC.FBX",
+      "sha256": "d6af567333b6080951a5835412dbbd96fb36fd16d1a76fe70a54c0a5b9b6410f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "sha256": "590f11e29f646151f89911bcd5c8ff6a54191f91657903346795a453989c6130",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxIdle.FBX",
+      "sha256": "b19535f9212980a0465078ac6930e8885180868ad6385d92f7c9118dc1e9cc5a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+      "sha256": "3d6664b8aeea8c06018b6d1590a2a1309bfb535b4a07d68793c7ca9a3f2a771f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX",
+      "sha256": "54aadcb16da9dc5649b18962b1752f7bd2e630148beb62530edf591d8331f5c8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceArrest.FBX",
+      "sha256": "8539ca81ffe6e62ae68a2a93c4ca1ff9c512b9f93b683ccd3b6d61970d5e327f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceIdle.FBX",
+      "sha256": "c220705bb3ff4e890e182e16c2c5c9e773527c0f702961d4d1c8f88680c2e7b4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceJump.FBX",
+      "sha256": "2c7589e699092159de401f6a522f5f6a74d14d378c8852166d0ab8724355eea5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceRun.FBX",
+      "sha256": "b2d15a660fc52ab6ff1357cd5725d626979f05b455bc11196f772c4109d757f4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceStartRunning.FBX",
+      "sha256": "8b311adb4eec7468e60c268a8ec52a16d39986fd88b146156462ffd1ae239170",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,body texture.mat",
+      "sha256": "8812be05ffcd83c8a3280037b0279ef6dd411767bd6a2d098569385c56b6e52b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,eye.mat",
+      "sha256": "58882791704a0b6ce7695ef9560c6f26317d01d355ca7b8c2fed446ce5587af3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/Materials/Max,Head, texture.mat",
+      "sha256": "4bc0105b48b2ab940cff6c457d58615d78a71084d729d0ab1d94540de7ffd437",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/02 - Default.mat",
+      "sha256": "87dc814f7842e754549ad224f991f3131688d507d217f907c2ffd3fe84df1e6a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/grap.mat",
+      "sha256": "eb25534df9112ed3dee6ea174d06abd5cb56a356651ae3acae9ee464c26ac830",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/No Name.mat",
+      "sha256": "7409de5322806c7c552e22dea2b555898ffc6a8691cd526a77356e30f64417cb",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/Police texture new,all.mat",
+      "sha256": "13d191896efbb257cdb3023eee89844870734dd00a60f01296ebf71dcf1c4cfd",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/Materials/radiophone texture.mat",
+      "sha256": "a34c9d5c3f7b47dc6da38eff94c278b44e54280a353ac417ee1ae322e90386e2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 1.mat",
+      "sha256": "d14c1b5a0b6f295b84729476b7f362ea8207c75ec25d27dd7dfadb0564f1e5fb",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 2.mat",
+      "sha256": "099832d6f804fa6f5c465a0ca19c24ac5a2a955e3f90d38493f26af04f1cb0f0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 3.mat",
+      "sha256": "32d24dd507ed668d64436af62459674e1130ef6823c7f42bdb8bb049668ec4ce",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 4.mat",
+      "sha256": "328647559a04184803e439cf59641070c50f1582a74d6a0a4f25d92146b912df",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 5.mat",
+      "sha256": "c873ac4c942b82f0c6c0c5193e3b48887edecba2f6a6374b1b873b0b6353f8c3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001 6.mat",
+      "sha256": "5c30933192fdc8521faa19a30e6c32631cbf7eac36b46dd1a917eb4512c5eaad",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-2.mat",
+      "sha256": "ab2155d8df312f639c6f7fe9c55296130bf4c1e892845eb9e5a139c81e44e6fd",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-3.mat",
+      "sha256": "b8d00556c1ad82b650562e6a9bead18c33b509e98dbc6038e5ed062b1c8a6304",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-4.mat",
+      "sha256": "0e7cc32d5b3f3b6b7d5c6ccef7271b9aba01f826c13164d7a68639eaaef79547",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-5.mat",
+      "sha256": "5ac2c3bc657e9f81873bebe8f531d2d369b1b3fe6c547afb0852861402cc4d66",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelB001-6.mat",
+      "sha256": "f3e06393864acae42c50705e32121f810398342f348dd6a0269c5f4ae28c71d5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-1.mat",
+      "sha256": "12194dddb2594cffd14becd426f96ca64429215b69d63066df9e8d4f54ac7a5f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-2.mat",
+      "sha256": "5d84bee89519c7d97e0eba1c6edd8996a721f9639907478ae4a43b5491f5415e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Materials/Tx_modelC1-3.mat",
+      "sha256": "b9a24f029b4908786eb11ba1e2f7392765abf3a9e912d6b7aa1511f096a143ce",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001-2.png",
+      "sha256": "dfa8b9bd1cb521e4d0cd832bd3ad0ac3d7c216c5b8a2db7a311349836c255aad",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001-3.png",
+      "sha256": "7d97467972deb8f91906f599e223f00e483d8e477c925b5b29ce0244f9e6297f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001-4.png",
+      "sha256": "0c40525df16a596f6f8809e91758b1eb30e128e913dd1ec52dd2bdbeb8312ad2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001-5.png",
+      "sha256": "011efde08a30f93cd9187402b2065f9dea6f3714444a97e901322e5cfacd8545",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001-6.png",
+      "sha256": "187085d13f6a3b4d5a06eeef39edd751a76639b90e8764dbcf716b62ab946497",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Building/Texture/Tx_modelB001.png",
+      "sha256": "074abbc8f4e1c5ee40968c6199b0f13db2006ef788256a67943d9c084769b0ed",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/Materials/Coin-Coin Rockect.mat",
+      "sha256": "d951d7e30713e495dfeee21e6a2cb769868662398b936d4bc21ad2f03b35e8c5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Coin/Materials/Coin-Coin.mat",
+      "sha256": "1d42678c8b93e00bd56a6ca68fedc67452b779b28e82d4cea8c121de55f9c794",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Material_modelFloor1-1.mat",
+      "sha256": "3f6b8e128e12827ef66ef4f3c5129b38047c890f97fd32ee2b9a519b0747092c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (1).mat",
+      "sha256": "074b334737d4fab3b957c940f189fd71c57fa2b7c3bb4a5270cffb59e64edcc5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (2).mat",
+      "sha256": "5371b0c567b8d133beec89acc53028ab7ef02f2f2ec6d3a4873bbdced591aa82",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road (3).mat",
+      "sha256": "677166ccf6a6b05058e979de53316c5dd648334efd3b499db4f9f2a5f6d4d14e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Road Special.mat",
+      "sha256": "20a22eaa36243b0ecb0ba8bdae0fb16a62a5f5222671503b528dfc6a59f6c435",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Tx_modelFence1-1.mat",
+      "sha256": "c7a32b5b6ee5d984d84d2307f17169e40f9b149c494572f98ec8a7334f4a28e2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Materials/Tx_modelFloor1-1.mat",
+      "sha256": "f4ace15ce1276129b63ee869277e97baef31aeb66f42acf30404e751bddd3d81",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Texture/Road Low Poly (1).png",
+      "sha256": "9bb5863d0a93fccff734b84331179538086b9a32150b43be11cd80abfe3ec8f0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Texture/Road(1).png",
+      "sha256": "0861ebf7d5147b901790284b1749fbfb113b5ec71c3f72745dd94c9087713487",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Texture/Road(2).png",
+      "sha256": "121e2b18cb73c769f2c296b27fa28b0feb65ce247942f4497ddae43093229f3a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Texture/Road(3).psd",
+      "sha256": "d6a6fc9d17a9a741f0e061f8e246806eb760e8309546df371d95d3ae88e86f9d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Floor/Texture/RoadSpecial.png",
+      "sha256": "c79d588a493bf9e5f0979e26ab17010f9aa16b832206008aaa2ced650e47bc8c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/GlowItemsWhite.mat",
+      "sha256": "9f3a450815bbf3c16d9f276afc7fa8a94c196bb5e11479ac35213ad336fa103b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Golden_Wing.mat",
+      "sha256": "9671518425477c6a14c55b10124a1c6528977d2e118a4a2ce5e5bdb49dd16b95",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Guitar.mat",
+      "sha256": "62a53d7105e847def9e13dc7363c7335d018667ccf40715efd788a8c67ea2035",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard1.mat",
+      "sha256": "079376e158574f252127587160719857b45839ae137155a57e181ff5bfb9d8aa",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard2.mat",
+      "sha256": "6c7683ce5d958d1150966513861bc056247aba403f3cf1fc377128910bf089e5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard3.mat",
+      "sha256": "f621633a4d038b65b414badc9d97403967e1efd948846eeffb27db468fecf1da",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard4.mat",
+      "sha256": "649f1c68095d182aa0df5613b20d54cf006549c6fe77f0c82a2fec37ed0c24cf",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/HoverBoard5.mat",
+      "sha256": "aab89c56b22abfcf310329e665cd48ca5ed175bf0e57d08d635e899ef6975986",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemHoverbike.mat",
+      "sha256": "d1e853caff2bc6b0f2173382b08a25c0a320b05f306d4e420d6bf06541bf849e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemJetpack.mat",
+      "sha256": "ca0c5c38642d7ce1df42d33dba64de2423f77a2077d90fd846e868f7f3b909ae",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/ItemMagnet.mat",
+      "sha256": "e5a45db09075dcc06ec53f81a853c21a542ac14c423175b5674ecd136e10c9b1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Pink_Car_New.mat",
+      "sha256": "491a0bd20716dd0af805c669a09762e043784d56a3bee1fc054e0a8c18af6ec7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Rabbit.mat",
+      "sha256": "bfecc2d1f56e29f73d97a6c281dce3cf9fecb8e5db38cb5cd82a1a8900bcb0dc",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Materials/Red_Car_New.mat",
+      "sha256": "ec5063f38dd469286883e5b28cb302b833533a4e9e96fb1ccc38d930fac575b4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/GlowItems.png",
+      "sha256": "770197b67aad80bcd0de309e1a79402094d5d401181cc035c88e2a550d2ace47",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/Golden_Wing.png",
+      "sha256": "ab6123f881337345a80a32b9fa0a7a90cc2a22e332d6947528c301aa47ce894c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/Guitar.png",
+      "sha256": "01f2d30f6f92b7dddd16107fcc319465e04305215d616fc7cc3bf36311a80534",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/HoverBoard1.png",
+      "sha256": "3f2116846c8d3c14fb00da38349cbdfd47fba3d37993d839fb4385bcebb50f77",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/HoverBoard2.png",
+      "sha256": "8ab4c86eec20b8fae96a04f1c4b3b0cea1e81f1cef1676439b1e42ea8513e6f8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/HoverBoard3.png",
+      "sha256": "2eb930f50eb6d9c3b0b7835c0bf675cc822a520b033ab603df65b9eaeceeb4be",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/HoverBoard4.png",
+      "sha256": "44744656615afe95b809e1be83d80019ed7d56681da1d84b7151e490a9db6ab8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/HoverBoard5.png",
+      "sha256": "20bbebafe16613c5f3725caf641636d3317f210cbb8df2fbbf024f9293ab0870",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/ItemHoverbike.png",
+      "sha256": "ab1e89e162d20d81add3a4b1af377d022c1a2c624b7bfc657153d04cabcb1e0a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/Pink_Car_New.png",
+      "sha256": "32feb72f87cbeb67f0832ef69e3f2892d9dbe69fa77954fc9c5988b1efa95121",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/Rabbit.png",
+      "sha256": "db2a9d700248288fc57d5f2a7c5724df3d95e1717c2525d8bd8e350b46c6557b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/ItemEquip/Textures/Red_Car_New.png",
+      "sha256": "e33522f60d2b5f83bcf26cb352b276da21d130dde918802883acc610c026ca7c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Board.mat",
+      "sha256": "dfbd8e07e4c64fd0799b846783672300cc59422a1dd399cb29316c5ace183af9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gave 2.mat",
+      "sha256": "3fb5f77284244329557531b169950063ee680d68b4158bee0abf49f820e409e6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gave.mat",
+      "sha256": "ff0becd0ec66c4bdd2c13eb93596c74080ead86fdf28a322c85b36f46b4ff720",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex 1.mat",
+      "sha256": "29fb30974b51c6ecf9e6c40eabf05a4cbc8e07c3c452f1fdefd5aa02892a7bb1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Gravestone02_Tex.mat",
+      "sha256": "fd1e0b5072d19b2c477a5bd1ed54477da9b098c7a3447a0614134c5aa7d6667e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Board.mat",
+      "sha256": "20a19bd7166c7233858d9bc09fbd5dc1ffcbb1c9c843acbed77486fe8dc03999",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_BoardUp.mat",
+      "sha256": "875d4c5949c1f543bf4a2c91dadffd180e55bacb4cd4eb47b5518d6c9a7ec6c1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_BoardUp2.mat",
+      "sha256": "ac1b87855a1b4315cb4184307eefe30e42119998627c43a252486bc058f060a4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Bridge(2).mat",
+      "sha256": "30997548aaeca7a8395cef84c2a018ae31548fa93cc632a0eec5e68aec3ddea9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Bridge.mat",
+      "sha256": "2f2d9bf0d64bd729cc2ee8410713ab53c9cd9c23ed1893ced09c71ad4c97761e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Buss(2).mat",
+      "sha256": "b00d01e33c170651fd8642b162cc9147d3ce394835bc066aeb1f4eb1a7fee542",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Buss.mat",
+      "sha256": "30544a79cd7512498b6c862b87961c74065a4abfa42e8aff64137b9b0931a30f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Car(2).mat",
+      "sha256": "8e672781d561d30c6739a6433804be194b182055b4e8789e2bd1b048d951e70c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Car.mat",
+      "sha256": "9bc38ebaa4d6a1500860d5db6ce91e61d7ef61cd7a405256d4bde6a693afe0f6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Stone.mat",
+      "sha256": "0ad5c3a3d8f351811cba17258fc2048961f81b9ed61dcd01d6d7decc8d94d3a3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_Stone2.mat",
+      "sha256": "4d3c158786e5fa4d95c22fdee83046802518b9d0ce58f65cc21780c8ab2695c1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/Materials/Tx_TheCube.mat",
+      "sha256": "1d3e5e6201f387e91ba0f3d82e31c0bf1e0f955fee3c05b493d3f377718f606f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Board.png",
+      "sha256": "f91ae7e99a1259d4bd257a5741245b6a98849a4503d1ad02767364cc5414a1da",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Board2.png",
+      "sha256": "66bce57f27513dfff138da9459090c7804c2ee1188adc6a0c27259506e51984d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_BoardUp.png",
+      "sha256": "ca3e1454ca5caef337ee75b964991f321c82077a70785da3e3baf5d9ae4574a4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_BoardUp2.png",
+      "sha256": "cf6ee2de75d389c5a76a6762fad5dcbe35a3e4f9e36505347522892b1e4806de",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Bridge(2).png",
+      "sha256": "2cabeedbfbb36098b806120f2e7c45b2874a345ac8673a28df1e1a4e5ea5d727",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Bridge.png",
+      "sha256": "7de3fa8e474c74fc2ff843565d6a7dc888066b37806a2cef1782d1d0f5040a1a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Buss(2).png",
+      "sha256": "a1db0dd5bf9c64d44c9b921e13ea4b4aefa5901926f0dc376f93fd3506073bd3",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Buss.png",
+      "sha256": "61a3c07d12958c2d12fcbe11645674dd93ee18a80327f08698b7f68cbbe1a09b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Car(2).png",
+      "sha256": "2143581454526bab60d0c310fdde82804c34b9c8dfd750476443c000f9695511",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Car.png",
+      "sha256": "6e721f84a07424e28912c59024366d19deea9281ab3813cbd09bdf6765a4a8c4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Fog.png",
+      "sha256": "db54417d3a7f1c30eaf97e73610ec006d90f6b6df964678189a62ff0664d50d2",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Stone.png",
+      "sha256": "19bc11a7600c6eac818b895534033c130da038f07ac99aeb80eecda086d11be1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_Stone2.png",
+      "sha256": "7623fbf3ad6b86d7d898f3e29c7b1f3c956cce6f44add915ecec89c3b37198b1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_TheCube1.png",
+      "sha256": "e50997b91bc4d8c559aba731dae37d224be6e251d243c620bacdb7c234d18b8c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_TheCube2.png",
+      "sha256": "b4e673630b6326bdcdc54461b79850ffae3ab883bd63e6d46efaa3da90b75b32",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_TheCube3.png",
+      "sha256": "5e25167c8f7346c2f50b893a072b85bf7763dd8ee97d76c23ed78d00ef8faf55",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_TheCube4.png",
+      "sha256": "19dfd3d94487234d68bf36911eb9dd3ab05bce60c71fd8c505a6ca05dfe51f15",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Obstacle/texture/Tx_TheCube5.png",
+      "sha256": "b6ab718e5636fb26a038ba3da76b295d71c3261b8072fe8ae6af197f9bb5aa2c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player01/Player01.fbx",
+      "sha256": "e02a6990ec98c1063aa4d7d5cfb4ca84d668ecaece4550338bd00d2528b79ef8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player02/Player02.fbx",
+      "sha256": "2641cae3676028cde2a8b40a7cc38b78a40be9dd94e7ca06e1d4143e90a1d72f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Player03.fbx",
+      "sha256": "0bf157fb71f5b09be950ad454ec015ae43fa37a2a2ca29ec2f75240d24581797",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Player04.fbx",
+      "sha256": "48b6d8157506b90034bb17e659a56bd6a8e8186c7c479e5321be55f611685475",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Player05.fbx",
+      "sha256": "0b508a45414a68c33956ff4be07e242f71bb11db240c399c7a25a5e53b94c98f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Player06.fbx",
+      "sha256": "041fd9c5b1f6df4ebe07a36bba1826aa8013b5c8fd2dbd86c9cc8d5b5cb2cf39",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Player07.fbx",
+      "sha256": "48c84899bfea23bdaad4679f204bca87a4a997a1cf1de9939e31a044c74f8e9a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Player08.fbx",
+      "sha256": "7e38a831af5deda82451c2b94f967d7366c8c0d6b8ea5e2493a3c853c982c6ff",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player01/Materials/Cos_F01_TEX.mat",
+      "sha256": "36ba7fedab699b962aac546cb172ab377252f0ebe3c254649dfd28da82bcec07",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player01/Materials/Player01_Tex.mat",
+      "sha256": "f991b85f9014215e40657d4132da62a7407e4f17ed7b4fa8401261c50eebca38",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player02/Materials/CG_M_01.mat",
+      "sha256": "1c815b719e97a6b8ea5bd0b70454b414888e3d050946d5201a6024c84b0c3688",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player02/Materials/Player02_Tex.mat",
+      "sha256": "c8ee0213679f916b6a5c860e450df89634a0d491d5d5367f7b18e7dfb219db43",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Cos_F01_TEX.mat",
+      "sha256": "208f2d96492329004c4816e7e52724dc48188fb2298dbc24b36edbc475b450e7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Cos_f02_TEX.mat",
+      "sha256": "443e192c76c8ad2f1bfedf9d5a0bc2e736230b0a6b1690a308f6d43ea74d2f13",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player03/Materials/Player03_Tex.mat",
+      "sha256": "cc40e5f8c2184465f7330d56713a584ca22abcf14646b61a5e88964e5d7c2426",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Cos_F01_TEX.mat",
+      "sha256": "feedc032eb20cc69694d7d2bd6752e65a1c4c74b64577cc07247c42548dbe549",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Male_Mainchar_02.mat",
+      "sha256": "2de243e4b947465a5ff2dbe5047273384835d68607774477b126cc8f752fde70",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player04/Materials/Player04_Tex.mat",
+      "sha256": "65390a410518e4009dccf5284662afba540e1d0fe8be6afe153d89697ab06e63",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Cos_F01_TEX.mat",
+      "sha256": "af543c7696e970ff56acae62391274850a5aa3bfe7349fe1476dd7532713cd8a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Cute_F01.mat",
+      "sha256": "7550156a62759bdd8212aa67433989215f6fea41c56f2aec7a1279a9b2a75f77",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player05/Materials/Player05_Tex.mat",
+      "sha256": "6718aeceffd9f96f3880a33a0b231c5dc763ae7f4e17fdb7bca796d7c53d86ce",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Cos_F01_TEX.mat",
+      "sha256": "dd7ec5c76bc0dd8b9f3f2c0d8c0baa0540e07c4b75885231431ae9c3d04a7f27",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03.mat",
+      "sha256": "2f32318be82bb975b386b3355eed4822f3ccdd20f7d382786650affb920af85c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03_import_Default_Material.mat",
+      "sha256": "3000bd82dca42648539f1847724d8d5a30bec2466f7a34e8ac78743be1e87b18",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Male_Mainchar_03_import_lambert1.mat",
+      "sha256": "57aeb6bc31581a2e31afb1a54abc535c9ba9d7f1cc7cf4869fe46b84abd37221",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player06/Materials/Player06_Tex.mat",
+      "sha256": "dd38ad962a651639f2bfc8ac761c053f56d2b8187cc6fc1f53f7d3721679c5a8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Cos_F01_TEX.mat",
+      "sha256": "01764a58996da007c8d24c0dfb1905ea5fb57bf4233974b57d6d29846a4d7aa1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Nerd_F01.mat",
+      "sha256": "61cea8c4fc7dacc3c1ea08f15cc34ebd0529d89f7ccd803b0fe7f2ad413c731a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player07/Materials/Player07_Tex.mat",
+      "sha256": "b3ee7c62aca83959b26d62acb58fcc7eac29168190c2e9aedf36e48be2d1b49b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/Cos_F01_TEX.mat",
+      "sha256": "89be0c049e8d45f1962b9d87c16f84f80c68460a9a8e4978e3581849eeacd68c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/Player08_Tex.mat",
+      "sha256": "ab12470836d4e6f322a171db47afe4f1f72c45444a8f315c5ce200adf8c39fb4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Player/Player08/Materials/StudentBoy01_TEX.mat",
+      "sha256": "59e405d101bd1231f94331342f85682c61d1370f689170d5f733a3470f9144e6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_TunnelRL01.mat",
+      "sha256": "fd58505f3b04adb6bc55dcbe80bb424f4788b3a120903cdb164ac203cca50340",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_1(2).mat",
+      "sha256": "0271d27333ec647c540d225030c294b232893bc0b1cbe2cd61ca355690d89ed1",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_1.mat",
+      "sha256": "06b766ba55354c03d3b9d88d36a3499909b88c537cec1f80f59a73d412ccae78",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_2(2).mat",
+      "sha256": "685007351ec76c34862f93d901f1ab647c94984071c557232dc974ccc3a21f16",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_2.mat",
+      "sha256": "0e57e3bf81fd0481b1830dbb2896966fbb9da242c39132110059536380d92e4e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_Long(2).mat",
+      "sha256": "f3b283ec581184453e908926942dcea4723caaa43e8a454e7ebfbb45a550ebd0",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnel_Long.mat",
+      "sha256": "811d50c4ece73c5797a1f26130b46de00f0f231f2138ac5ceb364e3bf916138c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunner.mat",
+      "sha256": "b14762285cbe71fe9a1255e40f3f87edb97e9cc5ab6e6625e580045d5184d7e6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Tunnel/Materials/Tx_tunnerlog.mat",
+      "sha256": "735132b9436c1d46ab34516a84fe6299b55453e40ba6af0b9a730bdf9fb31781",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Zomebie/Materials/Zombie1.mat",
+      "sha256": "847900ded8c2a8a151d9a2b03247a2f381b2588bf03a5dfea8aaa55e804e161c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/Alert.png",
+      "sha256": "a2d1a822038728071580df134c49523e76bd4c6217f2fe946217748097f6bd70",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3barrier.png",
+      "sha256": "082f94946cbdde1746d4903f5ba780945781652006475c64ed5f24abb4792577",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3bridge.png",
+      "sha256": "4028e549055a62ed9665abcb42333262fc45effc15457d5483bec5e57c802258",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3building.png",
+      "sha256": "a26c47a0d669bac938fc5fb0ed9de12a4cca5e104b5a3be632278e4a404d64f9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3bus.png",
+      "sha256": "211b112158aeced45336fb14d625cc5e503578780f08fbb5c6b1634748f05245",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3busUP.png",
+      "sha256": "822126ceed8b59e0a3899496a1687ce4f974c7c94852ae0d3d96244a3a74104e",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3car.png",
+      "sha256": "273bc29068420b3ac7f272971bfddb7ebde2c0506410eaf25db89e5f878f3c16",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3coin.png",
+      "sha256": "0aec61ecb86233d848d91f9d65db1e51358f4bc7b41f0a68275e7398d12fd5c9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3DoubleJump.png",
+      "sha256": "32fc93b886602194fea22b08b1a8b1319a125ff06e4d8da2058d665ce14b53c8",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3growth.png",
+      "sha256": "bfc674915801c37e4338dba3682af94c07a0d91a9164d81bfa856a590881bf9f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3Icon.png",
+      "sha256": "cbfe392692612fd233a99880390b2d76ba680e985cb188ceb57d859ad57bd27b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3InvicibilityPowerup.png",
+      "sha256": "72c0af0f4187eba394caad049715d3fbada82e84a3068d43e50b541de27a96a6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3ItemBonus.png",
+      "sha256": "4642c3c26a6c368d2d6cff3a518669381285c97a635e5097647c7d80a6768399",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3kindpng_3952113.png",
+      "sha256": "eab5537097934c9137b3e07cf3866576748313be9d8540f70c1206cc8149788b",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3LOGO3Dengine.png",
+      "sha256": "9093c9312646e96ec7d0159c2725424f482773f7100cdc4b75aa0cd42eaea363",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3magnet.png",
+      "sha256": "85b20db7117c11416950f78e2a46f4c7f86b95f56621d58401d65601fa0ecd8f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3MagnetPowerup.png",
+      "sha256": "356832e675ecca7864a6204b958ec70ea4f227cda29925e9eda0d350f3a5b1d9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3Multiplierpowerup.png",
+      "sha256": "8c48246d1ef5b802772dfba514bf992abc70d429cf49d6e8aea2ddb92793c1b9",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3roll.png",
+      "sha256": "238628791da160ee4f91095c70ff28baf2b67a33b01b8b282f083c16105a5b3a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3Seek.png",
+      "sha256": "4a787de905af86630ca52467defc7a773897964b1f648d598badddcae40bbf4a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3Shield.png",
+      "sha256": "56d3842299e43c4cd9aa041677debfce1e9f115d6ec0d140025ffcef14093ef6",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3sprint.png",
+      "sha256": "f6b35d4a060fa17c96b2c72b2ca612d2c6ecde0df625a67a243acfd22686af95",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3tour-bus.png",
+      "sha256": "d02f3ca89bea7250b1089f01334739c36d74c0d67457c5ac8e97c0deabd33e05",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/D3tunnel.png",
+      "sha256": "1a22242ee0907b7b7dd4f794aefc40457e518db66c5e07084358516f3dc41e4a",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Resources/Img/Promo2.png",
+      "sha256": "6ec89cd299388ca52f563e54d7db9c68c0d1f8011755d338e1e198a3f7a61763",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/GameSceneinfintyRunner/LightingData.asset",
+      "sha256": "6b37620a0d47a1ddd9aa5be76d2724a940afee8e2a0fa48dc4e379aa5eee4ced",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoInfinityRunner/TitleInfintyRunner/LightingData.asset",
+      "sha256": "240c3a97649ec891c98517b2e87cab5b6c2ddbe03a7ebf58da7fc233e10fc530",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/GameSceneNoEnemy/LightingData.asset",
+      "sha256": "e4773bdb8e1c2408d6aa2fa2500d08c2d936d201d688432e686d45c5611d233c",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoNoEnemy/TitleInfintyRunner/LightingData.asset",
+      "sha256": "240c3a97649ec891c98517b2e87cab5b6c2ddbe03a7ebf58da7fc233e10fc530",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant1/LightingData.asset",
+      "sha256": "8bee96bce8d13a35fbc84a00795b93596ab1fe038bc1656882d926b756a6ce56",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant2/LightingData.asset",
+      "sha256": "5f8db6a1b8367f84bd76eecc9c44bce6f9e01f509ae737a1a0b8c7ff2f2844b4",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/GamePlayCurvedVariant3/LightingData.asset",
+      "sha256": "8d1636a680ddd60f8b551bdaf34c3ec3a8e73e6d6c7fd9cc87d47906211ea0b7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/SceneGame/DemoRunnerLevelSystem/TitleScene/LightingData.asset",
+      "sha256": "bab47a7f950a9e61729dd70ab8555b4a2edc303deb14a8499c82e7592fd11572",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Barrier.png",
+      "sha256": "767c12ecc585e95c7263a565fd20479910e13b9cd36b3425d016ec1b225a6484",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/BoardUp.png",
+      "sha256": "e87d63a2faaacee45cc8481b00f2846146fbd4cb68663628aed7de8c533ae81d",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Bridge.png",
+      "sha256": "f85e87a4437937a3c0d08dd3165dd7d42203a085732cb29450b1ed73570b2abe",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Building.png",
+      "sha256": "4f0026fd57ce1810fa4dd5b032cde9f276f609e659a5b996b2748da8d70b9280",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Bus.png",
+      "sha256": "12e75fc0ee6f1e85d2155fe31856c9b79894a5d0b9abbca3e76c4d6c236a1bc7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/BusMoving.png",
+      "sha256": "7222d51cc30d41c28cee55ea0c6146e9dcabf04e6decb661b2e4444035e2e291",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Car.png",
+      "sha256": "b7f5756b611fdf55a19ed6795b5783865c6ac2e8b55a913b6e2042a59b403054",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Coin.png",
+      "sha256": "eff8fcf8d999afe03caa4c9d168aa1c1b268c6ae3e9969f70ed684c430175421",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Jump.png",
+      "sha256": "3708da073d5a083b0f8da5692db8d44846b86216f33f724b9426f0b42e4f5cc7",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Magnet.png",
+      "sha256": "3f76041c02b6f5f081265c698328a08bc19eb660652025abd4d9856f09cc8a19",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Multiply.png",
+      "sha256": "cab13a751ce6a1254dc9999cbfbff31a60638fea27fd430c942a37c736a4f928",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Shield.png",
+      "sha256": "2115384f78233aa12676a97d374ce26323f1ee6a8689ba4499aa35e22bb63a06",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Special.png",
+      "sha256": "88f1282774bdf45b9ab800f9260d6e9187f6ef684a1e7403fb776078c4fa64c5",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Item_Sprint.png",
+      "sha256": "6af4422082315bef2f72204e2b4542c678497771c4e6e99db151caf20aca3363",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Obstacle_Roll.png",
+      "sha256": "75a99a67f9d8c3aa3eeb3bb13bfbc7623dcd2a559c1165e5d52143b1ac18750f",
+      "same": true
+    },
+    {
+      "path": "Assets/3D Runner Engine/Scripts/Editor/Icons/PrefabCreation/Tunnel_Long.png",
+      "sha256": "388ed23586ba4a1077a0c0ff9d863913135ade3efaac5f55a48b6eaafbc67ae4",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Material_modelFloor1-1_Snow.mat",
+      "sha256": "95e0eb4207e07ec1d1298a33771822d691f00c68a0cbb96eb13ceb937691ce07",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Road (1)_Snow.mat",
+      "sha256": "c1f6055e69ff21a17691253b604c163f3441b084021851cf1cf384b1162db194",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Road (2)_Snow.mat",
+      "sha256": "5129b38e16a4ee946494008fd4800717fe2ea3af77acbe2b29aa5f622fa4f82a",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_Bridge(2)_Snow.mat",
+      "sha256": "f8bf31454d747adfc194d791c72d5ab1dfbe0391cea04187eb7788db5c0c1191",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_Bridge_Snow.mat",
+      "sha256": "feabe236ce4ebca073a5bc931cce0e21d1b407e32fb5ce95c07bce4e3da854eb",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelB001 2_Snow.mat",
+      "sha256": "2d9dbc6ea0a26890828da022a8b4444ed870ebd9dbe98a21dbe95b209ef3e0fd",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelB001 3_Snow.mat",
+      "sha256": "9cf19bf5dfbee91e5d5659b24681cc6d445d15782378c0593fb1ff328a9891b5",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelB001 4_Snow.mat",
+      "sha256": "c16315a314462854bc27c53cd5fc573b6b71fbc809732b1e9f8fcf0890b327d4",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelB001 5_Snow.mat",
+      "sha256": "14b08dfba158fb72ec23e3ac0f8da9760e8b930c7b125c347541fe522fc20381",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelC1-1_Snow.mat",
+      "sha256": "4daf3b29e0edcc7150e451d10a72678b02a468beea85e9f79353752b77400e4e",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelC1-2_Snow.mat",
+      "sha256": "9ebbc9539d908bad8282abf2470f9d003efe18d78df40678ec51cd1cce4d4ea7",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelC1-3_Snow.mat",
+      "sha256": "2a1e380e7ea52246f228ea3c6b4236da7b1813f21191c26ba4e15e28ee9602f6",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_modelFence1-1_Snow.mat",
+      "sha256": "c057963225ec51b48b75f1c5eff3339ad58e02c7b687e2fd6445f7b58cd32576",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_tunnel_1_Snow.mat",
+      "sha256": "58d90fb3c32bab52fedb41aa70a8f71bb3cb92dc14cacbc3dba35b546751f7ae",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_tunnel_2(2)_Snow.mat",
+      "sha256": "0a0081c3cb386f2b26adf9d5d369afbb2a1f6909ee8ef14e93f5fbd2305d2b16",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_tunnel_2_Snow.mat",
+      "sha256": "addf775ed2fcf496900c3947e74aa0e6c6eadc41118c559a9f5c1c69e0b07a40",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Materials/Tx_tunnel_Long(2)_Snow.mat",
+      "sha256": "7e5b1eb3c09bd2a76c8cb258c776a8ab24aa8b56b95684c73f1603f3aeafdb77",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_Bridge(2)_Snow.png",
+      "sha256": "de35c72712be55f12147eff9f2044a7a2eef8756d0765b2bf33c83fa42a813ab",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_Bridge_Snow.png",
+      "sha256": "b299c4e4c451c39d6b33c7dc1991b2f2e0fd3a26ddea685b66a5d3ab8e6a6cf1",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_Tunnel(2)_Snow.png",
+      "sha256": "a0e80b153787d5e323e214b603323ef99ca2d9c71f2589817d787dbd0a18c063",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_TunnelRL01(2)_Snow.png",
+      "sha256": "0488542260fe1c016bbeecee3617f409e4f1cf5dbffa3b67c6fdcf96fa2e4dbd",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_TunnelRL01_Snow.png",
+      "sha256": "1cb62e95fb7b513785e3c81ef43f4cb02c9eae49119eee863f8c138d8f92faa0",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/BridgesAndTunnels/Tx_Tunnel_Snow.png",
+      "sha256": "3c55b9a2a2f95f8a72763a947c6323b0b4c40cd3cf3f43e273cbae6f66239286",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelB001-2_Snow.png",
+      "sha256": "a2e84d55cd3b95ee7be28f874254f620f05e3814cdb1b840aa42b8b7c1403b87",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelB001-3_Snow.png",
+      "sha256": "b129b5da691a24a9f6c374175c3cd05c089eaedf1b671c246525f840a9815ac0",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelB001-4_Snow.png",
+      "sha256": "897837f448c34da4f63cc3e831b155eb217b5cbaf929f0b20082a224fc607ee0",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelB001-5_Snow.png",
+      "sha256": "fc4ff0fe25d9157d41e291231be4bf9d5e3e21e677563d30c7ddc034d10c9e57",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelC1-1_Snow.png",
+      "sha256": "ad8e7ff5ea23122a08d7f409cf5bfd966bf1e5b54e0c32ab00f24b688fe0cd9c",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelC1-2_Snow.png",
+      "sha256": "401d3297f3fecc47c49e7bd40b02a21eece562f07cf1caac0cde79af3afe2879",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/Buildings/Tx_modelC1-3_Snow.png",
+      "sha256": "3fb56c3e93f53e85649783db3db828ae2ef03f574afac88869a4887051662f27",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/RoadAndPavement/Road(1)_Snow.png",
+      "sha256": "db1e5887b03e77026bc60d7c88f7f6e09e659a81bbbd4fa7f4fa68735bd17c8f",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/RoadAndPavement/Tx_modelFence1-1_Snow.png",
+      "sha256": "895146cbb79af5d98e4ac5e57dbb78793e16cab8e2fa4d4108ac8b90c9dd0f53",
+      "same": true
+    },
+    {
+      "path": "Assets/Art/Themes/SantaSnow/Textures/RoadAndPavement/Tx_modelFloor1-1_Snow.png",
+      "sha256": "edafee597c1c1ec54d4d63b2607852d78217968251c9bf1d16fb49efd389b7a8",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Beard and Eyes.mat",
+      "sha256": "65b73d00ae5a49317aeaf599441a6eb526cf738ce4bb8302f98581c00963dffd",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Cloth.mat",
+      "sha256": "4ed1c4c67c074b8682a047a4ed4ac21380db823bfc1b054ecd0f04330cfb729d",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Materials/Santa Face and Hands.mat",
+      "sha256": "66e8cabe22add012b9300f9156e6b2ff65e0707d7381e667ebf900312ab39756",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Mesh/SantaClaus.FBX",
+      "sha256": "f91f535dd4a5bfcb737af0576fe27736ac3388a70a583f7a08ad5ac9893d1de4",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Albedo.png",
+      "sha256": "8674da7495e9e581c9b5cbc14565658cc6b5c20c4e0b877856621953965d7d9b",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Cloth Normal.png",
+      "sha256": "3d4f3d078c676315ce8aceb81a59f9341811ba1f0e55b0f83f524bcdc37304f8",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Albedo.png",
+      "sha256": "6ae5738df0cab6746e1118b0cd0d65dba1709a83a67387929158b20f8948f6d6",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Face Normal.png",
+      "sha256": "fbe4d967168986d11d10353b94cf40d820669a109d5784a3c7e1084017548431",
+      "same": true
+    },
+    {
+      "path": "Assets/Ergin3d/Santa Claus/Textures/Santa Hair and Eye.png",
+      "sha256": "c4a8ecbc030d1e17036f53ad1e92057533825f855657dde758a741ccb1c16426",
+      "same": true
+    },
+    {
+      "path": "Assets/Runner/Shaders/CurvedCharacter.shader",
+      "sha256": "4322c7c79f2cf04205a75e55271343fb0627e6dfc8620ceb525547dafd15d13f",
+      "same": true
+    },
+    {
+      "path": "Assets/Runner/Shaders/CurvedCharacterTransparent.shader",
+      "sha256": "f703f2d0506389f37f929f66c8eb7703ad859a93ae27fa3ed8889fc43fbdbe61",
+      "same": true
+    },
+    {
+      "path": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "sha256": "c26edb885bf73ffad9706a20b201db99443124639e9a202072cd9483cf8a5155",
+      "same": true
+    },
+    {
+      "path": "Assets/Runner/Characters/Santa/SantaPortrait.png",
+      "sha256": "dfe4a742690d94a781359226529381fa829b8e5f0fd06dfbe36672fdea22cb3b",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/SantaUIAssets.asset",
+      "sha256": "f3867e34bfde36ff6caa8f9f2b8411867aac886e27de85933fdd9c247f02896d",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Backgrounds/background_snow_street.png",
+      "sha256": "61442088734b837371002c3b64e1c1849d40d687de271e87c1da14bf83285274",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Backgrounds/hero_santa.png",
+      "sha256": "db42c884b2545141bdfcf17487b7ed2b81e213ddcc2e03e2cc9f7be26e65fe4a",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/brand/branding_top.png",
+      "sha256": "1bf3204a1ab87adc5e977e02f717e90001036892609fd475aabc5f468f1cef56",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/brand/icon_victory_laurel.png",
+      "sha256": "2fc285ac8233e46d7257f00f5a63946e1cc192034b70183d96e74928ba711b68",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/brand/logo_full.png",
+      "sha256": "42521bc8090fd08a22bdf32a5b248faaa5fc19fbdca3b3ee7d0ed588e691da17",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/button_primary.png",
+      "sha256": "80ec6dd9d6fbf731610415bc88fc79cc14735017daac6d20f6b1ab2f3e477d23",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/button_secondary.png",
+      "sha256": "fc98f683ef44f5bbb644b680689ce5abaaef6b07a9499e263a1b9bc5ec89b067",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/button_square.png",
+      "sha256": "c130d87a0428650371dde3a729813a36245deedc3c4c7b6a90563f174252070a",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/card_inset.png",
+      "sha256": "6b0d8a08ac3102ad0c0bba1c2ce75c4befaed2d11f85edde35a9857f8c666a29",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/control_thumb.png",
+      "sha256": "2f250dea512c5a062674fcbe6c6fff8f31a53ab8744a4c7c4053cf71df0560a9",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/level_segment_off.png",
+      "sha256": "ffba54d2a84b21e83114b3d74d662693f6d44770987dfafd3e20d5662532720d",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/level_segment_on.png",
+      "sha256": "11fa3535633027db403ed2ea5ebebae4df1d0c9c42ab4d846270dea50c4d0199",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/panel_base.png",
+      "sha256": "7f29d2f273c4c1237f67c8643e93564c88c7e962c721032e12917d76426a8c10",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/portrait_selected_border.png",
+      "sha256": "70627c88579cbbce89d0c2e087be87e7fa236de35ef31c9f72a11f73b15348da",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/progress_fill.png",
+      "sha256": "590d6a8c931ae034ca2b94e87d2d329279c11a2078d4d1ee73695eabfd93a519",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/progress_track.png",
+      "sha256": "370b899c722743aa886bec463255cb1b1a95dbb3f607e5b5907b5994dfba906e",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/slider_track.png",
+      "sha256": "3fc14c5ccd92a3e7271e13c53ae587fcd9859c665d732512c95511aec066ca5b",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/solid_white.png",
+      "sha256": "84595179392c2754adbac6c6f6e53be180854cea518afc2485d66a8942b5e37c",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/title_banner.png",
+      "sha256": "8c7e7a6f006086e36523a29080e26edd191f98a197996de2eae80f7c2add0974",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/toggle_track_off.png",
+      "sha256": "a75f4fbcf592b512869aef5fe98dcffaddcddd30c2503241663d628a7b372b05",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/toggle_track_on.png",
+      "sha256": "1381a11a41cae97f2ef2439f3977fb4fc061861889be6e2f9452878b92908f6f",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/core/wallet_pill.png",
+      "sha256": "2376fe0428be51f2ed209f0d4c08601c393d84c9c80ede08cd95beb8d23b7a4e",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_back.png",
+      "sha256": "52e8b4ecbc3fa8fc8aaf8449b836631461561924f801d0d19b752d33e3c68069",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_board_pack.png",
+      "sha256": "42e705a345ad54351c29f45039be0476e64a3c82b31af63b42ca8a4f43e3ee97",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_check.png",
+      "sha256": "b4a76d12f32998e20b2d5ddc4cd56424f7396f59e5c0519120c20f375e143bb1",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_chevron_right.png",
+      "sha256": "a8d1e4a0754184a6aa9f057822a8cc2a1f82d4ef0090813416e6d9bff6e221d8",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_close.png",
+      "sha256": "d0f82b6428462b773c737f444d94a5577c0293ecaf350667e1639aa524e65bd2",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_coin.png",
+      "sha256": "7215a8359faabec6d3e7ecaf4a7b138a9c0675f1a47cbe9dc3e79b27c5e020ee",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_coin_stack.png",
+      "sha256": "da0b36f66da5e405db9347a95c2001f5fb669600267ea68be39649e770bd882d",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_distance.png",
+      "sha256": "012d391d543b85a7dfc703146fb0868718108c993c3316bfd5b045471c89993e",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_exit.png",
+      "sha256": "a86b431bf1800b8acbbca3ccd82ebf9e5c101cf7716674886410d578fad984e2",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_heart.png",
+      "sha256": "a321711e24ac302103b7dca3ca999599dde0db41dd8c77a8a87f6df4e6888692",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_heart_pack.png",
+      "sha256": "9090e63c781d95fb76947bd01d24ab2353e5f93cdb94430f321c9b80f5160235",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_home.png",
+      "sha256": "adf8e1981e782e15512a25456ebc4f70a331d966e27791620b2786c4ea5af60d",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_hoverboard.png",
+      "sha256": "06da4e974187b249414eace05fc12be035ac965b3ea7a48ca5df096b1375470a",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_jetpack.png",
+      "sha256": "0ef2efb5ec23e37c49dfaa728cfd7e88a44c23ce1ea31420ede71ae117c533f5",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_lock.png",
+      "sha256": "dd7dff256b3193af1c2b90b0d4501b9dd219984ed8f9482f890cd4e57a818608",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_magnet.png",
+      "sha256": "969f763091be1ad96b03b2aee54fa5e9bcd3af4a1bef949c7b1cc3a253453d15",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_multiplier.png",
+      "sha256": "5d63dd4149eb86eaf9338ad9408a03f33cd59d9a21d1831e7eb476a1959db246",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_music.png",
+      "sha256": "cf9f3402b143d4e064e4d3a0431f8aee8c7c109751ff3da97493bcdcbf28054a",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_pause.png",
+      "sha256": "6f644c28e1be09f0b7839977e7b8d646276014e4133b3476c7fe508ebc2f86db",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_play.png",
+      "sha256": "4aa0fe717bbf0f22a7a5556bf11f2455f65acdddf11d7528d7b0234e5765810b",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_plus.png",
+      "sha256": "5c838e65f0423cfaebf5f0baec6b14285046df9735f7a7c88758d3594aeb0872",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_replay.png",
+      "sha256": "39b0767e96f8ff8878f441987145b6542379c95b2982af3a6342b34915e511dc",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_santa_portrait.png",
+      "sha256": "fb280278c5dabe1e505b9a6e654cb76d3a05eccacdba8444dcb71a80b0e99a68",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_settings.png",
+      "sha256": "1b0556f63f66e8206ca91e247d24e3195e6428a0f8af029d3b2cea51735c6b22",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_sfx.png",
+      "sha256": "28d30692285057591f4558d31f6262ee222bfec97e0ef28388543a7b38606314",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_shield.png",
+      "sha256": "07376ccb084e5c87c7cc1be3ae963f059e4663a7ea55da59f692ceb8b272c959",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_shop_bag.png",
+      "sha256": "814e660db365738f2af6c4ae54030b141c4f77288b92ca13babae414915cf534",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_sprint.png",
+      "sha256": "9c45552ef8ca1b41084212758a27a9491c85eceaccb21471fd7ce9d9cd3988f8",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_trophy.png",
+      "sha256": "fef22d713d373e08f54e2da00a42e81df4f20aeb71cabe4bb94eec9aa673ab6b",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_upgrades.png",
+      "sha256": "c064e0ca31da0c0ba5841934416c9cfdd2d5deefd46931a6aae6797c9c85cc4c",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_video.png",
+      "sha256": "a016a097835ad2b65649abf9ce7f78ea865425b90bdc6e66a27b33febc4b290b",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Body.asset",
+      "sha256": "c6003f7ba7a6d3895a3b144a8034e7c33fbc2e1302903a05b8764a028ffe93d3",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Body_Cream.mat",
+      "sha256": "2cccd8446de12e87bccc814f3f720ceebe8674535e65971f41e5155cdf02ced7",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Display.asset",
+      "sha256": "ff1bfc3b927e2903ffa17b7b44fa6f760fabff61a3321061345e2df453ca3837",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Display_Cream.mat",
+      "sha256": "844526e9af84a9f4ac68fda3916961c530b50ca9dcfb701d1ac015d84545f66a",
+      "same": true
+    },
+    {
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Display_Gold.mat",
+      "sha256": "fbf30d2733ec9db6efde5ab26f33eaacc2e80aa0862c9b793dbb37839f3e8aeb",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+      "sha256": "7be438062cdc296835a1258b68bcbeb8e9fdc4b01ea27c05a24a1074260f7424",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro.cginc",
+      "sha256": "14edb7d7b88caf2b82cae68200abe895e5b5b3474c3fffbf0e9b4b09a4e2467e",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc",
+      "sha256": "d9d43ddd9810476162f21b42477d9ce2cdc4e6cc7571d354c3253aafc6673ead",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+      "sha256": "66db1f03e8d7a413eba79bcb6602fdb2de710b586f34a6f2584ed6f68f028e90",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc",
+      "sha256": "244b442520282a66363d121c8d2aeeb30bb1e72cbbadbf41ce68d9100322ade5",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader",
+      "sha256": "42892a52f22bdde6d482cf2da5f35e4b813063fc6fe42189eee5562080079494",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader",
+      "sha256": "b50afc7edc8a710f8b4159149b2391e7238b5e4076cc0ea2119090ed29e13b4a",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader",
+      "sha256": "1d32f34c71276c1321aa0540a2410e15808743a38b2026923045a4dec4a79b58",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader",
+      "sha256": "a0d318756cba0f95a7052c387e629d0add3e9a4125c8333f1d1ed591af5f17cb",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader",
+      "sha256": "2a991951b00b0c052363a1025f655450054325437b3d13c2623a987c8ec77c30",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader",
+      "sha256": "41cff58473557bf760d03513a8c098f43a24e4eeb4c8ccd7d828c045a338a9ed",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader",
+      "sha256": "fb286386d0592ce6d63eb736f180b4b0f638ec538b0855aa54767a438ebd1173",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader",
+      "sha256": "8b30c140f6af9134392fe6ecf4c0676db73f873489ac52adfb47bbd288cb51b8",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader",
+      "sha256": "4bc2db64befbd0e37e23539f21096ad2fcd9d61b36d2174d208a7d831a0883f7",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+      "sha256": "44c39aabc7e88e7e1feffc1880df754f4adf86b62e9512aa89e9d2d65171aff4",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader",
+      "sha256": "f9fae5906dd37d89298338953294459975de58a5421e68dd9e82a79794b95509",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader",
+      "sha256": "5dadb68b56429547918b392626e9af8fd5173936d20bb43cfca58dfa00947257",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF.shader",
+      "sha256": "10efe6d4728474a09970b857faf37913793e168dc13dbd4d7316b54b37615d97",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Sprite.shader",
+      "sha256": "af669bb9ae136c8099f8e0a94a6933fd2f1e1fb0a6842129939a319fab4b8dbb",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+      "sha256": "b6b65c34e4907dd3006c2217fc8a4cef81b6da24df0a3de8e2288199eb6c5a9d",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+      "sha256": "4258bed1e28868571085fe493031136fa2ded7a885d7d38a7cd8183ba15abe7d",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat",
+      "sha256": "25874340976d40e9f9e8abf731b7f32e5a478541dead9288140bd60c7a3287d9",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+      "sha256": "c3ff50e3133d989180b187748ffc67903f1fede099a5b85b4fcbd8cb6e8be958",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset",
+      "sha256": "155fff99f467baa93dd2d0886df466bd242cd5e3c8c60c9d43e9cdad269f7f54",
+      "same": true
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset",
+      "sha256": "93e073cdb91b7e3d2fa31e2dd13626d7b9d2f327904ba8c3c2b97a3eecfbabac",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "sha256": "157399022995ac27e7a1ebb739bad143369576a384f2ec27031f5d891794d206",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "536957f6f9252963a3ac79cbb941dc8f4c7964f90a2214b3e8c1e60a6c28902b",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "sha256": "9855430479351fb49fb3e94539ae23b4a04245e935fd9d9347fd09a2c68fcde7",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "sha256": "e8cd3b4eeaec4d7c8b44daca7d2fd995acd25fee511f7897ed428498e8d2d14b",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "sha256": "44ba2a55260662af8b519c57d5935945b22e7cf10a3ca5e63f9944971ed30c17",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/MultiplayerManager.asset",
+      "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "sha256": "80106cfa7e6181a1928b142c075f3e510d527441e3d79bc83590e4ac91e7cd66",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/PackageManagerSettings.asset",
+      "sha256": "0c580d2185e4dcd1e66fa930c0ca0fbabba7b902c4abe48296a8e77842619ed7",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "sha256": "e89bb3d7f88779b37f0461597b1950188bf817dcd9dd527544497c2f86cc0729",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+      "sha256": "bedc5339a832c60dc3f11b84abc4f4384dbfa20b0cd9ad6c444b907e751fc35e",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/ProjectAuditorSettings.asset",
+      "sha256": "9e68444b9bda981e2927a98df9edf69ea88362f0c6b7f3c81b39b9d515d2a416",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "9eae08415695d9f09a6fb383e1deccde9e94d504102018fa79d8cb52ebdb9342",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "sha256": "b841b928aa0916e556d267a15403e679b8373b95dfb13494d0a633a146a8405d",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/ShaderGraphSettings.asset",
+      "sha256": "cdba1e5d65bcf6e3269d76ed3e60b6c21f98322002996642c9d74f1eb89f6b91",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "sha256": "e4a0944349cb23359db597005317f5bc6b43dbe5daae3890c9d7b30043630d58",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "sha256": "0d042f1d247bac0919d091347209c4b25c36d86c7c76ec7d7307ab1b023d5a21",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "sha256": "be4107456f8a525b2b7ec18754654252e53259149af70449f51c41a5613fbc4c",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/URPProjectSettings.asset",
+      "sha256": "c317fe22b9488785c0611f0642429922e5d324430d929bffb41648130f30c218",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "sha256": "e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "sha256": "f066c6483919961332415ee64204f74fe52f38c02e82892eb02b7a5b2e381f0e",
+      "same": true
+    },
+    {
+      "path": "ProjectSettings/XRSettings.asset",
+      "sha256": "edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f",
+      "same": true
+    }
+  ],
+  "missingMeta": [],
+  "duplicateGuids": {},
+  "scope": "Compared to the fresh task-start checkpoint, including owner local instancing, Packages, TimeManager and source scene edits. Existing unrelated bytes must remain identical. Only nine existing scripts/six native assets plus two new runtime scripts/metas are authorized."
+}

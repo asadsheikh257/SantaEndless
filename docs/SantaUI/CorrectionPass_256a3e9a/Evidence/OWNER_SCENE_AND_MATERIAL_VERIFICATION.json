@@ -1,0 +1,33 @@
+{
+  "status": "PASS_WITH_DERIVED_LAYOUT_DIFFERENCES",
+  "scene": "Assets/SantaUI/Scenes/LoadingScene.unity",
+  "isDirty": false,
+  "originalDirty": false,
+  "propertiesCompared": 2308,
+  "differences": [
+    {
+      "key": "/0:InitialLoadingPanel#1:UnityEngine.Canvas.m_AdditionalShaderChannelsFlag",
+      "before": "0",
+      "after": "25"
+    },
+    {
+      "key": "/0:InitialLoadingPanel/0:SharedSnowBackground#0:UnityEngine.RectTransform.m_SizeDelta",
+      "before": "{\"x\":0.0,\"y\":0.0}",
+      "after": "{\"x\":0.0,\"y\":921.71728515625}"
+    },
+    {
+      "key": "/0:InitialLoadingPanel/0:SharedSnowBackground#0:UnityEngine.RectTransform.m_SizeDelta.y",
+      "before": "0",
+      "after": "921.71728515625"
+    }
+  ],
+  "unexpected": [],
+  "derivedLayoutDriver": {
+    "enabled": true,
+    "mode": "EnvelopeParent",
+    "aspectRatio": 0.562799037
+  },
+  "materialsChecked": 188,
+  "materialMismatches": [],
+  "scope": "Native serialized comparison against fresh private scene copy using hierarchy/GUID/local-ID normalization. All differences are retained, not hidden: TMP enables its standard Canvas shader channels (0 to 25); the existing enabled EnvelopeParent AspectRatioFitter computes the background height after Game-view layout. The original copy is unrendered. These derived display properties do not change source bytes or dirty the scene. All other component values, anchors, tags, layers and source files remain checked."
+}

@@ -1,0 +1,15 @@
+Work in asadsheikh257/SantaEndless. Read and execute CODEX_Santa_UI_Corrections_And_Profiling_Full.md and the bundled independent review, acceptance matrix and UI rules. Baseline: 256a3e9a61a5a202b35bc9a768897a57c4a38917. Preserve newer/unrelated work; do not reset the checkout.
+
+Implement all four corrections:
+1. Recover the exact source gameplay/static owners after a destination fails AFTER registering its own owners; include enemy/item/building and pre-action route/level/caller state. Test real post-recovery gameplay and cold-loader failure/Retry.
+2. Fix oversized Music/SFX fills, real slider interaction/persistence and paused return. Reuse sprites; finish shared sliced fill-width handling for loading/upgrades/effects without changing their data.
+3. Fix stale screenshot timing and weak layout assertions. Wait for the expected panel AND its completed render. Capture fresh HUD/Pause/Game Settings/Game Upgrades at 720x1280, 768x1024 and 1080x2400 with panel/frame/hash metadata and safe-area checks. Fail on overflow/fit/state errors, not only top reservation.
+4. Improve preview-only Santa contrast/framing/pose and ground alignment in Home/Characters. Keep the actual model, rig, clips and selected roster; check Santa and another existing character. Do not replace the preview with artwork.
+
+Investigate higher GC/memory using comparable Editor baselines, actual allocation call stacks, runtime retaining references, frame-time and UI/render counters. Separate Editor/harness/cache costs from runtime. Apply safe measured fixes; no detail/quality cuts or invented performance claims.
+
+Preserve Santa, gameplay/economy/saves, winter world, all five routes, approved art/GUIDs, three scenes, exactly two independent loading prefabs and 90-unit top reservation. No new features, plugin/startup initialization, SDKs/ads or APK/device work. Do not silently fix/rebalance the separately documented old gameplay bugs.
+
+Use the real connected Unity Editor. Save native assets before Play; test corrected paths plus fresh-profile cold entry and brief route smokes. Retain fresh reports/evidence under docs/SantaUI/CorrectionPass_256a3e9a, clearly label limits, and restore the owner's progress/Editor state.
+
+Complete the implementation, test, commit and push. Verify remote reachability. Return the full 40-character commit hash, commit URL, branch, push status and report links. Do not stop at a proposal or claim unrun tests passed.

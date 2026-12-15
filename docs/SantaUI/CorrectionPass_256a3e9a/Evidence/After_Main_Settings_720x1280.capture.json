@@ -1,0 +1,36 @@
+{
+  "label": "After_Main_Settings_720x1280",
+  "expectedPanel": "SettingsPanel",
+  "actualPanel": "SettingsPanel",
+  "scene": "Assets/SantaUI/Scenes/MainScene.unity",
+  "route": "Home",
+  "requestedFrame": 9325,
+  "requestedRender": 9325,
+  "frame": 9328,
+  "renderedFrame": 9328,
+  "frameAfter": 9328,
+  "renderAfter": 9328,
+  "width": 720,
+  "height": 1280,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 720.0,
+    "height": 1280.0
+  },
+  "safeAreaFixture": "Native Screen.safeArea",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 1190.0,
+  "safeAnchorMin": "(0.00, 0.00)",
+  "safeAnchorMax": "(1.00, 1.00)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": null
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/After_Main_Settings_720x1280.png",
+  "sha256": "50cbce46d96d2eb1bb830722485bbd9d2ced24b83adc09016d57d730bed5facf",
+  "bytes": 807555,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

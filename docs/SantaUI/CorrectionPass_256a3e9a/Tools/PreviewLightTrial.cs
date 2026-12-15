@@ -1,0 +1,4 @@
+public static class PreviewLightTrial
+{
+ public static async System.Threading.Tasks.Task<object> Run(){UnityEditor.EditorApplication.isPaused=false;await CaptureSupport.Stable();if(CaptureSupport.Screen is SantaEndless.UI.SantaGameUI){SantaEndless.UI.SantaFlow.Home();await CaptureSupport.Stable("HomePanel");}await Harness.Resolution(720,1280);var ui=(SantaEndless.UI.SantaMainUI)CaptureSupport.Screen;ui.Command("home");var light=ui.previewRoot.GetComponentInChildren<UnityEngine.Light>(true);float original=light.intensity;try{foreach(float value in new[]{.25f,.45f}){light.intensity=value;await CaptureSupport.Shot("Preview_Key_Trial_"+(int)(value*100),"HomePanel");}}finally{light.intensity=original;}UnityEditor.EditorApplication.isPaused=true;return new{scope="Transient preview-light intensity comparison only; no native source or material changes",original};}
+}

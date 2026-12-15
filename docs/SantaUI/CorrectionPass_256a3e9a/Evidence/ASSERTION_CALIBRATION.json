@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "Deliberately failing temporary UI fixtures; each expected failure retained, original properties restored; normal Home strict pass rerun",
+  "results": [
+    {
+      "id": "Wrong panel rejected",
+      "pass": true,
+      "failures": [
+        "Expected SettingsPanel but actual HomePanel",
+        "Unreachable control: GetLives",
+        "Unreachable control: Settings",
+        "Unreachable control: Levels",
+        "Unreachable control: Mode",
+        "Unreachable control: Play",
+        "Unreachable control: Characters",
+        "Unreachable control: Shop",
+        "Unreachable control: Upgrades"
+      ]
+    },
+    {
+      "id": "Overflow rejected",
+      "pass": true,
+      "failures": [
+        "TMP overflow/truncation Best: INTENTIONAL LONG LABEL OVERFLOW FOR ASSERTION SELF-TEST",
+        "Unreachable control: GetLives",
+        "Unreachable control: Settings",
+        "Unreachable control: Levels",
+        "Unreachable control: Mode",
+        "Unreachable control: Play",
+        "Unreachable control: Characters",
+        "Unreachable control: Shop",
+        "Unreachable control: Upgrades"
+      ]
+    },
+    {
+      "id": "Off-screen action rejected",
+      "pass": true,
+      "failures": [
+        "Off-screen text rect: Caption",
+        "Unreachable control: GetLives",
+        "Unreachable control: Settings",
+        "Unreachable control: Levels",
+        "Unreachable control: Mode",
+        "Off-screen control: Play",
+        "Unreachable control: Play",
+        "Unreachable control: Characters",
+        "Unreachable control: Shop",
+        "Unreachable control: Upgrades"
+      ]
+    }
+  ]
+}

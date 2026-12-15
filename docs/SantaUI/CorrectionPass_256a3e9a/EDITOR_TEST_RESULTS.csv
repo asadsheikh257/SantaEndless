@@ -1,0 +1,27 @@
+id,area,status,evidence,result
+ROLLBACK-01,Partial destination failure,PASS,Evidence/Final_Order_Exact_Rollback_And_Gameplay_Verified.json,"Exact source identities, enemy/item/building, tags and enabled flags after both failure phases."
+ROLLBACK-02,Recovered source gameplay,PASS,Evidence/Final_Order_Exact_Rollback_And_Gameplay_Verified.json,"Actual A/D movement, native coin/obstacle trigger, surviving chaser, paid revive, new Retry and Home."
+ROLLBACK-03,Paused source failure,PASS,Evidence/Final_Order_Zero_Clock_Late_Failure.json,"Late failure at Time.timeScale=0 retains Pause caller, clock, route, level and source owner identities."
+ROLLBACK-04,Next navigation failure,PASS,Evidence/Final_Order_Real_Completed_Next_Failure.json,"Real production Level1 goal/completion, failed Next retains completed source; successful Next then Level2."
+LOAD-01,Initial failure and Retry,PASS,Evidence/Final_Order_Cold_Retry_And_Minimums_Verified.json,"Actual cold initial failure, native visible/usable Retry, one Home and no player/autorun."
+LOAD-02,Minimums and repeated input,PASS,Evidence/Final_Order_Cold_Retry_And_Minimums_Verified.json,"Initial/secondary zero and 3 s, repeated requests and paused clock; restore 1.5/0.75 defaults."
+UI-01,Main Settings sliders,PASS,Evidence/SLIDER_AND_LAYOUT_INTERACTIONS.json,"Both sliders drag 0/.5/1 at all sizes; keyboard, taps, native source volume and persisted/readback values."
+UI-02,Game Settings sliders,PASS,Evidence/SLIDER_AND_LAYOUT_INTERACTIONS.json,Game caller tests plus paused return and unchanged distance; REAL_SLIDER_TAPS.json also covers native track taps.
+UI-03,Sliced fills,PASS,Evidence/SLICED_FILL_EDGE_CASES.json,All 13 loading/upgrade/effect views at 0/.001/.5/1/NaN/Infinity: 78 rect checks and unchanged data.
+CAPTURE-01,Completed rendered states,PASS,Evidence/CAPTURE_MATRIX_VERIFICATION.json,"12 required fresh images, completed renders, expected panels, frame/size/hash metadata; visually inspected."
+CAPTURE-02,Assertions and small safe area,PASS,Evidence/ASSERTION_CALIBRATION.json,"Main/Game controls, scroll endpoints, safe-area and MAX/long-bank fixtures; deliberate wrong panel/overflow/offscreen rejected."
+PREVIEW-01,Santa Home/Characters,PASS,Evidence/PREVIEW_SELECTION_AND_REENTRY.json,"Saved 0.25 preview key, existing supported held idle, Santa Home/Characters re-entry; final 3-size captures."
+PREVIEW-02,Second existing character,PASS,Evidence/PREVIEW_SELECTION_AND_REENTRY.json,"Actual existing Sofia selection/Home/Characters, then Santa selected again; one visible preview and hidden activity off."
+PRESERVE-01,Native assets,PASS,Evidence/NATIVE_VALIDATION.json,5 atlases/72 bindings/2 TMP fonts/99 glyphs/2 loaders; no missing scripts; hashes/GUIDs checked separately.
+PRESERVE-02,All route entries,PASS,Evidence/ROUTE_SMOKES.json,All 5 selections and actual move/jump/roll/pause; original finite ranges and native start policies retained.
+PRESERVE-03,Fresh isolated profile,PASS,Evidence/FRESH_PROFILE_RESULTS.json,"Empty isolated backed-up game key set: no wallet/upgrade flags seeded; cold Home, native defaults, explicit Play/Start."
+PROFILE-01,Comparable runtime samples,PASS,Evidence/Profiler/RAW_CAPTURE_ARCHIVES.json,"Matched 1x Home/Ready/actual Running/paused Settings; raw timings/counters/condition manifests, invalid attempts excluded."
+PROFILE-02,Allocation attribution,PASS,Evidence/Profiler/after_Ready_Stacks.raw_stacks.json,Actual native allocation stacks; Editor TMP and IMGUI attribution; zero measured Ready GUI/controller allocation after safe fixes.
+PROFILE-03,Memory retention,PASS,Evidence/after_Cycle3_Game.memory.json,"Three before/after resource cycles, stable warm counts and live reference paths; full heap/GPU attribution remains a stated limit."
+PROFILE-04,Transition/UI spikes,PASS,Evidence/Profiler/TRANSITION_RAW_MARKERS.json,"Both actual handoffs, UI/Canvas/managed GC and asset collector markers; sweep retained, harness spikes distinguished."
+FINAL-01,Final normal Editor checks,PASS,Evidence/Final_Normal_And_Failure_Window_Errors.json,Final compiled normal roundtrip and rerun failure paths: zero new errors; account-service warnings separately retained.
+FINAL-02,Owner restoration,PASS,Evidence/SAVE_RESTORATION_FINAL_READBACK.json,"41 exact raw typed values, 10 full caches, original clean Loading scene, material flags and Editor/display restoration."
+GIT-01,Published delivery,DELIVERY_STEP,PUBLICATION.md (written after first verified push),Commit/push/reachability are final delivery steps; never count as an Editor test. Full delivered tip is returned after remote verification.
+ANDROID_DEVICE,Excluded,EXCLUDED,PROFILING.md,No APK/build/device work authorized or run.
+OLD_GAMEPLAY_BUGS,Preservation,EXCLUDED,IMPLEMENTATION_REPORT.md,Revive over-cap speed/Life policy/upgrade increments/star boundaries/pause-effect clocks not rebalanced.
+INVALID_BASELINE_WINDOWS,Historical failed harness attempts,EXCLUDED,PROFILING.md,"Two mislabeled/failed running attempts retained, excluded from measurements."

@@ -1,0 +1,128 @@
+[
+  {
+    "utc": "2026-12-15T10:34:16.467245+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/SantaUI/CorrectionPass_256a3e9a/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:17.588506+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record",
+      "--frames",
+      "180",
+      "--areas",
+      "CPU,Rendering,Memory,UI",
+      "--callstacks",
+      "none",
+      "--output-path",
+      "D:\\Projects\\SheruKiAseiTesi\\docs\\SantaUI\\CorrectionPass_256a3e9a\\Evidence\\Profiler\\after_PausedSettings.data",
+      "--timeout-seconds",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:19.092938+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:20.596723+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:22.097097+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:23.221372+00:00",
+    "args": [
+      "editor.playmode",
+      "pause"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:24.491629+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/SantaUI/CorrectionPass_256a3e9a/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:25.897178+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_session",
+      "--capture",
+      "D:\\Projects\\SheruKiAseiTesi\\docs\\SantaUI\\CorrectionPass_256a3e9a\\Evidence\\Profiler\\after_PausedSettings.data",
+      "--confirm",
+      "true"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:27.080026+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_summary",
+      "--session",
+      "92194394",
+      "--sort",
+      "gc",
+      "--spikes",
+      "5"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:29.169451+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_markers",
+      "--session",
+      "92194394",
+      "--thread",
+      "all",
+      "--sort",
+      "gc",
+      "--limit",
+      "30"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:34:30.283891+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_close",
+      "--session",
+      "92194394"
+    ],
+    "exit": 0
+  }
+]

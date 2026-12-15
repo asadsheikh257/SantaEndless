@@ -1,0 +1,360 @@
+[
+  {
+    "utc": "2026-12-15T10:33:04.544642+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/SantaUI/CorrectionPass_256a3e9a/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:05.676288+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record",
+      "--frames",
+      "24",
+      "--areas",
+      "CPU,Rendering,Memory,UI",
+      "--callstacks",
+      "GCAlloc",
+      "--output-path",
+      "D:\\Projects\\SheruKiAseiTesi\\docs\\SantaUI\\CorrectionPass_256a3e9a\\Evidence\\Profiler\\after_Ready_Stacks.data",
+      "--timeout-seconds",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:07.197677+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:08.697799+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:09.806158+00:00",
+    "args": [
+      "editor.playmode",
+      "pause"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:11.283093+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/SantaUI/CorrectionPass_256a3e9a/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:12.505212+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_session",
+      "--capture",
+      "D:\\Projects\\SheruKiAseiTesi\\docs\\SantaUI\\CorrectionPass_256a3e9a\\Evidence\\Profiler\\after_Ready_Stacks.data",
+      "--confirm",
+      "true"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:13.708721+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_summary",
+      "--session",
+      "127f6d63",
+      "--sort",
+      "gc",
+      "--spikes",
+      "5"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:14.946094+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_markers",
+      "--session",
+      "127f6d63",
+      "--thread",
+      "all",
+      "--sort",
+      "gc",
+      "--limit",
+      "30"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:16.157268+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "1",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "2501",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:17.270307+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "1",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "2489",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:18.384149+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "8",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "91",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:19.516452+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "7",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "1638",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:20.667224+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "1",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "2168",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:21.806522+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "1",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "2172",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:22.967120+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "9",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "88",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:24.133749+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "2",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "121",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:25.259718+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "15",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "52",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:26.386382+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "11",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "3998",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:27.517401+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "11",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "4000",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:28.627937+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_sample",
+      "--session",
+      "127f6d63",
+      "--frame",
+      "11",
+      "--thread",
+      "Main Thread",
+      "--sample-id",
+      "4005",
+      "--callstacks",
+      "true",
+      "--max-children",
+      "8"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-15T10:33:29.728151+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_close",
+      "--session",
+      "127f6d63"
+    ],
+    "exit": 0
+  }
+]

@@ -1,0 +1,5 @@
+error: RUNTIME_EXCEPTION: Runtime Error. NullReferenceException: Object reference not set to an instance of an object
+  at Script+<>c__DisplayClass0_0.<<Initialize>>b__2 (System.String s) [0x00000] in eval.cs:5 
+  at System.Linq.Enumerable.Any[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x0002c] in <85aa89295b4e46419527647a479a37a3>:0 
+  at Script+<<Initialize>>d__0.MoveNext () [0x000fa] in eval.cs:5 
+  at Unity.Pipeline.Compilation.EvalCodeCompiler.Run (Unity.Pipeline.Compilation.CompilationResult compilation, System.Boolean dryRun, System.Diagnostics.Stopwatch stopwatch, Unity.Pipeline.Telemetry.EvalAnalyticsDetails details) [0x00117] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\EvalCodeCompiler.cs:133 

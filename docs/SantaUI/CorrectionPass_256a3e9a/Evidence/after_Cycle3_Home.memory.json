@@ -1,0 +1,893 @@
+{
+  "label": "after_Cycle3_Home",
+  "scene": "MainScene",
+  "panel": "HomePanel",
+  "counts": {
+    "runtimeGameObjects": 688,
+    "byScene": [
+      {
+        "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+        "count": 3
+      },
+      {
+        "scene": "MainScene",
+        "count": 682
+      },
+      {
+        "scene": "DontDestroyOnLoad",
+        "count": 3
+      }
+    ],
+    "renderTextures": 25,
+    "materials": 89,
+    "materialInstances": 43,
+    "inputReferences": 8,
+    "loadedCatalogs": 0,
+    "activePreviewActors": 1
+  },
+  "runtimeMenuLinks": [
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[3].Image",
+      "target": "Assets/Runner/Characters/Santa/SantaPortrait.png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[4].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(2).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[5].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(3).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[6].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(4).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[7].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(5).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[8].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(6).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[9].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(0).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[10].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(1).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[11].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(2).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[12].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(3).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[13].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(4).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[14].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(5).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[17].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(7).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[18].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(8).psd"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[19].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(6).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[20].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(7).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[21].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(8).png"
+    },
+    {
+      "owner": "ShopData",
+      "scene": "MainScene",
+      "field": "ListItemShop.Array.data[22].Image",
+      "target": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(9).png"
+    }
+  ],
+  "staticOwners": {
+    "gui": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "game": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "attribute": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "pattern": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "player": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "camera": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "sound": {
+      "alive": true,
+      "entity": "123930:10496",
+      "name": "SoundManager",
+      "scene": "MainScene",
+      "destroyedWrapper": false
+    },
+    "enemy": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "item": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "building": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "curver": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "levelManager": {
+      "alive": true,
+      "entity": "78001:9472",
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "destroyedWrapper": false
+    },
+    "shop": {
+      "alive": true,
+      "entity": "142778:7424",
+      "name": "ShopData",
+      "scene": "MainScene",
+      "destroyedWrapper": false
+    },
+    "title": {
+      "alive": true,
+      "entity": "136719:10496",
+      "name": "TitleData",
+      "scene": "MainScene",
+      "destroyedWrapper": false
+    },
+    "best": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    }
+  },
+  "roots": [
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "AppUIUpdater",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "IAPMonoBehaviourUtil",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "MainCamera",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SoundManager",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "UpgradeTransactions",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "ShopData",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "TitleData",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneFlow",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SantaMainUI",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "UIInput",
+      "scene": "MainScene",
+      "activeInHierarchy": true
+    }
+  ],
+  "previewCameras": [
+    {
+      "name": "Camera",
+      "enabled": true,
+      "activeInHierarchy": true,
+      "target": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture"
+    }
+  ],
+  "uiTextures": [
+    {
+      "name": "PlayerView",
+      "type": "RenderTexture",
+      "path": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+      "bytes": 7340608
+    },
+    {
+      "name": "sactx-0-1024x1024-ASTC 4x4-Santa_core-295c423a",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_core.spriteatlasv2",
+      "bytes": 2098127
+    },
+    {
+      "name": "Nunito - ExtraLight Atlas",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Body.asset",
+      "bytes": 2098080
+    },
+    {
+      "name": "sactx-0-1024x1024-ASTC 4x4-Santa_brand-e2582e69",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_brand.spriteatlasv2",
+      "bytes": 2098128
+    },
+    {
+      "name": "background_snow_street",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Backgrounds/background_snow_street.png",
+      "bytes": 1402624
+    },
+    {
+      "name": "sactx-0-2048x2048-ASTC 4x4-Santa_icons-3646e754",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_icons.spriteatlasv2",
+      "bytes": 8389584
+    },
+    {
+      "name": "sactx-0-1024x256-ASTC 4x4-Santa_roster-c7c97941",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_roster.spriteatlasv2",
+      "bytes": 525264
+    },
+    {
+      "name": "Lilita One - Regular Atlas",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Display.asset",
+      "bytes": 2098080
+    },
+    {
+      "name": "Player(8)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(8).psd",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(7)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(7).png",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(6)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(6).png",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(5)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(5).png",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(4)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(4).png",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(3)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(3).png",
+      "bytes": 132000
+    },
+    {
+      "name": "Player(2)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/Player(2).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(9)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(9).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(8)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(8).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(7)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(7).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(6)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(6).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(5)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(5).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(4)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(4).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(3)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(3).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(2)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(2).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(1)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(1).png",
+      "bytes": 132000
+    },
+    {
+      "name": "HoverBoard(0)",
+      "type": "Texture2D",
+      "path": "Assets/3D Runner Engine/Demo Assets/New Gui/HoverBoard(0).png",
+      "bytes": 132000
+    },
+    {
+      "name": "icon_chevron_right",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_chevron_right.png",
+      "bytes": 82912
+    },
+    {
+      "name": "portrait_selected_border",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/portrait_selected_border.png",
+      "bytes": 153248
+    },
+    {
+      "name": "card_inset",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/card_inset.png",
+      "bytes": 153248
+    },
+    {
+      "name": "icon_hoverboard",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_hoverboard.png",
+      "bytes": 142240
+    },
+    {
+      "name": "icon_heart",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_heart.png",
+      "bytes": 115840
+    },
+    {
+      "name": "icon_coin",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_coin.png",
+      "bytes": 120000
+    },
+    {
+      "name": "icon_plus",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_plus.png",
+      "bytes": 114208
+    },
+    {
+      "name": "icon_back",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_back.png",
+      "bytes": 108064
+    },
+    {
+      "name": "title_banner",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/title_banner.png",
+      "bytes": 85792
+    },
+    {
+      "name": "panel_base",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/panel_base.png",
+      "bytes": 147328
+    },
+    {
+      "name": "wallet_pill",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/wallet_pill.png",
+      "bytes": 86880
+    },
+    {
+      "name": "button_secondary",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/button_secondary.png",
+      "bytes": 89632
+    },
+    {
+      "name": "button_square",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/button_square.png",
+      "bytes": 132000
+    },
+    {
+      "name": "icon_shop_bag",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_shop_bag.png",
+      "bytes": 148896
+    },
+    {
+      "name": "icon_santa_portrait",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_santa_portrait.png",
+      "bytes": 142368
+    },
+    {
+      "name": "icon_upgrades",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_upgrades.png",
+      "bytes": 104608
+    },
+    {
+      "name": "icon_settings",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_settings.png",
+      "bytes": 136128
+    },
+    {
+      "name": "icon_trophy",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_trophy.png",
+      "bytes": 127424
+    },
+    {
+      "name": "icon_heart_pack",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_heart_pack.png",
+      "bytes": 139520
+    },
+    {
+      "name": "icon_multiplier",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_multiplier.png",
+      "bytes": 142368
+    },
+    {
+      "name": "icon_sprint",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_sprint.png",
+      "bytes": 128992
+    },
+    {
+      "name": "icon_jetpack",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_jetpack.png",
+      "bytes": 142432
+    },
+    {
+      "name": "icon_shield",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_shield.png",
+      "bytes": 138016
+    },
+    {
+      "name": "icon_magnet",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_magnet.png",
+      "bytes": 144544
+    },
+    {
+      "name": "icon_pause",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_pause.png",
+      "bytes": 88928
+    },
+    {
+      "name": "icon_distance",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_distance.png",
+      "bytes": 133856
+    },
+    {
+      "name": "icon_check",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_check.png",
+      "bytes": 107424
+    },
+    {
+      "name": "SantaPortrait",
+      "type": "Texture2D",
+      "path": "Assets/Runner/Characters/Santa/SantaPortrait.png",
+      "bytes": 132000
+    },
+    {
+      "name": "slider_track",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/slider_track.png",
+      "bytes": 36928
+    },
+    {
+      "name": "icon_sfx",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_sfx.png",
+      "bytes": 127136
+    },
+    {
+      "name": "icon_music",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/icons/icon_music.png",
+      "bytes": 119968
+    },
+    {
+      "name": "control_thumb",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/control_thumb.png",
+      "bytes": 67168
+    },
+    {
+      "name": "solid_white",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/solid_white.png",
+      "bytes": 960
+    }
+  ],
+  "nonPersistentMaterials": [
+    {
+      "name": "",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Semi Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Semi Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Default UI Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRectWithColorPerBorder",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRect",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITextureClip",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRectWithColorPerBorder",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRect",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITexture",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITextureBlit",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Segoe UI Emoji - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Nirmala UI - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "MS Gothic - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Malgun Gothic - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Microsoft YaHei - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Microsoft Sans Serif - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Arial - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopyHDRTonemap",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/GUITextureBlit2Linear",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/VideoComposite",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/VideoDecode",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Compositing",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-Flare",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRDefault",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    }
+  ],
+  "scope": "Live runtime scene/static serialized retaining paths and native object counts. Loaded Editor/import caches are inventoried separately; not a full managed-heap dominator graph or phone measurement. No forced collection/unload sweep."
+}

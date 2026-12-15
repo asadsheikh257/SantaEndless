@@ -1,0 +1,122 @@
+{
+  "label": "After_Main_Settings_768x1024",
+  "expected": "SettingsPanel",
+  "actual": "SettingsPanel",
+  "width": 768,
+  "height": 1024,
+  "foreground": 1,
+  "reserved": 90.0,
+  "content": {
+    "xMin": 1.25249244E-05,
+    "xMax": 768.0,
+    "yMin": -2.21649789E-05,
+    "yMax": 927.999939
+  },
+  "failures": [],
+  "ignored": [],
+  "texts": [
+    {
+      "name": "Heading",
+      "text": "SETTINGS",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 49.75,
+      "width": 586.399963,
+      "height": 56.8999634
+    },
+    {
+      "name": "Subtitle",
+      "text": "Make it sound just right",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 22.0,
+      "width": 571.999939,
+      "height": 30.7999878
+    },
+    {
+      "name": "MusicLabel",
+      "text": "MUSIC",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 36.0,
+      "width": 391.999939,
+      "height": 48.2000122
+    },
+    {
+      "name": "SfxLabel",
+      "text": "SOUND EFFECTS",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 36.0,
+      "width": 391.999939,
+      "height": 56.9000244
+    },
+    {
+      "name": "Caption",
+      "text": "DONE",
+      "isTextOverflowing": false,
+      "inkFit": true,
+      "clipped": false,
+      "fontSize": 42.0,
+      "width": 421.567963,
+      "height": 72.75197
+    }
+  ],
+  "controls": [
+    {
+      "name": "MusicSlider",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": true,
+      "width": 476.159973,
+      "height": 69.5999756
+    },
+    {
+      "name": "SfxSlider",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": true,
+      "width": 476.159973,
+      "height": 69.5999756
+    },
+    {
+      "name": "SettingsDone",
+      "clipped": false,
+      "fit": true,
+      "below": true,
+      "hit": true,
+      "interactable": true,
+      "width": 515.839966,
+      "height": 104.959961
+    }
+  ],
+  "sliders": [
+    {
+      "name": "MusicSlider",
+      "value": 0.6,
+      "trackHeight": 21.333374,
+      "fillHeight": 21.333374,
+      "handleHeight": 55.4666748,
+      "bounded": true,
+      "centered": true
+    },
+    {
+      "name": "SfxSlider",
+      "value": 0.399999976,
+      "trackHeight": 21.333313,
+      "fillHeight": 21.333313,
+      "handleHeight": 55.4666748,
+      "bounded": true,
+      "centered": true
+    }
+  ],
+  "status": "PASS"
+}

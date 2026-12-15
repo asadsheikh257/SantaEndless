@@ -15,6 +15,11 @@ namespace SantaEndlessRunner
         public Bounds runEnvelope;
         public Bounds lossEnvelope;
         public Bounds winEnvelope;
+        [Tooltip("Only the new Main scene uses the verified existing idle pose and a preview-only layer.")]
+        public bool santaMenuPreview;
+        public string menuPoseState = "PauseUI";
+        [Range(0, 1)] public float menuPoseTime = .18f;
+        [Range(0, 31)] public int menuLayer = 31;
 
         static readonly int BestScore = Animator.StringToHash("BestScoreUI");
         static readonly int Loss = Animator.StringToHash("GameOverUI");
@@ -28,6 +33,7 @@ namespace SantaEndlessRunner
         bool actorReady;
         RawImage[] previewImages;
         bool originalEnabled;
+        bool menuPoseHeld;
 
         void Awake()
         {
@@ -64,6 +70,7 @@ namespace SantaEndlessRunner
                 actorAnimator = actor ? actor.GetComponent<Animator>() : null;
                 fittedState = int.MinValue;
                 actorReady = false;
+                menuPoseHeld = false;
             }
             if (!actor || !actorAnimator) return;
             if (!actorReady)
@@ -71,6 +78,11 @@ namespace SantaEndlessRunner
                 // Preview owners remove the gameplay controller after instantiation.
                 if (actor.GetComponent<D3Controller>()) return;
                 actorReady = true;
+            }
+            if (santaMenuPreview)
+            {
+                if (!menuPoseHeld) HoldMenuPose();
+                return;
             }
             if (actorAnimator.avatar != santaAvatar)
             {
@@ -98,6 +110,46 @@ namespace SantaEndlessRunner
             distance = Mathf.Max(distance, previewCamera.nearClipPlane + extents.z + 0.05f);
             transform.localPosition = center - (originalRotation * Vector3.forward) * distance;
             fittedState = state;
+        }
+
+        void HoldMenuPose()
+        {
+            int pose = Animator.StringToHash(menuPoseState);
+            if (!actorAnimator.HasState(0, pose)) return;
+            // The removed gameplay animation manager may have reset this parameter
+            // during Start. Without the UI protocol AnyState immediately returns to Rum.
+            actorAnimator.SetBool("IsUIManger", true);
+            actorAnimator.enabled = true;
+            actorAnimator.Play(pose, 0, menuPoseTime);
+            actorAnimator.Update(.001f);
+            actorAnimator.speed = 0;
+            foreach (var child in actor.GetComponentsInChildren<Transform>(true)) child.gameObject.layer = menuLayer;
+            // Gameplay's expanded curved-world bounds are unsuitable for a portrait.
+            // Bake once per visible actor to measure the existing posed mesh, then release.
+            var measured = new Mesh();
+            Bounds bounds = default; bool found = false;
+            foreach (var renderer in actor.GetComponentsInChildren<SkinnedMeshRenderer>())
+            {
+                if (!renderer.enabled || !renderer.sharedMesh) continue;
+                renderer.BakeMesh(measured);
+                var b = measured.bounds;
+                for (int i = 0; i < 8; i++)
+                {
+                    var corner = b.center + Vector3.Scale(b.extents, new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1));
+                    var world = renderer.transform.TransformPoint(corner);
+                    if (!found) { bounds = new Bounds(world, Vector3.zero); found = true; }
+                    else bounds.Encapsulate(world);
+                }
+            }
+            Destroy(measured);
+            if (!found) return;
+            transform.localRotation = originalRotation;
+            float tangent = Mathf.Tan(previewCamera.fieldOfView * Mathf.Deg2Rad * .5f);
+            float distance = Mathf.Max(bounds.extents.y / tangent, bounds.extents.x / (tangent * previewCamera.aspect)) * 1.12f + bounds.extents.z;
+            transform.position = bounds.center - transform.forward * distance;
+            previewCamera.cullingMask = 1 << menuLayer;
+            previewCamera.backgroundColor = Color.clear;
+            menuPoseHeld = true;
         }
 
         void OnDisable()

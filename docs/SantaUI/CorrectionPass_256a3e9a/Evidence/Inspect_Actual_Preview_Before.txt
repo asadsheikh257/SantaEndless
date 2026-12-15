@@ -1,0 +1,9 @@
+error: RUNTIME_EXCEPTION: Runtime Error. NullReferenceException: Object reference not set to an instance of an object
+  at Script+<>c.<<Initialize>>b__0_4 (UnityEngine.Material m) [0x00000] in eval.cs:7 
+  at System.Linq.Enumerable+SelectArrayIterator`2[TSource,TResult].ToArray () [0x00012] in <85aa89295b4e46419527647a479a37a3>:0 
+  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x0001f] in <85aa89295b4e46419527647a479a37a3>:0 
+  at Script.<<Initialize>>b__0_3 (UnityEngine.Renderer r) [0x00000] in eval.cs:7 
+  at System.Linq.Enumerable+SelectArrayIterator`2[TSource,TResult].ToArray () [0x00012] in <85aa89295b4e46419527647a479a37a3>:0 
+  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x0001f] in <85aa89295b4e46419527647a479a37a3>:0 
+  at Script+<<Initialize>>d__0.MoveNext () [0x001a1] in eval.cs:7 
+  at Unity.Pipeline.Compilation.EvalCodeCompiler.Run (Unity.Pipeline.Compilation.CompilationResult compilation, System.Boolean dryRun, System.Diagnostics.Stopwatch stopwatch, Unity.Pipeline.Telemetry.EvalAnalyticsDetails details) [0x00117] in .\Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\EvalCodeCompiler.cs:133 

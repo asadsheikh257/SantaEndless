@@ -1,0 +1,462 @@
+{
+  "label": "before_Cycle3_Game",
+  "scene": "GameScene",
+  "panel": "GameplayHUD",
+  "counts": {
+    "runtimeGameObjects": 11529,
+    "byScene": [
+      {
+        "scene": "DontDestroyOnLoad",
+        "count": 3
+      },
+      {
+        "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+        "count": 3
+      },
+      {
+        "scene": "GameScene",
+        "count": 11523
+      }
+    ],
+    "renderTextures": 27,
+    "materials": 129,
+    "materialInstances": 43,
+    "inputReferences": 8,
+    "loadedCatalogs": 0,
+    "activePreviewActors": 0
+  },
+  "runtimeMenuLinks": [],
+  "staticOwners": {
+    "gui": {
+      "alive": true,
+      "entity": "41972:1280",
+      "name": "GUI_Manager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "game": {
+      "alive": true,
+      "entity": "141221:1792",
+      "name": "GameController",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "attribute": {
+      "alive": true,
+      "entity": "141541:1792",
+      "name": "GameSingleton",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "pattern": {
+      "alive": true,
+      "entity": "141219:1792",
+      "name": "PatternSystemManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "player": {
+      "alive": true,
+      "entity": "120165:1792",
+      "name": "Player(1)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "camera": {
+      "alive": true,
+      "entity": "41977:1280",
+      "name": "Main Camera",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "sound": {
+      "alive": true,
+      "entity": "141544:1792",
+      "name": "SoundManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "enemy": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "item": {
+      "alive": true,
+      "entity": "136424:1792",
+      "name": "ItemSpecial[19][0]",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "building": {
+      "alive": true,
+      "entity": "128478:1792",
+      "name": "BuildingSpecial[6][32]",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "curver": {
+      "alive": true,
+      "entity": "141571:1792",
+      "name": "CurvedWorld",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "levelManager": {
+      "alive": true,
+      "entity": "42799:768",
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "destroyedWrapper": false
+    },
+    "shop": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "title": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "best": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    }
+  },
+  "roots": [
+    {
+      "name": "AppUIUpdater",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "IAPMonoBehaviourUtil",
+      "scene": "DontDestroyOnLoad",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "Player(1)",
+      "scene": "GameScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SantaGameUI",
+      "scene": "GameScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneFlow",
+      "scene": "GameScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "UIInput",
+      "scene": "GameScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "Infinity(Clone)",
+      "scene": "GameScene",
+      "activeInHierarchy": true
+    },
+    {
+      "name": "SceneLight",
+      "scene": "CustomLightsScene-SceneView617330c7937f93649aa04870222473ff",
+      "activeInHierarchy": true
+    }
+  ],
+  "previewCameras": [],
+  "uiTextures": [
+    {
+      "name": "PlayerView",
+      "type": "RenderTexture",
+      "path": "Assets/3D Runner Engine/Resources/UIManagerBackup/PlayerView.renderTexture",
+      "bytes": 576
+    },
+    {
+      "name": "sactx-0-1024x1024-ASTC 4x4-Santa_core-295c423a",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_core.spriteatlasv2",
+      "bytes": 2098127
+    },
+    {
+      "name": "Nunito - ExtraLight Atlas",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Body.asset",
+      "bytes": 2098080
+    },
+    {
+      "name": "sactx-0-1024x1024-ASTC 4x4-Santa_brand-e2582e69",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_brand.spriteatlasv2",
+      "bytes": 2098128
+    },
+    {
+      "name": "sactx-0-2048x2048-ASTC 4x4-Santa_icons-3646e754",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_icons.spriteatlasv2",
+      "bytes": 8389584
+    },
+    {
+      "name": "sactx-0-1024x256-ASTC 4x4-Santa_roster-c7c97941",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Atlases/Santa_roster.spriteatlasv2",
+      "bytes": 525264
+    },
+    {
+      "name": "Lilita One - Regular Atlas",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Generated/Fonts/Santa_Display.asset",
+      "bytes": 2098080
+    },
+    {
+      "name": "solid_white",
+      "type": "Texture2D",
+      "path": "Assets/SantaUI/Art/Sprites/core/solid_white.png",
+      "bytes": 960
+    }
+  ],
+  "nonPersistentMaterials": [
+    {
+      "name": "",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Roboto Mono - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Semi Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Semi Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Inter - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Italic Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Bold Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Verdana - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Default UI Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRectWithColorPerBorder",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRect",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITextureClip",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRectWithColorPerBorder",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUIRoundedRect",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITexture",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-GUITextureBlit",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Segoe UI Emoji - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Nirmala UI - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "MS Gothic - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Malgun Gothic - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Microsoft YaHei - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Microsoft Sans Serif - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Arial - Regular Material",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopyHDRTonemap",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/GUITextureBlit2Linear",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/VideoComposite",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/VideoDecode",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Compositing",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRAtlasBlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-UIRDefault",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/BlitCopy",
+      "path": "",
+      "persistent": false
+    },
+    {
+      "name": "Hidden/Internal-Flare",
+      "path": "",
+      "persistent": false
+    }
+  ],
+  "scope": "Live runtime scene/static serialized retaining paths and native object counts. Loaded Editor/import caches are inventoried separately; not a full managed-heap dominator graph or phone measurement. No forced collection/unload sweep."
+}

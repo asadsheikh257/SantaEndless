@@ -1,0 +1,3 @@
+using System;using System.Linq;using System.Reflection;using UnityEditor;using UnityEditorInternal;using UnityEditor.Profiling;using TMPro;
+const BindingFlags F=BindingFlags.Static|BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
+return new{raw=typeof(RawFrameDataView).GetMethods(F).Where(m=>m.Name.Contains("Callstack")||m.Name.Contains("Metadata")||m.Name.Contains("Sample")||m.Name.Contains("Resolve")).Select(m=>m.ToString()),driver=typeof(ProfilerDriver).GetMethods(F).Where(m=>m.Name.Contains("Resolve")||m.Name.Contains("RawFrame")).Select(m=>m.ToString()),tmp=typeof(TMP_Text).GetMethods(F).Where(m=>m.Name=="SetText").Select(m=>m.ToString())};

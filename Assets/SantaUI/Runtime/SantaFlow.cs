@@ -28,7 +28,7 @@ namespace SantaEndless.UI
         {
             if (Busy || !ValidRoute(route)) return;
             var flow=Current();
-            if (flow) { SelectedRoute=route; flow.Go("GameScene", route); }
+            if (flow) flow.Go("GameScene", route);
         }
         public static void Home()
         {
@@ -55,7 +55,7 @@ namespace SantaEndless.UI
             {
                 var caller=FindAnyObjectByType<SantaScreen>(); if (caller) caller.Feedback("UNAVAILABLE", "This mode is unavailable. Please choose another mode."); return;
             }
-            Busy=true; pendingRoute=route; authorizedGame=scene=="GameScene"; StartCoroutine(Transition(scene, initial));
+            Busy=true; pendingRoute=route; StartCoroutine(Transition(scene, initial));
         }
         static void Log(string value) { TransitionLog.Add(value); if (TransitionLog.Count>200) TransitionLog.RemoveAt(0); Debug.Log("[SantaUI] "+value); }
         IEnumerator Transition(string sceneName, bool initial)
@@ -64,20 +64,24 @@ namespace SantaEndless.UI
             string sourceName=source.name;
             var sourceScreen=FindScreen(source);
             float oldTime=Time.timeScale;
+            string oldRoute=SelectedRoute;
+            bool oldAuthorization=authorizedGame;
+            var owners=new SantaOwnerState(source);
             SantaLoader loader=initial?initialLoader:null;
             if (!loader)
             {
                 var load=Resources.LoadAsync<GameObject>(transitionLoaderResource); yield return load;
-                if (!load.asset) { Busy=false; Log("loader missing; source retained"); yield break; }
+                if (!load.asset) { owners.Release(); Busy=false; pendingRoute=null; if(sourceScreen) sourceScreen.Feedback("PLEASE TRY AGAIN", "The loading screen is unavailable. Please try again."); Log("loader missing; source retained"); yield break; }
                 loader=Instantiate((GameObject)load.asset).GetComponent<SantaLoader>();
                 load=null;
             }
-            if (!loader) { Busy=false; yield break; }
+            if (!loader) { owners.Release(); Busy=false; pendingRoute=null; yield break; }
             loader.ResetProgress();
             float minimum=loader.minimumDuration;
             float start=Time.realtimeSinceStartup;
             DontDestroyOnLoad(gameObject); DontDestroyOnLoad(loader.gameObject);
             Time.timeScale=0;
+            owners.PauseAudio();
             if(sourceScreen) sourceScreen.Suspend();
             var suspended=new List<Behaviour>();
             Suspend(source,suspended);
@@ -120,9 +124,12 @@ namespace SantaEndless.UI
                         if(unload!=null) yield return unload;
                         sourceScreen=null;
                         foreach(var component in suspended) if(component && component.gameObject.scene==destination) component.enabled=true;
+                        if(sceneName=="GameScene") SelectedRoute=pendingRoute;
+                        authorizedGame=sceneName=="GameScene";
                         target.canvas.enabled=true; if(target.events) target.events.enabled=true;
                         target.Reveal(); Time.timeScale=1;
                         suspended.Clear();
+                        owners.Release();
                         loader.Progress(1);
                         Log("handoff "+sourceName+" -> "+destination.name+" route="+(pendingRoute??"Home")+" elapsed="+(Time.realtimeSinceStartup-start).ToString("F3")+" min="+minimum.ToString("F3")+" ready="+target.Ready+" scenes="+SceneManager.sceneCount+" panel="+target.CurrentPanel+" input="+(target.events?target.events.name:"missing"));
                     }
@@ -132,9 +139,13 @@ namespace SantaEndless.UI
             {
                 if(destination.IsValid() && destination.isLoaded) { var undo=SceneManager.UnloadSceneAsync(destination); if(undo!=null) yield return undo; }
                 if(source.IsValid()&&source.isLoaded) SceneManager.SetActiveScene(source);
+                owners.Restore();
+                SelectedRoute=oldRoute; authorizedGame=oldAuthorization;
                 foreach(var component in suspended) if(component) component.enabled=true;
+                owners.RestoreInputOwner();
                 Time.timeScale=oldTime;
                 if(sourceScreen) sourceScreen.Restore();
+                suspended.Clear(); owners.Release();
                 var caller=FindScreen(source); if(caller) caller.Feedback("PLEASE TRY AGAIN", "We could not open that screen. Please try again.");
                 Log("transition failed; source retained: "+failure?.Message);
             }

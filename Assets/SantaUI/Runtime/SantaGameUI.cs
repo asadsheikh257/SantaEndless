@@ -29,6 +29,20 @@ namespace SantaEndless.UI
         readonly System.Collections.Generic.List<GameObject> suspendedPlayers=new System.Collections.Generic.List<GameObject>();
         float nextRefresh;
         readonly float[] effectMaximum=new float[6];
+        SantaSlicedFill[] effectViews;
+        float lastDistance=float.NaN, lastRunCoins=float.NaN, lastBank=float.NaN, lastLives=float.NaN, lastHealth=float.NaN, lastBoards=float.NaN;
+        readonly float[] lastEffectTime={float.NaN,float.NaN,float.NaN,float.NaN,float.NaN,float.NaN};
+        int lastGoal=int.MinValue;
+        void Awake()
+        {
+            effectViews=new SantaSlicedFill[effectFills.Length];
+            for(int i=0;i<effectFills.Length;i++) if(effectFills[i]) effectViews[i]=effectFills[i].GetComponent<SantaSlicedFill>();
+        }
+        static void Number(TMP_Text label,string format,float value,ref float previous)
+        {
+            if(previous.Equals(value)) return;
+            label.SetText(format,value); previous=value;
+        }
         bool Owns(MonoBehaviour owner)
         {
             foreach(var script in suspendedScripts) if(ReferenceEquals(script,owner)) return true;
@@ -46,6 +60,7 @@ namespace SantaEndless.UI
             if(Owns(D3EnemyController.instance)) D3EnemyController.instance=null;
             if(Owns(D3Item.instance)) D3Item.instance=null;
             if(Owns(D3Building.instance)) D3Building.instance=null;
+            if(Owns(D3WorldCurver.WorldCurver)) D3WorldCurver.WorldCurver=null;
         }
         public override IEnumerator Prepare(string route)
         {
@@ -64,11 +79,6 @@ namespace SantaEndless.UI
             attributes.pause=true; attributes.isPlaying=false;
             var controller=World.GetComponentInChildren<D3GameController>(true);
             var pattern=World.GetComponentInChildren<D3PatternSystem>(true);
-            if(D3LevelSystemManager.Instance)
-            {
-                D3LevelSystemManager.Instance.EnabledLevelSystem=route.StartsWith("Levels");
-                if(route.StartsWith("Levels")) D3LevelSystemManager.Instance.CurrentLevel=int.Parse(route.Substring(6))-1;
-            }
             World.SetActive(true);
             float began=Time.realtimeSinceStartup;
             while(D3GameAttribute.gameAttribute!=attributes || D3GameController.instace!=controller ||
@@ -84,6 +94,11 @@ namespace SantaEndless.UI
         public override void Reveal()
         {
             result=false;
+            if(D3LevelSystemManager.Instance)
+            {
+                D3LevelSystemManager.Instance.EnabledLevelSystem=Route.StartsWith("Levels");
+                if(Route.StartsWith("Levels")) D3LevelSystemManager.Instance.CurrentLevel=int.Parse(Route.Substring(6))-1;
+            }
             var a=D3GameAttribute.gameAttribute; a.pause=false; a.isPlaying=true;
             Show("GameplayHUD"); Refresh();
         }
@@ -106,13 +121,8 @@ namespace SantaEndless.UI
         public override void Restore()
         {
             if(!World) return;
-            D3GameAttribute.gameAttribute=World.GetComponentInChildren<D3GameAttribute>(true);
-            D3GameController.instace=World.GetComponentInChildren<D3GameController>(true);
-            D3GUIManager.instance=gui;
-            D3PatternSystem.instance=World.GetComponentInChildren<D3PatternSystem>(true);
-            D3CameraFollow.instace=World.GetComponentInChildren<D3CameraFollow>(true);
-            D3SoundManager.instance=World.GetComponentInChildren<D3SoundManager>(true);
-            D3Controller.instace=D3GameController.instace.Player.GetComponent<D3Controller>();
+            // The router has restored its exact pre-overlap owner ledger. Do not
+            // substitute the first pooled child or reconstruct global ownership here.
             D3GameAttribute.gameAttribute.pause=priorPause;
             foreach(var player in suspendedPlayers) if(player) player.tag="Player";
             foreach(var script in suspendedScripts) if(script) script.enabled=true;
@@ -145,12 +155,12 @@ namespace SantaEndless.UI
         {
             if(!gui || !D3GameAttribute.gameAttribute || !D3Controller.instace) return;
             var a=D3GameAttribute.gameAttribute; var c=D3Controller.instace;
-            distance.SetText("{0:0} m",Mathf.Floor(a.distance)); runCoins.SetText("RUN  {0:0}",a.coin);
-            bankCoins.SetText("BANK  {0}",D3GameData.LoadCoin()); lives.SetText("LIFE  {0}",D3GameData.LoadLife());
-            health.SetText("HEALTH  {0:0}",a.life); boards.SetText("{0}",a.HoveBoard);
+            Number(distance,"{0:0} m",Mathf.Floor(a.distance),ref lastDistance); Number(runCoins,"RUN  {0:0}",a.coin,ref lastRunCoins);
+            Number(bankCoins,"BANK  {0}",D3GameData.LoadCoin(),ref lastBank); Number(lives,"LIFE  {0}",D3GameData.LoadLife(),ref lastLives);
+            Number(health,"HEALTH  {0:0}",a.life,ref lastHealth); Number(boards,"{0}",a.HoveBoard,ref lastBoards);
             bool finite=a.UseRandomScore||a.UseSpecificScore;
             goal.gameObject.SetActive(finite);
-            if(finite) goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4);
+            if(finite && lastGoal!=a.ScoreToWin) { goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4); lastGoal=a.ScoreToWin; }
             for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
             readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!gui.AutoRun&&!result);
             boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&a.HoveBoard>0;
@@ -159,8 +169,8 @@ namespace SantaEndless.UI
         void SetEffect(int index,float value)
         {
             bool active=value>0; if(effectRoots[index].activeSelf!=active) effectRoots[index].SetActive(active);
-            if(active) { effectMaximum[index]=Mathf.Max(effectMaximum[index],value); effectTimes[index].SetText("{0:0.0}s",value); effectFills[index].fillAmount=value/effectMaximum[index]; }
-            else effectMaximum[index]=0;
+            if(active) { effectMaximum[index]=Mathf.Max(effectMaximum[index],value); float displayed=Mathf.Round(value*10)*.1f; Number(effectTimes[index],"{0:0.0}s",displayed,ref lastEffectTime[index]); if(effectViews[index]) effectViews[index].SetFraction(value/effectMaximum[index]); }
+            else { effectMaximum[index]=0; lastEffectTime[index]=float.NaN; if(effectViews[index]) effectViews[index].SetFraction(0); }
         }
         public void Pause()
         {
@@ -245,7 +255,7 @@ namespace SantaEndless.UI
                 case "next":
                     var m=D3LevelSystemManager.Instance;
                     if(m && CurrentPanel=="CompletePanel" && m.CurrentLevel+1<m.LevelSystenData.Count)
-                    { m.CurrentLevel++; SantaFlow.RequestGame("Levels"+(m.CurrentLevel+1)); } break;
+                    { SantaFlow.RequestGame("Levels"+(m.CurrentLevel+2)); } break;
             }
         }
     }

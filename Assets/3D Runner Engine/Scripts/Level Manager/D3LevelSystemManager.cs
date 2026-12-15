@@ -18,6 +18,21 @@ public class D3LevelSystemManager : MonoBehaviour
 
     public bool EnabledLevelSystem = false;
 
+    // A failed unpublished Main may have created a DontDestroyOnLoad owner.
+    // Restore the prior identity without rewriting earned level data/preferences.
+    internal static void RestoreTransitionOwner(D3LevelSystemManager previous)
+    {
+        if (ReferenceEquals(Instance, previous)) return;
+        var discarded = Instance;
+        Instance = previous;
+        if (discarded && !ReferenceEquals(discarded, previous)) Destroy(discarded.gameObject);
+    }
+
+    private void OnDestroy()
+    {
+        if (ReferenceEquals(Instance, this)) Instance = null;
+    }
+
     private void Awake()
     {
         if (Instance != null && Instance != this)

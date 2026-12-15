@@ -12,13 +12,15 @@ namespace SantaEndless.UI
         public TMP_Text progressText;
         public Button retry;
         float previous;
+        SantaSlicedFill progressView;
+        void Awake() { if(progressFill) progressView=progressFill.GetComponent<SantaSlicedFill>(); }
         public void Progress(float value)
         {
             previous = Mathf.Max(previous, Mathf.Clamp01(value));
-            if (progressFill) progressFill.fillAmount = previous;
+            if (progressView) progressView.SetFraction(previous);
             if (progressText) progressText.SetText("LOADING  {0:0}%", previous * 100);
         }
-        public void ResetProgress() { previous=0; if(retry) { retry.onClick.RemoveAllListeners(); retry.gameObject.SetActive(false); } }
+        public void ResetProgress() { previous=0; Progress(0); if(retry) { retry.onClick.RemoveAllListeners(); retry.gameObject.SetActive(false); } }
         public void Failed(UnityEngine.Events.UnityAction action)
         {
             if(progressText) progressText.text="UNABLE TO LOAD – PLEASE RETRY";

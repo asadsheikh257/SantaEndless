@@ -1,0 +1,36 @@
+{
+  "label": "After_Game_Upgrades_SafeArea_768x1024",
+  "expectedPanel": "UpgradesPanel",
+  "actualPanel": "UpgradesPanel",
+  "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+  "route": "Infinity",
+  "requestedFrame": 11219,
+  "requestedRender": 11219,
+  "frame": 11222,
+  "renderedFrame": 11222,
+  "frameAfter": 11222,
+  "renderAfter": 11222,
+  "width": 768,
+  "height": 1024,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 768.0,
+    "height": 1024.0
+  },
+  "safeAreaFixture": "Explicit runtime RectTransform fixture; native Screen.safeArea unchanged",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 874.0,
+  "safeAnchorMin": "(0.00, 0.03)",
+  "safeAnchorMax": "(1.00, 0.95)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": true
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/After_Game_Upgrades_SafeArea_768x1024.png",
+  "sha256": "17e567fc7a6c96374e823fee530b9dc593c74a25d576d67363f7474ec0c65d16",
+  "bytes": 893668,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

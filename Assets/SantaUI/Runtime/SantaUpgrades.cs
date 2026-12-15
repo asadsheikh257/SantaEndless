@@ -7,7 +7,7 @@ namespace SantaEndless.UI
 {
     public sealed class SantaUpgrades : MonoBehaviour
     {
-        [Serializable] public sealed class Row { public TMP_Text description, price, caption; public Image fill; public Button buy; }
+        [Serializable] public sealed class Row { public TMP_Text description, price, caption; public Image fill; public Button buy; [NonSerialized] public SantaSlicedFill fillView; }
         public Row[] rows;
         public TMP_Text characterName, balance;
         public void Refresh(D3Controller player, string displayName)
@@ -27,7 +27,8 @@ namespace SantaEndless.UI
                 r.price.text=max?"MAX":prices[i].ToString("N0");
                 r.caption.text=max?"MAX":D3GameData.LoadCoin()<prices[i]?"NO COINS":"UPGRADE";
                 r.buy.interactable=!max && D3GameData.LoadCoin()>=prices[i];
-                r.fill.fillAmount=caps[i]>0?values[i]/caps[i]:1;
+                if(!r.fillView && r.fill) r.fillView=r.fill.GetComponent<SantaSlicedFill>();
+                if(r.fillView) r.fillView.SetFraction(caps[i]>0?values[i]/caps[i]:1);
             }
         }
     }

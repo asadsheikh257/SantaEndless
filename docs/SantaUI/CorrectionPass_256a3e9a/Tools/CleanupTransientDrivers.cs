@@ -1,0 +1,2 @@
+using System;using System.Linq;using System.Reflection;
+int count=0;foreach(var asm in AppDomain.CurrentDomain.GetAssemblies()){var type=asm.GetType("NormalRunDriver");if(type==null)continue;type.GetMethod("Stop",BindingFlags.Public|BindingFlags.Static)?.Invoke(null,null);var buffer=type.GetField("hits",BindingFlags.NonPublic|BindingFlags.Static)?.GetValue(null) as Array;if(buffer!=null)Array.Clear(buffer,0,buffer.Length);count++;}return new{driverAssembliesCleaned=count,scope="Only correction harness input delegates and buffers; no production input bindings changed"};

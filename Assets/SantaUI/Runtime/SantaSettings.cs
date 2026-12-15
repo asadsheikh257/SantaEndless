@@ -17,7 +17,7 @@ namespace SantaEndless.UI
         }
         void Music(float value) { if (owner) owner.OnMusicVolumeSliderUpdated(); }
         void Sfx(float value) { if (owner) owner.OnSFXVolumeSliderUpdated(); }
-        public void Save() { if (owner) owner.OnAudioDataUpdated(); }
+        public void Save() { if (owner) { owner.OnAudioDataUpdated(); PlayerPrefs.Save(); } }
         void OnDestroy() { music.onValueChanged.RemoveListener(Music); sfx.onValueChanged.RemoveListener(Sfx); }
     }
 }

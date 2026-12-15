@@ -1,0 +1,337 @@
+{
+  "scope": "Reproduction on unmodified baseline; transient Editor fault proxy only, no persisted failure flags",
+  "sourceRoute": "Infinity",
+  "preActionSelectedRoute": "Infinity",
+  "preActionLevel": 0,
+  "sourceCaller": "PausePanel",
+  "before": {
+    "gui": {
+      "alive": true,
+      "entity": "103345:256",
+      "name": "GUI_Manager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "game": {
+      "alive": true,
+      "entity": "103371:256",
+      "name": "GameController",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "attribute": {
+      "alive": true,
+      "entity": "103374:256",
+      "name": "GameSingleton",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "pattern": {
+      "alive": true,
+      "entity": "103348:256",
+      "name": "PatternSystemManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "player": {
+      "alive": true,
+      "entity": "141569:256",
+      "name": "Player(1)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "camera": {
+      "alive": true,
+      "entity": "103361:256",
+      "name": "Main Camera",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "sound": {
+      "alive": true,
+      "entity": "103355:256",
+      "name": "SoundManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "enemy": {
+      "alive": true,
+      "entity": "103387:768",
+      "name": "PoliceStartEnemy(Clone)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "item": {
+      "alive": true,
+      "entity": "62638:1280",
+      "name": "Coin (2)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "building": {
+      "alive": true,
+      "entity": "123193:256",
+      "name": "BuildingSpecial[6][32]",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "curver": {
+      "alive": true,
+      "entity": "103367:256",
+      "name": "CurvedWorld",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "levelManager": {
+      "alive": true,
+      "entity": "42799:768",
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "destroyedWrapper": false
+    },
+    "shop": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "title": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "best": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    }
+  },
+  "atFailure": {
+    "gui": {
+      "alive": true,
+      "entity": "62539:768",
+      "name": "UI Manager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "game": {
+      "alive": true,
+      "entity": "62516:768",
+      "name": "GameController",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "attribute": {
+      "alive": true,
+      "entity": "42700:1280",
+      "name": "GameSingleton",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "pattern": {
+      "alive": true,
+      "entity": "62532:768",
+      "name": "PatternSystemManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "player": {
+      "alive": true,
+      "entity": "80692:768",
+      "name": "Player(1)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "camera": {
+      "alive": true,
+      "entity": "62520:768",
+      "name": "Main Camera",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "sound": {
+      "alive": true,
+      "entity": "62529:768",
+      "name": "SoundManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "enemy": {
+      "alive": true,
+      "entity": "79016:768",
+      "name": "PoliceStartEnemy(Clone)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "item": {
+      "alive": true,
+      "entity": "66768:768",
+      "name": "ItemSpecial[19][0]",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "building": {
+      "alive": true,
+      "entity": "102643:768",
+      "name": "BuildingSpecial[5][32]",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "curver": {
+      "alive": true,
+      "entity": "62519:768",
+      "name": "CurvedWorld",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "levelManager": {
+      "alive": true,
+      "entity": "42799:768",
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "destroyedWrapper": false
+    },
+    "shop": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "title": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "best": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    }
+  },
+  "after": {
+    "gui": {
+      "alive": true,
+      "entity": "103345:256",
+      "name": "GUI_Manager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "game": {
+      "alive": true,
+      "entity": "103371:256",
+      "name": "GameController",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "attribute": {
+      "alive": true,
+      "entity": "103374:256",
+      "name": "GameSingleton",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "pattern": {
+      "alive": true,
+      "entity": "103348:256",
+      "name": "PatternSystemManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "player": {
+      "alive": true,
+      "entity": "141569:256",
+      "name": "Player(1)",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "camera": {
+      "alive": true,
+      "entity": "103361:256",
+      "name": "Main Camera",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "sound": {
+      "alive": true,
+      "entity": "103355:256",
+      "name": "SoundManager",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "enemy": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": true
+    },
+    "item": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": true
+    },
+    "building": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": true
+    },
+    "curver": {
+      "alive": true,
+      "entity": "103367:256",
+      "name": "CurvedWorld",
+      "scene": "GameScene",
+      "destroyedWrapper": false
+    },
+    "levelManager": {
+      "alive": true,
+      "entity": "42799:768",
+      "name": "LevelSystemData",
+      "scene": "DontDestroyOnLoad",
+      "destroyedWrapper": false
+    },
+    "shop": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "title": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    },
+    "best": {
+      "alive": false,
+      "entity": null,
+      "name": null,
+      "scene": null,
+      "destroyedWrapper": false
+    }
+  },
+  "mismatches": [
+    "enemy",
+    "item",
+    "building"
+  ],
+  "selectedAfter": "Levels2",
+  "levelAfter": 1,
+  "observedFailure": true,
+  "log": "transition failed; source retained: Intentional correction fixture after destination owners registered, before Ready"
+}

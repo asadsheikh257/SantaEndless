@@ -191,9 +191,9 @@ public class D3Controller : MonoBehaviour {
             PlayerPrefs.SetInt(gameObject.name + "CurrentPriceMagnetTime", CurrentPriceMagnetTime);
             PlayerPrefs.SetInt(gameObject.name + "CurrentPriceShieldTime", CurrentPriceShieldTime);
 #if UNITY_EDITOR
-			PrefabUtility.RecordPrefabInstancePropertyModifications(gameObject);
-            AssetDatabase.SaveAssets();
-            AssetDatabase.Refresh();
+            // Runtime preference initialization must not save every dirty owner asset.
+            // The configured defaults and PlayerPrefs keys above remain authoritative.
+            if (!Application.isPlaying) { PrefabUtility.RecordPrefabInstancePropertyModifications(gameObject); AssetDatabase.SaveAssets(); AssetDatabase.Refresh(); }
 #endif
 
 			PlayerPrefs.SetInt(gameObject.name + "FirstLaunchData", 1);
@@ -736,7 +736,7 @@ public class D3Controller : MonoBehaviour {
 				CheckLane();
 				MoveForward();
 			}
-			yield return 0;
+			yield return null;
 		}
 
 		StartCoroutine(MoveBack());

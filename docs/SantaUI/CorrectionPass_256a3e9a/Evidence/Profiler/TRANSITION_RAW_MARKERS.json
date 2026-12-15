@@ -1,0 +1,4132 @@
+[
+  {
+    "label": "after_Transition_HomeToGame",
+    "markers": [
+      {
+        "name": "Main Thread/WaitForLastPresentation",
+        "calls": 1105,
+        "totalMs": 1705.1883973691147,
+        "maxMs": 1343.10009765625,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.UpdatePreloading",
+        "calls": 300,
+        "totalMs": 321.07850160449743,
+        "maxMs": 220.80780029296875,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.UpdatePreloading",
+        "calls": 300,
+        "totalMs": 321.02041180850938,
+        "maxMs": 220.80751037597656,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UpdatePreloading",
+        "calls": 300,
+        "totalMs": 320.86619860236533,
+        "maxMs": 220.80690002441406,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Preload Single Step",
+        "calls": 301,
+        "totalMs": 320.3992042640748,
+        "maxMs": 220.80380249023438,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/GarbageCollectAssetsProfile",
+        "calls": 1,
+        "totalMs": 220.78419494628906,
+        "maxMs": 220.78419494628906,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "AssetGarbageCollectorHelper/GarbageCollectWorker",
+        "calls": 11,
+        "totalMs": 2213.5513153076172,
+        "maxMs": 201.25320434570313,
+        "maxFrame": 164,
+        "thread": "AssetGarbageCollectorHelper"
+      },
+      {
+        "name": "Render Thread/Gfx.UploadTexture",
+        "calls": 39,
+        "totalMs": 1480.9234145507216,
+        "maxMs": 107.01830291748047,
+        "maxFrame": 67,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Gfx.UploadTextureData",
+        "calls": 331,
+        "totalMs": 1474.3907785899937,
+        "maxMs": 83.268600463867188,
+        "maxFrame": 67,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "PreloadManager/Application.Preload Assets",
+        "calls": 5,
+        "totalMs": 137.32549865034525,
+        "maxMs": 66.164299011230469,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/Loading.Perform [Preloading assets]",
+        "calls": 2,
+        "totalMs": 69.164802312850952,
+        "maxMs": 66.163902282714844,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadObjectsThreaded",
+        "calls": 2,
+        "totalMs": 68.664496183395386,
+        "maxMs": 65.702896118164063,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/Loading.LoadRemainingPreallocatedObjects",
+        "calls": 3,
+        "totalMs": 121.42600202560425,
+        "maxMs": 65.282402038574219,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Loading.ReadObject",
+        "calls": 6599,
+        "totalMs": 228.75099793773552,
+        "maxMs": 64.796798706054688,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LockPersistentManager",
+        "calls": 3,
+        "totalMs": 128.0040009021759,
+        "maxMs": 64.468002319335938,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/LoadSceneOperation",
+        "calls": 1,
+        "totalMs": 64.3416976928711,
+        "maxMs": 64.3416976928711,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadFileThreaded",
+        "calls": 2,
+        "totalMs": 63.597300122055458,
+        "maxMs": 63.597000122070313,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadFileThreaded_LoadObjects",
+        "calls": 1,
+        "totalMs": 63.504199981689453,
+        "maxMs": 63.504199981689453,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Application.LoadLevelAsync Integrate",
+        "calls": 1,
+        "totalMs": 58.683300018310547,
+        "maxMs": 58.683300018310547,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LoadSceneOperation.CompleteAwakeSequence",
+        "calls": 1,
+        "totalMs": 35.473300933837891,
+        "maxMs": 35.473300933837891,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/GarbageCollector.CollectIncremental",
+        "calls": 767,
+        "totalMs": 90.218699759454466,
+        "maxMs": 14.87090015411377,
+        "maxFrame": 248,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.AwakeFromLoad",
+        "calls": 4077,
+        "totalMs": 38.704600199729612,
+        "maxMs": 13.499500274658203,
+        "maxFrame": 70,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.ReadObjectThreaded",
+        "calls": 3186,
+        "totalMs": 126.83609886199702,
+        "maxMs": 10.324899673461914,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/AwakeFromLoad Threaded",
+        "calls": 3186,
+        "totalMs": 19.418699465022655,
+        "maxMs": 9.3030996322631836,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/SoundManager.LoadFMODSound",
+        "calls": 4,
+        "totalMs": 19.193099737167358,
+        "maxMs": 9.3023996353149414,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/GC.Collect",
+        "calls": 4,
+        "totalMs": 24.229100704193115,
+        "maxMs": 9.250300407409668,
+        "maxFrame": 248,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3GameController.WaitLoading() [Coroutine: MoveNext] [Invoke]",
+        "calls": 89,
+        "totalMs": 5.2467000354081392,
+        "maxMs": 4.9758000373840332,
+        "maxFrame": 159,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate",
+        "calls": 798,
+        "totalMs": 253.43079923838377,
+        "maxMs": 4.7729001045227051,
+        "maxFrame": 159,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Awake",
+        "calls": 798,
+        "totalMs": 97.527499804273248,
+        "maxMs": 3.9342000484466553,
+        "maxFrame": 100,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Destroy",
+        "calls": 23,
+        "totalMs": 4.7419998835539445,
+        "maxMs": 3.7702999114990234,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.CheckConsistency [Editor Only]",
+        "calls": 4070,
+        "totalMs": 8.1555000306034344,
+        "maxMs": 2.8547000885009766,
+        "maxFrame": 100,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Copy",
+        "calls": 798,
+        "totalMs": 52.642999742180109,
+        "maxMs": 2.5653998851776123,
+        "maxFrame": 159,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SoundManager.LoadFMODSound",
+        "calls": 1,
+        "totalMs": 2.1085999011993408,
+        "maxMs": 2.1085999011993408,
+        "maxFrame": 167,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.ReadObjectThreaded",
+        "calls": 111,
+        "totalMs": 17.548099845647812,
+        "maxMs": 1.7163000106811523,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Produce",
+        "calls": 798,
+        "totalMs": 100.19299980998039,
+        "maxMs": 1.572700023651123,
+        "maxFrame": 156,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIElements.UpdateLayout",
+        "calls": 1105,
+        "totalMs": 6.3853001336101443,
+        "maxMs": 1.3710000514984131,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.PlayerUpdateCanvases",
+        "calls": 300,
+        "totalMs": 32.161999789997935,
+        "maxMs": 1.1162999868392944,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIEvents.WillRenderCanvases",
+        "calls": 300,
+        "totalMs": 30.621199859306216,
+        "maxMs": 1.1131999492645264,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UGUI.Rendering.UpdateBatches",
+        "calls": 300,
+        "totalMs": 30.517699932679534,
+        "maxMs": 1.1128000020980835,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UIModule.dll!UnityEngine::Canvas.SendWillRenderCanvases() [Invoke]",
+        "calls": 300,
+        "totalMs": 23.88659986294806,
+        "maxMs": 1.0292999744415283,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.PreRender",
+        "calls": 300,
+        "totalMs": 19.031299945825594,
+        "maxMs": 0.98640000820159912,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/BatchDeleteObjects",
+        "calls": 1,
+        "totalMs": 0.91640001535415649,
+        "maxMs": 0.91640001535415649,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/sceneLoadedBeforeAwake.Invoke",
+        "calls": 1,
+        "totalMs": 0.88249999284744263,
+        "maxMs": 0.88249999284744263,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.ComputeLayout",
+        "calls": 4,
+        "totalMs": 2.5222999751567841,
+        "maxMs": 0.87309998273849487,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFileHeaders",
+        "calls": 64,
+        "totalMs": 18.136100005358458,
+        "maxMs": 0.82179999351501465,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.CoreModule.dll!UnityEngine.SceneManagement::SceneManager.Internal_SceneLoaded() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.76510000228881836,
+        "maxMs": 0.76510000228881836,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Physics.RecreateDefaultPhysicsSceneOnSceneLoad",
+        "calls": 1,
+        "totalMs": 0.593500018119812,
+        "maxMs": 0.593500018119812,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.LoadFileHeaders",
+        "calls": 83,
+        "totalMs": 20.715299926698208,
+        "maxMs": 0.57700002193450928,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectLegacyStats",
+        "calls": 300,
+        "totalMs": 14.074299933388829,
+        "maxMs": 0.546500027179718,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.PrepareShaping",
+        "calls": 4,
+        "totalMs": 0.90340002998709679,
+        "maxMs": 0.51810002326965332,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUIToolkitStats",
+        "calls": 300,
+        "totalMs": 6.3027999422047287,
+        "maxMs": 0.517799973487854,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectEditorStats",
+        "calls": 300,
+        "totalMs": 8.3561999574303627,
+        "maxMs": 0.41359999775886536,
+        "maxFrame": 51,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUIStats",
+        "calls": 300,
+        "totalMs": 7.94109994545579,
+        "maxMs": 0.41179999709129333,
+        "maxFrame": 51,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Unity.TextMeshPro.dll!TMPro::TextMeshProUGUI.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 512,
+        "totalMs": 1.792800001334399,
+        "maxMs": 0.36910000443458557,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFromActivationQueue stalled [wait for loading operation to finish]",
+        "calls": 1,
+        "totalMs": 0.30869999527931213,
+        "maxMs": 0.30869999527931213,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.UpdateSubTree",
+        "calls": 4,
+        "totalMs": 0.72309999912977219,
+        "maxMs": 0.26129999756813049,
+        "maxFrame": 168,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/didUnloadScene.Invoke",
+        "calls": 1,
+        "totalMs": 0.25510001182556152,
+        "maxMs": 0.25510001182556152,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFileCompletely",
+        "calls": 7,
+        "totalMs": 0.86010000109672546,
+        "maxMs": 0.1737000048160553,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LoadFileThreaded",
+        "calls": 7,
+        "totalMs": 0.77690000087022781,
+        "maxMs": 0.15680000185966492,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Canvas.RenderOverlays",
+        "calls": 300,
+        "totalMs": 14.186499923467636,
+        "maxMs": 0.14720000326633453,
+        "maxFrame": 279,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/Canvas.RenderOverlays",
+        "calls": 300,
+        "totalMs": 17.162899948656559,
+        "maxMs": 0.13840000331401825,
+        "maxFrame": 228,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/BatchRenderer.Flush",
+        "calls": 8659,
+        "totalMs": 58.405999762122519,
+        "maxMs": 0.13529999554157257,
+        "maxFrame": 184,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Batch.DrawInstanced",
+        "calls": 8383,
+        "totalMs": 56.228799829492345,
+        "maxMs": 0.13470000028610229,
+        "maxFrame": 184,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Application.ChangeLayoutIfNeeded",
+        "calls": 1067,
+        "totalMs": 0.37379999069526093,
+        "maxMs": 0.120899997651577,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.SortJob",
+        "calls": 47,
+        "totalMs": 2.0903999954462051,
+        "maxMs": 0.12039999663829803,
+        "maxFrame": 159,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Canvas.Sort",
+        "calls": 47,
+        "totalMs": 2.038799986243248,
+        "maxMs": 0.11829999834299088,
+        "maxFrame": 159,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/EditorResources.Load",
+        "calls": 11260,
+        "totalMs": 137.760699280072,
+        "maxMs": 0.10319999605417252,
+        "maxFrame": 7,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LoadFileThreaded_LoadObjects",
+        "calls": 7,
+        "totalMs": 0.41569999232888222,
+        "maxMs": 0.096299998462200165,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.PrepareBatchesJob",
+        "calls": 47,
+        "totalMs": 1.9579999707639217,
+        "maxMs": 0.092000000178813934,
+        "maxFrame": 159,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 10/Canvas.PrepareBatchesJob",
+        "calls": 1,
+        "totalMs": 0.091899998486042023,
+        "maxMs": 0.091899998486042023,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 10/Canvas.PrepareBatches",
+        "calls": 1,
+        "totalMs": 0.091099999845027924,
+        "maxMs": 0.091099999845027924,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 1/Canvas.PrepareBatches",
+        "calls": 47,
+        "totalMs": 1.9280999861657619,
+        "maxMs": 0.090400002896785736,
+        "maxFrame": 159,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 2/Canvas.SortJob",
+        "calls": 50,
+        "totalMs": 1.9700999967753887,
+        "maxMs": 0.085599996149539948,
+        "maxFrame": 139,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 2/Canvas.Sort",
+        "calls": 50,
+        "totalMs": 1.9183999914675951,
+        "maxMs": 0.0835999995470047,
+        "maxFrame": 139,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 2/Canvas.PrepareBatchesJob",
+        "calls": 50,
+        "totalMs": 1.9120999798178673,
+        "maxMs": 0.079999998211860657,
+        "maxFrame": 160,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 2/Canvas.PrepareBatches",
+        "calls": 50,
+        "totalMs": 1.8804999962449074,
+        "maxMs": 0.079099997878074646,
+        "maxFrame": 160,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/sceneLoadedAfterAwake.Invoke",
+        "calls": 1,
+        "totalMs": 0.074100002646446228,
+        "maxMs": 0.074100002646446228,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Canvas.BuildBatch",
+        "calls": 98,
+        "totalMs": 1.9815999930724502,
+        "maxMs": 0.066899999976158142,
+        "maxFrame": 144,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLoadSceneStaticLightmapSettings",
+        "calls": 1,
+        "totalMs": 0.066899999976158142,
+        "maxMs": 0.066899999976158142,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/ScriptableObject.OnDestroy",
+        "calls": 1,
+        "totalMs": 0.059399999678134918,
+        "maxMs": 0.059399999678134918,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Unity.TextMeshPro.dll!TMPro::TextMeshProUGUI.OnDestroy() [Invoke]",
+        "calls": 10,
+        "totalMs": 0.2694999985396862,
+        "maxMs": 0.056299999356269836,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 10/Canvas.SortJob",
+        "calls": 1,
+        "totalMs": 0.0559999980032444,
+        "maxMs": 0.0559999980032444,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 10/Canvas.Sort",
+        "calls": 1,
+        "totalMs": 0.05469999834895134,
+        "maxMs": 0.05469999834895134,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 4/Canvas.GeometryJob",
+        "calls": 8,
+        "totalMs": 0.13979999721050262,
+        "maxMs": 0.05299999937415123,
+        "maxFrame": 163,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/UnityEditor.CoreModule.dll!UnityEditor::ShaderGUIUtility.ValidateMaterial() [Invoke]",
+        "calls": 18,
+        "totalMs": 0.59429999254643917,
+        "maxMs": 0.052099999040365219,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/DestroyCullResults",
+        "calls": 204,
+        "totalMs": 3.6935999798588455,
+        "maxMs": 0.051899999380111694,
+        "maxFrame": 229,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Texture.AwakeFromLoad",
+        "calls": 52,
+        "totalMs": 0.46360000059939921,
+        "maxMs": 0.03970000147819519,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Canvas.GeometryJob",
+        "calls": 3,
+        "totalMs": 0.064999997615814209,
+        "maxMs": 0.039299998432397842,
+        "maxFrame": 165,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Main Thread/StaticBatching.Combine",
+        "calls": 1,
+        "totalMs": 0.036800000816583633,
+        "maxMs": 0.036800000816583633,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIR.ShaderInfoStorage.UpdateTexture",
+        "calls": 4,
+        "totalMs": 0.084900000132620335,
+        "maxMs": 0.0357000008225441,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.GeometryJob",
+        "calls": 23,
+        "totalMs": 0.29030000232160091,
+        "maxMs": 0.034600000828504562,
+        "maxFrame": 162,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Batch.FillInstanceProperties",
+        "calls": 2084,
+        "totalMs": 4.0117999710128061,
+        "maxMs": 0.033799998462200165,
+        "maxFrame": 270,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 9/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.0333000011742115,
+        "maxMs": 0.0333000011742115,
+        "maxFrame": 164,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Main Thread/Loading.LoadRemainingPreallocatedObjects",
+        "calls": 111,
+        "totalMs": 0.12219999766966794,
+        "maxMs": 0.031799998134374619,
+        "maxFrame": 70,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Batch.FillInstanceProperties",
+        "calls": 2319,
+        "totalMs": 4.1282999637696776,
+        "maxMs": 0.030899999663233757,
+        "maxFrame": 227,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/Mesh.AwakeFromLoad",
+        "calls": 39,
+        "totalMs": 0.30639999732375145,
+        "maxMs": 0.03060000017285347,
+        "maxFrame": 70,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PhysicsCore2D.PhysicsWorld.SimulateBatch",
+        "calls": 507,
+        "totalMs": 1.6933999905522796,
+        "maxMs": 0.030400000512599945,
+        "maxFrame": 64,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 9/Batch.FillInstanceProperties",
+        "calls": 1,
+        "totalMs": 0.029799999669194221,
+        "maxMs": 0.029799999669194221,
+        "maxFrame": 201,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Main Thread/UnityEngine.ContentLoadModule.dll!Unity.Loading::ContentLoadingSystem.ProcessResults() [Invoke]",
+        "calls": 1067,
+        "totalMs": 2.0859999937238172,
+        "maxMs": 0.029400000348687172,
+        "maxFrame": 241,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Layout",
+        "calls": 300,
+        "totalMs": 1.7431999947875738,
+        "maxMs": 0.028300000354647636,
+        "maxFrame": 0,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Profiler.CollectUsedTextureStats",
+        "calls": 300,
+        "totalMs": 2.6204999964684248,
+        "maxMs": 0.027000000700354576,
+        "maxFrame": 282,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.Collect2DStats",
+        "calls": 300,
+        "totalMs": 2.4848999879322946,
+        "maxMs": 0.024100000038743019,
+        "maxFrame": 281,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 963,
+        "totalMs": 2.5704999836161733,
+        "maxMs": 0.023499999195337296,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.ShaderHandleErrors",
+        "calls": 300,
+        "totalMs": 0.26859999541193247,
+        "maxMs": 0.022600000724196434,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UIModule.dll!UnityEngine::Canvas.SendPreWillRenderCanvases() [Invoke]",
+        "calls": 300,
+        "totalMs": 2.2589999842457473,
+        "maxMs": 0.020800000056624413,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SceneManager.LoadSceneAsyncInto",
+        "calls": 1,
+        "totalMs": 0.019600000232458115,
+        "maxMs": 0.019600000232458115,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/ScScene.destroyManagers",
+        "calls": 135,
+        "totalMs": 0.38939999928697944,
+        "maxMs": 0.018600000068545341,
+        "maxFrame": 227,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.DispatchChangeEvents",
+        "calls": 4,
+        "totalMs": 0.04980000015348196,
+        "maxMs": 0.018500000238418579,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.SplitInstructionsJob",
+        "calls": 50,
+        "totalMs": 0.21999999950639904,
+        "maxMs": 0.018300000578165054,
+        "maxFrame": 126,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/TimeUpdate.WaitForLastPresentationAndUpdateTime",
+        "calls": 300,
+        "totalMs": 1.3300999929197133,
+        "maxMs": 0.017599999904632568,
+        "maxFrame": 126,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnDisable() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.022400000132620335,
+        "maxMs": 0.017400000244379044,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::MaskableGraphic.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 4,
+        "totalMs": 0.019100000732578337,
+        "maxMs": 0.017100000753998756,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutText",
+        "calls": 43,
+        "totalMs": 0.26789999986067414,
+        "maxMs": 0.017100000753998756,
+        "maxFrame": 164,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaAction.OnDestroy() [Invoke]",
+        "calls": 8,
+        "totalMs": 0.046099999453872442,
+        "maxMs": 0.016599999740719795,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Physics2D.CollectProfileInfo",
+        "calls": 300,
+        "totalMs": 0.49509999458678067,
+        "maxMs": 0.016000000759959221,
+        "maxFrame": 95,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Canvas.GeometryJob",
+        "calls": 31,
+        "totalMs": 0.33070000074803829,
+        "maxMs": 0.015799999237060547,
+        "maxFrame": 118,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectPhysicsStats",
+        "calls": 169,
+        "totalMs": 1.4089999878779054,
+        "maxMs": 0.01549999974668026,
+        "maxFrame": 282,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/AsyncUploadManager.AsyncResourceUploadAll",
+        "calls": 601,
+        "totalMs": 0.52489999429963063,
+        "maxMs": 0.015399999916553497,
+        "maxFrame": 69,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.InitBuilding() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 82,
+        "totalMs": 0.13410000142175704,
+        "maxMs": 0.015300000086426735,
+        "maxFrame": 133,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.Layout",
+        "calls": 300,
+        "totalMs": 0.077499998944404069,
+        "maxMs": 0.015200000256299973,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Initialization.AsyncUploadTimeSlicedUpdate",
+        "calls": 300,
+        "totalMs": 0.35119999927701429,
+        "maxMs": 0.014899999834597111,
+        "maxFrame": 128,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 7/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.014899999834597111,
+        "maxMs": 0.014899999834597111,
+        "maxFrame": 140,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Worker 6/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.014700000174343586,
+        "maxMs": 0.014700000174343586,
+        "maxFrame": 161,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Main Thread/UIEvents.CanvasManagerEmitOffScreenGeometry",
+        "calls": 1067,
+        "totalMs": 0.88159998593619093,
+        "maxMs": 0.014600000344216824,
+        "maxFrame": 93,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectAudioStats",
+        "calls": 600,
+        "totalMs": 2.52639998937957,
+        "maxMs": 0.014499999582767487,
+        "maxFrame": 281,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.UpdateCanvasRectTransform",
+        "calls": 300,
+        "totalMs": 2.0562999867834151,
+        "maxMs": 0.013899999670684338,
+        "maxFrame": 219,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3Controller.UpdateAction() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 136,
+        "totalMs": 0.13869999849703163,
+        "maxMs": 0.012500000186264515,
+        "maxFrame": 284,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/AsyncUploadManager.ScheduleAsyncCommands",
+        "calls": 601,
+        "totalMs": 0.18689999710477423,
+        "maxMs": 0.012400000356137753,
+        "maxFrame": 71,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnEnable() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.022599999792873859,
+        "maxMs": 0.011900000274181366,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIEvents.UpdateCanvasRectTransform",
+        "calls": 300,
+        "totalMs": 1.2526999880792573,
+        "maxMs": 0.010900000110268593,
+        "maxFrame": 228,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.CoreModule.dll!UnityEngine.SceneManagement::SceneManager.Internal_SceneUnloaded() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.01080000028014183,
+        "maxMs": 0.01080000028014183,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Batch.FillInstanceProperties",
+        "calls": 1978,
+        "totalMs": 3.3440999817394186,
+        "maxMs": 0.010499999858438969,
+        "maxFrame": 265,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.GeometryJob",
+        "calls": 30,
+        "totalMs": 0.278499998152256,
+        "maxMs": 0.010300000198185444,
+        "maxFrame": 117,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 4/Physics.SyncColliderTransformBatchJob",
+        "calls": 40,
+        "totalMs": 0.086499999393709,
+        "maxMs": 0.010099999606609344,
+        "maxFrame": 163,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/UIR.ShaderInfoStorage.GetTextureData",
+        "calls": 4,
+        "totalMs": 0.029500000644475222,
+        "maxMs": 0.0098000001162290573,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Physics.SyncColliderTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.087999999639578164,
+        "maxMs": 0.0095999995246529579,
+        "maxFrame": 163,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 3/Batch.FillInstanceProperties",
+        "calls": 1687,
+        "totalMs": 1.6786999831456342,
+        "maxMs": 0.0092000002041459084,
+        "maxFrame": 203,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/AwakeFromLoad Threaded",
+        "calls": 111,
+        "totalMs": 0.091699999939010013,
+        "maxMs": 0.009100000374019146,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Physics.SyncColliderTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.081400001188740134,
+        "maxMs": 0.009100000374019146,
+        "maxFrame": 163,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Canvas.SplitInstructionsJob",
+        "calls": 47,
+        "totalMs": 0.202300000237301,
+        "maxMs": 0.0082999998703598976,
+        "maxFrame": 165,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 5/Batch.FillInstanceProperties",
+        "calls": 18,
+        "totalMs": 0.027099999540951103,
+        "maxMs": 0.007799999788403511,
+        "maxFrame": 184,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.WaitCheckFloor() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 142,
+        "totalMs": 0.056299998293980025,
+        "maxMs": 0.0071000000461936,
+        "maxFrame": 227,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.MemoryFileSystemClose",
+        "calls": 2,
+        "totalMs": 0.0070999997478793375,
+        "maxMs": 0.00699999975040555,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.LatePreRender",
+        "calls": 300,
+        "totalMs": 0.15909999776340555,
+        "maxMs": 0.0062000001780688763,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Batch.FillInstanceProperties",
+        "calls": 296,
+        "totalMs": 0.35229999701550696,
+        "maxMs": 0.0060000000521540642,
+        "maxFrame": 240,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "PreloadManager/Loading.FindInThreadedActivationQueue",
+        "calls": 12489,
+        "totalMs": 0.90849997723125853,
+        "maxMs": 0.00570000009611249,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnDestroy() [Invoke]",
+        "calls": 34,
+        "totalMs": 0.081000000122003257,
+        "maxMs": 0.0054000001400709152,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/RenderTexture.GarbageCollectTemporary",
+        "calls": 1367,
+        "totalMs": 0.963499986253737,
+        "maxMs": 0.0052000000141561031,
+        "maxFrame": 62,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.Prelayout",
+        "calls": 300,
+        "totalMs": 0.26019999480922706,
+        "maxMs": 0.0052000000141561031,
+        "maxFrame": 227,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Assembly-CSharp.dll!::D3DestroyEffect..ctor() [Invoke]",
+        "calls": 7,
+        "totalMs": 0.021499999798834324,
+        "maxMs": 0.0052000000141561031,
+        "maxFrame": 68,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/CollectTargetObjects",
+        "calls": 137,
+        "totalMs": 0.12409999899682589,
+        "maxMs": 0.0052000000141561031,
+        "maxFrame": 159,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Physics.SyncColliderTransformBatchJob",
+        "calls": 40,
+        "totalMs": 0.079600000753998756,
+        "maxMs": 0.0051000001840293407,
+        "maxFrame": 164,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Worker 10/Physics.SyncColliderTransformBatchJob",
+        "calls": 37,
+        "totalMs": 0.0717999996850267,
+        "maxMs": 0.0049000000581145287,
+        "maxFrame": 163,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 6/Physics.SyncColliderTransformBatchJob",
+        "calls": 38,
+        "totalMs": 0.081500000669620931,
+        "maxMs": 0.0049000000581145287,
+        "maxFrame": 163,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Worker 7/Physics.SyncColliderTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.076500000199303031,
+        "maxMs": 0.0049000000581145287,
+        "maxFrame": 163,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader.Awake() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0046999999321997166,
+        "maxMs": 0.0046999999321997166,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SoundHandle.Instance.FinalizeLoading",
+        "calls": 5,
+        "totalMs": 0.0079999998561106622,
+        "maxMs": 0.0044999998062849045,
+        "maxFrame": 70,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Physics.SyncColliderTransformBatchJob",
+        "calls": 2,
+        "totalMs": 0.0077000001911073923,
+        "maxMs": 0.00430000014603138,
+        "maxFrame": 164,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 9/Physics.SyncColliderTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.079799999948591,
+        "maxMs": 0.00419999985024333,
+        "maxFrame": 164,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "PreloadManager/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler..ctor() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0054999999701976776,
+        "maxMs": 0.0041000000201165676,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Worker 0/Physics.SyncColliderTransformBatchJob",
+        "calls": 27,
+        "totalMs": 0.052100000320933759,
+        "maxMs": 0.0041000000201165676,
+        "maxFrame": 163,
+        "thread": "Worker 0"
+      },
+      {
+        "name": "Main Thread/UIElements.CollectLayoutNodes",
+        "calls": 668,
+        "totalMs": 0.65459999613813125,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 225,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.PostLayout",
+        "calls": 300,
+        "totalMs": 0.05459999915183289,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 190,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Texture.AwakeFromLoad",
+        "calls": 18,
+        "totalMs": 0.03040000016335398,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Worker 8/Physics.SyncColliderTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.077700000605545938,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 163,
+        "thread": "Worker 8"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaFlow.Transition() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 95,
+        "totalMs": 0.1739999990677461,
+        "maxMs": 0.0038999998942017555,
+        "maxFrame": 142,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3GameController.WaitLoading() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 88,
+        "totalMs": 0.0323999987958814,
+        "maxMs": 0.0038999998942017555,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 13,
+        "totalMs": 0.024499999941326678,
+        "maxMs": 0.0038999998942017555,
+        "maxFrame": 213,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Worker 9/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 9,
+        "totalMs": 0.019499999820254743,
+        "maxMs": 0.0038999998942017555,
+        "maxFrame": 277,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Worker 7/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 9,
+        "totalMs": 0.019300000160001218,
+        "maxMs": 0.0037000000011175871,
+        "maxFrame": 250,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Worker 4/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 15,
+        "totalMs": 0.029900000197812915,
+        "maxMs": 0.003599999938160181,
+        "maxFrame": 266,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Worker 3/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 13,
+        "totalMs": 0.011799999629147351,
+        "maxMs": 0.003499999875202775,
+        "maxFrame": 164,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 10/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 15,
+        "totalMs": 0.028900000033900142,
+        "maxMs": 0.003499999875202775,
+        "maxFrame": 226,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Main Thread/UnityEditor.CoreModule.dll!UnityEditor::EditorApplicationLayout.SetPlaymodeLayout() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0034000000450760126,
+        "maxMs": 0.0034000000450760126,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 36,
+        "totalMs": 0.026899999240413308,
+        "maxMs": 0.0031999999191612005,
+        "maxFrame": 163,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Worker 2/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 38,
+        "totalMs": 0.028199999709613621,
+        "maxMs": 0.0031000000890344381,
+        "maxFrame": 163,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 1/Canvas.CombineInstructionsJob",
+        "calls": 47,
+        "totalMs": 0.061999999219551682,
+        "maxMs": 0.002899999963119626,
+        "maxFrame": 141,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/ContentLoadFrontend.IntegrateUpdate",
+        "calls": 1067,
+        "totalMs": 0.63599998703284655,
+        "maxMs": 0.00279999990016222,
+        "maxFrame": 38,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.UpdateAsyncInstantiate",
+        "calls": 300,
+        "totalMs": 0.19869999401271343,
+        "maxMs": 0.0026000000070780516,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectVideoStats",
+        "calls": 300,
+        "totalMs": 0.26439999492140487,
+        "maxMs": 0.0026000000070780516,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 10/Canvas.SplitInstructionsJob",
+        "calls": 1,
+        "totalMs": 0.0026000000070780516,
+        "maxMs": 0.0026000000070780516,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Main Thread/TextRendering.CollectGarbage",
+        "calls": 1067,
+        "totalMs": 0.34539999368280405,
+        "maxMs": 0.0024999999441206455,
+        "maxFrame": 231,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.CombineInstructionsJob",
+        "calls": 50,
+        "totalMs": 0.056099999870639294,
+        "maxMs": 0.0024999999441206455,
+        "maxFrame": 139,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 0/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 38,
+        "totalMs": 0.024099999747704715,
+        "maxMs": 0.0023999998811632395,
+        "maxFrame": 163,
+        "thread": "Worker 0"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Image.Start() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 5,
+        "totalMs": 0.0044000000198138878,
+        "maxMs": 0.0023000000510364771,
+        "maxFrame": 161,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEditor.CoreModule.dll!UnityEditor.Playables::Utility.OnDestroyingPlayableGraph() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0027000000409316272,
+        "maxMs": 0.0023000000510364771,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CleanUp.TextRenderingGarbageCollect",
+        "calls": 300,
+        "totalMs": 0.11189999832276953,
+        "maxMs": 0.002199999988079071,
+        "maxFrame": 228,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 15,
+        "totalMs": 0.026299999793991446,
+        "maxMs": 0.002199999988079071,
+        "maxFrame": 252,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 6/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 10,
+        "totalMs": 0.017599999904632568,
+        "maxMs": 0.002199999988079071,
+        "maxFrame": 263,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.ResetFrameStatsAfterPresent",
+        "calls": 300,
+        "totalMs": 0.059199998293479439,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 226,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectGIStats",
+        "calls": 300,
+        "totalMs": 0.14469999787979759,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 228,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.002099999925121665,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Worker 8/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 13,
+        "totalMs": 0.022899999981746078,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 232,
+        "thread": "Worker 8"
+      },
+      {
+        "name": "Worker 0/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 22,
+        "totalMs": 0.03910000016912818,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 216,
+        "thread": "Worker 0"
+      },
+      {
+        "name": "Worker 3/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 8,
+        "totalMs": 0.014100000029429793,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 187,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 1/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 9,
+        "totalMs": 0.01620000007096678,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 162,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnValidate() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0026000000070780516,
+        "maxMs": 0.0019000000320374966,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.CalAmountBuildingSpecial() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0019000000320374966,
+        "maxMs": 0.0019000000320374966,
+        "maxFrame": 75,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaMainUI.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0019000000320374966,
+        "maxMs": 0.0019000000320374966,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemOpen",
+        "calls": 1,
+        "totalMs": 0.0017999999690800905,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3ShopCharacter.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0017999999690800905,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 6/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 36,
+        "totalMs": 0.024499999592080712,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 163,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Main Thread/ClothManager.UploadSimulatedSkinData",
+        "calls": 300,
+        "totalMs": 0.061799998387868982,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 117,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/FrameEvents.XRPostPresent",
+        "calls": 300,
+        "totalMs": 0.049199998771655373,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 251,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::RectMask2D.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 15,
+        "totalMs": 0.0077000000965199433,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncWorldRect",
+        "calls": 121,
+        "totalMs": 0.10009999951580539,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 94,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.IsObjectAvailable",
+        "calls": 90,
+        "totalMs": 0.018399999695247971,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 39,
+        "totalMs": 0.025799999624723569,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 164,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::UIBehaviour.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 245,
+        "totalMs": 0.066199998451338615,
+        "maxMs": 0.0015999999595806003,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3GameController.InitPlayer() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0015999999595806003,
+        "maxMs": 0.0015999999595806003,
+        "maxFrame": 159,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 7/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 34,
+        "totalMs": 0.021499999449588358,
+        "maxMs": 0.0015999999595806003,
+        "maxFrame": 163,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.001500000013038516,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncTransform",
+        "calls": 28,
+        "totalMs": 0.0086999998893588781,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3SoundManager.StartBGM() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 2,
+        "totalMs": 0.002899999963119626,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.CalAmountItemSpecial() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.001500000013038516,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 73,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaFlow.ReleaseUnusedAfterHandoff() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0020000000367872417,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 37,
+        "totalMs": 0.023999999742954969,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 163,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.SetPosStarter() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.00139999995008111,
+        "maxMs": 0.00139999995008111,
+        "maxFrame": 158,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 8/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 36,
+        "totalMs": 0.021799999725772068,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 164,
+        "thread": "Worker 8"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::BaseRaycaster.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 8,
+        "totalMs": 0.0046999999176478013,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.CalAmountItem() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0011999999405816197,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.CalAmountItemRocket() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0011999999405816197,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.CalAmountBuilding() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0011999999405816197,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 74,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::UIBehaviour.OnDestroy() [Invoke]",
+        "calls": 16,
+        "totalMs": 0.0041999999011750333,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Unity.InputSystem.dll!UnityEngine.InputSystem.UI::InputSystemUIInputModule.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0011999999405816197,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 10/Canvas.CombineInstructionsJob",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 66,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemRead",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/preloadManagerLoop.Invoke",
+        "calls": 5,
+        "totalMs": 0.004400000034365803,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemSize",
+        "calls": 2,
+        "totalMs": 0.0012000000424450263,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 10/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 35,
+        "totalMs": 0.020899999508401379,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 163,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3GameController.UpdatePerDistance() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 140,
+        "totalMs": 0.0395999987522373,
+        "maxMs": 0.00089999998454004526,
+        "maxFrame": 228,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 9/Physics.SyncRigidbodyTransformBatchJob",
+        "calls": 35,
+        "totalMs": 0.020699999702628702,
+        "maxMs": 0.00089999998454004526,
+        "maxFrame": 163,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.BatchModeUpdate",
+        "calls": 300,
+        "totalMs": 0.057799998336122371,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 113,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.000699999975040555,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/sceneLoadStart.Invoke",
+        "calls": 1,
+        "totalMs": 0.000699999975040555,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.LoadFromActivationQueue stalled [wait for loading operation to finish]",
+        "calls": 2,
+        "totalMs": 0.0012999999453313649,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/EnlightenRuntimeManager.LoadSystemsData",
+        "calls": 1,
+        "totalMs": 0.00059999997029080987,
+        "maxMs": 0.00059999997029080987,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUICanvasStats",
+        "calls": 300,
+        "totalMs": 0.047499998763669282,
+        "maxMs": 0.00050000002374872565,
+        "maxFrame": 62,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/sceneLoadStop.Invoke",
+        "calls": 1,
+        "totalMs": 0.00050000002374872565,
+        "maxMs": 0.00050000002374872565,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3Item.MovingItem() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 220,
+        "totalMs": 0.035899999129469506,
+        "maxMs": 0.00050000002374872565,
+        "maxFrame": 163,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncClipRect",
+        "calls": 28,
+        "totalMs": 0.0019999999494757503,
+        "maxMs": 0.00039999998989515007,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIEvents.AlignCanvasRectTransformWithCamera",
+        "calls": 300,
+        "totalMs": 0.026299999335606117,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 1,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.FilterObjects",
+        "calls": 1,
+        "totalMs": 0.00019999999494757503,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/NavMeshManager.UnloadData",
+        "calls": 1,
+        "totalMs": 0.00019999999494757503,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 162,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EnlightenRuntimeManager.LoadProbeSetsData",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.CollectBatches",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.KickOffBatching",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.Finish",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Update Layout",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/SRP Batcher Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/SRP Batcher Instances Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Vertex Buffer Upload In Frame Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Vertex Buffer Upload In Frame Bytes",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Index Buffer Upload In Frame Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Index Buffer Upload In Frame Bytes",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batching Time",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      }
+    ]
+  },
+  {
+    "label": "after_Transition_GameToHome",
+    "markers": [
+      {
+        "name": "Main Thread/EarlyUpdate.UpdatePreloading",
+        "calls": 300,
+        "totalMs": 392.89690302591771,
+        "maxMs": 207.9656982421875,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.UpdatePreloading",
+        "calls": 300,
+        "totalMs": 392.84430636977777,
+        "maxMs": 207.96540832519531,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UpdatePreloading",
+        "calls": 300,
+        "totalMs": 392.70108925283421,
+        "maxMs": 207.96479797363281,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Preload Single Step",
+        "calls": 300,
+        "totalMs": 392.28579879211611,
+        "maxMs": 207.96209716796875,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/GarbageCollectAssetsProfile",
+        "calls": 1,
+        "totalMs": 207.93919372558594,
+        "maxMs": 207.93919372558594,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "AssetGarbageCollectorHelper/GarbageCollectWorker",
+        "calls": 11,
+        "totalMs": 2076.0992126464844,
+        "maxMs": 188.74449157714844,
+        "maxFrame": 103,
+        "thread": "AssetGarbageCollectorHelper"
+      },
+      {
+        "name": "Main Thread/Application.LoadLevelAsync Integrate",
+        "calls": 1,
+        "totalMs": 88.155601501464844,
+        "maxMs": 88.155601501464844,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Application.Preload Assets",
+        "calls": 4,
+        "totalMs": 74.845999879929877,
+        "maxMs": 70.791999816894531,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadSceneOperation",
+        "calls": 1,
+        "totalMs": 70.791397094726563,
+        "maxMs": 70.791397094726563,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadFileThreaded",
+        "calls": 2,
+        "totalMs": 69.7124963500828,
+        "maxMs": 69.712196350097656,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadFileThreaded_LoadObjects",
+        "calls": 1,
+        "totalMs": 69.606399536132813,
+        "maxMs": 69.606399536132813,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Loading.ReadObject",
+        "calls": 18801,
+        "totalMs": 112.35880222068954,
+        "maxMs": 66.8551025390625,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LockPersistentManager",
+        "calls": 3,
+        "totalMs": 68.707496583461761,
+        "maxMs": 66.772796630859375,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LoadSceneOperation.CompleteAwakeSequence",
+        "calls": 1,
+        "totalMs": 58.051200866699219,
+        "maxMs": 58.051200866699219,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.LoadRemainingPreallocatedObjects",
+        "calls": 2,
+        "totalMs": 59.11749792098999,
+        "maxMs": 56.399497985839844,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Destroy",
+        "calls": 24,
+        "totalMs": 50.655498589389026,
+        "maxMs": 47.758098602294922,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/GC.Collect",
+        "calls": 1,
+        "totalMs": 12.439900398254395,
+        "maxMs": 12.439900398254395,
+        "maxFrame": 81,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Gfx.UploadTexture",
+        "calls": 9,
+        "totalMs": 19.853799380362034,
+        "maxMs": 10.387999534606934,
+        "maxFrame": 67,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Gfx.UploadTextureData",
+        "calls": 6,
+        "totalMs": 18.960899971425533,
+        "maxMs": 10.15310001373291,
+        "maxFrame": 67,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate",
+        "calls": 2,
+        "totalMs": 6.9528999328613281,
+        "maxMs": 4.2776999473571777,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/BatchDeleteObjects",
+        "calls": 1,
+        "totalMs": 4.14709997177124,
+        "maxMs": 4.14709997177124,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/WaitForLastPresentation",
+        "calls": 1491,
+        "totalMs": 210.53679874542286,
+        "maxMs": 3.5049998760223389,
+        "maxFrame": 15,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.ReadObjectThreaded",
+        "calls": 2558,
+        "totalMs": 68.841599643346854,
+        "maxMs": 3.1642999649047852,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/Loading.Perform [Preloading assets]",
+        "calls": 1,
+        "totalMs": 3.0845999717712402,
+        "maxMs": 3.0845999717712402,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/LoadObjectsThreaded",
+        "calls": 1,
+        "totalMs": 3.0439000129699707,
+        "maxMs": 3.0439000129699707,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "PreloadManager/GC.Collect",
+        "calls": 1,
+        "totalMs": 3.0092999935150146,
+        "maxMs": 3.0092999935150146,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/UIElements.UpdateLayout",
+        "calls": 1491,
+        "totalMs": 6.8807000229135156,
+        "maxMs": 2.9593000411987305,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.AwakeFromLoad",
+        "calls": 4682,
+        "totalMs": 10.524699892259378,
+        "maxMs": 2.5920999050140381,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Copy",
+        "calls": 2,
+        "totalMs": 2.8986999988555908,
+        "maxMs": 2.4663000106811523,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.ComputeLayout",
+        "calls": 2,
+        "totalMs": 3.5383000373840332,
+        "maxMs": 2.1953999996185303,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SoundManager.LoadFMODSound",
+        "calls": 1,
+        "totalMs": 2.0527999401092529,
+        "maxMs": 2.0527999401092529,
+        "maxFrame": 114,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Awake",
+        "calls": 2,
+        "totalMs": 2.5781999826431274,
+        "maxMs": 1.8370000123977661,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.PlayerUpdateCanvases",
+        "calls": 300,
+        "totalMs": 21.287499904632568,
+        "maxMs": 1.4720000028610229,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIEvents.WillRenderCanvases",
+        "calls": 300,
+        "totalMs": 19.4476999361068,
+        "maxMs": 1.4648000001907349,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UGUI.Rendering.UpdateBatches",
+        "calls": 300,
+        "totalMs": 19.354899864643812,
+        "maxMs": 1.4644999504089355,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UIModule.dll!UnityEngine::Canvas.SendWillRenderCanvases() [Invoke]",
+        "calls": 300,
+        "totalMs": 14.402500009164214,
+        "maxMs": 1.384600043296814,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.PreRender",
+        "calls": 300,
+        "totalMs": 9.5464000357096666,
+        "maxMs": 1.3418999910354614,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/GarbageCollector.CollectIncremental",
+        "calls": 1180,
+        "totalMs": 14.862899946398102,
+        "maxMs": 1.2598999738693237,
+        "maxFrame": 74,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Instantiate.Produce",
+        "calls": 2,
+        "totalMs": 1.4643999934196472,
+        "maxMs": 1.0638999938964844,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.CoreModule.dll!UnityEngine.SceneManagement::SceneManager.Internal_SceneLoaded() [Invoke]",
+        "calls": 1,
+        "totalMs": 1.0270999670028687,
+        "maxMs": 1.0270999670028687,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.ReadObjectThreaded",
+        "calls": 14,
+        "totalMs": 1.7197999861091375,
+        "maxMs": 0.82599997520446777,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.LoadFileHeaders",
+        "calls": 25,
+        "totalMs": 6.0999999977648258,
+        "maxMs": 0.81669998168945313,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/sceneLoadedBeforeAwake.Invoke",
+        "calls": 1,
+        "totalMs": 0.81379997730255127,
+        "maxMs": 0.81379997730255127,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EditorResources.Load",
+        "calls": 15168,
+        "totalMs": 177.00539893703535,
+        "maxMs": 0.7994999885559082,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFromActivationQueue stalled [wait for loading operation to finish]",
+        "calls": 3,
+        "totalMs": 0.52419998543336987,
+        "maxMs": 0.47459998726844788,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.UpdateSubTree",
+        "calls": 2,
+        "totalMs": 0.71950000524520874,
+        "maxMs": 0.45910000801086426,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.PrepareShaping",
+        "calls": 2,
+        "totalMs": 0.46960000693798065,
+        "maxMs": 0.27570000290870667,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaGameUI.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.24590000510215759,
+        "maxMs": 0.24590000510215759,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFileCompletely",
+        "calls": 11,
+        "totalMs": 1.1696999967098236,
+        "maxMs": 0.17800000309944153,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Canvas.RenderOverlays",
+        "calls": 300,
+        "totalMs": 13.236399948596954,
+        "maxMs": 0.16380000114440918,
+        "maxFrame": 67,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/LoadFileThreaded",
+        "calls": 11,
+        "totalMs": 1.0835999995470047,
+        "maxMs": 0.16349999606609344,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/ScriptableObject.OnDestroy",
+        "calls": 1,
+        "totalMs": 0.14790000021457672,
+        "maxMs": 0.14790000021457672,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/sceneLoadedAfterAwake.Invoke",
+        "calls": 1,
+        "totalMs": 0.14589999616146088,
+        "maxMs": 0.14589999616146088,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLoadSceneStaticLightmapSettings",
+        "calls": 1,
+        "totalMs": 0.1379999965429306,
+        "maxMs": 0.1379999965429306,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Canvas.RenderOverlays",
+        "calls": 300,
+        "totalMs": 16.505699936300516,
+        "maxMs": 0.12700000405311584,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.CheckConsistency [Editor Only]",
+        "calls": 4671,
+        "totalMs": 3.2725999819667777,
+        "maxMs": 0.11599999666213989,
+        "maxFrame": 69,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectLegacyStats",
+        "calls": 300,
+        "totalMs": 12.880799923092127,
+        "maxMs": 0.096900001168251038,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.PrepareBatchesJob",
+        "calls": 10,
+        "totalMs": 0.48369999602437019,
+        "maxMs": 0.086999997496604919,
+        "maxFrame": 81,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Canvas.PrepareBatches",
+        "calls": 10,
+        "totalMs": 0.47629999369382858,
+        "maxMs": 0.085900001227855682,
+        "maxFrame": 81,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Canvas.SortJob",
+        "calls": 10,
+        "totalMs": 0.42629999667406082,
+        "maxMs": 0.079899996519088745,
+        "maxFrame": 81,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 1/Canvas.Sort",
+        "calls": 10,
+        "totalMs": 0.41569999232888222,
+        "maxMs": 0.078599996864795685,
+        "maxFrame": 81,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 2/Canvas.PrepareBatchesJob",
+        "calls": 16,
+        "totalMs": 0.64659999869763851,
+        "maxMs": 0.075199998915195465,
+        "maxFrame": 72,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/RenderTexture.GarbageCollectTemporary",
+        "calls": 1780,
+        "totalMs": 1.1057999826734886,
+        "maxMs": 0.072599999606609344,
+        "maxFrame": 73,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Canvas.PrepareBatchesJob",
+        "calls": 7,
+        "totalMs": 0.32529999688267708,
+        "maxMs": 0.070500001311302185,
+        "maxFrame": 88,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 3/Canvas.PrepareBatches",
+        "calls": 7,
+        "totalMs": 0.32030000165104866,
+        "maxMs": 0.069700002670288086,
+        "maxFrame": 88,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/LoadFileThreaded_LoadObjects",
+        "calls": 11,
+        "totalMs": 0.49089999869465828,
+        "maxMs": 0.0681999996304512,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.GeometryJob",
+        "calls": 3,
+        "totalMs": 0.089399999938905239,
+        "maxMs": 0.066899999976158142,
+        "maxFrame": 101,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/Loading.LoadFileHeaders",
+        "calls": 1,
+        "totalMs": 0.064699999988079071,
+        "maxMs": 0.064699999988079071,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.SortJob",
+        "calls": 16,
+        "totalMs": 0.641199991106987,
+        "maxMs": 0.06419999897480011,
+        "maxFrame": 101,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 2/Canvas.Sort",
+        "calls": 16,
+        "totalMs": 0.625500001013279,
+        "maxMs": 0.06289999932050705,
+        "maxFrame": 101,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 2/Canvas.PrepareBatches",
+        "calls": 16,
+        "totalMs": 0.6233999989926815,
+        "maxMs": 0.062399998307228088,
+        "maxFrame": 72,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectEditorStats",
+        "calls": 300,
+        "totalMs": 8.1092999521642923,
+        "maxMs": 0.058299999684095383,
+        "maxFrame": 103,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUIStats",
+        "calls": 300,
+        "totalMs": 7.6671999637037516,
+        "maxMs": 0.055900000035762787,
+        "maxFrame": 255,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Canvas.SortJob",
+        "calls": 7,
+        "totalMs": 0.28770000487565994,
+        "maxMs": 0.05429999902844429,
+        "maxFrame": 88,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/didUnloadScene.Invoke",
+        "calls": 1,
+        "totalMs": 0.053300000727176666,
+        "maxMs": 0.053300000727176666,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Canvas.Sort",
+        "calls": 7,
+        "totalMs": 0.28060000017285347,
+        "maxMs": 0.053100001066923141,
+        "maxFrame": 88,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/Unity.TextMeshPro.dll!TMPro::TextMeshProUGUI.OnDestroy() [Invoke]",
+        "calls": 9,
+        "totalMs": 0.22950000129640102,
+        "maxMs": 0.050200000405311584,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.Combine",
+        "calls": 1,
+        "totalMs": 0.043600000441074371,
+        "maxMs": 0.043600000441074371,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Canvas.SortJob",
+        "calls": 1,
+        "totalMs": 0.039799999445676804,
+        "maxMs": 0.039799999445676804,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUIToolkitStats",
+        "calls": 300,
+        "totalMs": 5.2948999815271236,
+        "maxMs": 0.03970000147819519,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutText",
+        "calls": 4,
+        "totalMs": 0.081700000911951065,
+        "maxMs": 0.039200000464916229,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Canvas.Sort",
+        "calls": 1,
+        "totalMs": 0.039000000804662704,
+        "maxMs": 0.039000000804662704,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.UpdateCanvasRectTransform",
+        "calls": 300,
+        "totalMs": 2.501199985621497,
+        "maxMs": 0.037900000810623169,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/DestroyCullResults",
+        "calls": 296,
+        "totalMs": 2.6797999667469412,
+        "maxMs": 0.037599999457597733,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Image.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 1150,
+        "totalMs": 2.7148999995552003,
+        "maxMs": 0.037599999457597733,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/BatchRenderer.Flush",
+        "calls": 4288,
+        "totalMs": 27.00249989121221,
+        "maxMs": 0.037099998444318771,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Batch.DrawInstanced",
+        "calls": 4154,
+        "totalMs": 25.986999950371683,
+        "maxMs": 0.034299999475479126,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Canvas.PrepareBatchesJob",
+        "calls": 1,
+        "totalMs": 0.03229999914765358,
+        "maxMs": 0.03229999914765358,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Worker 4/Canvas.PrepareBatches",
+        "calls": 1,
+        "totalMs": 0.03189999982714653,
+        "maxMs": 0.03189999982714653,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/Layout",
+        "calls": 300,
+        "totalMs": 1.6233999878168106,
+        "maxMs": 0.031700000166893005,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectPhysicsStats",
+        "calls": 221,
+        "totalMs": 1.7968999892473221,
+        "maxMs": 0.028899999335408211,
+        "maxFrame": 163,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Batch.FillInstanceProperties",
+        "calls": 747,
+        "totalMs": 1.4482999865358579,
+        "maxMs": 0.026499999687075615,
+        "maxFrame": 10,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 2/Batch.FillInstanceProperties",
+        "calls": 844,
+        "totalMs": 1.8151999843830708,
+        "maxMs": 0.026200000196695328,
+        "maxFrame": 34,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UIModule.dll!UnityEngine::Canvas.SendPreWillRenderCanvases() [Invoke]",
+        "calls": 300,
+        "totalMs": 2.1072999872267246,
+        "maxMs": 0.023599999025464058,
+        "maxFrame": 133,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PhysicsCore2D.PhysicsWorld.SimulateBatch",
+        "calls": 552,
+        "totalMs": 2.0368999920538045,
+        "maxMs": 0.021900000050663948,
+        "maxFrame": 266,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/BatchRenderer.RenderSingle",
+        "calls": 87,
+        "totalMs": 0.509099998511374,
+        "maxMs": 0.020800000056624413,
+        "maxFrame": 73,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/LayoutUpdater.DispatchChangeEvents",
+        "calls": 2,
+        "totalMs": 0.036700000986456871,
+        "maxMs": 0.020600000396370888,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Canvas.BuildBatch",
+        "calls": 34,
+        "totalMs": 0.45639999862760305,
+        "maxMs": 0.019899999722838402,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Canvas.GeometryJob",
+        "calls": 2,
+        "totalMs": 0.030100000090897083,
+        "maxMs": 0.019899999722838402,
+        "maxFrame": 85,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectAudioStats",
+        "calls": 600,
+        "totalMs": 2.4777999906800687,
+        "maxMs": 0.019199999049305916,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.ContentLoadModule.dll!Unity.Loading::ContentLoadingSystem.ProcessResults() [Invoke]",
+        "calls": 1480,
+        "totalMs": 2.2171999996062368,
+        "maxMs": 0.019099999219179153,
+        "maxFrame": 299,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.Collect2DStats",
+        "calls": 300,
+        "totalMs": 2.4258999889716506,
+        "maxMs": 0.018600000068545341,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Unity.TextMeshPro.dll!TMPro::TextMeshProUGUI.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 610,
+        "totalMs": 1.4261000012047589,
+        "maxMs": 0.018600000068545341,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Texture.AwakeFromLoad",
+        "calls": 9,
+        "totalMs": 0.049599999649217352,
+        "maxMs": 0.017799999564886093,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.Layout",
+        "calls": 300,
+        "totalMs": 0.079599998083722312,
+        "maxMs": 0.017599999904632568,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SceneManager.LoadSceneAsyncInto",
+        "calls": 1,
+        "totalMs": 0.017300000414252281,
+        "maxMs": 0.017300000414252281,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 6/Canvas.GeometryJob",
+        "calls": 3,
+        "totalMs": 0.043099998496472836,
+        "maxMs": 0.016999999061226845,
+        "maxFrame": 81,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Worker 3/Canvas.GeometryJob",
+        "calls": 14,
+        "totalMs": 0.16579999960958958,
+        "maxMs": 0.016899999231100082,
+        "maxFrame": 72,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/UIR.ShaderInfoStorage.UpdateTexture",
+        "calls": 2,
+        "totalMs": 0.029299999587237835,
+        "maxMs": 0.016599999740719795,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 10/Canvas.GeometryJob",
+        "calls": 2,
+        "totalMs": 0.03039999958127737,
+        "maxMs": 0.01640000008046627,
+        "maxFrame": 93,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.ResetFrameStatsAfterPresent",
+        "calls": 300,
+        "totalMs": 0.06689999903755961,
+        "maxMs": 0.016300000250339508,
+        "maxFrame": 152,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.015799999237060547,
+        "maxMs": 0.015799999237060547,
+        "maxFrame": 70,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Render Thread/Profiler.CollectUsedTextureStats",
+        "calls": 300,
+        "totalMs": 2.4019999876618385,
+        "maxMs": 0.015699999406933784,
+        "maxFrame": 105,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Worker 7/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.014899999834597111,
+        "maxMs": 0.014899999834597111,
+        "maxFrame": 86,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Worker 4/Canvas.GeometryJob",
+        "calls": 3,
+        "totalMs": 0.037299999967217445,
+        "maxMs": 0.014700000174343586,
+        "maxFrame": 77,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnDisable() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.024199999868869781,
+        "maxMs": 0.014499999582767487,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 9/Canvas.GeometryJob",
+        "calls": 2,
+        "totalMs": 0.02479999978095293,
+        "maxMs": 0.014399999752640724,
+        "maxFrame": 99,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Worker 0/Canvas.GeometryJob",
+        "calls": 1,
+        "totalMs": 0.013899999670684338,
+        "maxMs": 0.013899999670684338,
+        "maxFrame": 94,
+        "thread": "Worker 0"
+      },
+      {
+        "name": "Worker 5/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 14,
+        "totalMs": 0.030800000298768282,
+        "maxMs": 0.01360000018030405,
+        "maxFrame": 72,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Worker 8/Canvas.GeometryJob",
+        "calls": 2,
+        "totalMs": 0.027100000530481339,
+        "maxMs": 0.01360000018030405,
+        "maxFrame": 79,
+        "thread": "Worker 8"
+      },
+      {
+        "name": "Main Thread/UIEvents.UpdateCanvasRectTransform",
+        "calls": 300,
+        "totalMs": 1.5725999765563756,
+        "maxMs": 0.013399999588727951,
+        "maxFrame": 199,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.CoreModule.dll!UnityEngine.SceneManagement::SceneManager.Internal_SceneUnloaded() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.013199999928474426,
+        "maxMs": 0.013199999928474426,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.FindInThreadedActivationQueue",
+        "calls": 21421,
+        "totalMs": 1.2665999684395501,
+        "maxMs": 0.012799999676644802,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Physics.RecreateDefaultPhysicsSceneOnSceneLoad",
+        "calls": 1,
+        "totalMs": 0.011799999512732029,
+        "maxMs": 0.011799999512732029,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnEnable() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.020600000396370888,
+        "maxMs": 0.010900000110268593,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/Batch.FillInstanceProperties",
+        "calls": 1245,
+        "totalMs": 1.9436999871395528,
+        "maxMs": 0.009100000374019146,
+        "maxFrame": 21,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/Mesh.AwakeFromLoad",
+        "calls": 11,
+        "totalMs": 0.044599999906495214,
+        "maxMs": 0.009100000374019146,
+        "maxFrame": 72,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 2/Canvas.SplitInstructionsJob",
+        "calls": 16,
+        "totalMs": 0.061699999263510108,
+        "maxMs": 0.008999999612569809,
+        "maxFrame": 101,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaAction.OnDestroy() [Invoke]",
+        "calls": 3,
+        "totalMs": 0.017399999778717756,
+        "maxMs": 0.0087999999523162842,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/TimeUpdate.WaitForLastPresentationAndUpdateTime",
+        "calls": 300,
+        "totalMs": 1.1589999950956553,
+        "maxMs": 0.00839999970048666,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Initialization.AsyncUploadTimeSlicedUpdate",
+        "calls": 300,
+        "totalMs": 0.29889999859733507,
+        "maxMs": 0.0068999999202787876,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemClose",
+        "calls": 2,
+        "totalMs": 0.006799999791837763,
+        "maxMs": 0.0066999997943639755,
+        "maxFrame": 74,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/ScScene.destroyManagers",
+        "calls": 74,
+        "totalMs": 0.21069999795872718,
+        "maxMs": 0.0065999999642372131,
+        "maxFrame": 45,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Application.ChangeLayoutIfNeeded",
+        "calls": 1480,
+        "totalMs": 0.31799999142094748,
+        "maxMs": 0.0065000001341104507,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::MaskableGraphic.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 6,
+        "totalMs": 0.014500000106636435,
+        "maxMs": 0.0063000000081956387,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIR.ShaderInfoStorage.GetTextureData",
+        "calls": 2,
+        "totalMs": 0.01129999989643693,
+        "maxMs": 0.0060999998822808266,
+        "maxFrame": 77,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.MemoryFileSystemClose",
+        "calls": 2,
+        "totalMs": 0.0055999999676714651,
+        "maxMs": 0.0054999999701976776,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/UnityEditor.CoreModule.dll!UnityEditor.Playables::Utility.OnDestroyingPlayableGraph() [Invoke]",
+        "calls": 29,
+        "totalMs": 0.038699999247910455,
+        "maxMs": 0.0054999999701976776,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Batch.FillInstanceProperties",
+        "calls": 1096,
+        "totalMs": 1.0413999869342661,
+        "maxMs": 0.0052000000141561031,
+        "maxFrame": 10,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/UnityEditor.CoreModule.dll!UnityEditor::EditorApplicationLayout.SetPlaymodeLayout() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0046999999321997166,
+        "maxMs": 0.0046999999321997166,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/AsyncUploadManager.AsyncResourceUploadAll",
+        "calls": 600,
+        "totalMs": 0.47569999421830289,
+        "maxMs": 0.00430000014603138,
+        "maxFrame": 5,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Graphic.OnDestroy() [Invoke]",
+        "calls": 20,
+        "totalMs": 0.042699999641627073,
+        "maxMs": 0.00430000014603138,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Canvas.SplitInstructionsJob",
+        "calls": 10,
+        "totalMs": 0.035399999702349305,
+        "maxMs": 0.00419999985024333,
+        "maxFrame": 76,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/Physics2D.CollectProfileInfo",
+        "calls": 300,
+        "totalMs": 0.39409999561030418,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 121,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.LatePreRender",
+        "calls": 300,
+        "totalMs": 0.093799998467147816,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::UIBehaviour.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 298,
+        "totalMs": 0.071799998382630292,
+        "maxMs": 0.0040000001899898052,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 11,
+        "totalMs": 0.019600000057835132,
+        "maxMs": 0.0038999998942017555,
+        "maxFrame": 36,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Worker 4/Batch.FillInstanceProperties",
+        "calls": 211,
+        "totalMs": 0.2353999975748593,
+        "maxMs": 0.0038000000640749931,
+        "maxFrame": 64,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Worker 3/Canvas.SplitInstructionsJob",
+        "calls": 7,
+        "totalMs": 0.024499999592080712,
+        "maxMs": 0.0038000000640749931,
+        "maxFrame": 74,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 9/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 9,
+        "totalMs": 0.016700000152923167,
+        "maxMs": 0.003599999938160181,
+        "maxFrame": 49,
+        "thread": "Worker 9"
+      },
+      {
+        "name": "Worker 4/Canvas.SplitInstructionsJob",
+        "calls": 1,
+        "totalMs": 0.003499999875202775,
+        "maxMs": 0.003499999875202775,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "PreloadManager/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler..ctor() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0047999999951571226,
+        "maxMs": 0.0032999999821186066,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.Prelayout",
+        "calls": 300,
+        "totalMs": 0.2395999941509217,
+        "maxMs": 0.0031999999191612005,
+        "maxFrame": 18,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 5/Batch.FillInstanceProperties",
+        "calls": 11,
+        "totalMs": 0.012799999851267785,
+        "maxMs": 0.0031999999191612005,
+        "maxFrame": 20,
+        "thread": "Worker 5"
+      },
+      {
+        "name": "Main Thread/UIEvents.CanvasManagerEmitOffScreenGeometry",
+        "calls": 1480,
+        "totalMs": 1.1572999724885449,
+        "maxMs": 0.0031000000890344381,
+        "maxFrame": 266,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/AwakeFromLoad Threaded",
+        "calls": 2558,
+        "totalMs": 0.14969999641471077,
+        "maxMs": 0.0031000000890344381,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/ContentLoadFrontend.IntegrateUpdate",
+        "calls": 1480,
+        "totalMs": 0.665199983457569,
+        "maxMs": 0.0030000000260770321,
+        "maxFrame": 212,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader.Awake() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0027000000700354576,
+        "maxMs": 0.0027000000700354576,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIEvents.AlignCanvasRectTransformWithCamera",
+        "calls": 300,
+        "totalMs": 0.028099999362893868,
+        "maxMs": 0.0026000000070780516,
+        "maxFrame": 2,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasUpdate.PostLayout",
+        "calls": 300,
+        "totalMs": 0.045599998877150938,
+        "maxMs": 0.0026000000070780516,
+        "maxFrame": 30,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UIElements.CollectLayoutNodes",
+        "calls": 708,
+        "totalMs": 0.59369999176124111,
+        "maxMs": 0.0023999998811632395,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 8/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 4,
+        "totalMs": 0.0070000000996515155,
+        "maxMs": 0.0023000000510364771,
+        "maxFrame": 5,
+        "thread": "Worker 8"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.002199999988079071,
+        "maxMs": 0.002199999988079071,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CleanUp.TextRenderingGarbageCollect",
+        "calls": 300,
+        "totalMs": 0.077999998415180016,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 30,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/TextRendering.CollectGarbage",
+        "calls": 1480,
+        "totalMs": 0.35639998997794464,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 158,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 3/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 7,
+        "totalMs": 0.012200000055599958,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 51,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Worker 10/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 11,
+        "totalMs": 0.018600000301375985,
+        "maxMs": 0.002099999925121665,
+        "maxFrame": 43,
+        "thread": "Worker 10"
+      },
+      {
+        "name": "Worker 6/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 13,
+        "totalMs": 0.019800000009126961,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 10,
+        "thread": "Worker 6"
+      },
+      {
+        "name": "Worker 0/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 9,
+        "totalMs": 0.014100000029429793,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 28,
+        "thread": "Worker 0"
+      },
+      {
+        "name": "Worker 2/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 6,
+        "totalMs": 0.008800000068731606,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 44,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Worker 7/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 7,
+        "totalMs": 0.010200000193435699,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 12,
+        "thread": "Worker 7"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::CanvasScaler.OnValidate() [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0027000000700354576,
+        "maxMs": 0.0020000000949949026,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemOpen",
+        "calls": 1,
+        "totalMs": 0.0019000000320374966,
+        "maxMs": 0.0019000000320374966,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.IsObjectAvailable",
+        "calls": 4,
+        "totalMs": 0.0043999999470543116,
+        "maxMs": 0.0019000000320374966,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.ShaderHandleErrors",
+        "calls": 300,
+        "totalMs": 0.24569999484810978,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 264,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectVideoStats",
+        "calls": 300,
+        "totalMs": 0.24879999470431358,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 60,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 1/Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy",
+        "calls": 6,
+        "totalMs": 0.0080999998026527464,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 52,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaFlow.Transition() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 35,
+        "totalMs": 0.0436999992816709,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 66,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncWorldRect",
+        "calls": 106,
+        "totalMs": 0.041900000360328704,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3LevelSystemManager.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0017999999690800905,
+        "maxMs": 0.0017999999690800905,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.MemoryFileSystemOpen",
+        "calls": 1,
+        "totalMs": 0.0017000000225380063,
+        "maxMs": 0.0017000000225380063,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncTransform",
+        "calls": 74,
+        "totalMs": 0.0203999993391335,
+        "maxMs": 0.0015999999595806003,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.MemoryFileSystemRead",
+        "calls": 1,
+        "totalMs": 0.0015999999595806003,
+        "maxMs": 0.0015999999595806003,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/EnlightenRuntimeManager.LoadSystemsData",
+        "calls": 1,
+        "totalMs": 0.001500000013038516,
+        "maxMs": 0.001500000013038516,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3Controller.UpdateAction() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 101,
+        "totalMs": 0.071599999035242945,
+        "maxMs": 0.00139999995008111,
+        "maxFrame": 15,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EarlyUpdate.UpdateAsyncInstantiate",
+        "calls": 300,
+        "totalMs": 0.19429999397834763,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 125,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.LoadRemainingPreallocatedObjects",
+        "calls": 14,
+        "totalMs": 0.0071999999636318535,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.MemoryFileSystemSize",
+        "calls": 2,
+        "totalMs": 0.0014999999984866008,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Worker 2/Canvas.CombineInstructionsJob",
+        "calls": 16,
+        "totalMs": 0.01449999981559813,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 101,
+        "thread": "Worker 2"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaFlow.ReleaseUnusedAfterHandoff() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 2,
+        "totalMs": 0.0020999999833293259,
+        "maxMs": 0.0013000000035390258,
+        "maxFrame": 102,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/preloadManagerLoop.Invoke",
+        "calls": 4,
+        "totalMs": 0.0036999998847022653,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Worker 1/Canvas.CombineInstructionsJob",
+        "calls": 10,
+        "totalMs": 0.010400000028312206,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 75,
+        "thread": "Worker 1"
+      },
+      {
+        "name": "Worker 3/Canvas.CombineInstructionsJob",
+        "calls": 7,
+        "totalMs": 0.0067000000271946192,
+        "maxMs": 0.0011999999405816197,
+        "maxFrame": 88,
+        "thread": "Worker 3"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectGIStats",
+        "calls": 300,
+        "totalMs": 0.13249999762047082,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Loading.LockPersistentManager",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::Image.Start() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemSize",
+        "calls": 2,
+        "totalMs": 0.0013999999791849405,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Worker 4/Canvas.CombineInstructionsJob",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 71,
+        "thread": "Worker 4"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::UIBehaviour.OnDestroy() [Invoke]",
+        "calls": 9,
+        "totalMs": 0.0030999999289633706,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Unity.InputSystem.dll!UnityEngine.InputSystem.UI::InputSystemUIInputModule.OnDestroy() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.0010999999940395355,
+        "maxMs": 0.0010999999940395355,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/AsyncUploadManager.ScheduleAsyncCommands",
+        "calls": 600,
+        "totalMs": 0.16399999651184771,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 9,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Main Thread/AwakeFromLoad Threaded",
+        "calls": 14,
+        "totalMs": 0.0028999999849474989,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Loading.MemoryFileSystemRead",
+        "calls": 1,
+        "totalMs": 0.0010000000474974513,
+        "maxMs": 0.0010000000474974513,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3PatternSystem.WaitCheckFloor() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 101,
+        "totalMs": 0.03289999881235417,
+        "maxMs": 0.00089999998454004526,
+        "maxFrame": 69,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.EventSystems::BaseRaycaster.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 8,
+        "totalMs": 0.004599999898346141,
+        "maxMs": 0.00089999998454004526,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.00079999997979030013,
+        "maxMs": 0.00079999997979030013,
+        "maxFrame": 66,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!SantaEndless.UI::SantaLoader..ctor() [Invoke]",
+        "calls": 1,
+        "totalMs": 0.00079999997979030013,
+        "maxMs": 0.00079999997979030013,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/sceneLoadStart.Invoke",
+        "calls": 1,
+        "totalMs": 0.00079999997979030013,
+        "maxMs": 0.00079999997979030013,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3SoundManager.StartBGM() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 1,
+        "totalMs": 0.00079999997979030013,
+        "maxMs": 0.00079999997979030013,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Assembly-CSharp.dll!::D3GameController.UpdatePerDistance() [Coroutine: System.Collections.IEnumerator.get_Current] [Invoke]",
+        "calls": 101,
+        "totalMs": 0.028299999044975266,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 96,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/UnityEngine.UI.dll!UnityEngine.UI::RectMask2D.OnCanvasHierarchyChanged() [Invoke]",
+        "calls": 20,
+        "totalMs": 0.0071999997526290826,
+        "maxMs": 0.000699999975040555,
+        "maxFrame": 67,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/ClothManager.UploadSimulatedSkinData",
+        "calls": 300,
+        "totalMs": 0.05899999834218761,
+        "maxMs": 0.00059999997029080987,
+        "maxFrame": 133,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Profiler.CollectUICanvasStats",
+        "calls": 300,
+        "totalMs": 0.046799998766800854,
+        "maxMs": 0.00059999997029080987,
+        "maxFrame": 229,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "PreloadManager/Texture.AwakeFromLoad",
+        "calls": 5,
+        "totalMs": 0.0012999999526073225,
+        "maxMs": 0.00059999997029080987,
+        "maxFrame": 67,
+        "thread": "PreloadManager"
+      },
+      {
+        "name": "Main Thread/sceneLoadStop.Invoke",
+        "calls": 1,
+        "totalMs": 0.00059999997029080987,
+        "maxMs": 0.00059999997029080987,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/PostLateUpdate.BatchModeUpdate",
+        "calls": 300,
+        "totalMs": 0.0460999987917603,
+        "maxMs": 0.00050000002374872565,
+        "maxFrame": 230,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/FrameEvents.XRPostPresent",
+        "calls": 300,
+        "totalMs": 0.047999998671002686,
+        "maxMs": 0.00039999998989515007,
+        "maxFrame": 5,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/SoundHandle.Instance.FinalizeLoading",
+        "calls": 1,
+        "totalMs": 0.00039999998989515007,
+        "maxMs": 0.00039999998989515007,
+        "maxFrame": 114,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/EnlightenRuntimeManager.LoadProbeSetsData",
+        "calls": 1,
+        "totalMs": 0.00029999998514540493,
+        "maxMs": 0.00029999998514540493,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/CanvasRenderer.SyncClipRect",
+        "calls": 74,
+        "totalMs": 0.0064999998357961886,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 68,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.FilterObjects",
+        "calls": 1,
+        "totalMs": 0.00019999999494757503,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/NavMeshManager.UnloadData",
+        "calls": 1,
+        "totalMs": 0.00019999999494757503,
+        "maxMs": 0.00019999999494757503,
+        "maxFrame": 101,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.CollectBatches",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.KickOffBatching",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/StaticBatching.Finish",
+        "calls": 1,
+        "totalMs": 9.9999997473787516E-05,
+        "maxMs": 9.9999997473787516E-05,
+        "maxFrame": 71,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Main Thread/Update Layout",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Main Thread"
+      },
+      {
+        "name": "Render Thread/SRP Batcher Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/SRP Batcher Instances Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Vertex Buffer Upload In Frame Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Vertex Buffer Upload In Frame Bytes",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Index Buffer Upload In Frame Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Index Buffer Upload In Frame Bytes",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batching Time",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Dynamic Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Static Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batches Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Draw Calls Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Triangles Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      },
+      {
+        "name": "Render Thread/Instanced Batched Vertices Count",
+        "calls": 300,
+        "totalMs": 0.0,
+        "maxMs": 0.0,
+        "maxFrame": 0,
+        "thread": "Render Thread"
+      }
+    ]
+  }
+]

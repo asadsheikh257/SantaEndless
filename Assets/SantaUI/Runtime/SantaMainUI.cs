@@ -156,7 +156,6 @@ namespace SantaEndless.UI
                     break;
                 case "play":
                     if(D3GameData.LoadLife()<=0) { Show("GetLivesPanel"); Refresh(); return; }
-                    if(D3LevelSystemManager.Instance) D3LevelSystemManager.Instance.EnabledLevelSystem=SantaFlow.SelectedRoute.StartsWith("Levels");
                     SantaFlow.RequestGame(SantaFlow.SelectedRoute); break;
             }
         }

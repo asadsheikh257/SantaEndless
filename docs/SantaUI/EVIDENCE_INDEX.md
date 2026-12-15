@@ -1,5 +1,7 @@
 # Evidence index
 
+> **Historical capture erratum:** the old HUD/Pause/GameSettings/GameUpgrades sets shared stale pixels at each width. Their filenames and earlier PASS counts do not establish the named rendered states. [Fresh completed-render replacements, strict assertions and metadata](CorrectionPass_256a3e9a/EVIDENCE_INDEX.md) supersede them. Historical images are retained unchanged.
+
 All screenshots below are native connected-Editor Game-view captures. Package references/proof pages are not gameplay evidence.
 
 | Before | After |

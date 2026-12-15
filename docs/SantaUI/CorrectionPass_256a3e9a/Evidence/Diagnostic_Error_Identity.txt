@@ -1,0 +1,9 @@
+console get has no parameter --limit. Valid parameters: --tail, --level, --since, --since-session.
+
+Usage: console get [--tail <Int32>] [--level <String>] [--since <Int64>] [--since-session <String>]
+
+Parameters:
+  --tail <Int32>           Maximum number of most-recent entries to return (default: 100)
+  --level <String>         Minimum severity to include: log | warn | error (default: log)
+  --since <Int64>          Cursor: only return entries newer than this seq. Use the 'cursor' from a previous response to follow. (default: -1)
+  --since-session <String> Session the 'since' cursor came from: pass the 'session' from a previous response. A cursor from another session is refused and the tail returned with reset=true.
