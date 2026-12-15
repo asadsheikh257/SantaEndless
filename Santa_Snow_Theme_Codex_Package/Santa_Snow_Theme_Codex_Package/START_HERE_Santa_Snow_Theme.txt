@@ -1,0 +1,11 @@
+Extract Santa_Snow_Theme_Codex_Package.zip beside the SantaEndless project.
+
+Read CODEX_Santa_Snow_Theme_Full_Prompt.md and actually open References/Approved_Snow_Gameplay.png. This visual design is approved: implement the matching white snowy roofs/ledges, pale icy-blue packed-snow roads with retained stone detail, lighter buildings and warm windows using the real environment textures and existing meshes.
+
+Inspect the LIVE Editor/project first. Preserve local instancing edits, the unsaved scene, original texture/material bytes and all gameplay/UI. Create a durable backup, separate shared _Snow materials/textures with new GUIDs, and a verified original-to-snow restoration map. Cover generated/recycled chunks and all five scenes in SCENE_REGISTER.csv. Use SOURCE_TEXTURE_REGISTER.csv to begin the actual UV/material audit; verify active use before generating each candidate.
+
+Follow TEXTURE_CREATION_SPEC.md and ACCEPTANCE_CHECKLIST.csv. Preserve UV islands, alpha, tiling, shaders and current performance settings. No global white-filter substitute, screenshot background, added snow geometry/lights/particles, unrelated gameplay fix or per-object material cloning.
+
+Deliver real Unity before/after comparisons against the approved image, tested Restore Original / Apply Snow operations, short Editor runtime/resource checks, and the reports specified in the full prompt. If a texture, tool or visual criterion is unresolved, identify the exact blocker and evidence; do not invent a pass or call partial work complete.
+
+Editor-only; no APK. Commit and push the authorized changes, verify the remote, and return the full commit SHA and GitHub commit link.
