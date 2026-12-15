@@ -58,6 +58,10 @@ proof={
 rows=list(csv.DictReader((doc/'Inputs/EDITOR_ACCEPTANCE_CHECKLIST.csv').open(encoding='utf-8-sig')))
 for r in rows:
  e,n=proof[r['id']];r.update(status='NOT_RUN'if r['id']=='GIT-01'else'PASS',evidence='; '.join('Evidence/'+s if not s.startswith('../')else s[3:]for s in e.split('; ')),notes=n)
+if (doc/'PUBLICATION.json').exists():
+ publication=json.loads((doc/'PUBLICATION.json').read_text());assert publication['pushStatus']=='verified'
+ for row in rows:
+  if row['id']=='GIT-01':row.update(status='PASS',evidence='PUBLICATION.json',notes='Actual pushed implementation revision '+publication['commit']+' verified; final receipt revision verified in delivery.')
 with(doc/'EDITOR_TEST_RESULTS.csv').open('w',newline='',encoding='utf-8')as f:w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 maxerr=max(r['relativeSpeedError']for r in speed['records'])*100
 (doc/'IMPLEMENTATION_REPORT.md').write_text(f'''# Santa animation refresh — 15 December 2026

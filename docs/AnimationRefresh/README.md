@@ -14,4 +14,4 @@ Native matching-resolution menu comparison (720×1280; original framebuffer RGB,
 
 ![Animated Happy Idle after integration](Evidence/Screenshots/Final_Home_Santa_720x1280.png)
 
-[Publication verification](PUBLICATION.json) is added after an actual successful push. The delivered revision is the final hash returned with this report.
+[Publication verification](PUBLICATION.json) records the actual successful implementation push. The delivered revision is the final hash returned with this report.
