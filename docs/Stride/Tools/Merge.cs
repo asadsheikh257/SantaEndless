@@ -1,0 +1,31 @@
+using System;
+using System.Linq;
+using UnityEngine;
+using UnityEditor;
+using System.IO;
+using Newtonsoft.Json;
+const string prefab="Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab";
+const string output="Assets/3D Runner Engine/Model/Animations/Police/Radio.asset";
+if(EditorApplication.isPlaying||File.Exists(output)) throw new Exception("Requires original prefab outside Play");
+var root=PrefabUtility.LoadPrefabContents(prefab);
+try{
+ var filters=root.GetComponentsInChildren<MeshFilter>(true);
+ var body=filters.Single(f=>f.name=="ChamferBox004");
+ var aerial=filters.Single(f=>f.name=="Cylinder003");
+ var render=aerial.GetComponent<MeshRenderer>();
+ if(aerial.transform.parent!=body.transform || !render.enabled || render.sharedMaterial!=body.GetComponent<MeshRenderer>().sharedMaterial)throw new Exception("Radio changed");
+ var clips=root.GetComponent<Animator>().runtimeAnimatorController.animationClips.Distinct().ToArray();
+ if(clips.Any(c=>AnimationUtility.GetCurveBindings(c).Any(b=>b.path.Contains("Cylinder003")||b.path.Contains("ChamferBox004"))))throw new Exception("Animated accessory");
+ var mesh=new Mesh{name="Radio"};
+ var before=body.sharedMesh.triangles.Length+aerial.sharedMesh.triangles.Length;
+ var t=aerial.transform;
+ mesh.CombineMeshes(new[]{new CombineInstance{mesh=body.sharedMesh,transform=Matrix4x4.identity},new CombineInstance{mesh=aerial.sharedMesh,transform=Matrix4x4.TRS(t.localPosition,t.localRotation,t.localScale)}});
+ if(mesh.triangles.Length!=before)throw new Exception("Lost geometry");
+ AssetDatabase.CreateAsset(mesh,output);
+ body.sharedMesh=mesh;
+ render.enabled=false;
+ if(!PrefabUtility.SaveAsPrefabAsset(root,prefab))throw new Exception("Save failed");
+ AssetDatabase.SaveAssetIfDirty(mesh);
+ var report=new{prefab,output,vertices=mesh.vertexCount,triangles=before/3,clips=clips.Select(c=>c.name).ToArray(),guid=AssetDatabase.AssetPathToGUID(output)};
+ File.WriteAllText("docs/Stride/Evidence/Merge.json",JsonConvert.SerializeObject(report));return report;
+}finally{PrefabUtility.UnloadPrefabContents(root);}

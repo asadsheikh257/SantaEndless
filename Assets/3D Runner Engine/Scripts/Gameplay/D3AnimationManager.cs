@@ -35,6 +35,11 @@ public class D3AnimationManager : MonoBehaviour {
         if (controller)
         {
             santaVisual = transform.Find("SantaVisual");
+            if (m_Animator && m_Animator.isHuman)
+            {
+                leftLeg = new Leg(m_Animator, true);
+                rightLeg = new Leg(m_Animator, false);
+            }
             if (santaVisual) restPosition = santaVisual.localPosition;
         }
         capsule = GetComponent<CharacterController>(); groundY=transform.position.y;
@@ -146,12 +151,92 @@ public class D3AnimationManager : MonoBehaviour {
     }
 
     static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId;
+    // The run clip travels less than the controller at sprint speed. Solve one
+    // supporting leg in world space after humanoid retargeting. Never move the
+    // controller, pelvis or collision root to make up the stride difference.
+    struct Leg
+    {
+        readonly Transform hip, knee, ankle, toe;
+
+        public Leg(Animator animator, bool left)
+        {
+            hip = animator.GetBoneTransform(left ? HumanBodyBones.LeftUpperLeg : HumanBodyBones.RightUpperLeg);
+            knee = animator.GetBoneTransform(left ? HumanBodyBones.LeftLowerLeg : HumanBodyBones.RightLowerLeg);
+            ankle = animator.GetBoneTransform(left ? HumanBodyBones.LeftFoot : HumanBodyBones.RightFoot);
+            toe = animator.GetBoneTransform(left ? HumanBodyBones.LeftToes : HumanBodyBones.RightToes);
+        }
+
+        public void Plant(Vector3 root, float phase, float travel, float weight, float center)
+        {
+            if (!toe || !hip || !knee || !ankle) return;
+            float t = Mathf.Abs(phase);
+            if (t >= .19f) return;
+
+            Vector3 h = hip.position, k = knee.position, foot = ankle.position;
+            Vector3 upper = k - h, lower = foot - k;
+            float a = upper.magnitude, b = lower.magnitude;
+            if (a < .01f || b < .01f) return;
+
+            // Equal and opposite travel through stance. Round off the ends
+            // of the support interval before blending back to free swing.
+            float over = Mathf.Max(0f, t - .045f);
+            float step = Mathf.Min(t, .045f) + over / (1f + 60f * over);
+            float z = center - Mathf.Sign(phase) * step * travel;
+            float blend = weight * (1f - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.065f, .19f, t)));
+            Vector3 target = foot;
+            target.z += (z - (toe.position.z - root.z)) * blend;
+            target.y += .043f * blend * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.038f, .098f, t));
+
+            // Keep the ankle within reach without stretching the skeleton.
+            Vector3 delta = target - h;
+            float reach = (a + b) * .998f;
+            float vertical = reach * reach - delta.x * delta.x - delta.z * delta.z;
+            if (vertical <= 0) return;
+            delta.y = Mathf.Max(delta.y, -Mathf.Sqrt(vertical));
+            float distance = delta.magnitude;
+            if (distance <= Mathf.Abs(a - b) + .001f) return;
+            Vector3 axis = delta / distance;
+            Vector3 bend = Vector3.ProjectOnPlane(upper, foot - h);
+            bend = Vector3.ProjectOnPlane(bend, axis);
+            if (bend.sqrMagnitude < .000001f) return;
+            float along = (a * a - b * b + distance * distance) / (2f * distance);
+            Vector3 joint = axis * along + bend.normalized * Mathf.Sqrt(Mathf.Max(0, a * a - along * along));
+            var orientation = ankle.rotation;
+            hip.rotation = Quaternion.FromToRotation(upper, joint) * hip.rotation;
+            knee.rotation = Quaternion.FromToRotation(ankle.position - knee.position, delta - joint) * knee.rotation;
+            ankle.rotation = orientation;
+        }
+    }
+
+    Leg leftLeg, rightLeg;
+    float lastPhase, lastZ;
+    int lastRunFrame = -2;
+
+    void AlignStride(AnimatorStateInfo state)
+    {
+        Vector3 root = transform.position;
+        float phase = state.normalizedTime;
+        float cycles = phase - lastPhase;
+        float distance = root.z - lastZ;
+        bool continuous = lastRunFrame == Time.frameCount - 1;
+        lastPhase = phase;
+        lastZ = root.z;
+        lastRunFrame = Time.frameCount;
+        if (!continuous || cycles <= .001f || cycles > .4f || distance <= 0f) return;
+        float travel = distance / cycles;
+        float weight = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(7f, 12.5f, controller.speedMove));
+        if (weight <= 0 || travel > 7f) return;
+        float offset = Mathf.Repeat(phase + .1f, 1f) - .5f;
+        if (Mathf.Abs(offset) < .25f) leftLeg.Plant(root, offset, travel, weight, .032f);
+        else rightLeg.Plant(root, offset - Mathf.Sign(offset) * .5f, travel, weight, .092f);
+    }
+
     // Native humanoid evaluation writes the visual transform each frame.
     // Use the measured boot contact intervals after IK, leaving flight and
     // equipment poses untouched. The other foot already clears the road.
     void LateUpdate()
     {
-        if (!santaVisual || !controller || !grounded || !m_Animator.isActiveAndEnabled ||
+        if (!controller || !grounded || !m_Animator || !m_Animator.isActiveAndEnabled ||
             controller.IsHoverboard || controller.isSprint || controller.IsSpecial) return;
 
         var state = m_Animator.GetCurrentAnimatorStateInfo(0);
@@ -170,7 +255,9 @@ public class D3AnimationManager : MonoBehaviour {
                  + .027f * Contact(t, .43f, .56f, .59f, .65f);
         }
         else return;
-        santaVisual.localPosition = restPosition + Vector3.up * lift;
+        if (santaVisual) santaVisual.localPosition = restPosition + Vector3.up * lift;
+        if (state.shortNameHash == RunId && !m_Animator.IsInTransition(0) && controller.timeMagnet <= 0f)
+            AlignStride(state);
     }
 
     static float Contact(float t, float start, float planted, float release, float end)

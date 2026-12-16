@@ -1484,7 +1484,7 @@ public class D3PatternSystem : MonoBehaviour {
 	
 	IEnumerator WaitCheckFloor(){
 		while(colSpawnCheck.isCollision == false){
-			yield return 0;
+			yield return null;
 		}
 		colSpawnCheck.isCollision = false;
         if (queneFloor[0] == FloorObjectInstantiate)
