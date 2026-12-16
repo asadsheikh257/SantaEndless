@@ -1,0 +1,36 @@
+{
+  "label": "NoEnemy_1080_Air",
+  "expectedPanel": "GameplayHUD",
+  "actualPanel": "GameplayHUD",
+  "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+  "route": "NoEnemy",
+  "requestedFrame": 3561,
+  "requestedRender": 3561,
+  "frame": 3564,
+  "renderedFrame": 3564,
+  "frameAfter": 3564,
+  "renderAfter": 3564,
+  "width": 1080,
+  "height": 2400,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1080.0,
+    "height": 2400.0
+  },
+  "safeAreaFixture": "Native Screen.safeArea",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 2265.0,
+  "safeAnchorMin": "(0.00, 0.00)",
+  "safeAnchorMax": "(1.00, 1.00)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": false
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/NoEnemy_1080_Air.png",
+  "sha256": "3c6a49c0e23434db3125b91712c9d8b8fb8cb44cb6fa095fbaf1a0f2d363a9ef",
+  "bytes": 3487360,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

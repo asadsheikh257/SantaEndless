@@ -1,0 +1,76 @@
+[
+  {
+    "utc": "2026-12-16T08:30:54.536256+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/AnimationPolish/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:30:55.683241+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record",
+      "--frames",
+      "90",
+      "--areas",
+      "CPU,Rendering,Memory,UI",
+      "--callstacks",
+      "GCAlloc",
+      "--output-path",
+      "D:\\Projects\\SheruKiAseiTesi\\docs\\AnimationPolish\\Evidence\\Profiler\\before_Home1.data",
+      "--timeout-seconds",
+      "60"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:30:57.194490+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:30:58.708162+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:31:00.216577+00:00",
+    "args": [
+      "diagnostics",
+      "profiler_record_status"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:31:01.342040+00:00",
+    "args": [
+      "editor.playmode",
+      "pause"
+    ],
+    "exit": 0
+  },
+  {
+    "utc": "2026-12-16T08:31:03.376536+00:00",
+    "args": [
+      "script",
+      "eval",
+      "--file",
+      "docs/AnimationPolish/Tools/ProfileCheckpoint.cs",
+      "--timeout",
+      "60"
+    ],
+    "exit": 0
+  }
+]

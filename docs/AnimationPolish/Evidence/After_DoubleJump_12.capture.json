@@ -1,0 +1,36 @@
+{
+  "label": "After_DoubleJump_12",
+  "expectedPanel": "GameplayHUD",
+  "actualPanel": "GameplayHUD",
+  "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+  "route": "Infinity",
+  "requestedFrame": 16908,
+  "requestedRender": 16908,
+  "frame": 16911,
+  "renderedFrame": 16911,
+  "frameAfter": 16911,
+  "renderAfter": 16911,
+  "width": 720,
+  "height": 1280,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 720.0,
+    "height": 1280.0
+  },
+  "safeAreaFixture": "Native Screen.safeArea",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 1190.0,
+  "safeAnchorMin": "(0.00, 0.00)",
+  "safeAnchorMax": "(1.00, 1.00)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": false
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/After_DoubleJump_12.png",
+  "sha256": "295c10de018a3677ecdcdc73ab6ea398635814c57cf2121f1b3e3b00435e0a04",
+  "bytes": 1478626,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

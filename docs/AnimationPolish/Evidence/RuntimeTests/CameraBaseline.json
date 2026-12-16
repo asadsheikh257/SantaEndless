@@ -1,0 +1,49 @@
+{
+  "angle": 20.0,
+  "height": 2.2,
+  "distance": -4.79999971,
+  "cam": "(-0.70, 2.23, 71.46)",
+  "fov": 60.0,
+  "near": 0.01,
+  "target": "(-1.50, 0.03, 76.26)",
+  "enemy": "(-1.11, 0.03, 73.36)",
+  "DistanceEnemy": 1.5,
+  "children": [
+    {
+      "name": "Bip001",
+      "pos": "(0.00, 0.87, -1.59)",
+      "colliders": 0
+    },
+    {
+      "name": "Police Man",
+      "pos": "(0.00, 0.00, 0.00)",
+      "colliders": 0
+    }
+  ],
+  "renderers": [
+    {
+      "name": "ChamferBox002",
+      "enabled": true,
+      "activeInHierarchy": false,
+      "bounds": "Center: (-1.28, 0.79, 73.09), Extents: (0.03, 0.09, 0.08)"
+    },
+    {
+      "name": "ChamferBox004",
+      "enabled": true,
+      "activeInHierarchy": false,
+      "bounds": "Center: (-0.95, 0.73, 73.05), Extents: (0.03, 0.09, 0.06)"
+    },
+    {
+      "name": "Cylinder003",
+      "enabled": true,
+      "activeInHierarchy": false,
+      "bounds": "Center: (-0.94, 0.83, 73.09), Extents: (0.01, 0.03, 0.02)"
+    },
+    {
+      "name": "Police Man",
+      "enabled": true,
+      "activeInHierarchy": false,
+      "bounds": "Center: (-1.16, 0.83, 72.72), Extents: (0.50, 0.66, 1.03)"
+    }
+  ]
+}

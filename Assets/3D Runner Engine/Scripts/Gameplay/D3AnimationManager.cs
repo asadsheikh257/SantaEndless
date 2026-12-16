@@ -19,6 +19,10 @@ public class D3AnimationManager : MonoBehaviour {
     static readonly int SecondStateId=Animator.StringToHash("JumpSecond");
     static readonly int SlideStateId=Animator.StringToHash("Sliding");
     CharacterController capsule;
+    bool normalAction;
+    Transform santaVisual;
+    Vector3 restPosition;
+    static readonly int RunId = Animator.StringToHash("Rum");
     bool supportsGrounded, grounded, pausedAction;
     int pausedState;
     float pausedTime, groundY;
@@ -28,6 +32,11 @@ public class D3AnimationManager : MonoBehaviour {
 
 	void Start() {
         controller = GetComponent<D3Controller>();
+        if (controller)
+        {
+            santaVisual = transform.Find("SantaVisual");
+            if (santaVisual) restPosition = santaVisual.localPosition;
+        }
         capsule = GetComponent<CharacterController>(); groundY=transform.position.y;
         if (m_Animator)
             foreach (var parameter in m_Animator.parameters)
@@ -52,9 +61,9 @@ public class D3AnimationManager : MonoBehaviour {
             if(value) groundY=transform.position.y;
             if(value!=grounded){grounded=value;m_Animator.SetBool(GroundedId,value);}
             var state=m_Animator.GetCurrentAnimatorStateInfo(0).shortNameHash;
-            var next=m_Animator.GetNextAnimatorStateInfo(0).shortNameHash;
-            bool action=IsNormalAction(state)||(m_Animator.IsInTransition(0)&&IsNormalAction(next))||Time.frameCount<=actionStartedFrame+1;
-            m_Animator.SetBool(ActionId,action);
+            bool action = Time.frameCount <= actionStartedFrame + 1 || IsNormalAction(state)
+                || (m_Animator.IsInTransition(0) && IsNormalAction(m_Animator.GetNextAnimatorStateInfo(0).shortNameHash));
+            SetNormalAction(action);
         }
 		if (IsSliding)
 		{
@@ -137,7 +146,52 @@ public class D3AnimationManager : MonoBehaviour {
     }
 
     static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId;
-    void MarkNormalAction(){ if(supportsGrounded){actionStartedFrame=Time.frameCount;m_Animator.SetBool(ActionId,true);} }
+    // Native humanoid evaluation writes the visual transform each frame.
+    // Use the measured boot contact intervals after IK, leaving flight and
+    // equipment poses untouched. The other foot already clears the road.
+    void LateUpdate()
+    {
+        if (!santaVisual || !controller || !grounded || !m_Animator.isActiveAndEnabled ||
+            controller.IsHoverboard || controller.isSprint || controller.IsSpecial) return;
+
+        var state = m_Animator.GetCurrentAnimatorStateInfo(0);
+        float lift;
+        if (state.shortNameHash == RunId)
+        {
+            float phase = Mathf.Repeat(state.normalizedTime, 1f);
+            lift = .022f * Contact(phase, .245f, .31f, .51f, .56f);
+        }
+        else if (state.shortNameHash == SlideStateId)
+        {
+            // The slide has a shallow initial contact and a deeper second dip.
+            float t = state.normalizedTime;
+            lift = .015f * Contact(t, .09f, .15f, .27f, .36f)
+                 + .005f * Contact(t, .26f, .32f, .45f, .5f)
+                 + .027f * Contact(t, .43f, .56f, .59f, .65f);
+        }
+        else return;
+        santaVisual.localPosition = restPosition + Vector3.up * lift;
+    }
+
+    static float Contact(float t, float start, float planted, float release, float end)
+    {
+        float weight = Mathf.Min(Mathf.InverseLerp(start, planted, t), Mathf.InverseLerp(end, release, t));
+        return weight * weight * (3f - 2f * weight);
+    }
+
+    void OnDisable()
+    {
+        if (santaVisual) santaVisual.localPosition = restPosition;
+    }
+
+    void SetNormalAction(bool active)
+    {
+        if (normalAction == active) return;
+        normalAction = active;
+        m_Animator.SetBool(ActionId, active);
+    }
+
+    void MarkNormalAction(){ if(supportsGrounded){actionStartedFrame=Time.frameCount;SetNormalAction(true);} }
 
 	public void HoverLeft()
 	{
@@ -176,7 +230,7 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Turn Left State
 	public void TurnLeft() {
-		m_Animator.PlayInFixedTime("Left");
+		m_Animator.CrossFadeInFixedTime("Left", .055f, 0, 0f);
 		if (D3EnemyController.instance)
 		{
 			D3EnemyController.instance.TurnLeft();
@@ -185,7 +239,7 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Turn Right State
 	public void TurnRight() {
-		m_Animator.PlayInFixedTime("Right");
+		m_Animator.CrossFadeInFixedTime("Right", .055f, 0, 0f);
 		if (D3EnemyController.instance)
 		{
 			D3EnemyController.instance.TurnRight();

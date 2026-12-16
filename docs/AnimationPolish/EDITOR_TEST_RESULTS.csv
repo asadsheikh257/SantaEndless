@@ -1,0 +1,131 @@
+test,result,observation,evidence
+Restore point,PASS,"2,234 input hashes verified, 4 authorized differences",Evidence/Backup.txt + Evidence/Preservation.json
+Loading to Home,PASS,Play from LoadingScene with isolated owner backup,Evidence/Before_Home_Santa_720.capture.json
+Menu idle return from boards,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from characters,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from gameplay,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from levels,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from modes,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from settings,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from shop,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Menu idle return from upgrades,PASS,"10 returns, 8 Avatars, checked Happy Idle advance",MEMORY_RETENTION_TESTS.csv + Evidence/RuntimeTests/Retention.Run.txt
+Ten scene cycles,PASS,"10 round trips. One active Animator, zero named material clones at checkpoints",MEMORY_RETENTION_TESTS.csv
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T08:58:18.1222671Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 15546, 'time': 962.596252, 'width':",Evidence/SANTA_LIFECYCLE.json
+Both_Lanes,PASS,"{'left': -1.872459, 'right': 1.84349108}",Evidence/SANTA_LIFECYCLE.json
+Pause_Holds_W,PASS,"{'distance': 14.4941492, 'y': 1.30545115, 'state': {'label': 'Paused', 'frame': 15668, 'render': 15668, 'time': 964.6759, 'root': {'x': 0.00495488569, 'y': 1.30545115, 'z': 46.6039",Evidence/SANTA_LIFECYCLE.json
+Resume_Action_W,PASS,"{'before': {'label': 'BeforePause', 'frame': 15652, 'render': 15652, 'time': 964.4097, 'root': {'x': 0.00495488569, 'y': 1.30545115, 'z': 46.60398}, 'grounded': False, 'isRoll': Fa",Evidence/SANTA_LIFECYCLE.json
+Recovered_W,PASS,"{'label': 'Recovered', 'frame': 15747, 'render': 15747, 'time': 966.0144, 'root': {'x': 8.506645e-05, 'y': 0.03000009, 'z': 55.9738}, 'grounded': True, 'isRoll': False, 'IsHoverboa",Evidence/SANTA_LIFECYCLE.json
+Pause_Holds_S,PASS,"{'distance': 25.4758358, 'y': 0.03000009, 'state': {'label': 'Paused', 'frame': 15776, 'render': 15776, 'time': 966.499939, 'root': {'x': 6.88202563e-05, 'y': 0.03000009, 'z': 57.5",Evidence/SANTA_LIFECYCLE.json
+Resume_Action_S,PASS,"{'before': {'label': 'BeforePause', 'frame': 15760, 'render': 15760, 'time': 966.2447, 'root': {'x': 6.88202563e-05, 'y': 0.03000009, 'z': 57.5856628}, 'grounded': True, 'isRoll': ",Evidence/SANTA_LIFECYCLE.json
+Recovered_S,PASS,"{'label': 'Recovered', 'frame': 15854, 'render': 15854, 'time': 967.800049, 'root': {'x': 6.88202563e-05, 'y': 0.03000009, 'z': 66.68661}, 'grounded': True, 'isRoll': False, 'IsHov",Evidence/SANTA_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T08:58:27.3912515Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 16050, 'time': 969.4029, 'width': 7",Evidence/SANTA_LIFECYCLE.json
+Repeated_Jump_0,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 16130, 'render': 16130, 'time': 970.7374, 'root': {'x': 0.0, 'y': 0.030000031, '",Evidence/SANTA_LIFECYCLE.json
+Repeated_Slide_0,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 16210, 'render': 16210, 'time': 972.07135, 'root': {'x': 0.0, 'y': 0.03000009, '",Evidence/SANTA_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T08:58:34.1404685Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 16405, 'time': 973.68, 'width': 720",Evidence/SANTA_LIFECYCLE.json
+Repeated_Jump_1,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 16485, 'render': 16485, 'time': 975.0133, 'root': {'x': 0.0, 'y': 0.030000031, '",Evidence/SANTA_LIFECYCLE.json
+Repeated_Slide_1,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 16565, 'render': 16565, 'time': 976.3477, 'root': {'x': 0.0, 'y': 0.03000009, 'z",Evidence/SANTA_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T08:58:40.8982505Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 16762, 'time': 977.977234, 'width':",Evidence/SANTA_LIFECYCLE.json
+Flip_Actual_DoubleJump,PASS,"{'flip': True, 'airRun': False, 'elapsed': 2.6885376, 'state': {'label': 'DoubleEnd', 'frame': 16995, 'render': 16995, 'time': 981.0654, 'root': {'x': 0.0, 'y': 0.030000031, 'z': 5",Evidence/SANTA_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T08:58:57.5153225Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 17215, 'time': 983.03064, 'width': ",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_0,PASS,"{'label': 'run', 'frame': 17215, 'render': 17215, 'time': 983.03064, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.90483}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False, '",Evidence/ROSTER_GAMEPLAY.json
+Roster_0_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 17321, 'render': 17321, 'time': 984.434, 'root': {'x': 0.0, 'y': 0.03000009, 'z'",Evidence/ROSTER_GAMEPLAY.json
+Roster_0_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 17431, 'render': 17431, 'time': 985.7787, 'root': {'x': 0.0, 'y': 0.03000009, 'z",Evidence/ROSTER_GAMEPLAY.json
+Enter_1_Infinity,PASS,"{'route': 'Infinity', 'character': 1, 'game': {'utc': '2026-12-16T08:59:11.9183441Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 17625, 'time': 987.5354, 'width': 7",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_1,PASS,"{'label': 'run', 'frame': 17625, 'render': 17625, 'time': 987.5354, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.9051476}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_1_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 17705, 'render': 17705, 'time': 988.8767, 'root': {'x': 0.0, 'y': 0.03000009, 'z",Evidence/ROSTER_GAMEPLAY.json
+Roster_1_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 17785, 'render': 17785, 'time': 990.209961, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Enter_2_Infinity,PASS,"{'route': 'Infinity', 'character': 2, 'game': {'utc': '2026-12-16T08:59:20.3225628Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 17982, 'time': 991.933167, 'width':",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_2,PASS,"{'label': 'run', 'frame': 17982, 'render': 17982, 'time': 991.933167, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.9139}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False, '",Evidence/ROSTER_GAMEPLAY.json
+Roster_2_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18062, 'render': 18062, 'time': 993.2738, 'root': {'x': 0.0, 'y': 0.03000009, 'z",Evidence/ROSTER_GAMEPLAY.json
+Roster_2_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18142, 'render': 18142, 'time': 994.607056, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Enter_3_Infinity,PASS,"{'route': 'Infinity', 'character': 3, 'game': {'utc': '2026-12-16T08:59:28.7220913Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 18338, 'time': 996.326233, 'width':",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_3,PASS,"{'label': 'run', 'frame': 18338, 'render': 18338, 'time': 996.326233, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.9051743}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False",Evidence/ROSTER_GAMEPLAY.json
+Roster_3_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18418, 'render': 18418, 'time': 997.6751, 'root': {'x': 0.0, 'y': 0.03000009, 'z",Evidence/ROSTER_GAMEPLAY.json
+Roster_3_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18498, 'render': 18498, 'time': 999.0104, 'root': {'x': 0.0, 'y': 0.030000031, '",Evidence/ROSTER_GAMEPLAY.json
+Enter_4_Infinity,PASS,"{'route': 'Infinity', 'character': 4, 'game': {'utc': '2026-12-16T08:59:37.1002419Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 18693, 'time': 1000.75836, 'width':",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_4,PASS,"{'label': 'run', 'frame': 18693, 'render': 18693, 'time': 1000.75836, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.9202461}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False",Evidence/ROSTER_GAMEPLAY.json
+Roster_4_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18773, 'render': 18773, 'time': 1002.11127, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_4_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 18853, 'render': 18853, 'time': 1003.45172, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Enter_5_Infinity,PASS,"{'route': 'Infinity', 'character': 5, 'game': {'utc': '2026-12-16T08:59:45.2320445Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 19051, 'time': 1005.13568, 'width':",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_5,PASS,"{'label': 'run', 'frame': 19051, 'render': 19051, 'time': 1005.13568, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.9168472}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False",Evidence/ROSTER_GAMEPLAY.json
+Roster_5_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19131, 'render': 19131, 'time': 1006.49438, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_5_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19211, 'render': 19211, 'time': 1007.84375, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Enter_6_Infinity,PASS,"{'route': 'Infinity', 'character': 6, 'game': {'utc': '2026-12-16T08:59:53.3926060Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 19411, 'time': 1009.55939, 'width':",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_6,PASS,"{'label': 'run', 'frame': 19411, 'render': 19411, 'time': 1009.55939, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.92239}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_6_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19491, 'render': 19491, 'time': 1010.92914, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_6_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19571, 'render': 19571, 'time': 1012.27753, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Enter_7_Infinity,PASS,"{'route': 'Infinity', 'character': 7, 'game': {'utc': '2026-12-16T09:00:01.5437639Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 19771, 'time': 1014.022, 'width': 7",Evidence/ROSTER_GAMEPLAY.json
+Roster_Run_7,PASS,"{'label': 'run', 'frame': 19771, 'render': 19771, 'time': 1014.022, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 33.907856}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False, '",Evidence/ROSTER_GAMEPLAY.json
+Roster_7_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19851, 'render': 19851, 'time': 1015.42352, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/ROSTER_GAMEPLAY.json
+Roster_7_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 19931, 'render': 19931, 'time': 1016.77509, 'root': {'x': 0.0, 'y': 0.030000031,",Evidence/ROSTER_GAMEPLAY.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:00:12.5400525Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 20129, 'time': 1018.451, 'width': 7",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:00:16.7188682Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 20325, 'time': 1020.1665, 'width': ",Evidence/EQUIPMENT_LIFECYCLE.json
+Pickup_Coin,PASS,"{'prefab': 'Isolated_Existing_Pickup_Coin', 'nativeDuration': 0.0, 'scope': 'Existing asset instantiated on live runway; actual trigger consumption', 'state': {'label': 'Coin', 'fr",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:00:21.5695220Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 20551, 'time': 1022.33435, 'width':",Evidence/EQUIPMENT_LIFECYCLE.json
+Pickup_ItemMagnet,PASS,"{'prefab': 'Isolated_Existing_Pickup_Item_Magnet', 'nativeDuration': 10.0, 'scope': 'Existing asset instantiated on live runway; actual trigger consumption', 'state': {'label': 'It",Evidence/EQUIPMENT_LIFECYCLE.json
+Magnet_Jump,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 20665, 'render': 20665, 'time': 1024.195, 'root': {'x': 0.0, 'y': 0.030000031, '",Evidence/EQUIPMENT_LIFECYCLE.json
+Magnet_Slide,PASS,"{'seen': True, 'airRun': False, 'landed': True, 'isRoll': False, 'state': {'label': 'end', 'frame': 20745, 'render': 20745, 'time': 1025.52686, 'root': {'x': 0.0, 'y': 0.03000009, ",Evidence/EQUIPMENT_LIFECYCLE.json
+Exit_ItemMagnet,PASS,"{'label': 'exit', 'frame': 21169, 'render': 21169, 'time': 1032.59912, 'root': {'x': -1.80007231, 'y': 0.03000009, 'z': 105.752312}, 'grounded': True, 'isRoll': False, 'IsHoverboar",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:00:36.1356131Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 21364, 'time': 1034.223, 'width': 7",Evidence/EQUIPMENT_LIFECYCLE.json
+Pickup_ItemShield,PASS,"{'prefab': 'Isolated_Existing_Pickup_Item_Shield', 'nativeDuration': 7.0, 'scope': 'Existing asset instantiated on live runway; actual trigger consumption', 'state': {'label': 'Ite",Evidence/EQUIPMENT_LIFECYCLE.json
+Exit_ItemShield,PASS,"{'label': 'exit', 'frame': 21800, 'render': 21800, 'time': 1041.47668, 'root': {'x': -1.80007911, 'y': 0.03000009, 'z': 84.7583847}, 'grounded': True, 'isRoll': False, 'IsHoverboar",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:00:47.7221894Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 21996, 'time': 1043.12024, 'width':",Evidence/EQUIPMENT_LIFECYCLE.json
+Pickup_ItemSprint,PASS,"{'prefab': 'Isolated_Existing_Pickup_Item_Sprint', 'nativeDuration': 15.0, 'scope': 'Existing asset instantiated on live runway; actual trigger consumption', 'state': {'label': 'It",Evidence/EQUIPMENT_LIFECYCLE.json
+Exit_ItemSprint,PASS,"{'label': 'exit', 'frame': 23005, 'render': 23005, 'time': 1059.91785, 'root': {'x': -1.80008769, 'y': 5.99329853, 'z': 335.758728}, 'grounded': False, 'isRoll': False, 'IsHoverboa",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:01:08.8416178Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 23202, 'time': 1061.54907, 'width':",Evidence/EQUIPMENT_LIFECYCLE.json
+Pickup_ItemSpecial,PASS,"{'prefab': 'Isolated_Existing_Pickup_Item_Special', 'nativeDuration': 25.0, 'scope': 'Existing asset instantiated on live runway; actual trigger consumption', 'state': {'label': 'I",Evidence/EQUIPMENT_LIFECYCLE.json
+Exit_ItemSpecial,PASS,"{'label': 'exit', 'frame': 24776, 'render': 24776, 'time': 1087.865, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 32.1238823}, 'grounded': True, 'isRoll': False, 'IsHoverboard': False,",Evidence/EQUIPMENT_LIFECYCLE.json
+Enter_0_Infinity,PASS,"{'route': 'Infinity', 'character': 0, 'game': {'utc': '2026-12-16T09:01:39.7572709Z', 'scene': 'Assets/SantaUI/Scenes/GameScene.unity', 'frame': 24973, 'time': 1089.75513, 'width':",Evidence/EQUIPMENT_LIFECYCLE.json
+Board_Attachment,PASS,"{'label': 'board', 'frame': 25115, 'render': 25115, 'time': 1092.12354, 'root': {'x': 0.0, 'y': 0.030000031, 'z': 50.54477}, 'grounded': True, 'isRoll': True, 'IsHoverboard': True,",Evidence/EQUIPMENT_LIFECYCLE.json
+Board_Exit,PASS,"{'label': 'boardexit', 'frame': 25783, 'render': 25783, 'time': 1103.2262, 'root': {'x': -1.80007386, 'y': 0.03000009, 'z': 128.263916}, 'grounded': True, 'isRoll': False, 'IsHover",Evidence/EQUIPMENT_LIFECYCLE.json
+Fail_Catch_Result,PASS,"{'state': {'label': 'fail', 'frame': 25863, 'render': 25863, 'time': 1104.56287, 'root': {'x': -1.80007386, 'y': 0.03000009, 'z': 129.705032}, 'grounded': True, 'isRoll': False, 'I",Evidence/EQUIPMENT_LIFECYCLE.json
+Revive,PASS,"{'label': 'revived', 'frame': 25929, 'render': 25929, 'time': 1105.66772, 'root': {'x': 0.0, 'y': 0.03000009, 'z': 36.7167}, 'grounded': True, 'isRoll': False, 'IsHoverboard': Fals",Evidence/EQUIPMENT_LIFECYCLE.json
+Restart_0,PASS,"{'label': 'restart', 'frame': 26051, 'render': 26051, 'time': 1106.13269, 'root': {'x': 0.0, 'y': 0.0, 'z': 32.0}, 'grounded': False, 'isRoll': False, 'IsHoverboard': False, 'IsSpe",Evidence/EQUIPMENT_LIFECYCLE.json
+Restart_1,PASS,"{'label': 'restart', 'frame': 26202, 'render': 26202, 'time': 1107.448, 'root': {'x': 0.0, 'y': 0.0, 'z': 32.0}, 'grounded': False, 'isRoll': False, 'IsHoverboard': False, 'IsSpeci",Evidence/EQUIPMENT_LIFECYCLE.json
+Infinity navigation & actions,PASS,"Lane x -1.80024385, jump y 1.40792525, roll True",Evidence/ROUTE_SMOKES.json
+NoEnemy navigation & actions,PASS,"Lane x -1.80070126, jump y 1.41018617, roll True",Evidence/ROUTE_SMOKES.json
+Levels1 navigation & actions,PASS,"Lane x -1.80387974, jump y 1.44921088, roll True",Evidence/ROUTE_SMOKES.json
+Levels2 navigation & actions,PASS,"Lane x -1.86388171, jump y 1.40638828, roll True",Evidence/ROUTE_SMOKES.json
+Levels3 navigation & actions,PASS,"Lane x -1.80006778, jump y 1.44815421, roll True",Evidence/ROUTE_SMOKES.json
+Framing Infinity,PASS,"720x1280 86 frames, viewport y 0.285 to 0.756, flip landed, pause/resume",Evidence/RuntimeTests/Framing.json
+Framing NoEnemy,PASS,"1080x2400 86 frames, viewport y 0.190 to 0.673, flip landed, pause/resume",Evidence/RuntimeTests/Framing.json
+Framing Levels1,PASS,"768x1024 86 frames, viewport y 0.192 to 0.691, flip landed, pause/resume",Evidence/RuntimeTests/Framing.json
+Framing Levels2,PASS,"720x1280 86 frames, viewport y 0.192 to 0.691, flip landed, pause/resume",Evidence/RuntimeTests/Framing.json
+Framing Levels3,PASS,"1080x2400 86 frames, viewport y 0.190 to 0.673, flip landed, pause/resume",Evidence/RuntimeTests/Framing.json
+Finish level 1,PASS,"2067.5 m > 2064, bank +47, 10x assisted, next button True",Evidence/RuntimeTests/Levels.json
+Finish level 2,PASS,"4222.5 m > 4220, bank +73, 10x assisted, next button True",Evidence/RuntimeTests/Levels.json
+Finish level 3,PASS,"7163.6 m > 7160, bank +162, 10x assisted, next button False",Evidence/RuntimeTests/Levels.json
+Next level twice,PASS,Production next command after levels 1 and 2. Distinct goal ranges.,Evidence/RuntimeTests/Levels.json
+Retarget and walk Santa,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Sofia,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Maria,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Brad,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Ross,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Mark,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Karen,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Retarget and walk Peter,PASS,"Six clips, three controller speeds, source walking preview",CHARACTER_TEST_MATRIX.csv
+Capture Double,PASS,"115 frames, 3.83s, 115 unique, [('Santa_Running', 55), ('Santa_Running_Forward_Flip', 53), ('Santa_Running_Jump', 5)]",Evidence/Videos/Double.json
+Capture Jump,PASS,"98 frames, 3.27s, 98 unique, [('Santa_Running_Jump', 50), ('Santa_Running', 46), ('', 2)]",Evidence/Videos/Jump.json
+Capture Run70,PASS,"86 frames, 2.87s, 86 unique, [('Santa_Running', 86)]",Evidence/Videos/Run70.json
+Capture Run125,PASS,"86 frames, 2.87s, 86 unique, [('Santa_Running', 86)]",Evidence/Videos/Run125.json
+Capture Run180,PASS,"86 frames, 2.87s, 86 unique, [('Santa_Running', 86)]",Evidence/Videos/Run180.json
+Capture Slide,PASS,"105 frames, 3.50s, 105 unique, [('Santa_Running_Slide', 58), ('Santa_Running', 45), ('', 2)]",Evidence/Videos/Slide.json
+Capture Boost,PASS,"100 frames, 3.33s, 100 unique, [('MaxFeel-Win', 46), ('MaxHoverBike-Run', 35), ('Santa_Running', 14)]",Evidence/Videos/Boost.json
+Capture Mixed,PASS,"1800 frames, 60.00s, 1800 unique, [('MaxHoverBike-Run', 340), ('Santa_Running', 296), ('Santa_Running_Forward_Flip', 259)]",Evidence/Videos/Mixed.json
+Capture Chase,PASS,"138 frames, 4.60s, 138 unique, [('Santa_Running', 116), ('MaxFeel-Lose', 21), ('', 1)]",Evidence/Videos/Chase.json
+Capture Lanes,PASS,"120 frames, 4.00s, 120 unique, [('MaxFree-Right', 44), ('MaxFree-Left', 41), ('Santa_Running', 22)]",Evidence/Videos/Lanes.json
+Capture Menu,PASS,"180 frames, 6.00s, 112 unique, [('', 180)]",Evidence/Videos/Menu.json
+Matched native profiling,PASS,"3 runs per state and revision, 90 recorded frames each",PROFILING_BEFORE_AFTER.csv
+New code recurring allocation,PASS,Direct GC.Alloc attribution only,ALLOCATION_CALLSTACK_REGISTER.csv
+Travel matching,PARTIAL,High-speed cadence bounded for legibility. Authored root travel no longer equals gameplay distance. Residual slip possible.,Evidence/VERIFIED_PRODUCTION_SPEED_MATRIX.json
+Mobile performance,NOT TESTED,Editor only,MEMORY_INVESTIGATION.md
+GPU time and overdraw,NOT TESTED,No validated GPU capture,PROFILING_BEFORE_AFTER.csv
+Flat-road minimum Run70,PASS,"86 game frames, min 0.000316 m max 0.068318 m",Evidence/Videos/Run70.json
+Flat-road minimum Run125,PASS,"86 game frames, min 0.000286 m max 0.074233 m",Evidence/Videos/Run125.json
+Flat-road minimum Run180,PASS,"86 game frames, min 0.000357 m max 0.077239 m",Evidence/Videos/Run180.json
+Flat-road minimum Slide,PASS,"105 game frames, min 0.000697 m max 0.064894 m",Evidence/Videos/Slide.json
+All screenshot metadata,PASS,"85 files with state, frame and verified hash",SCREENSHOT_REGISTER.csv
+Opacity and ownership,PASS,"One skin, two opaque body slots, transparent beard/eye slot",Evidence/RuntimeTests/Framing.json
+Runtime contact and revive,PASS,"Two independent contact, failure, revive and retry cycles",Evidence/RuntimeTests/Contact.json
+Compile and clean Play,PASS,After chaser startup guard,Evidence/RuntimeTests/Compilation.txt + ConsolePlay.txt
+Original saves,PASS,"Raw names, types and values compared after Play exit",Evidence/SAVE_RESTORATION_FINAL_READBACK.json

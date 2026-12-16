@@ -10,7 +10,7 @@ An existing high double-jump camera/chaser obstruction remains and was reproduce
 
 Native matching-resolution menu comparison (720×1280; original framebuffer RGB, no color processing):
 
-![Baseline menu idle](Evidence/Screenshots/Before_Home_Santa_720.png)
+![Baseline menu idle](Evidence/Screenshots/Before_Menu_Idle_Initial_720x1280.png)
 
 ![Animated Happy Idle after integration](Evidence/Screenshots/Final_Home_Santa_720x1280.png)
 

@@ -1,147 +1,127 @@
 using UnityEngine;
-using System.Collections;
 
 [System.Serializable]
 public class D3CameraFollow : MonoBehaviour
 {
-    [HideInInspector] public Transform target;   // Target to follow
-    [HideInInspector] public float angle = 15f;  // Angle camera
-    [HideInInspector] public float distance = -4f; // Distance target
-    [HideInInspector] public float height = 2.5f;  // Height camera
+    [HideInInspector] public Transform target;
+    [HideInInspector] public float angle = 15f;
+    [HideInInspector] public float distance = -4f;
+    [HideInInspector] public float height = 2.5f;
 
-    private Vector3 posCamera;
-    private Vector3 angleCam;
-    private bool shake;
+    [Tooltip("Vertical follow time constant in seconds. Shorter tracks a jump more closely.")]
+    [Range(.03f, .25f)] public float verticalResponse = .095f;
+    [Tooltip("Maximum lag above landing height in metres, to protect the feet on fast descents.")]
+    [Range(.1f, .65f)] public float landingMargin = .32f;
+    [Tooltip("Horizontal follow time constant in seconds during lane changes.")]
+    [Range(.04f, .25f)] public float laneResponse = .105f;
+    [Tooltip("Seconds to ease changes in pursuit camera distance.")]
+    [Range(.05f, .5f)] public float pursuitResponse = .17f;
 
     public static D3CameraFollow instace;
-
     public static D3CameraFollow Instance => instace;
 
-    private Transform _tr;
+    Transform cameraTransform;
+    Vector3 follow;
+    float offset, impactRemaining;
+    bool initialized;
 
-    private void Awake()
-    {
-        _tr = transform;
-    }
+    void Awake() => cameraTransform = transform;
+    void Start() => instace = this;
 
-    void Start()
-    {
-        instace = this;
-    }
-
-    private void FixedUpdate()
-    {
-        if (_tr.position.y < 3f)
-        {
-            _tr.position = new Vector3(_tr.position.x, 2f, _tr.position.z);
-        }
-    }
+    static float Ease(float seconds) => 1f - Mathf.Exp(-Time.deltaTime / Mathf.Max(.001f, seconds));
 
     void LateUpdate()
     {
-        if (target == null) return;
-
-        if (shake) return;
-
-        if (target.position.z >= 0f)
+        if (!target) return;
+        Vector3 runner = target.position;
+        if (runner.z < 0)
         {
-            posCamera.x = Mathf.Lerp(posCamera.x, target.position.x, 5f * Time.deltaTime);
-
-            if (target.position.y >= 0f)
-            {
-                posCamera.y = Mathf.Lerp(posCamera.y, target.position.y + height, 5f * Time.deltaTime);
-            }
-            else
-            {
-                posCamera.y = Mathf.Lerp(posCamera.y, 1f + height, 5f * Time.deltaTime);
-            }
-
-            posCamera.z = Mathf.Lerp(posCamera.z, target.position.z + distance, D3GameAttribute.gameAttribute.speed);
-
-            _tr.position = posCamera;
-
-            angleCam.x = angle;
-            angleCam.y = Mathf.Lerp(angleCam.y, 0f, 1f * Time.deltaTime);
-            angleCam.z = _tr.eulerAngles.z;
-
-            _tr.eulerAngles = Vector3.Lerp(_tr.eulerAngles, angleCam, 1f * Time.deltaTime);
+            if (!D3PatternSystem.instance || !D3PatternSystem.instance.loadingComplete) return;
+            runner = Vector3.zero;
         }
-        else
+
+        float desiredY = height + Mathf.Max(0f, runner.y);
+        if (!initialized)
         {
-            if (D3PatternSystem.instance != null && D3PatternSystem.instance.loadingComplete == true)
-            {
-                Vector3 dummy = Vector3.zero;
-
-                posCamera.x = Mathf.Lerp(posCamera.x, 0f, 5f * Time.deltaTime);
-                posCamera.y = Mathf.Lerp(posCamera.y, dummy.y + height, 5f * Time.deltaTime);
-                posCamera.z = dummy.z + distance;
-
-                _tr.position = posCamera;
-
-                angleCam.x = angle;
-                angleCam.y = _tr.eulerAngles.y;
-                angleCam.z = _tr.eulerAngles.z;
-                _tr.eulerAngles = angleCam;
-            }
+            follow = new Vector3(runner.x, desiredY, runner.z);
+            offset = distance;
+            initialized = true;
         }
+
+        // Track forward travel exactly. Only the chase offset should ease with time.
+        offset = Mathf.Lerp(offset, distance, Ease(pursuitResponse));
+        follow.z = runner.z + offset;
+        follow.x = Mathf.Lerp(follow.x, runner.x, Ease(laneResponse));
+        // Bound the tracking error independently of frame rate and jump impulse.
+        float y = Mathf.Lerp(follow.y, desiredY, Ease(verticalResponse));
+        follow.y = Mathf.Clamp(y, desiredY - .45f, desiredY + landingMargin);
+        Vector3 position = follow;
+        if (impactRemaining > 0f)
+        {
+            position.x += .014f * Mathf.Sin(impactRemaining * 80f) * (impactRemaining / .2f);
+            impactRemaining = Mathf.Max(0f, impactRemaining - Time.deltaTime);
+        }
+        cameraTransform.SetPositionAndRotation(position, Quaternion.Euler(angle, 0f, 0f));
     }
 
     public void Reset()
     {
-        shake = false;
-
-        Vector3 dummy = Vector3.zero;
-        posCamera.x = 0f;
-        posCamera.y = dummy.y + height;
-        posCamera.z = dummy.z + distance;
-
-        _tr.position = posCamera;
-
-        angleCam.x = angle;
-        angleCam.y = _tr.eulerAngles.y;
-        angleCam.z = _tr.eulerAngles.z;
-        _tr.eulerAngles = angleCam;
+        initialized = false;
+        impactRemaining = 0f;
+        if (cameraTransform)
+            cameraTransform.SetPositionAndRotation(new Vector3(0f, height, distance), Quaternion.Euler(angle, 0f, 0f));
     }
 
     public void ActiveShake()
     {
-        if (!gameObject.activeInHierarchy) return;
-        if (target == null) return;
-
-        shake = true;
-        StartCoroutine(ShakeCamera());
+        if (isActiveAndEnabled && target) impactRemaining = .2f;
     }
 
-    IEnumerator ShakeCamera()
+    // Suppress only passed barriers that cross the view corridor. Their trigger
+    // state and pooled GameObjects remain active. Restore even on a camera cut.
+    readonly Collider[] corridor = new Collider[32];
+    readonly System.Collections.Generic.List<Renderer> parts = new System.Collections.Generic.List<Renderer>(16);
+    readonly System.Collections.Generic.List<Renderer> obscuring = new System.Collections.Generic.List<Renderer>(16);
+
+    void OnPreCull()
     {
-        float count = 0f;
-        Vector3 pos = Vector3.zero;
-
-        while (count <= 0.2f)
+        RestoreView();
+        if (!target || !initialized) return;
+        Vector3 player = target.position;
+        Vector3 eye = cameraTransform.position;
+        if (eye.z >= player.z || player.y > 2.5f) return;
+        float halfDepth = (player.z - eye.z) * .5f;
+        Vector3 center = new Vector3((eye.x + player.x) * .5f, 1f, player.z - halfDepth);
+        Vector3 half = new Vector3(.32f + Mathf.Abs(player.x - eye.x) * .5f, 1f, halfDepth + .4f);
+        int count = Physics.OverlapBoxNonAlloc(center, half, corridor, Quaternion.identity, ~0, QueryTriggerInteraction.Collide);
+        for (int i = 0; i < count; i++)
         {
-            count += 1f * Time.smoothDeltaTime;
-
-            pos.x = _tr.position.x + Random.Range(-0.02f, 0.02f);
-            pos.y = (target != null ? target.position.y : 0f) + height; 
-            pos.z = (target != null ? target.position.z : 0f) + distance;
-
-            _tr.position = pos;
-            yield return null;
+            var hit = corridor[i];
+            corridor[i] = null;
+            if (!hit.TryGetComponent<D3Item>(out var item)) continue;
+            if (item.typeItem != D3Item.TypeItem.Obstacle_Roll && item.typeItem != D3Item.TypeItem.Obstacle &&
+                item.typeItem != D3Item.TypeItem.Moving_Obstacle) continue;
+            if (hit.bounds.center.z > player.z) continue;
+            item.GetComponentsInChildren(false, parts);
+            foreach (var part in parts)
+            {
+                if (!part.enabled || part.forceRenderingOff || !(part is MeshRenderer)) continue;
+                var bounds = part.bounds;
+                if (bounds.min.z > player.z || bounds.max.z < eye.z) continue;
+                part.forceRenderingOff = true;
+                obscuring.Add(part);
+            }
+            parts.Clear();
         }
+    }
 
-        _tr.position = posCamera;
+    void OnPostRender() => RestoreView();
+    void OnDisable() => RestoreView();
 
-        posCamera.x = _tr.position.x;
-        posCamera.y = (target != null ? target.position.y : 0f) + height;
-        posCamera.z = (target != null ? target.position.z : 0f) + distance;
-
-        _tr.position = posCamera;
-
-        angleCam.x = angle;
-        angleCam.y = _tr.eulerAngles.y;
-        angleCam.z = _tr.eulerAngles.z;
-        _tr.eulerAngles = angleCam;
-
-        shake = false;
+    void RestoreView()
+    {
+        foreach (var part in obscuring)
+            if (part) part.forceRenderingOff = false;
+        obscuring.Clear();
     }
 }

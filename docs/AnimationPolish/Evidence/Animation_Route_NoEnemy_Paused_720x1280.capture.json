@@ -1,0 +1,36 @@
+{
+  "label": "Animation_Route_NoEnemy_Paused_720x1280",
+  "expectedPanel": "PausePanel",
+  "actualPanel": "PausePanel",
+  "scene": "Assets/SantaUI/Scenes/GameScene.unity",
+  "route": "NoEnemy",
+  "requestedFrame": 2149,
+  "requestedRender": 2149,
+  "frame": 2152,
+  "renderedFrame": 2152,
+  "frameAfter": 2152,
+  "renderAfter": 2152,
+  "width": 720,
+  "height": 1280,
+  "safeArea": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 720.0,
+    "height": 1280.0
+  },
+  "safeAreaFixture": "Native Screen.safeArea",
+  "reservedReferenceUnits": 90.0,
+  "contentTop": 1190.0,
+  "safeAnchorMin": "(0.00, 0.00)",
+  "safeAnchorMax": "(1.00, 1.00)",
+  "clock": {
+    "timeScale": 1.0,
+    "editorPaused": true,
+    "gamePaused": true
+  },
+  "foregroundPanels": 1,
+  "image": "Evidence/Screenshots/Animation_Route_NoEnemy_Paused_720x1280.png",
+  "sha256": "5d60dd21aed17079d4625eddfc65c04ac71bd6cc447d1f1ab47ecc326a4744f0",
+  "bytes": 739852,
+  "method": "Wait expected panel + TMP/layout + >=3 PlayerLoop and >=2 rendered frames, then freeze and read the native Game-view render target. No generated/cropped/recolored pixels."
+}

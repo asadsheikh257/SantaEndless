@@ -1,4 +1,3 @@
-using System.Threading;
 using UnityEngine;
 
 [RequireComponent(typeof(CapsuleCollider))]
@@ -40,6 +39,49 @@ public class D3EnemyController : MonoBehaviour
     private float presentationRemaining;
     private bool presentationVisible = true;
 
+    // Offset only the rendered rig after animation. Never move the pursuit collider.
+    private Transform visualRig;
+    private Vector3 unshiftedRigPosition;
+    private bool shifted;
+    private Animator animator;
+    [Tooltip("Lateral separation in metres during an active chase.")]
+    [Range(.4f, 1.2f)] public float chaseSeparation = .88f;
+
+    void Awake()
+    {
+        animator = GetComponent<Animator>();
+        visualRig = transform.Find("Bip001");
+        if (visualRig && visualRig.GetComponentInChildren<Collider>(true)) visualRig = null;
+    }
+
+    void RestorePose()
+    {
+        if (shifted && visualRig) visualRig.localPosition = unshiftedRigPosition;
+        shifted = false;
+    }
+
+    void OnDisable() => RestorePose();
+
+    void LateUpdate()
+    {
+        if (!presentationVisible || !visualRig || !visualRig.gameObject.activeInHierarchy) return;
+        var camera = D3CameraFollow.Instance;
+        if (!camera || !camera.target) return;
+        Vector3 player = camera.target.position;
+        unshiftedRigPosition = visualRig.localPosition;
+        var pose = visualRig.position;
+        // The authored police rig already has a backward hip offset. Keep it
+        // away from the lens even when the physical pursuit root trails by metres.
+        pose.z = Mathf.Clamp(pose.z, player.z - (statusPlay ? 1.35f : .65f), player.z);
+        // Pursuit copies runner Y for collision. Its own jump clip already
+        // supplies the police pose, so do not lift it a second time into the lens.
+        if (statusPlay && D3GameController.instace)
+            pose.y -= Mathf.Max(0f, transform.position.y - D3GameController.instace.posStart.y);
+        pose.x = player.x - (statusPlay ? chaseSeparation : .55f);
+        visualRig.position = pose;
+        shifted = true;
+    }
+
     private void BeginChasePresentation(bool catchEvent = false)
     {
         presentationRemaining = ChasePresentationSeconds;
@@ -48,7 +90,7 @@ public class D3EnemyController : MonoBehaviour
 
         if (catchEvent)
             SetPresentationVisible(true);
-        else
+        else if (D3Controller.instace)
             ShowMesh();
     }
 
@@ -78,14 +120,13 @@ public class D3EnemyController : MonoBehaviour
         {
            DefaultDistanceCamera = D3CameraFollow.instace.distance;
         }
+        // On auto-start routes the enemy can start before D3Controller.Start
+        // publishes its singleton. The route already owns the spawned player.
+        var owner = D3GameController.instace;
+        var runner = owner && owner.Player ? owner.Player.GetComponent<D3Controller>() : D3Controller.instace;
         BeginChasePresentation();
-        if (D3SoundManager.instance && !D3Controller.instace.isSprint && !D3Controller.instace.IsSpecial && statusPlay)
-        {
-            if (FarPolice !=null)
-            {
-                D3SoundManager.instance.PlayingAudioClip(FarPolice);
-            }
-        }
+        if (runner && D3SoundManager.instance && !runner.isSprint && !runner.IsSpecial && statusPlay && FarPolice)
+            D3SoundManager.instance.PlayingAudioClip(FarPolice);
     }
 
     void OnTriggerEnter(Collider col)
@@ -125,39 +166,39 @@ public class D3EnemyController : MonoBehaviour
         Count = DurationEnemy;
         distance = DistanceEnemy;
         BeginChasePresentation();
-        GetComponent<Animator>().SetBool("IsCatch", false);
+        animator.SetBool("IsCatch", false);
         isRum();
 
     }
     public void Jump()
     {
-        GetComponent<Animator>().PlayInFixedTime("Jump");
+        animator.PlayInFixedTime("Jump");
     }
 
     public void Idle()
     {
-        GetComponent<Animator>().PlayInFixedTime("Idle");
+        animator.PlayInFixedTime("Idle");
     }
 
     public void TurnLeft()
     {
-        GetComponent<Animator>().PlayInFixedTime("Left");
+        animator.PlayInFixedTime("Left");
     }
 
     //Turn Right State
     public void TurnRight()
     {
-        GetComponent<Animator>().PlayInFixedTime("Right");
+        animator.PlayInFixedTime("Right");
     }
 
     public void Roll()
     {
-        GetComponent<Animator>().PlayInFixedTime("Sliding");
+        animator.PlayInFixedTime("Sliding");
     }
 
     public void isRum()
     {
-        GetComponent<Animator>().PlayInFixedTime("Run");
+        animator.PlayInFixedTime("Run");
     }
 
     public void ResetHit()
@@ -167,8 +208,8 @@ public class D3EnemyController : MonoBehaviour
 
     public void IsSArrest()
     {
-        GetComponent<Animator>().SetBool("IsCatch", true);
-        GetComponent<Animator>().PlayInFixedTime("IsCatch");
+        animator.SetBool("IsCatch", true);
+        animator.PlayInFixedTime("IsCatch");
     }
     public void Arrest()
     {
@@ -238,6 +279,7 @@ public class D3EnemyController : MonoBehaviour
 
     void Update()
     {
+        RestorePose();
         if (!D3GameAttribute.gameAttribute.pause && statusPlay && presentationRemaining > 0)
         {
             presentationRemaining = D3Controller.instace.isSprint || D3Controller.instace.IsSpecial

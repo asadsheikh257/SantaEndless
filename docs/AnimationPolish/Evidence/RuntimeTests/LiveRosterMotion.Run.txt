@@ -1,0 +1,5 @@
+result: {"targets":8,"sequences":8,"samples":2712,"captures":780}
+diagnostics: [{"severity":"warning","message":"The variable 'shot' is assigned but its value is never used","line":71,"column":147,"id":"CS0219","source":"int frameStart=UnityEngine.Time.frameCount,renderStart=UnityEngine.Time.renderedFrameCount;float start=UnityEngine.Time.time,lastSample=-1;int shot=0;double maxDuration=playables.Max(p=>clip.length*spec.loops/p.GetSpeed());"}]
+compileMs: 331
+executeMs: 22245
+assemblyName: PipelineRunScript_Roster_295837697d0c4fd1855f1488d7de4cf0
