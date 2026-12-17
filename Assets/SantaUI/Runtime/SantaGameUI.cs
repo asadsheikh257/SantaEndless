@@ -23,6 +23,11 @@ namespace SantaEndless.UI
         public D3GUIManager gui { get; private set; }
         public GameObject World { get; private set; }
         public string Route { get; private set; }
+        readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
+        void SaveEndlessResult()
+        {
+            SantaEndless.Gifts.GiftWallet.Result(giftRun, Route, D3GameAttribute.gameAttribute);
+        }
         bool result, revived;
         bool priorPause;
         readonly System.Collections.Generic.List<MonoBehaviour> suspendedScripts=new System.Collections.Generic.List<MonoBehaviour>();
@@ -183,11 +188,32 @@ namespace SantaEndless.UI
             if(!Ready||result||SantaFlow.Busy) return;
             D3Controller.instace.PauseOff(); D3GameAttribute.gameAttribute.Pause(false); Show("GameplayHUD"); Refresh();
         }
-        string Summary() => ((int)D3GameAttribute.gameAttribute.distance).ToString("N0")+" m   –   "+((int)D3GameAttribute.gameAttribute.coin)+" run coins\nBEST  "+D3GameData.LoadBestScore().ToString("N0")+" m";
+        string Summary()
+        {
+            var a=D3GameAttribute.gameAttribute;
+            string coins=result && SantaEndless.Gifts.GiftRun.Eligible(Route) && SantaEndless.Gifts.GiftWallet.Ready
+                ? (giftRun.Credited-giftRun.ForGifts)+" kept / "+giftRun.ForGifts+" gifts"
+                : ((int)a.coin)+" run coins";
+            return ((int)a.distance).ToString("N0")+" m   –   "+coins+"\nBEST  "+D3GameData.LoadBestScore().ToString("N0")+" m";
+        }
+        void FitGiftSummary(SantaPanel panel, string key)
+        {
+            if (!SantaEndless.Gifts.GiftRun.Eligible(Route) || !SantaEndless.Gifts.GiftWallet.Ready) return;
+            foreach (var value in panel.values)
+                if (value && value.name==key)
+                {
+                    value.textWrappingMode=TextWrappingModes.NoWrap;
+                    value.enableAutoSizing=true;
+                    value.fontSizeMax=34;
+                    value.fontSizeMin=22;
+                    break;
+                }
+        }
         public void ShowFail()
         {
+            SaveEndlessResult();
             result=true; revived=false; var p=Panel("FailPanel");
-            p.Put("Summary",Summary()); p.Put("ReviveCost","REVIVE – 1 LIFE ("+D3GameData.LoadLife()+" available)");
+            FitGiftSummary(p,"Summary"); p.Put("Summary",Summary()); p.Put("ReviveCost","REVIVE – 1 LIFE ("+D3GameData.LoadLife()+" available)");
             reviveButton.interactable=D3GameData.LoadLife()>=1;
             Show("FailPanel");
         }
@@ -202,7 +228,7 @@ namespace SantaEndless.UI
             Show("CompletePanel");
         }
         public static int Rating(float d,int q) => (int)d>q*4?3:(int)d>q*2&&(int)d<q*4?2:(int)d>q&&(int)d<q*2?1:0;
-        public void Record() { result=true; Feedback("NEW BEST!",Summary(),()=>gui.WinGame()); }
+        public void Record() { SaveEndlessResult(); result=true; Feedback("NEW BEST!",Summary(),()=>gui.WinGame()); FitGiftSummary(feedback,"Detail"); }
         public void RefreshUpgrades()
         {
             if(!D3GameController.instace) return;

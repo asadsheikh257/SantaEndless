@@ -1,0 +1,14 @@
+using UnityEngine;
+using System.IO;
+using UnityEditor;
+if(EditorApplication.isPlaying || !File.Exists("Temp/GiftRestore.json"))throw new System.Exception("Snapshot and stop first");
+PlayerPrefs.SetInt("BestScore",0);
+PlayerPrefs.SetInt("Coin",10000);
+PlayerPrefs.SetInt("Life",23);
+PlayerPrefs.SetInt("SelectPlayer",0);
+PlayerPrefs.SetInt("Sofia1",1);
+PlayerPrefs.SetInt("HoveBoard",12);
+PlayerPrefs.SetFloat("SFXVolume",.65f);
+PlayerPrefs.Save();
+File.WriteAllText("Temp/StreetFixture.flag","isolated");
+return "seeded";

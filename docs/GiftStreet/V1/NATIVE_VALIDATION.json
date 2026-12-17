@@ -1,0 +1,1176 @@
+{
+  "issue": null,
+  "permit": true,
+  "scene": "LoadingScene",
+  "dirty": false,
+  "doors": 10,
+  "residents": 8,
+  "parcels": 6,
+  "shots": 51,
+  "cameras": 1,
+  "listeners": 1,
+  "controllers": [
+    {
+      "name": "Santa",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(1.380, 1.380, 1.380)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS SantaIdle",
+          "seconds": 2.0,
+          "human": true
+        },
+        {
+          "name": "Walk",
+          "speed": 0.9778347,
+          "ik": true,
+          "clip": "GS SantaWalk",
+          "seconds": 1.03333342,
+          "human": true
+        },
+        {
+          "name": "Knock",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS SantaKnock",
+          "seconds": 2.0,
+          "human": true
+        },
+        {
+          "name": "Give",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS SantaGive",
+          "seconds": 2.0,
+          "human": true
+        },
+        {
+          "name": "Wave",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS SantaWave",
+          "seconds": 2.0,
+          "human": true
+        }
+      ],
+      "carry": "(-0.075, 0.803, 0.223)"
+    },
+    {
+      "name": "Neighbour 1",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(1.000, 1.000, 1.000)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 2",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(0.944, 0.944, 0.944)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 3",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(1.045, 1.045, 1.045)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 4",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(1.020, 1.020, 1.020)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 5",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(0.963, 0.963, 0.963)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 6",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(1.034, 1.034, 1.034)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 7",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(0.990, 0.990, 0.990)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    },
+    {
+      "name": "Neighbour 8",
+      "human": true,
+      "valid": true,
+      "rootMotion": false,
+      "scale": "(0.973, 0.973, 0.973)",
+      "states": [
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourIdle",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Step",
+          "speed": 1.24,
+          "ik": true,
+          "clip": "GS NeighbourStep",
+          "seconds": 1.33333337,
+          "human": true
+        },
+        {
+          "name": "Receive",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourReceive",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Delight",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourDelight",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Nod",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourNod",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Surprise",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourSurprise",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Happy",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourHappy",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "ThankYou",
+          "speed": 1.0,
+          "ik": true,
+          "clip": "GS NeighbourThankYou",
+          "seconds": 2.50000024,
+          "human": true
+        },
+        {
+          "name": "Back",
+          "speed": 1.15,
+          "ik": true,
+          "clip": "GS NeighbourBack",
+          "seconds": 1.33333337,
+          "human": true
+        }
+      ],
+      "carry": "(0.000, 1.149, 0.291)"
+    }
+  ],
+  "materials": [
+    {
+      "name": "GS Snowflakes",
+      "shader": "GiftStreet/Glow",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Sandstone",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Frost",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Ice",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Snow",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Grout",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS NorthStar",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Leather",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Santa Cloth",
+      "shader": "GiftStreet/LocalPortrait",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Santa Face and Hands",
+      "shader": "GiftStreet/LocalPortrait",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Santa Beard and Eyes",
+      "shader": "GiftStreet/LocalPortrait",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Shadow",
+      "shader": "GiftStreet/Glow",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Hair0",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat0",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit0",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Iris",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS MaleLigh",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater0",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair1",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat1",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit1",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS FemaleLight_BaseColor",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater1",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair2",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat2",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit2",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS MaleDark",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater2",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair3",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat3",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit3",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS FemaleDark_BaseColor",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater3",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair4",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat4",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit4",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater4",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair5",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat5",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit5",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater5",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair6",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat6",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit6",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater6",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hair7",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Coat7",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Knit7",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Sweater7",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Card",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Kay",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Bear",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Tyre",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Wish",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Holiday bulbs",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Flame",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front0",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Wood",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Honey",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Halo",
+      "shader": "GiftStreet/Glow",
+      "supported": true,
+      "enableInstancing": false
+    },
+    {
+      "name": "GS Hall",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Hall light",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Mat",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Light",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Ruby",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front1",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front2",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front3",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front4",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front5",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front6",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front7",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front8",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    },
+    {
+      "name": "GS Front9",
+      "shader": "GiftStreet/Winter",
+      "supported": true,
+      "enableInstancing": true
+    }
+  ],
+  "textures": {
+    "sRGBTexture": true,
+    "filter": "Point",
+    "wrap": "Clamp",
+    "mipmapEnabled": false,
+    "streamingMipmaps": false,
+    "compression": "Uncompressed"
+  },
+  "checks": "PASS  553 accounting, recovery, conservation and timing assertions",
+  "missing": 0
+}

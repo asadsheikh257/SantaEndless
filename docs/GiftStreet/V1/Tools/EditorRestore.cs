@@ -1,0 +1,14 @@
+using UnityEngine;
+using UnityEditor;
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+if(EditorApplication.isPlaying)throw new Exception("Stop Play");
+Application.targetFrameRate=-1;
+Selection.activeObject=null;
+var type=typeof(EditorWindow).Assembly.GetType("UnityEditor.WindowLayout");
+var method=type.GetMethods(BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic).Single(x=>x.Name=="LoadWindowLayout"&&x.GetParameters().Length==2);
+var flags=method.GetParameters()[1].ParameterType;
+var ok=method.Invoke(null,new object[]{"D:/Projects/SantaEndless_Backups/GiftStreet_9253957/Before/UserSettings/Layouts/default-6000.dwlt",Enum.Parse(flags,"KeepMainWindow")});
+return new{ok,Application.targetFrameRate,EditorUtility.audioMasterMute,scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene().name,dirty=UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty};

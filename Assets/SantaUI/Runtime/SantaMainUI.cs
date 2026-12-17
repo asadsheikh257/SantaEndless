@@ -43,7 +43,12 @@ namespace SantaEndless.UI
             Show("HomePanel");
             yield return null; Ready=true;
         }
-        public override void Reveal() { Show("HomePanel"); }
+        public override void Reveal()
+        {
+            Show("HomePanel");
+            var gifts = GetComponent<SantaEndless.Gifts.GiftHome>();
+            if (gifts) gifts.Schedule();
+        }
         public override void Suspend()
         {
             if(previewRoot) previewRoot.SetActive(false);
@@ -130,6 +135,8 @@ namespace SantaEndless.UI
         }
         public override void Command(string action,int argument=0)
         {
+            var gifts = GetComponent<SantaEndless.Gifts.GiftHome>();
+            if (gifts && gifts.Showing) return;
             if(Common(action)) return;
             switch(action)
             {
