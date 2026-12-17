@@ -1,8 +1,7 @@
 from pathlib import Path
 import csv,hashlib,json,subprocess
 p=Path('docs/GiftStreet/V1')
-allowed=set(subprocess.check_output(['git','diff','--cached','--name-only']).decode().splitlines())
-if not allowed:allowed=set(subprocess.check_output(['git','ls-files']).decode().splitlines())
+allowed=set(subprocess.check_output(['git','ls-files']).decode().splitlines())
 rows=[]
 for f in sorted(p.glob('*')):
  if f.as_posix() in allowed and f.is_file() and f.suffix in ['.mp4','.png','.jpg','.csv','.json','.jsonl','.txt'] and f.name not in ['EVIDENCE_SHA256.csv','PRIVATE_BINDINGS.csv']:

@@ -21,7 +21,7 @@ print('Checked',len(old),'changed',len(changes),'unexpected',[(p['path'],p['stat
 path='Assets/SantaUI/Scenes/MainScene.unity'
 def blocks(s):
  return {k:v.strip() for k,v in re.findall(r'^--- !u!\d+ &(-?\d+)(.*?)(?=^--- !|\Z)',s.replace('\r',''),re.M|re.S)}
-before=blocks(subprocess.check_output(['git','show','HEAD:'+path]).decode())
+before=blocks(subprocess.check_output(['git','show',facts['input_sha']+':'+path]).decode())
 after=blocks(Path(path).read_text())
 record=dict(before=len(before),after=len(after),removed=list(before.keys()-after.keys()),added=len(after.keys()-before.keys()),
  changed=[dict(id=k,kind=after[k].splitlines()[0]) for k in before if k in after and before[k]!=after[k]])
