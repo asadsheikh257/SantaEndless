@@ -1,0 +1,322 @@
+{
+  "UseEnemyFollower": true,
+  "selectPlayer": 0,
+  "Route": "Infinity",
+  "jumpValue": 8.0,
+  "gravity": 20.0,
+  "radius": 0.24,
+  "player": "(0.00, 0.16, 76.10)",
+  "start": "(0.00, 0.00, 32.00)",
+  "officers": 1,
+  "live": {
+    "name": "PoliceStartEnemy(Clone)",
+    "DistanceEnemy": 1.5,
+    "FirsHitPlayerDistanceEnemy": 1.5,
+    "SecondHitPlayerDistanceEnemy": 0.5,
+    "ThirdHitPlayerDistanceEnemy": -1.0,
+    "ResetTime": 10.0,
+    "decreaseLife": 1,
+    "radius": 0.5,
+    "height": 1.5,
+    "isTrigger": true,
+    "center": "(0.00, 0.70, 0.00)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "tag": "Item"
+  },
+  "prefab": {
+    "name": "PoliceStartEnemy",
+    "DistanceEnemy": 1.5,
+    "FirsHitPlayerDistanceEnemy": 1.5,
+    "SecondHitPlayerDistanceEnemy": 0.5,
+    "ThirdHitPlayerDistanceEnemy": -1.0,
+    "ResetTime": 10.0,
+    "decreaseLife": 1,
+    "radius": 0.5,
+    "height": 1.5,
+    "isTrigger": true,
+    "center": "(0.00, 0.70, 0.00)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "tag": "Item"
+  },
+  "all": [
+    {
+      "name": "Item[10][7]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.400, 204.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[11][1]",
+      "itemActive": true,
+      "type": "Null",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.000, 256.000)",
+      "size": "(0.100, 0.100, 0.100)"
+    },
+    {
+      "name": "Item[7][5]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 1.200, 237.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[10][11]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.400, 297.000)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[12][2]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.900, 199.520)",
+      "size": "(1.500, 1.200, 0.100)"
+    },
+    {
+      "name": "Item[8][1]",
+      "itemActive": true,
+      "type": "ItemMultiply",
+      "decreaseLife": 0,
+      "isTrigger": true,
+      "center": "(0.000, 0.500, 219.000)",
+      "size": "(0.550, 0.550, 0.550)"
+    },
+    {
+      "name": "Item_Special",
+      "itemActive": true,
+      "type": "ItemSpecial",
+      "decreaseLife": 0,
+      "isTrigger": true,
+      "center": "(0.000, 3.500, 206.181)",
+      "size": "(0.550, 0.550, 0.550)"
+    },
+    {
+      "name": "Item[1][2]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.439, 225.368)",
+      "size": "(1.460, 0.343, 0.560)"
+    },
+    {
+      "name": "Item[7][7]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 1.200, 266.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[10][9]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.400, 224.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[7][4]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 1.200, 192.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[10][12]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.400, 297.000)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[7][3]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 1.200, 202.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[12][4]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.900, 297.000)",
+      "size": "(1.500, 1.200, 0.100)"
+    },
+    {
+      "name": "Item[0][2]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.420, 142.000)",
+      "size": "(1.240, 0.840, 0.330)"
+    },
+    {
+      "name": "Item[1][3]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.439, 213.368)",
+      "size": "(1.460, 0.343, 0.560)"
+    },
+    {
+      "name": "Item[3][3]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.561, 215.000)",
+      "size": "(0.882, 1.330, 0.500)"
+    },
+    {
+      "name": "Item[10][8]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.400, 232.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[10][5]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.400, 135.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[12][1]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.900, 134.520)",
+      "size": "(1.500, 1.200, 0.100)"
+    },
+    {
+      "name": "Item[11][0]",
+      "itemActive": true,
+      "type": "Null",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.000, 192.000)",
+      "size": "(0.100, 0.100, 0.100)"
+    },
+    {
+      "name": "Item[10][4]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.400, 135.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item[7][8]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 1.200, 256.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[10][10]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.400, 268.760)",
+      "size": "(0.510, 0.800, 0.230)"
+    },
+    {
+      "name": "Item_Special",
+      "itemActive": true,
+      "type": "ItemSpecial",
+      "decreaseLife": 0,
+      "isTrigger": true,
+      "center": "(0.000, 3.500, 270.181)",
+      "size": "(0.550, 0.550, 0.550)"
+    },
+    {
+      "name": "Item[7][6]",
+      "itemActive": true,
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 1.200, 219.000)",
+      "size": "(1.600, 0.800, 1.000)"
+    },
+    {
+      "name": "Item[3][4]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(1.800, 0.561, 231.000)",
+      "size": "(0.882, 1.330, 0.500)"
+    },
+    {
+      "name": "Item[0][1]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(0.000, 0.420, 82.000)",
+      "size": "(1.240, 0.840, 0.330)"
+    },
+    {
+      "name": "Item[0][4]",
+      "itemActive": true,
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.420, 302.000)",
+      "size": "(1.240, 0.840, 0.330)"
+    },
+    {
+      "name": "Item[17][2]",
+      "itemActive": true,
+      "type": "ItemShield",
+      "decreaseLife": 0,
+      "isTrigger": true,
+      "center": "(0.000, 0.500, 222.000)",
+      "size": "(0.550, 0.550, 0.550)"
+    },
+    {
+      "name": "Item[12][3]",
+      "itemActive": true,
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "isTrigger": true,
+      "center": "(-1.800, 0.900, 263.520)",
+      "size": "(1.500, 1.200, 0.100)"
+    }
+  ]
+}

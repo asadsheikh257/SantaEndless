@@ -126,10 +126,6 @@ public class D3AnimationManager : MonoBehaviour {
 	public void Jump() {
         FitJump(normalJumpMotion,1f);
 		m_Animator.CrossFadeInFixedTime("Jump",.035f);
-		if (D3EnemyController.instance)
-		{
-			D3EnemyController.instance.Jump();
-		}
 
 	}
 
@@ -318,19 +314,11 @@ public class D3AnimationManager : MonoBehaviour {
 	//Turn Left State
 	public void TurnLeft() {
 		m_Animator.CrossFadeInFixedTime("Left", .055f, 0, 0f);
-		if (D3EnemyController.instance)
-		{
-			D3EnemyController.instance.TurnLeft();
-		}
 	}
 
 	//Turn Right State
 	public void TurnRight() {
 		m_Animator.CrossFadeInFixedTime("Right", .055f, 0, 0f);
-		if (D3EnemyController.instance)
-		{
-			D3EnemyController.instance.TurnRight();
-		}
 	}
 
 	//Roll State
@@ -341,10 +329,6 @@ public class D3AnimationManager : MonoBehaviour {
             MarkNormalAction();
 		    m_Animator.CrossFadeInFixedTime("Sliding",.035f);
         }
-		if (D3EnemyController.instance)
-		{
-			D3EnemyController.instance.Roll();
-		}
 		IsSliding = true;
 		controller.isRoll = true;
 	}
@@ -361,10 +345,6 @@ public class D3AnimationManager : MonoBehaviour {
             m_Animator.PlayInFixedTime("Dead");
 
             m_Animator.SetBool("IsDead", true);
-        }
-		if (D3EnemyController.instance)
-		{ 
-        D3EnemyController.instance.IsSArrest();
         }
 	}
 

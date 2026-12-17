@@ -99,9 +99,15 @@ public class D3GameController : MonoBehaviour {
 		StartCoroutine(UpdatePerDistance());
 	}
 
+    D3EnemyController follower;
     public void InstantiateEnemy()
     {
-        GameObject EnemySpawn = Instantiate(Enemy.gameObject, posStart + new Vector3(0, 0, 10), Quaternion.identity);
+        if (!UseEnemyFollower || follower || !Player || !Enemy) return;
+        Vector3 start = Player.transform.position;
+        start.y = posStart.y;
+        start.z -= Enemy.Opening;
+        follower = Instantiate(Enemy, start, Quaternion.identity);
+        follower.Initialize(this);
     }
 
     void InstantiatePlayerCam()

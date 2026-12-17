@@ -1,0 +1,22 @@
+test,status,evidence,limit
+Baseline defect reproduction,PASS,Videos/Before30.mp4;Videos/Before60.mp4;Verification/Path.csv,Short baseline takes
+Behind spawn and historical lane following,PASS,Videos/Santa_07_30fps.csv;Videos/Santa_18_60fps.csv;Verification/Path.csv,Recorded before final stall-threshold correction
+Six independent full motion exports,PARTIAL,VideoRegister.csv,Six decoded takes complete but must be repeated on final saved stall fix
+Clean escape and renewed pursuit,PASS,Videos/Recovery30.mp4;Videos/Recovery60.mp4;Verification/Events.csv,Sampled pre-final-stall footage
+Genuine catch and paid revive,PASS,Videos/Revive30.mp4;Videos/Revive60.mp4;Verification/Events.csv,Sampled pre-final-stall footage
+Variable-delta stall correction,PASS,Verification/BeforeStall.json;Verification/AfterStall.json,Saved production fix tested with one deliberate 350 ms stall at speed 18
+All eight characters and five routes brief smoke,PASS,Verification/Smoke.json,Brief sampled checks before final stall correction
+Pause and scene cleanup smoke,PASS,Verification/Smoke.json,One pause drift check and brief cleanup checks
+Complete fail revive retry power-up route matrix,NOT TESTED,Tools/Chase.cs Routes,Tool exists but completed execution absent
+Final native-cadence full visual review,NOT TESTED,README.md,Only sampled/event-focused motion review completed
+Natural speed progression footage,PARTIAL,Videos/Natural.mp4,Normal timing but recording ends before first speed increase
+High-rate toe heel penetration verification,PARTIAL,Verification/Contact120.csv,Sparse and transition-contaminated windows remain inconclusive
+Long normal-timing baseline profiling,PARTIAL,Profiling/Trials.csv,Some full baseline trials only
+Matched final timing and allocation stacks,NOT TESTED,Profiling/README.md,No complete final comparison
+Baseline ten-minute soak and twenty cycles,PARTIAL,Memory/BaselineV2.json,Original cycles affected by helper retention
+Harness retained-owner investigation,PASS,Memory/RetainedHarnessReferences.json;Memory/HarnessReleaseControl.json,Does not attribute entire historical memory increase
+Corrected fresh-process final memory comparison,NOT TESTED,Memory/README.md,BaselineV3 and FinalV3 remain pending
+Current owner compilation and Console,PASS,Verification/PublicationConsole.txt,No new Play session during publication
+Fresh private publication regression,BLOCKED,README.md,Dependency dialog then batch Pipeline status timeouts
+Material preservation and chaser staging,PASS,Verification/MaterialPreservation.json;Verification/PublicationSource.json,Material enhancements remain local and uncommitted
+Historical owner-save restoration,FAIL,Verification/SAVE_RESTORATION_FINAL_READBACK.json,Earlier mismatch retained honestly; later owner progress not overwritten

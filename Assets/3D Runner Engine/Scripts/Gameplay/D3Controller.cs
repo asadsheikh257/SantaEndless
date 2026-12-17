@@ -328,26 +328,16 @@ public class D3Controller : MonoBehaviour {
                     }
 
 
-                    col.GetComponent<D3Item>().ItemGet(CurrentAddSprintTime, CurrentAddSpecialTime, CurrentAddMultiplyTime, CurrentAddMagnetTime, CurrentAddShieldTime);
-
-                    if (col.GetComponent<D3Item>().typeItem == D3Item.TypeItem.Obstacle || col.GetComponent<D3Item>().typeItem == D3Item.TypeItem.Moving_Obstacle)
-                    {
-                        if (D3EnemyController.instance)
-                        {
-
-                            D3EnemyController.instance.ResetCount();
-
-                        }
-                    }
+                    var item = col.GetComponent<D3Item>();
+                    bool board = IsHoverboard;
+                    float health = D3GameAttribute.gameAttribute.life;
+                    item.ItemGet(CurrentAddSprintTime, CurrentAddSpecialTime, CurrentAddMultiplyTime, CurrentAddMagnetTime, CurrentAddShieldTime);
+                    bool lostBoard = board && !IsHoverboard;
+                    if (D3EnemyController.instance && (lostBoard || D3GameAttribute.gameAttribute.life < health))
+                        D3EnemyController.instance.Mistake(lostBoard ? 2 : 3);
                 }
-				if (col.GetComponent<D3EnemyController>())
-				{
-					if (col.GetComponent<D3EnemyController>().mesh)
-					{
-                        ColActivate = false;
-                        InitArrest();
-                    }
-				}
+                if (col.TryGetComponent<D3EnemyController>(out var officer))
+                    officer.TryCatch();
             }
         }
 	}
@@ -358,6 +348,7 @@ public class D3Controller : MonoBehaviour {
 
         LoadData();
 
+        IsArrest = false;
         ColActivate = true;
         if (HoverBike != null)
         {
@@ -833,6 +824,7 @@ public class D3Controller : MonoBehaviour {
 	private float countDeleyInput;
 
 	private void CheckSideCollision() {
+        bool blocked = checkSideCollision;
 		if (positionStand == Position.Right) {
 			if ((int)characterController.collisionFlags == 5 || characterController.collisionFlags == CollisionFlags.Sides) {
 				if (transform.position.x < 1.75f && checkSideCollision == false) {
@@ -868,7 +860,10 @@ public class D3Controller : MonoBehaviour {
 			}
 		}
 
-		if (checkSideCollision == true) {
+		if (!blocked && checkSideCollision && D3EnemyController.instance)
+            D3EnemyController.instance.Mistake(1);
+
+        if (checkSideCollision == true) {
 			countDeleyInput += Time.deltaTime;
 			if (countDeleyInput >= 1f) {
 				checkSideCollision = false;

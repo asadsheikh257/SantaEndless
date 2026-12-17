@@ -1,0 +1,198 @@
+NAME                                CATEGORY  UNIT
+MemoryManager.FallbackDeallocation  Internal  TimeNanoseconds
+MemoryManager.FallbackAllocation    Memory    TimeNanoseconds
+Semaphore.WaitForSignal             Internal  TimeNanoseconds
+WaitForCompleted                    Jobs      TimeNanoseconds
+WaitForJobGroupID                   Jobs      TimeNanoseconds
+BatchRendererGroup.InvalidateStaleBatches  Render    TimeNanoseconds
+QueuePrepareIntegrateMainThreadObjects  Render    TimeNanoseconds
+AsyncInstantiateOperation.WaitForCompletion  Loading   TimeNanoseconds
+AsyncInstantiateOperation.IntegrateInMainThread  Loading   TimeNanoseconds
+AsyncInstantiateOperation.CancelAndCleanupInMainThread  Loading   TimeNanoseconds
+InstantiateMultiple.IntegrateInMainThread  Loading   TimeNanoseconds
+InstantiateMultiple.CancelAndCleanupInMainThread  Loading   TimeNanoseconds
+StaticBatching.CollectBatches       Render    TimeNanoseconds
+MeshSkinning.WaitForSkinThreads     Render    TimeNanoseconds
+GraphicsTexture.ReleaseUploadMemory  Overhead  TimeNanoseconds
+GraphicsTexture.CopyToTextureMemory  Overhead  TimeNanoseconds
+GraphicsTexture.AcquireUploadMemory  Overhead  TimeNanoseconds
+WaitForLastPresentation             Render    TimeNanoseconds
+WaitForTargetFPS                    VSync     TimeNanoseconds
+BatchDeleteObjectsThread            Loading   TimeNanoseconds
+Application.WaitForAsyncOperationToComplete  Loading   TimeNanoseconds
+Application.Wait for Integration    Loading   TimeNanoseconds
+Profiler.FlushMemoryCounters        Overhead  TimeNanoseconds
+Main Thread                         Internal  TimeNanoseconds
+MemoryProfiler.TakeSnapshot         Other     TimeNanoseconds
+Profiler.CollectUICanvasStats       Overhead  TimeNanoseconds
+TextureStreamingManager.MemoryBudget  Loading   TimeNanoseconds
+Loading.ArchiveFileSystemMountFromMemory  Loading   TimeNanoseconds
+Loading.MemoryFileSystemWrite       Loading   TimeNanoseconds
+Loading.MemoryFileSystemRead        Loading   TimeNanoseconds
+Loading.MemoryFileSystemSize        Loading   TimeNanoseconds
+Loading.MemoryFileSystemClose       Loading   TimeNanoseconds
+Loading.MemoryFileSystemOpen        Loading   TimeNanoseconds
+CreateThreadableGfxDevice           Render    TimeNanoseconds
+Gfx.CreateTextureThreaded           Render    TimeNanoseconds
+Texture.WaitForAsyncUpload          Loading   TimeNanoseconds
+WaitForRenderJobs                   Render    TimeNanoseconds
+LoadFileThreaded                    Loading   TimeNanoseconds
+LoadFileThreaded_LoadObjects        Loading   TimeNanoseconds
+LoadObjectsThreaded                 Loading   TimeNanoseconds
+AwakeFromLoad Threaded              Loading   TimeNanoseconds
+IntegrateAllThreadedObjects         Loading   TimeNanoseconds
+Loading.ReadObjectThreaded          Loading   TimeNanoseconds
+Loading.LoadObjectsThreaded         Loading   TimeNanoseconds
+Loading.FindInThreadedActivationQueue  Loading   TimeNanoseconds
+GfxDeviceD3D11.WaitForQueuedPresentsToComplete  Render    TimeNanoseconds
+GfxTask_WaitOnGpuFence              Render    TimeNanoseconds
+D3D12UploadBuffer.Wait              Render    TimeNanoseconds
+D3D12ClientScratchAllocator.ReleaseAllUnusedMemory  Render    TimeNanoseconds
+D3D12ClientScratchAllocator.ReclaimMemory  Render    TimeNanoseconds
+D3D12ScratchAllocator.ReleaseAllUnusedMemory  Render    TimeNanoseconds
+D3D12ScratchAllocator.ReclaimMemory  Render    TimeNanoseconds
+GfxDeviceD3D12.InsertEditorWaitForPresentFence  Render    TimeNanoseconds
+GfxDeviceD3D12.WaitForLastPresentation.WaitForGPU  Render    TimeNanoseconds
+GfxDeviceD3D12.WaitForLastPresentation  Render    TimeNanoseconds
+GfxDeviceD3D12.ReserveScratchMemory  Render    TimeNanoseconds
+GfxDeviceD3D12.WaitForGPU           Render    TimeNanoseconds
+DXGI.WaitOnSwapChain                VSync     TimeNanoseconds
+Gfx.WaitForRenderThread             Render    TimeNanoseconds
+Gfx.WaitForPresentOnGfxThread       Render    TimeNanoseconds
+Gfx.WaitForGfxCommandWriteSpace     Internal  TimeNanoseconds
+Gfx.WaitForGfxCommandsFromMainThread  Internal  TimeNanoseconds
+WaitForRenderJobs                   Render    TimeNanoseconds
+Shader.ParseMainThread              Render    TimeNanoseconds
+Shader.ParseThreaded                Render    TimeNanoseconds
+Shader.MainThreadCleanup            Render    TimeNanoseconds
+FontEngine.LoadFontFace_From_Memory  UI Render  TimeNanoseconds
+Tilemap.UpdateTileAnimation()       PlayerLoop  TimeNanoseconds
+Tilemap.CopyTileAnimationData       PlayerLoop  TimeNanoseconds
+Animation.Deactivate [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.Clone [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.RemoveClip [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.AddClip [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.DestroyAnimationClip [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.Sample                    Animation  TimeNanoseconds
+Animation.Update                    Animation  TimeNanoseconds
+Animation.RebuildInternalState      Animation  TimeNanoseconds
+AnimationClipRefresher.ProcessRefreshedAssets  Other     TimeNanoseconds
+Animator.ProcessAnimations          Animation  TimeNanoseconds
+Animation.ModifyAnimationClip [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.RemoveMixingTransform [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.AddMixingTransform [Triggers RebuildInternalState]  Animation  TimeNanoseconds
+Animation.AnimationEvent Allocation [Use AnimationEventInfo instead]  Animation  TimeNanoseconds
+Animator.FireAnimationEvents        Animation  TimeNanoseconds
+Animator.PrepareAnimationEvents     Animation  TimeNanoseconds
+Animators.ProcessAnimationsJob      Animation  TimeNanoseconds
+Animators.FireAnimationEventsAndBehaviours  Animation  TimeNanoseconds
+GameObject.SampleAnimation          Animation  TimeNanoseconds
+CopyAnimation                       Animation  TimeNanoseconds
+ClipAnimation                       Animation  TimeNanoseconds
+AnimationClipPlayable.EvaluateClip  Animation  TimeNanoseconds
+AnimationScriptPlayable.ProcessAnimation  Animation  TimeNanoseconds
+AnimationScriptPlayable.ProcessRootMotion  Animation  TimeNanoseconds
+AudioManager.GetMemory              Audio     TimeNanoseconds
+Audio.Thread                        Audio     TimeNanoseconds
+AudioClip.CreateMemoryAudioSampleProvider  Audio     TimeNanoseconds
+PlatformAudioDevice.MixThread       Audio     TimeNanoseconds
+UGUI.Rendering.UpdateBatches        UI Render  TimeNanoseconds
+Canvas.RenderSubBatch               Render    TimeNanoseconds
+Canvas.PrepareBatches               Render    TimeNanoseconds
+Canvas.GeometryJob                  Render    TimeNanoseconds
+Canvas.PrepareBatchesJob            Render    TimeNanoseconds
+Canvas.SortJob                      Render    TimeNanoseconds
+Canvas.CombineInstructionsJob       Render    TimeNanoseconds
+Canvas.SplitInstructionsJob         Render    TimeNanoseconds
+Canvas.Sort                         Render    TimeNanoseconds
+CanvasRenderer.SyncClipRect         Render    TimeNanoseconds
+CanvasRenderer.SyncWorldRect        Render    TimeNanoseconds
+CanvasRenderer.SyncTransform        Render    TimeNanoseconds
+Canvas.OnAllAssetImport             Other     TimeNanoseconds
+Canvas.BuildBatch                   UI Render  TimeNanoseconds
+Canvas.RenderOverlays               UI Render  TimeNanoseconds
+ParticleSystem.WaitForPreviousRenderingToFinish  Particles  TimeNanoseconds
+ParticleSystem.WaitForPreMapping    Particles  TimeNanoseconds
+LoadFileAndForgetAsync.IntegrateMainThread  Loading   TimeNanoseconds
+RadeonRaysJobCompositeLightmap.WaitForReadbacks  Lighting  TimeNanoseconds
+GizmoRenderer.RenderBatches         Render    TimeNanoseconds
+JobManager.WaitForJobType           Lighting  TimeNanoseconds
+CompileScriptsWait                  Other     TimeNanoseconds
+VersionControl.Task.Wait            Other     TimeNanoseconds
+LoadAtPathAsync.IntegrateMainThread  Loading   TimeNanoseconds
+QSortFastMultiThreaded              Other     TimeNanoseconds
+OnDemandScheduler.StopAndWait       Asset Pipeline  TimeNanoseconds
+AssetDatabase.V2.OnDemandSchedulerWaitForImport  Asset Pipeline  TimeNanoseconds
+Profiler.ParseThreadData            Other     TimeNanoseconds
+Profiler.CalculateMainAndRenderThreadActiveTimes  Other     TimeNanoseconds
+Profiler.SortThreadMetadata         Overhead  TimeNanoseconds
+ProfilerFrameData.DeleteThreadData  Overhead  TimeNanoseconds
+ContentLoad.WaitForCompletion       Loading   TimeNanoseconds
+ModelImporter::GenerateAnimationClips::mono  Animation  TimeNanoseconds
+ModelImporter::GenerateAnimationClips::importTakes  Animation  TimeNanoseconds
+ModelImporter::ClipAnimationFromTakeInfo  Animation  TimeNanoseconds
+ModelImporter::AddAnimationClip     Animation  TimeNanoseconds
+ModelImporter::ConnectExternalAnimationClips  Animation  TimeNanoseconds
+ModelImporter::GenerateAnimationClips  Animation  TimeNanoseconds
+ModelImporter::SplitAnimationClips  Animation  TimeNanoseconds
+CollectNecessaryReferencedAnimationClipDependencies  Animation  TimeNanoseconds
+System Used Memory                  Memory    Bytes
+System Total Used Memory            Memory    Bytes
+App Resident Memory                 Memory    Bytes
+App Committed Memory                Memory    Bytes
+Total Used Memory                   Memory    Bytes
+Total Reserved Memory               Memory    Bytes
+GC Used Memory                      Memory    Bytes
+GC Reserved Memory                  Memory    Bytes
+Profiler Used Memory                Memory    Bytes
+Profiler Reserved Memory            Memory    Bytes
+Audio Used Memory                   Memory    Bytes
+Audio Reserved Memory               Memory    Bytes
+Video Used Memory                   Memory    Bytes
+Video Reserved Memory               Memory    Bytes
+Gfx Used Memory                     Memory    Bytes
+Gfx Reserved Memory                 Memory    Bytes
+Texture Memory                      Memory    Bytes
+Mesh Memory                         Memory    Bytes
+Material Memory                     Memory    Bytes
+AnimationClip Memory                Memory    Bytes
+AnimationClip Count                 Memory    Count
+AudioClip Memory                    Memory    Bytes
+Batches Count                       UI Toolkit  Count
+Update Animation                    UI Toolkit  TimeNanoseconds
+Physics Used Memory (2D)            Memory    Bytes
+Physics Used Memory                 Memory    Bytes
+Video Memory Bytes                  Render    Bytes
+Dynamic Batches Count               Render    Count
+Static Batches Count                Render    Count
+Instanced Batches Count             Render    Count
+CPU Main Thread Frame Time          Render    TimeNanoseconds
+CPU Render Thread Frame Time        Render    TimeNanoseconds
+AssemblyDataFrom Unity.Services.Core.Threading.dll  Scripts   TimeNanoseconds
+UIElements.UpdateAnimation          UI Toolkit  TimeNanoseconds
+UIElements.UpdateAnimationProperties  UI Toolkit  TimeNanoseconds
+UIR.WaitOnFence                     UI Toolkit  TimeNanoseconds
+EarlyUpdate.ExecuteMainThreadJobs   PlayerLoop  TimeNanoseconds
+EditorApplication.update: UnityEditor.Timeline.SampleDependencyImporter+PackageChecker.WaitForRequestToComplete  Other     TimeNanoseconds
+EditorApplication.update: Unity.Cinemachine.Editor.SampleDependencyImporter+PackageChecker.WaitForRequestToComplete  Other     TimeNanoseconds
+EditorApplication.update: Unity.Microsoft.GDK.Editor.GdkPlugins.WaitForInitialization  Other     TimeNanoseconds
+EditorApplication.update: Unity.Pipeline.Threading.Dispatcher.ProcessWorkQueue  Other     TimeNanoseconds
+EditorApplication.update: Unity.Pipeline.Editor.Commands.WaitRegistry.Tick  Other     TimeNanoseconds
+EditorApplication.playModeStateChanged: Unity.Pipeline.Editor.Commands.WaitRegistry.OnPlayModeStateChanged  Other     TimeNanoseconds
+ContentLoad.WaitForAllOperations    PlayerLoop  TimeNanoseconds
+AssemblyReloadEvents.beforeAssemblyReload: Unity.Pipeline.Editor.Commands.Memory.MemorySnapshotCommands.UnsubscribeUpdate  Other     TimeNanoseconds
+AssemblyReloadEvents.beforeAssemblyReload: Unity.Pipeline.Editor.Commands.WaitRegistry.InterruptAll  Other     TimeNanoseconds
+AssemblyReloadEvents.beforeAssemblyReload: Unity.AI.Animate.Services.Utilities.AnimationClipRenderingUtils.Cleanup  Other     TimeNanoseconds
+AssemblyReloadEvents.beforeAssemblyReload: UnityEditor.Overlays.OverlayCanvas.OnBeforeAssemblyReload  Other     TimeNanoseconds
+TimeUpdate.WaitForLastPresentationAndUpdateTime  VSync     TimeNanoseconds
+EarlyUpdate.UpdateCanvasRectTransform  PlayerLoop  TimeNanoseconds
+FixedUpdate.LegacyFixedAnimationUpdate  PlayerLoop  TimeNanoseconds
+PreLateUpdate.DirectorUpdateAnimationBegin  PlayerLoop  TimeNanoseconds
+PreLateUpdate.LegacyAnimationUpdate  PlayerLoop  TimeNanoseconds
+PreLateUpdate.DirectorUpdateAnimationEnd  PlayerLoop  TimeNanoseconds
+PostLateUpdate.PlayerUpdateCanvases  PlayerLoop  TimeNanoseconds
+UIEvents.UpdateCanvasRectTransform  PlayerLoop  TimeNanoseconds
+UIEvents.AlignCanvasRectTransformWithCamera  PlayerLoop  TimeNanoseconds
+UIEvents.WillRenderCanvases         PlayerLoop  TimeNanoseconds
+PostLateUpdate.MemoryFrameMaintenance  PlayerLoop  TimeNanoseconds
+UIEvents.CanvasManagerEmitOffScreenGeometry  PlayerLoop  TimeNanoseconds
