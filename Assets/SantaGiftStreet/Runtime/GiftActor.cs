@@ -14,6 +14,8 @@ namespace SantaEndless.Gifts
         [Tooltip("Markers on the actual hand bones at the load-bearing skin surface. +Y is the palm normal, +Z follows the fingers.")]
         public Transform leftPad, rightPad;
         public Transform rightStrikePad;
+        [Tooltip("Independent fitted free-palm targets keep the dressed cuffs outside the coat when a grip releases.")]
+        public Transform restLeft, restRight;
         [Range(0f, 1f)] public float elbowWeight = .65f;
         [Tooltip("Right elbow pole relative to the upper arm in actor axes, in world metres. X mirrors for the left arm.")]
         public Vector3 elbowPole = new Vector3(.25f, -.31f, -.035f);
@@ -104,16 +106,25 @@ namespace SantaEndless.Gifts
             float u = target ? Mathf.Clamp01(weight) : 0f;
             bool fit = isLeft ? palmLeft : palmRight;
             float w = fit ? GiftTiming.GripWeight(u) : u;
-            Rig.SetIKHintPositionWeight(hint, fit ? w * elbowWeight : 0f);
-            if (w <= 0f)
+            Transform free=isLeft?restLeft:restRight;
+            bool fallback=free&&leftPad&&rightPad&&goalFramesReady;
+            Vector3 freePosition=Vector3.zero;Quaternion freeRotation=Quaternion.identity;
+            if(fallback){
+                var pad=isLeft?leftPad:rightPad;var wrist=isLeft?leftBone:rightBone;
+                var bone=free.rotation*Quaternion.Inverse(pad.localRotation);
+                freePosition=free.position-bone*Vector3.Scale(pad.localPosition,wrist.lossyScale);
+                freeRotation=bone*(isLeft?leftGoalFrame:rightGoalFrame);
+            }
+            Rig.SetIKHintPositionWeight(hint, fallback?elbowWeight:fit?w*elbowWeight:0f);
+            if (w <= 0f && !fallback)
             {
                 Rig.SetIKPositionWeight(side, 0f);
                 Rig.SetIKRotationWeight(side, 0f);
                 return;
             }
 
-            Vector3 p = target.position + shift;
-            Quaternion q = target.rotation;
+            Vector3 p = target?target.position + shift:freePosition;
+            Quaternion q = target?target.rotation:freeRotation;
             if (fit)
             {
                 bool striking = !isLeft && rightStrike;
@@ -141,8 +152,9 @@ namespace SantaEndless.Gifts
                 Vector3 pole = new Vector3(sign * elbowPole.x, elbowPole.y, elbowPole.z);
                 Rig.SetIKHintPosition(hint, upper.position + transform.rotation * pole);
             }
-            Rig.SetIKPositionWeight(side, w);
-            Rig.SetIKRotationWeight(side, fit ? w : w * wristRotation);
+            if(fallback){p=Vector3.Lerp(freePosition,p,w);q=Quaternion.Slerp(freeRotation,q,w);var upper=isLeft?leftArm:rightArm;var pole=new Vector3(isLeft?-elbowPole.x:elbowPole.x,elbowPole.y,elbowPole.z);Rig.SetIKHintPosition(hint,upper.position+transform.rotation*pole);}
+            Rig.SetIKPositionWeight(side, fallback?1:w);
+            Rig.SetIKRotationWeight(side, fallback?1:fit?w:w*wristRotation);
             Rig.SetIKPosition(side, p);
             Rig.SetIKRotation(side, q);
         }

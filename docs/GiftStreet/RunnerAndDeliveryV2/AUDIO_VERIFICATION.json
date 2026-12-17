@@ -1,0 +1,11 @@
+{
+  "rows": 120,
+  "expected_onset_rows_present": true,
+  "independent_attack_detection": false,
+  "minimum_clip_correlation": 0.9999999997809622,
+  "maximum_start_error_ms": 28.163166666672623,
+  "max_sampled_knuckle_gap_mm": 11.624,
+  "sampled_audio_peak": 0.14768289029598236,
+  "subjective_listening": "unverified: review tool rejected audio input; no listening pass is invented",
+  "method": "The complete native AudioClip.GetData export is correlated against captured Unity AudioRenderer PCM at the real production 1x/2x pitches. Three known source onset offsets are then applied to that matched clip start, not independently detected as separate peaks. This measures signal/timing presence with correlation; it does not replace subjective listening or infer exact between-frame fist geometry."
+}

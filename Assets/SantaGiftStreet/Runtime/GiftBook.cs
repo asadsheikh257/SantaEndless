@@ -1,109 +1,95 @@
-// Engine-independent. Included in the Editor checks and the standalone test harness.
+// Engine-independent ledger. Runtime and QA use these same operations.
 using System;
 using System.Globalization;
 using System.IO;
+using System.Text;
+using System.Security.Cryptography;
 
 namespace SantaEndless.Gifts
 {
     public enum Present { Chocolates, Teddy, ToyCar, Football, ToyTrain, Bicycle }
 
-    public static class WishList
+    public sealed class GiftStreetDefinition
     {
-        // Version 1 save indices refer to this order. Append or migrate, never reorder in place.
-        static readonly Present[] Order = {
-            Present.Chocolates, Present.Teddy, Present.ToyCar, Present.Football,
-            Present.ToyTrain, Present.Chocolates, Present.Teddy, Present.ToyCar,
-            Present.Football, Present.Bicycle
-        };
-        static readonly int[] Prices = {50, 100, 150, 200, 300, 500};
-        public static int Count => Order.Length;
-        public static Present At(int house) => Order[house];
-        public static int Cost(int house) => house == 0 ? 0 : Prices[(int)Order[house]];
-        public static string Name(int house)
-        {
-            switch (At(house))
-            {
-                case Present.ToyCar: return "TOY CAR";
-                case Present.ToyTrain: return "TOY TRAIN";
-                case Present.Teddy: return "TEDDY BEAR";
-                default: return At(house).ToString().ToUpperInvariant();
-            }
-        }
+        public readonly string Id, Name, Resource;
+        public readonly bool FirstGiftFree;
+        readonly Present[] wishes;
+        readonly int[] prices;
+        public GiftStreetDefinition(string id, string name, string resource, bool free,Present[] gifts=null,int[] costs=null)
+        { Id=id; Name=name; Resource=resource; FirstGiftFree=free;wishes=gifts==null?null:(Present[])gifts.Clone();prices=costs==null?null:(int[])costs.Clone();if((wishes!=null&&wishes.Length!=10)||(prices!=null&&prices.Length!=10))throw new InvalidDataException("Each street needs ten wishes"); }
+        public Present At(int house)=>wishes==null?WishList.At(house):wishes[house];
+        public int Cost(int house) => FirstGiftFree && house==0 ? 0 : prices==null?WishList.Price(At(house)):prices[house];
     }
 
-    // Purchased and delivered are exclusive high-water marks, never per-visit callbacks.
+    public static class WishList
+    {
+        public const string FirstStreet="gift-street", SecondStreet="lantern-lane";
+        static GiftStreetDefinition[] Streets={
+            new GiftStreetDefinition(FirstStreet,"SANTA'S GIFT STREET","GiftStreet/Street",true),
+            new GiftStreetDefinition(SecondStreet,"LANTERN LANE","GiftStreet/LanternLane",false)
+        };
+        // Existing v1 indices retain their exact identity and order.
+        static readonly Present[] Order={Present.Chocolates,Present.Teddy,Present.ToyCar,Present.Football,Present.ToyTrain,Present.Chocolates,Present.Teddy,Present.ToyCar,Present.Football,Present.Bicycle};
+        static readonly int[] Prices={50,100,150,200,300,500};
+        public static int Count=>Order.Length;
+        public static int StreetCount=>Streets.Length;
+        public static void Configure(GiftStreetDefinition[] definitions)
+        {
+            if(definitions==null||definitions.Length<2||definitions[0].Id!=FirstStreet||definitions[1].Id!=SecondStreet)throw new InvalidDataException("Stable initial street IDs required");
+            for(int i=0;i<definitions.Length;i++){if(definitions[i]==null||string.IsNullOrWhiteSpace(definitions[i].Id)||string.IsNullOrWhiteSpace(definitions[i].Name)||string.IsNullOrWhiteSpace(definitions[i].Resource)||definitions[i].FirstGiftFree!=(i==0))throw new InvalidDataException("Street data missing/invalid");for(int j=0;j<i;j++)if(definitions[j].Id==definitions[i].Id)throw new InvalidDataException("Duplicate street ID");for(int h=0;h<Count;h++)if(definitions[i].Cost(h)<0||(definitions[i].Cost(h)==0&&!(i==0&&h==0)))throw new InvalidDataException("Invalid wish price");}
+            Streets=(GiftStreetDefinition[])definitions.Clone();
+        }
+        public static GiftStreetDefinition Street(int index)
+        { if(index<0||index>=Streets.Length)throw new InvalidDataException("Unknown Gift Street");return Streets[index]; }
+        public static int StreetIndex(string id)
+        { for(int i=0;i<Streets.Length;i++)if(Streets[i].Id==id)return i;throw new InvalidDataException("Unknown Gift Street ID"); }
+        public static Present At(int house)=>Order[house];
+        public static Present At(int street,int house)=>Street(street).At(house);
+        public static int Price(Present present)=>Prices[(int)present];
+        public static int Cost(int house)=>Street(0).Cost(house);
+        public static string HouseId(string street,int house)
+        { StreetIndex(street);if(house<0||house>=Count)throw new ArgumentOutOfRangeException(nameof(house));return street+"/house-"+(house+1).ToString(CultureInfo.InvariantCulture); }
+        public static string Name(int house)
+        { switch(At(house)){case Present.ToyCar:return "TOY CAR";case Present.ToyTrain:return "TOY TRAIN";case Present.Teddy:return "TEDDY BEAR";default:return At(house).ToString().ToUpperInvariant();} }
+    }
+
     public struct GiftProgress
     {
-        public int Purchased { get; private set; }
-        public int Delivered { get; private set; }
-        public int Saved { get; private set; }   // Whole coins towards the next wish.
-        public int Quarter { get; private set; } // Remainder in quarters, not spendable currency.
-        public bool FinaleSeen { get; private set; }
-        public bool Pending => Purchased > Delivered || (Delivered == WishList.Count && !FinaleSeen);
-
+        public int Purchased { get; internal set; }
+        public int Delivered { get; internal set; }
+        public int Saved { get; internal set; }
+        public int Quarter { get; internal set; }
+        public bool FinaleSeen { get; internal set; }
+        public int StreetIndex { get; internal set; }
+        public string StreetId=>WishList.Street(StreetIndex).Id;
+        public int Ready=>Purchased-Delivered;
+        public bool FinalePending=>Delivered==WishList.Count&&!FinaleSeen;
+        public bool Pending=>Ready>0||FinalePending;
+        public int NextCost=>Purchased==WishList.Count?0:WishList.Street(StreetIndex).Cost(Purchased);
         internal int Fund(int earned)
         {
-            if (earned < 0) throw new ArgumentOutOfRangeException(nameof(earned));
-            if (Purchased == WishList.Count) return 0;
-            long quarters = (long)earned + Quarter;
-            int available = (int)(quarters / 4);
-            Quarter = (int)(quarters % 4);
-            int used = 0;
-            while (Purchased < WishList.Count)
-            {
-                int missing = WishList.Cost(Purchased) - Saved;
-                int take = Math.Min(available, missing);
-                available -= take;
-                Saved += take;
-                used += take;
-                if (Saved < WishList.Cost(Purchased)) break;
-                Purchased++;
-                Saved = 0;
-            }
-            if (Purchased == WishList.Count) Quarter = 0;
-            return used;
+            if(earned<0)throw new ArgumentOutOfRangeException(nameof(earned));
+            if(Purchased==WishList.Count){Quarter=0;return 0;}
+            long quarters=(long)earned+Quarter;int available=(int)(quarters/4);Quarter=(int)(quarters%4);int used=0;
+            while(Purchased<WishList.Count){int missing=NextCost-Saved;int take=Math.Min(available,missing);available-=take;Saved+=take;used+=take;if(Saved<NextCost)break;Purchased++;Saved=0;}
+            if(Purchased==WishList.Count)Quarter=0;return used;
         }
-
         internal bool Confirm(int index)
-        {
-            if (index != Delivered || Delivered >= Purchased) return false;
-            Delivered++;
-            return true;
-        }
-
-        internal void SkipPaidRoute()
-        {
-            Delivered = Purchased;
-            FinaleSeen = Delivered == WishList.Count;
-        }
-
-        public string Encode()
-        {
-            return string.Format(CultureInfo.InvariantCulture, "v1:{0}:{1}:{2}:{3}:{4}",
-                Purchased, Delivered, Saved, Quarter, FinaleSeen ? 1 : 0);
-        }
-
+        { if(index!=Delivered||Delivered>=Purchased)return false;Delivered++;return true; }
+        internal void SkipPaidRoute(){Delivered=Purchased;FinaleSeen=Delivered==WishList.Count;}
+        public string Encode()=>string.Format(CultureInfo.InvariantCulture,"{0}:{1}:{2}:{3}:{4}:{5}",StreetIndex==0?"v1":"view/"+StreetId,Purchased,Delivered,Saved,Quarter,FinaleSeen?1:0);
         internal static int Number(string s)
+        { if(!int.TryParse(s,NumberStyles.None,CultureInfo.InvariantCulture,out int n)||n.ToString(CultureInfo.InvariantCulture)!=s)throw new InvalidDataException("Invalid Gift Street number");return n; }
+        internal void Validate()
         {
-            if (!int.TryParse(s, NumberStyles.None, CultureInfo.InvariantCulture, out int n))
-                throw new InvalidDataException("Invalid Gift Street save number");
-            return n;
+            if(Purchased<0||Purchased>WishList.Count||Delivered<0||Delivered>Purchased||Saved<0||Quarter<0||Quarter>3||(FinaleSeen&&Delivered!=WishList.Count)||(Purchased==WishList.Count&&(Saved!=0||Quarter!=0))||(Purchased<WishList.Count&&NextCost>0&&Saved>=NextCost)||(StreetIndex==0&&Purchased==0&&(Saved!=0||Quarter!=0)))
+                throw new InvalidDataException("Inconsistent Gift Street progress");
         }
-
         public static GiftProgress Parse(string text)
         {
-            if (string.IsNullOrEmpty(text)) return default;
-            var a = text.Split(':');
-            if (a.Length != 6 || a[0] != "v1") throw new InvalidDataException("Unknown Gift Street save");
-            var p = new GiftProgress {Purchased = Number(a[1]), Delivered = Number(a[2]),
-                Saved = Number(a[3]), Quarter = Number(a[4]), FinaleSeen = Number(a[5]) == 1};
-            if (text != p.Encode() || p.Purchased > WishList.Count || p.Delivered > p.Purchased ||
-                p.Quarter > 3 || (p.FinaleSeen && p.Delivered != WishList.Count) ||
-                (p.Purchased == 0 && (p.Saved != 0 || p.Quarter != 0)) ||
-                (p.Purchased == WishList.Count && (p.Saved != 0 || p.Quarter != 0)) ||
-                (p.Purchased > 0 && p.Purchased < WishList.Count && p.Saved >= WishList.Cost(p.Purchased)))
-                throw new InvalidDataException("Inconsistent Gift Street save");
-            return p;
+            if(string.IsNullOrEmpty(text))return default;var a=text.Split(':');if(a.Length!=6||a[0]!="v1")throw new InvalidDataException("Unknown Gift Street progress");
+            var p=new GiftProgress{StreetIndex=0,Purchased=Number(a[1]),Delivered=Number(a[2]),Saved=Number(a[3]),Quarter=Number(a[4]),FinaleSeen=Number(a[5])==1};
+            p.Validate();if(p.Encode()!=text)throw new InvalidDataException("Noncanonical Gift Street progress");return p;
         }
     }
 
@@ -115,93 +101,124 @@ namespace SantaEndless.Gifts
         void Flush();
     }
 
+    // Each transaction journals absolute values. Migration never changes the bank.
     public sealed class GiftBook
     {
+        sealed class Save
+        {
+            static GiftProgress[] Empty(){var p=new GiftProgress[WishList.StreetCount];for(int i=0;i<p.Length;i++)p[i]=new GiftProgress{StreetIndex=i};return p;}
+            public GiftProgress[] Streets=Empty();
+            public bool Intro,Settled;
+            public string Run="";
+            public int Credited,Reserved;
+            public int Active{get{for(int i=0;i<Streets.Length-1;i++)if(!Streets[i].FinaleSeen)return i;return Streets.Length-1;}}
+            public int Completed{get{int n=0;foreach(var p in Streets)if(p.FinaleSeen)n++;return n;}}
+            public Save Copy()=>new Save{Streets=(GiftProgress[])Streets.Clone(),Intro=Intro,Settled=Settled,Run=Run,Credited=Credited,Reserved=Reserved};
+            public string Encode()
+            {
+                var text=new StringBuilder("v2:").Append(Intro?1:0).Append(':').Append(Streets.Length);
+                foreach(var p in Streets)text.Append(':').Append(Convert.ToBase64String(Encoding.UTF8.GetBytes(p.StreetId))).Append(':').Append(p.Purchased).Append(':').Append(p.Delivered).Append(':').Append(p.Saved).Append(':').Append(p.Quarter).Append(':').Append(p.FinaleSeen?1:0);
+                return text.Append(':').Append(Convert.ToBase64String(Encoding.UTF8.GetBytes(Run))).Append(':').Append(Credited).Append(':').Append(Reserved).Append(':').Append(Settled?1:0).ToString();
+            }
+            public static Save Parse(string text)
+            {
+                if(string.IsNullOrEmpty(text)||text.StartsWith("v1:",StringComparison.Ordinal)){var p=GiftProgress.Parse(text);var legacy=new Save{Intro=p.Purchased>0};legacy.Streets[0]=p;return legacy;}
+                var a=text.Split(':');if(a.Length<7||a[0]!="v2")throw new InvalidDataException("Unknown Gift Street save version");
+                int N(int i)=>GiftProgress.Number(a[i]);
+                int count=N(2),r=3+count*6;if(count<2||count>WishList.StreetCount||a.Length!=r+4)throw new InvalidDataException("Street catalog/save mismatch");
+                string Decode(string value){try{var decoded=Encoding.UTF8.GetString(Convert.FromBase64String(value));if(Convert.ToBase64String(Encoding.UTF8.GetBytes(decoded))!=value)throw new FormatException();return decoded;}catch(FormatException e){throw new InvalidDataException("Invalid gift identity",e);}}
+                var s=new Save{Intro=N(1)==1,Run=Decode(a[r]),Credited=N(r+1),Reserved=N(r+2),Settled=N(r+3)==1};bool locked=false;
+                for(int i=0;i<count;i++){int o=3+i*6;string id=Decode(a[o]);if(WishList.Street(i).Id!=id||N(o+5)>1)throw new InvalidDataException("Street identity/state mismatch");s.Streets[i]=new GiftProgress{StreetIndex=i,Purchased=N(o+1),Delivered=N(o+2),Saved=N(o+3),Quarter=N(o+4),FinaleSeen=N(o+5)==1};var p=s.Streets[i];p.Validate();if(locked&&(p.Purchased!=0||p.Saved!=0||p.Quarter!=0))throw new InvalidDataException("Locked street has funds");locked|=!p.FinaleSeen;}
+                if(s.Run.Length>128||s.Reserved>s.Credited||(!s.Settled&&(s.Credited!=0||s.Reserved!=0))||(s.Run.Length==0&&s.Settled)||s.Intro!=(s.Streets[0].Purchased>0)||N(1)>1||N(r+3)>1)
+                    throw new InvalidDataException("Inconsistent two-street save");return s;
+            }
+        }
         readonly IGiftStore store;
-        public GiftBook(IGiftStore store) { this.store = store; }
-        public GiftProgress Read() { Recover(); return GiftProgress.Parse(store.State); }
-
-        // Recover a torn write without replaying an additive credit. Never overwrite an unrelated bank.
+        internal GiftVisit ActiveVisit;
+        public GiftBook(IGiftStore store){this.store=store??throw new ArgumentNullException(nameof(store));}
+        Save Load(){Recover();string raw=store.State??"";var s=Save.Parse(raw);if(!raw.StartsWith("v2:",StringComparison.Ordinal)){Commit(store.Bank,s);s=Save.Parse(store.State);}return s;}
+        public GiftProgress Read(){var s=Load();return s.Streets[s.Active];}
+        public GiftProgress ReadStreet(string id)=>Load().Streets[WishList.StreetIndex(id)];
+        public int CompletedStreets=>Load().Completed;
+        public bool IntroGranted=>Load().Intro;
+        public bool Unlocked(string id){int i=WishList.StreetIndex(id);return i==0||Load().Streets[i-1].FinaleSeen;}
+        public string ActiveStreetId{get{var s=Load();return WishList.Street(s.Active).Id;}}
+        public string CurrentRunId=>Load().Run;
+        public string Encode()=>Load().Encode();
         public void Recover()
         {
-            string pending = store.Journal;
-            if (string.IsNullOrEmpty(pending)) return;
-            var fields = pending.Split('|');
-            if (fields.Length != 5 || fields[0] != "j1")
-                throw new InvalidDataException("Unknown Gift Street recovery record");
-            int before = GiftProgress.Number(fields[1]);
-            int after = GiftProgress.Number(fields[2]);
-            var oldState = GiftProgress.Parse(fields[3]);
-            var next = GiftProgress.Parse(fields[4]);
-            string live = GiftProgress.Parse(store.State).Encode();
-            if (before > after || next.Delivered != oldState.Delivered || next.Purchased < oldState.Purchased ||
-                (store.Bank != before && store.Bank != after) ||
-                (live != oldState.Encode() && live != next.Encode()))
-                throw new InvalidDataException("Gift recovery conflict. Existing balances preserved.");
-            Apply(after, next);
+            string pending=store.Journal;if(string.IsNullOrEmpty(pending))return;var f=pending.Split('|');if((f.Length!=5||f[0]!="j1")&&(f.Length!=6||f[0]!="j2"))throw new InvalidDataException("Unknown Gift Street journal");
+            if(f[0]=="j2"&&Checksum(string.Join("|",f,0,5))!=f[5])throw new InvalidDataException("Gift recovery checksum mismatch");
+            int before=GiftProgress.Number(f[1]),after=GiftProgress.Number(f[2]);var old=Save.Parse(f[3]);var next=Save.Parse(f[4]);var live=Save.Parse(store.State);
+            bool monotone=true;for(int i=0;i<WishList.StreetCount;i++){var a=old.Streets[i];var b=next.Streets[i];monotone&=b.Purchased>=a.Purchased&&b.Delivered>=a.Delivered&&(!a.FinaleSeen||b.FinaleSeen);}
+            if(before>after||!monotone||(store.Bank!=before&&store.Bank!=after)||(live.Encode()!=old.Encode()&&live.Encode()!=next.Encode()))throw new InvalidDataException("Gift recovery conflict. Existing balances preserved.");
+            // A legacy journal is resolved into its original v1 key before native migration.
+            if(f[0]=="j1"){
+                var a=GiftProgress.Parse(f[3]);var b=GiftProgress.Parse(f[4]);if(b.Delivered!=a.Delivered||b.Purchased<a.Purchased)throw new InvalidDataException("Invalid legacy gift journal");
+                store.Bank=after;store.State=b.Encode();store.Flush();store.Journal="";store.Flush();
+            }else Apply(after,next);
         }
-
-        void Apply(int after, GiftProgress p)
+        void Apply(int bank,Save next){store.Bank=bank;store.State=next.Encode();store.Flush();store.Journal="";store.Flush();}
+        static string Checksum(string payload)
+        { using(var h=SHA256.Create()){var data=h.ComputeHash(Encoding.UTF8.GetBytes(payload));return BitConverter.ToString(data).Replace("-","").ToLowerInvariant();} }
+        void Commit(int bank,Save next)
         {
-            store.Bank = after;
-            store.State = p.Encode();
-            store.Flush();
-            store.Journal = "";
-            store.Flush();
+            int before=store.Bank;if(before<0||bank<before)throw new InvalidDataException("Unexpected gift transaction balance");string old=store.State??"";
+            if(old==next.Encode()&&before==bank)return;
+            string journal=string.Format(CultureInfo.InvariantCulture,"j2|{0}|{1}|{2}|{3}",before,bank,old,next.Encode());store.Journal=journal+"|"+Checksum(journal);store.Flush();Apply(bank,next);
         }
-
-        internal int Credit(int earned, bool cityReady)
+        internal void BeginRun(string id)
+        { if(string.IsNullOrEmpty(id)||id.Length>128)throw new ArgumentException("Run identity required");var s=Load();if(s.Run==id)return;s.Run=id;s.Credited=s.Reserved=0;s.Settled=false;Commit(store.Bank,s); }
+        internal bool CreditResult(string id,int total,bool ready,out int credited,out int reserved)
         {
-            var p = Read();
-            int before = store.Bank;
-            if (before < 0 || earned < 0) throw new InvalidDataException("Unexpected negative balance");
-            string prior = p.Encode();
-            int giftCoins = cityReady ? p.Fund(earned) : 0;
-            int after = checked(before + (earned - giftCoins));
-            if (before == after && p.Encode() == prior) return 0;
-            store.Journal = string.Format(CultureInfo.InvariantCulture, "j1|{0}|{1}|{2}|{3}",
-                before, after, prior, p.Encode());
-            store.Flush();
-            Apply(after, p);
-            return giftCoins;
+            var s=Load();credited=s.Credited;reserved=s.Reserved;if(s.Run!=id)return false;if(total<0)throw new InvalidDataException("Negative result");if(s.Settled&&total<=s.Credited)return false;
+            int delta=checked(total-s.Credited);var p=s.Streets[s.Active];int used=0;
+            if(ready){if(s.Active==0&&!s.Intro){s.Intro=true;p.Purchased=1;}used=p.Fund(delta);s.Streets[s.Active]=p;}
+            s.Credited=total;s.Reserved=checked(s.Reserved+used);s.Settled=true;int bank=checked(store.Bank+delta-used);Commit(bank,s);credited=total;reserved=s.Reserved;return true;
         }
-
-        public bool Confirm(int house)
+        public bool Confirm(int house)=>Confirm(ActiveStreetId,house);
+        public bool Confirm(string streetId,int house)
         {
-            var p = Read();
-            if (!p.Confirm(house)) return false;
-            store.State = p.Encode();
-            store.Flush();
-            return true;
+            var s=Load();int street=WishList.StreetIndex(streetId);if(street!=s.Active)return false;var p=s.Streets[street];if(!p.Confirm(house))return false;s.Streets[street]=p;Commit(store.Bank,s);return true;
         }
-
-        // Used for explicit skip, or once the finished street's finale has actually played.
-        public void FinishPaid()
+        public void FinishPaid()=>FinishPaid(ActiveStreetId);
+        public void FinishPaid(string streetId)
         {
-            var p = Read();
-            if (!p.Pending) return;
-            p.SkipPaidRoute();
-            store.State = p.Encode();
-            store.Flush();
+            var s=Load();int street=WishList.StreetIndex(streetId);if(street!=s.Active)return;var p=s.Streets[street];if(!p.Pending)return;p.SkipPaidRoute();s.Streets[street]=p;Commit(store.Bank,s);
         }
     }
 
-    // One instance per SantaGameUI. The same run survives the record dialog and every revive.
     public sealed class GiftRun
     {
+        public string Id { get; }
         public int Credited { get; private set; }
         public int ForGifts { get; private set; }
-        bool started;
-        public static bool Eligible(string route) => route == "Infinity" || route == "NoEnemy";
-
-        public bool Result(GiftBook book, string route, int total, bool cityReady)
+        bool begun;
+        public GiftRun():this(Guid.NewGuid().ToString("N")){}
+        public GiftRun(string id){Id=id;}
+        public static bool Eligible(string route)=>route=="Infinity"||route=="NoEnemy";
+        public void Begin(GiftBook book){if(begun)return;book.BeginRun(Id);begun=true;}
+        public bool Result(GiftBook book,string route,int total,bool ready)
         {
-            if (!Eligible(route) || total < 0 || (started && total <= Credited)) return false;
-            int added = book.Credit(total - Credited, cityReady);
-            ForGifts += added;
-            Credited = total;
-            started = true;
-            return true;
+            if(!Eligible(route)||total<0)return false;if(begun&&book.CurrentRunId!=Id)return false;Begin(book);
+            bool changed=book.CreditResult(Id,total,ready,out int credited,out int reserved);Credited=credited;ForGifts=reserved;return changed;
         }
+    }
+
+    // A cancelled generation cannot finish a queue or confirm a later visit.
+    // No financial operation occurs when a visit is created or cancelled.
+    public sealed class GiftVisit
+    {
+        readonly GiftBook book;
+        public string StreetId { get; }
+        public long Generation { get; }
+        public bool Active { get; private set; }=true;
+        public GiftVisit(GiftBook book,string streetId,long generation)
+        { if(!book.Unlocked(streetId))throw new InvalidOperationException("Street locked");this.book=book;StreetId=streetId;Generation=generation;book.ActiveVisit=this; }
+        public GiftProgress Progress=>book.ReadStreet(StreetId);
+        bool Current=>Active&&ReferenceEquals(book.ActiveVisit,this)&&book.ActiveVisit.Generation==Generation&&book.ActiveStreetId==StreetId;
+        public bool Confirm(int house)=>Current&&book.Confirm(StreetId,house);
+        public bool FinishPaid(){if(!Current)return false;book.FinishPaid(StreetId);Cancel();return true;}
+        public void Cancel(){Active=false;if(ReferenceEquals(book.ActiveVisit,this))book.ActiveVisit=null;}
     }
 }

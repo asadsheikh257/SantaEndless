@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "after": false,
+      "optIn": false,
+      "meanDraws": 1109.0,
+      "triangles": 549269.0,
+      "setPass": 26.0,
+      "changedBytes": 0,
+      "useScriptableRenderPipelineBatching": true,
+      "width": 720,
+      "height": 1280,
+      "quality": "Fantastic",
+      "source": "Protected baseline include and original empty per-renderer blocks"
+    },
+    {
+      "after": true,
+      "optIn": true,
+      "meanDraws": 150.0,
+      "triangles": 549269.0,
+      "setPass": 75.0,
+      "changedBytes": 0,
+      "useScriptableRenderPipelineBatching": true,
+      "width": 720,
+      "height": 1280,
+      "quality": "Fantastic",
+      "source": "Final route instancing opt-in"
+    },
+    {
+      "after": true,
+      "optIn": false,
+      "meanDraws": 1109.0,
+      "triangles": 549269.0,
+      "setPass": 26.0,
+      "changedBytes": 0,
+      "useScriptableRenderPipelineBatching": true,
+      "width": 720,
+      "height": 1280,
+      "quality": "Fantastic",
+      "source": "Final route instancing opt-in"
+    }
+  ],
+  "method": "Same frozen production frame, camera, transforms, LOD, material bytes and native readback. Old/new shared include compiled in place; final source restored in finally. Not a timing benchmark."
+}

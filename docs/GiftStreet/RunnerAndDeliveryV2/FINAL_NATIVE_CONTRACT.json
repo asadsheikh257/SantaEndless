@@ -1,0 +1,42 @@
+{
+  "issues": [],
+  "scenes": [
+    "Assets/SantaUI/Scenes/LoadingScene.unity",
+    "Assets/SantaUI/Scenes/MainScene.unity",
+    "Assets/SantaUI/Scenes/GameScene.unity"
+  ],
+  "loaders": [
+    "Assets/SantaUI/Prefabs/InitialLoadingPanel.prefab",
+    "Assets/SantaUI/Resources/SantaUI/TransitionLoadingPanel.prefab"
+  ],
+  "sceneCount": 1,
+  "panel": "HomePanel",
+  "cameras": [
+    {
+      "name": "MainCamera",
+      "target": null
+    },
+    {
+      "name": "Camera",
+      "target": "TempBuffer 1086 768x768"
+    }
+  ],
+  "listeners": 1,
+  "stages": 0,
+  "knock": {
+    "path": "Assets/RequiredAssets/237937__jankooiker__knock-on-door.wav",
+    "frequency": 44100,
+    "channels": 1,
+    "samples": 33860,
+    "length": 0.76780045,
+    "readable": true,
+    "contacts": [
+      0.0649,
+      0.2694,
+      0.5039
+    ]
+  },
+  "captureClock": 0,
+  "quality": "Fantastic",
+  "pipeline": "Assets/URPDefaultResources/Fantastic.asset"
+}

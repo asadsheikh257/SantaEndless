@@ -79,6 +79,7 @@ namespace SantaEndless.UI
             foreach(var r in boards) r.Refresh(shop);
             foreach(var r in offers) r.Refresh(shop);
             RefreshCharacter(); RefreshLevels();
+            var gifts=GetComponent<SantaEndless.Gifts.GiftHome>(); if(gifts) gifts.Refresh();
         }
         void RefreshCharacter()
         {
@@ -143,6 +144,10 @@ namespace SantaEndless.UI
             switch(action)
             {
                 case "home": Show("HomePanel"); Refresh(); break;
+                case "giftStreet": if(gifts) gifts.Open(); break;
+                case "sendGifts": if(gifts) gifts.Dispatch(); break;
+                case "laterGifts": if(gifts) gifts.Later(); break;
+                case "giftNeighborhood": if(gifts) gifts.Choose(argument); break;
                 case "characters": browsed=shop.selectPlayer; Show("CharacterSelectionPanel"); Refresh(); break;
                 case "browse": Browse(argument); break;
                 case "previousCharacter": Browse(browsed-1); break;

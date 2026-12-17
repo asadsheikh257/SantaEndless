@@ -1,0 +1,124 @@
+{
+  "source_conditions": {
+    "copy": false,
+    "editor": "6000.6.12f1",
+    "target": "Android",
+    "quality": "Fantastic",
+    "pipeline": "Fantastic",
+    "api": "Direct3D11",
+    "color": "Gamma",
+    "ambient": [
+      0.212,
+      0.227,
+      0.259
+    ],
+    "ambientIntensity": 1.0,
+    "fog": false,
+    "fogDensity": 0.01,
+    "width": 720,
+    "height": 1280
+  },
+  "copy_conditions": {
+    "copy": true,
+    "editor": "6000.6.12f1",
+    "target": "Android",
+    "quality": "Fantastic",
+    "pipeline": "Fantastic",
+    "api": "Direct3D11",
+    "color": "Gamma",
+    "ambient": [
+      0.212,
+      0.227,
+      0.259
+    ],
+    "ambientIntensity": 1.0,
+    "fog": false,
+    "fogDensity": 0.01,
+    "width": 720,
+    "height": 1280
+  },
+  "rows": [
+    {
+      "street": 0,
+      "changed_channels": 34,
+      "total_channels": 2764800,
+      "mean_absolute_rgb": [
+        0.0006684027777777777,
+        0.0006108940972222222,
+        0.0006564670138888889
+      ],
+      "rms_rgb": [
+        0.2519627810918818,
+        0.21214993633303572,
+        0.22124323200571205
+      ],
+      "native_source": {
+        "streetId": "gift-street",
+        "house": 7,
+        "Elapsed": 6.35,
+        "frame": 7882,
+        "cameraPosition": "(45.486000, 1.372000, -1.789000)",
+        "cameraRotation": "(0.052781, -0.419876, 0.024468, 0.905715)",
+        "fieldOfView": 56.0,
+        "nearClipPlane": 0.035,
+        "farClipPlane": 116.0,
+        "particles": "All existing emitters given the same fixed test seed before Begin; no new effects",
+        "nativeView": "Actual production stage output camera rendered directly into matching 720x1280 target, without UI or recolouring"
+      },
+      "city_free": {
+        "streetId": "gift-street",
+        "house": 7,
+        "Elapsed": 6.35,
+        "frame": 20973,
+        "cameraPosition": "(45.486000, 1.372000, -1.789000)",
+        "cameraRotation": "(0.052781, -0.419876, 0.024468, 0.905715)",
+        "fieldOfView": 56.0,
+        "nearClipPlane": 0.035,
+        "farClipPlane": 116.0,
+        "particles": "All existing emitters given the same fixed test seed before Begin; no new effects",
+        "nativeView": "Actual production stage output camera rendered directly into matching 720x1280 target, without UI or recolouring"
+      }
+    },
+    {
+      "street": 1,
+      "changed_channels": 0,
+      "total_channels": 2764800,
+      "mean_absolute_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rms_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_source": {
+        "streetId": "lantern-lane",
+        "house": 7,
+        "Elapsed": 6.35,
+        "frame": 8624,
+        "cameraPosition": "(41.869000, 1.372000, 17.356000)",
+        "cameraRotation": "(0.020020, -0.937334, 0.054623, 0.343540)",
+        "fieldOfView": 56.0,
+        "nearClipPlane": 0.035,
+        "farClipPlane": 116.0,
+        "particles": "All existing emitters given the same fixed test seed before Begin; no new effects",
+        "nativeView": "Actual production stage output camera rendered directly into matching 720x1280 target, without UI or recolouring"
+      },
+      "city_free": {
+        "streetId": "lantern-lane",
+        "house": 7,
+        "Elapsed": 6.35,
+        "frame": 21715,
+        "cameraPosition": "(41.869000, 1.372000, 17.356000)",
+        "cameraRotation": "(0.020020, -0.937334, 0.054623, 0.343540)",
+        "fieldOfView": 56.0,
+        "nearClipPlane": 0.035,
+        "farClipPlane": 116.0,
+        "particles": "All existing emitters given the same fixed test seed before Begin; no new effects",
+        "nativeView": "Actual production stage output camera rendered directly into matching 720x1280 target, without UI or recolouring"
+      }
+    }
+  ]
+}

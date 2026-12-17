@@ -75,10 +75,16 @@ namespace SantaEndless.Gifts.Editor
                 "Register panel exactly once");
             Check(!host.panel.gameObject.activeSelf && host.panel.transform.IsChildOf(ui.canvas.transform) &&
                 !host.transform.IsChildOf(host.panel.transform),"Wrong panel hierarchy");
-            var go=AssetDatabase.LoadAssetAtPath<GameObject>(StagePath);
-            Check(go!=null,StagePath);
+            Check(ui.panels.Count(p=>p&&p.id=="GiftProgressPanel")==1&&ui.Panel("GiftProgressPanel")==host.progressPanel,"Register saved progress panel once");
+            Tests.GiftV2Checks.Run();
+            for(int street=0;street<WishList.StreetCount;street++)
+            {
+            string path="Assets/SantaGiftStreet/Resources/"+WishList.Street(street).Resource+".prefab";
+            var go=AssetDatabase.LoadAssetAtPath<GameObject>(path);
+            Check(go!=null,path);
             var stage=go.GetComponent<GiftStage>();
             Check(stage && stage.enabled,"Street root script");
+            Check(stage.streetId==WishList.Street(street).Id,"Stable stage identity");
             string why=stage.Problem();
             Check(why==null,why);
             Check(go.GetComponentsInChildren<Camera>(true).Length==1 && go.GetComponentsInChildren<AudioListener>(true).Length==1,
@@ -101,6 +107,7 @@ namespace SantaEndless.Gifts.Editor
                 Check(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject)==0,"Missing script at "+t.name);
             foreach(var r in go.GetComponentsInChildren<Renderer>(true))
                 foreach(var mat in r.sharedMaterials) Check(mat && mat.shader && mat.shader.isSupported && !mat.shader.name.Contains("ErrorShader"),"Material at "+r.name);
+            }
         }
 
         [MenuItem(Menu+"3  Validate saved street and Home")]

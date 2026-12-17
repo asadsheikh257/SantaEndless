@@ -1,0 +1,19 @@
+"""Build a literal scoped Git list; do not include private imports or owner edits."""
+from pathlib import Path
+import json,subprocess
+r=Path.cwd();d=r/'docs/GiftStreet/RunnerAndDeliveryV2'
+files=['Assets/3D Runner Engine/Scripts/Gameplay/D3AnimationManager.cs','Assets/Runner/Characters/Santa/Player(1).prefab','Assets/Runner/Characters/Santa/Athletic.meta','Assets/Runner/Scripts/SantaAthleticRun.cs','Assets/Runner/Scripts/SantaAthleticRun.cs.meta','Assets/Runner/Scripts/SantaRouteInstancing.cs','Assets/Runner/Scripts/SantaRouteInstancing.cs.meta','Assets/Runner/Shaders/SantaCurvedURP.hlsl','Assets/SantaGiftStreet/.gitignore','Assets/SantaGiftStreet/Editor/GiftAuthoring.cs','Assets/SantaGiftStreet/Editor/GiftChecks.cs','Assets/SantaGiftStreet/Editor/GiftV2Checks.cs','Assets/SantaGiftStreet/Editor/GiftV2Checks.cs.meta','Assets/SantaGiftStreet/Resources.meta','Assets/SantaGiftStreet/Resources/GiftStreet.meta','Assets/SantaGiftStreet/Resources/GiftStreet/Catalog.json','Assets/SantaGiftStreet/Resources/GiftStreet/Catalog.json.meta','Assets/SantaUI/Runtime/SantaMainUI.cs','Assets/SantaUI/Runtime/SantaGameUI.cs','Assets/SantaUI/Scenes/MainScene.unity']
+files += ['Assets/SantaGiftStreet/Runtime/'+n+'.cs'for n in ['GiftActor','GiftBook','GiftDoor','GiftHome','GiftPermit','GiftStage','GiftWallet']]
+files += ['Assets/SantaUI/Resources/Routes/'+n+'.prefab'for n in ['Infinity','NoEnemy','Levels1','Levels2','Levels3']]
+files += [p.relative_to(r).as_posix()for p in(r/'Assets/Runner/Characters/Santa/Athletic').rglob('*')if p.is_file()]
+files += [p.relative_to(r).as_posix()for p in d.rglob('*')if p.is_file()]
+files=sorted(set(files));assert all((r/p).is_file()for p in files)
+assert all(not p.startswith(('Assets/RequiredAssets/','Assets/SantaGiftStreet/Private/','Assets/SantaGiftStreet/Generated/','ProjectSettings/','UserSettings/','Packages/'))for p in files)
+assert all((r/p).stat().st_size<100*1024*1024 for p in files)
+assert all(Path(p).suffix.lower()not in ['.zip','.snap','.data','.f32','.dll','.fbx']for p in files)
+excluded=['Assets/3D Runner Engine/Scripts/Gameplay/D3GameController.cs','Assets/Runner/Scripts/SantaPreviewCamera.cs','Assets/Runner/Shaders/CurvedCharacter.shader','Assets/Runner/Shaders/CurvedCharacterTransparent.shader','ProjectSettings/GraphicsSettings.asset','ProjectSettings/QualitySettings.asset','ProjectSettings/Packages/com.unity.ai.assistant/Settings.json','UserSettings/Layouts/default-6000.dwlt','Assets/RequiredAssets','Assets/Runner/Scripts/SantaSurface.cs','Assets/Runner/Shaders/SantaSurface.cginc','Assets/Runner/Resources','Assets/URPDefaultResources','Assets/Resources/GDKEditionAutoGen','Assets/_Recovery','docs/GiftStreet/V1 owner-local tools','docs/SantaMaterials']
+receipt=dict(branch=subprocess.check_output(['git','branch','--show-current'],text=True).strip(),reviewed_base='29e7fb905c7240403c01d53a653825887d725a1d',native_and_source=[p for p in files if p.startswith('Assets/')],report_and_evidence_count=sum(p.startswith('docs/')for p in files),excluded_unrelated_or_private=excluded,private_native_inputs='Both stages, independent inputs, fitted markers and nine receiver clips are supplied by the verified private overlay; no restricted source packs in Git.',git_lfs='No LFS filters are configured; intended media stays below the 100 MiB individual-file limit. A report-local .gitattributes retains native evidence CSV/JSON/media bytes without line-ending conversion; game assets and existing LFS policy are unchanged.')
+(d/'SCOPED_DELIVERY.json').write_text(json.dumps(receipt,indent=2)+'\n')
+if 'docs/GiftStreet/RunnerAndDeliveryV2/SCOPED_DELIVERY.json'not in files:files.append('docs/GiftStreet/RunnerAndDeliveryV2/SCOPED_DELIVERY.json')
+Path('Temp/FullUpdate/StagePaths.nul').write_bytes(b'\0'.join(p.encode()for p in sorted(files))+b'\0')
+print(json.dumps(dict(paths=len(files),assets=len(receipt['native_and_source']),bytes=sum((r/p).stat().st_size for p in files)),indent=2))

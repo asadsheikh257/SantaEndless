@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "visual": "Decoded native overview inspected at 0,4,8,12,16,20 seconds. Santa, approved snowy route and HUD render normally; no observed body transparency or duplicate Santa. Per-frame control/state trace and full decoder verification accompany sampled visual review.",
+  "scope": "Sampled whole-take overview; not a claim that every encoded frame was visually inspected.",
+  "limitations": "The original rear camera can briefly be occluded by close obstacle geometry during traversal (around 8 seconds). Camera and obstacle geometry were preserved as requested.",
+  "video_sha256": "f9bcc69642b8406cfe2ea9641b13ff72fedaab13aad26ebcae338c74df5f1425",
+  "decoded_frames": 1320,
+  "native_frames": 1320,
+  "actual_capture_seconds": 22.0,
+  "actual_capture_wall_seconds": 82.49786569999924,
+  "audio_review": "Offline native mixer samples and waveform timing checks are separate; no subjective listening pass is claimed. Audio input was unsupported by the review tool.",
+  "method": "Actual decoded/native images inspected by the agent. This script records manually supplied observations and checks their byte identity; it does not infer visual quality from file existence."
+}

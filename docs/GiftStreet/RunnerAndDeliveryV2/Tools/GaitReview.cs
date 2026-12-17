@@ -1,0 +1,29 @@
+using UnityEngine;
+using UnityEditor;
+using System;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using SantaEndlessRunner;
+using Object=UnityEngine.Object;
+public static class FUGaitReview {
+ static int[][] markers;
+ static SkinnedMeshRenderer Body(GameObject p)=>p.GetComponentsInChildren<SkinnedMeshRenderer>(true).Where(r=>r.sharedMesh&&r.gameObject.activeInHierarchy).OrderByDescending(r=>r.sharedMesh.vertexCount).First();
+ static int[] Vertices(SkinnedMeshRenderer r,bool left){var d=FUMeshCache.Get(r.sharedMesh);var a=r.GetComponentInParent<D3AnimationManager>().m_Animator;var foot=a.GetBoneTransform(left?HumanBodyBones.LeftFoot:HumanBodyBones.RightFoot);return Enumerable.Range(0,d.weights.Length).Where(i=>{var w=d.weights[i];int j=w.boneIndex0;float top=w.weight0;if(w.weight1>top){j=w.boneIndex1;top=w.weight1;}if(w.weight2>top){j=w.boneIndex2;top=w.weight2;}if(w.weight3>top)j=w.boneIndex3;return r.bones[j]==foot||r.bones[j].IsChildOf(foot);}).ToArray();}
+ static void Photo(GameObject player,string name){var cam=new GameObject("Temporary gait diagnostic",typeof(Camera)).GetComponent<Camera>();cam.enabled=false;var rt=new RenderTexture(720,720,24);cam.targetTexture=rt;cam.fieldOfView=44;cam.nearClipPlane=.03f;cam.farClipPlane=80;cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.08f,.12f,.2f);var t=new Texture2D(720,720,TextureFormat.RGB24,false);var previous=RenderTexture.active;
+  try{foreach(bool side in new[]{false,true}){cam.transform.position=player.transform.position+(side?new Vector3(3.6f,1.1f,.12f):new Vector3(.1f,1.2f,3.6f));cam.transform.LookAt(player.transform.position+Vector3.up*1.08f);cam.Render();RenderTexture.active=rt;t.ReadPixels(new Rect(0,0,720,720),0,0);t.Apply();File.WriteAllBytes(FU.D+"Gait/"+name+(side?"-Side":"-Front")+".jpg",t.EncodeToJPG(94));}}finally{RenderTexture.active=previous;cam.targetTexture=null;rt.Release();Object.Destroy(rt);Object.Destroy(t);Object.Destroy(cam.gameObject);}
+ }
+ public static async Task<string> Run(){
+  FU.Safe();Directory.CreateDirectory(FU.D+"Gait");int clock=Time.captureFramerate;
+  try{Time.captureFramerate=240;foreach(float speed in new[]{7f,12.5f,18f})foreach(bool after in new[]{false,true}){
+   await FU.Enter(speed);var p=D3Controller.instace;var animator=p.GetComponent<D3AnimationManager>().m_Animator;var athlete=p.GetComponent<SantaAthleticRun>();var controller=animator.runtimeAnimatorController;
+   if(!after){athlete.enabled=false;animator.runtimeAnimatorController=AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller");animator.SetFloat("NormalRunCadence",D3AnimationManager.EvaluateNormalRunCadence(speed,7,18));animator.SetFloat("GroundedRunStride",p.GetComponent<D3AnimationManager>().normalRunStrideScale);animator.SetBool("AnimationGrounded",true);animator.Play("Rum",0,0);}
+   else animator.Play("Rum",0,0);
+   var skin=Body(p.gameObject);var ids=new[]{Vertices(skin,true),Vertices(skin,false)};var mesh=new Mesh();string tag=(after?"After":"Before")+speed.ToString(System.Globalization.CultureInfo.InvariantCulture);await FU.Frames(12);
+   using(var w=new StreamWriter(FU.D+"Gait/"+tag+".csv"))try{
+    w.WriteLine("frame,unityFrame,phase,speed,x,y,z,grounded,transition,state,leftSoleY,rightSoleY,leftHeelX,leftHeelY,leftHeelZ,leftToeX,leftToeY,leftToeZ,rightHeelX,rightHeelY,rightHeelZ,rightToeX,rightToeY,rightToeZ,leftAnkleY,rightAnkleY,leftHeelVertex,leftToeVertex,rightHeelVertex,rightToeVertex");
+    for(int i=0;i<480;i++){await Awaitable.EndOfFrameAsync();skin.BakeMesh(mesh,true);var raw=mesh.vertices;var points=new Vector3[raw.Length];foreach(var vertex in ids[0].Concat(ids[1]))points[vertex]=skin.transform.TransformPoint(raw[vertex]);if(markers==null){markers=new int[2][];for(int side=0;side<2;side++){var foot=animator.GetBoneTransform(side==0?HumanBodyBones.LeftFoot:HumanBodyBones.RightFoot);var tip=animator.GetBoneTransform(side==0?HumanBodyBones.LeftToes:HumanBodyBones.RightToes);var direction=(tip.position-foot.position).normalized;Vector3 heelTarget=foot.position-direction*.07f-Vector3.up*.05f,toeTarget=tip.position+direction*.07f-Vector3.up*.04f;markers[side]=new[]{ids[side].OrderBy(id=>(points[id]-heelTarget).sqrMagnitude).First(),ids[side].OrderBy(id=>(points[id]-toeTarget).sqrMagnitude).First()};}}var state=animator.GetCurrentAnimatorStateInfo(0);var row=new System.Collections.Generic.List<string>{i.ToString(),Time.frameCount.ToString(),state.normalizedTime.ToString("F6"),speed.ToString(),p.transform.position.x.ToString("F5"),p.transform.position.y.ToString("F5"),p.transform.position.z.ToString("F5"),p.characterController.isGrounded.ToString(),animator.IsInTransition(0).ToString(),state.shortNameHash.ToString()};var heels=new Vector3[2];var toes=new Vector3[2];for(int side=0;side<2;side++){float y=ids[side].Min(k=>points[k].y);var bottom=ids[side].Select(k=>points[k]).Where(v=>v.y<y+.025f).ToArray();heels[side]=points[markers[side][0]];toes[side]=points[markers[side][1]];row.Add(y.ToString("F6"));}foreach(var v in new[]{heels[0],toes[0],heels[1],toes[1]}){row.Add(v.x.ToString("F6"));row.Add(v.y.ToString("F6"));row.Add(v.z.ToString("F6"));}row.Add(animator.GetBoneTransform(HumanBodyBones.LeftFoot).position.y.ToString("F6"));row.Add(animator.GetBoneTransform(HumanBodyBones.RightFoot).position.y.ToString("F6"));foreach(int marker in markers[0].Concat(markers[1]))row.Add(marker.ToString());w.WriteLine(string.Join(",",row));if(i==12||i==30||i==55||i==80){Photo(p.gameObject,tag+"-"+i);await FU.Shot("Gait/"+tag+"-"+i+"-Rear.png");}await FU.Frames(1);}
+   }finally{animator.runtimeAnimatorController=controller;athlete.enabled=true;Object.Destroy(mesh);}
+  }return "Actual dressed boot mesh and native rear/front/side pose comparison saved";}finally{Time.captureFramerate=clock;await FU.Home();}
+ }
+}

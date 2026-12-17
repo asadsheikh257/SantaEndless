@@ -7,6 +7,7 @@ namespace SantaEndless.Gifts
     // Resource root. No Player prefab, game globals, input, extra scene or persistent singletons.
     public sealed class GiftStage : MonoBehaviour
     {
+        public string streetId = WishList.FirstStreet;
         public GiftDoor[] doors;
         public GiftActor santa;
         public GiftActor[] residents; // eight live, initially inactive children of the stage
@@ -28,6 +29,8 @@ namespace SantaEndless.Gifts
         public Vector3 contacts = new Vector3(.08f,.57f,1.05f);
         [Range(.8f,2f)] public float walkSpeed = 1.28f;
         public GameObject panorama, treeLighting, winterTree;
+        [Tooltip("World-space finale dolly velocity; the original street keeps its existing vector.")]
+        public Vector3 finaleDolly = new Vector3(-.6f,.31f,-.88f);
         public ParticleSystem finaleBurst;
         public int CurrentHouse { get; private set; }
         public bool Parade { get; private set; }
@@ -38,10 +41,14 @@ namespace SantaEndless.Gifts
         GiftActor guest;
         GiftParcel parcel;
         GiftDoor door;
+        GiftVisit visit;
         static readonly string[] Responses = { "Delight", "Nod", "Surprise", "Happy", "ThankYou" };
 
         public string Problem()
         {
+            int street;
+            try { street=WishList.StreetIndex(streetId); }
+            catch (System.IO.InvalidDataException) { return "Unknown stable street ID"; }
             if (!output || !listener || !santa || !santa.carry || !effects || !doorAudio || !knock ||
                 !doorSound || !bells || !flourish || !footfall || !sack || !waveHand || !snowfall || !panorama || !treeLighting || !winterTree || !finaleBurst) return "Stage bindings";
             if (!santa.Rig.avatar || !santa.Rig.avatar.isHuman || !santa.Rig.runtimeAnimatorController) return "Santa rig";
@@ -51,7 +58,7 @@ namespace SantaEndless.Gifts
                 contacts.z>=knock.length || contacts.z+.3f>=Open-Knock) return "Measure the three knock onsets";
             for (int i=0;i<doors.Length;i++)
             {
-                if (!doors[i] || !doors[i].Bound() || doors[i].index!=i) return "Door "+i;
+                if (!doors[i] || !doors[i].Bound() || doors[i].index!=i || doors[i].houseId!=WishList.HouseId(streetId,i)) return "Door "+i;
                 if (i>0)
                 {
                     Transform[] prev=doors[i-1].path;
@@ -83,9 +90,15 @@ namespace SantaEndless.Gifts
 
         public void Begin(GiftProgress progress)
         {
+            Begin(new GiftVisit(GiftWallet.Book,progress.StreetId,0));
+        }
+        public void Begin(GiftVisit lease)
+        {
             string issue = Problem();
             if (issue!=null) throw new InvalidOperationException(issue);
-            StartVisit(progress);
+            if(lease==null || !lease.Active || lease.StreetId!=streetId) throw new InvalidOperationException("Mismatched or cancelled visit");
+            visit=lease;
+            StartVisit(visit.Progress);
         }
 
         void StartVisit(GiftProgress progress)
@@ -159,7 +172,7 @@ namespace SantaEndless.Gifts
                 return;
             }
             door = doors[CurrentHouse];
-            parcel = packages[(int)WishList.At(CurrentHouse)];
+            parcel = packages[(int)WishList.At(WishList.StreetIndex(streetId),CurrentHouse)];
             guest = residents[door.resident];
             guest.transform.SetPositionAndRotation(door.behindDoor.position,door.behindDoor.rotation);
             guest.gameObject.SetActive(true);
@@ -190,15 +203,15 @@ namespace SantaEndless.Gifts
 
         public void Tick(float unscaledDelta)
         {
-            if (Complete) return;
+            if (Complete || visit==null || !visit.Active) return;
             float old = time;
             time += Mathf.Min(unscaledDelta,.1f) * rate;
             if (Parade)
             {
-                panorama.transform.localPosition += new Vector3(-.6f,.31f,-.88f)*Mathf.Min(unscaledDelta,.1f)*rate;
+                panorama.transform.localPosition += finaleDolly*Mathf.Min(unscaledDelta,.1f)*rate;
                 if (time >= FinaleSeconds)
                 {
-                    GiftWallet.Book.FinishPaid();
+                    visit.FinishPaid();
                     Complete=true;
                 }
                 return;
@@ -218,7 +231,7 @@ namespace SantaEndless.Gifts
             if (Cross(old,time,Handoff)) santa.gaze=guest.Rig.GetBoneTransform(HumanBodyBones.Head);
             if (Cross(old,time,GiftTiming.Light))
             {
-                if (!GiftWallet.Book.Confirm(CurrentHouse)) throw new InvalidOperationException("Stale gift handoff");
+                if (!visit.Confirm(CurrentHouse)) throw new InvalidOperationException("Stale gift handoff");
                 door.festive.SetActive(true);
                 door.sparkles.Play();
                 effects.PlayOneShot(bells);
@@ -228,7 +241,7 @@ namespace SantaEndless.Gifts
             if (Cross(old,time,Inside)) guest.Play("Back");
             if (Cross(old,time,Shut)) { santa.Play("Idle"); santa.gaze=null; }
             Move();
-            if (time >= Next) NextStop(GiftWallet.Book.Read());
+            if (time >= Next) NextStop(visit.Progress);
         }
 
         float Hit(float onset)
@@ -254,8 +267,8 @@ namespace SantaEndless.Gifts
             if (time<0 && lastStep!=step) { lastStep=step; effects.PlayOneShot(footfall,.48f); }
             snowfall.position=pos+Vector3.up*4.8f;
             Transform follow=door.views[0].transform;
-            follow.position=pos+new Vector3(1.93f,1.47f,-2.64f);
-            follow.LookAt(pos+new Vector3(.14f,1.02f,.18f));
+            follow.position=pos+door.transform.rotation*new Vector3(1.93f,1.47f,-2.64f);
+            follow.LookAt(pos+door.transform.rotation*new Vector3(.14f,1.02f,.18f));
             door.views[4].transform.localPosition=wide+new Vector3(0,.19f,-1.04f)*Ease(time,Inside,Next);
             float open = Ease(time,Open,Step) - Ease(time,Shut,Next-.24f);
             door.Open(open);

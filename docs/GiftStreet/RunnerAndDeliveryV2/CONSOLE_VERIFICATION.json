@@ -1,0 +1,28 @@
+{
+  "after_native_reload_utc": "2026-12-17T20:02:10Z",
+  "new_error_entries": 2,
+  "expected_injected_missing_stage_errors": 1,
+  "unexpected_new_errors": [
+    {
+      "utc": "2026-12-17T21:47:59.6578122Z",
+      "message": "[Pipeline] Unhandled error serving POST /api/exec: System.InvalidOperationException: Cannot be changed after headers are sent.\r\n  at System.Net.HttpListenerResponse.set_StatusCode (System.Int32 value) [0x00021] in <9c9a3995343e46efb97c381d8f2c1b9f>:0 \r\n  at Unity.Pipeline.BasePipelineServer.SendExecResponse (System.Net.HttpListenerResponse response, System.Int32 statusCode, Unity.Pipeline.Models.BaseResponse body, System.String requestJson, System.Boolean verbose, System.Boolean omitNulls, Unity.Pipeline.Models.CommandExecutionRequest request) [0x00014] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:2826 \r\n  at Unity.Pipeline.BasePipelineServer.HandleExecRequest (System.Net.HttpListenerRequest request, System.Net.HttpListenerResponse response) [0x019a4] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:2750 \r\n  at Unity.Pipeline.BasePipelineServer.ProcessRequest (System.Net.HttpListenerContext context) [0x00678] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:826 ",
+      "stack": ""
+    }
+  ],
+  "compilationFailed": false,
+  "compiling": false,
+  "console_errors": 1,
+  "console_warnings": 2,
+  "corrected": "SantaAthleticRun RequireComponent prevented the existing preview owner from stripping D3AnimationManager. Removed only the new dependency annotation, guarded the Awake lookup and repeated all final UI/dispatch/gameplay regressions.",
+  "raw": "Private ConsoleAfterCorrections.json retained; no owner log clear or publication of session identifiers.",
+  "interpretation": "One injected missing-stage test is expected. The Pipeline HTTP response error belongs to the disconnected capture request completing at 21:47:59 UTC; its Editor-side task continued, all outputs were verified, and the subsequent native post-check succeeded. It is a real new Console error, not a game exception or a clean-Console pass. No package/SDK source was patched or owner log explicitly cleared.",
+  "game_script_new_errors": [],
+  "tooling_errors": [
+    {
+      "utc": "2026-12-17T21:47:59.6578122Z",
+      "message": "[Pipeline] Unhandled error serving POST /api/exec: System.InvalidOperationException: Cannot be changed after headers are sent.\r\n  at System.Net.HttpListenerResponse.set_StatusCode (System.Int32 value) [0x00021] in <9c9a3995343e46efb97c381d8f2c1b9f>:0 \r\n  at Unity.Pipeline.BasePipelineServer.SendExecResponse (System.Net.HttpListenerResponse response, System.Int32 statusCode, Unity.Pipeline.Models.BaseResponse body, System.String requestJson, System.Boolean verbose, System.Boolean omitNulls, Unity.Pipeline.Models.CommandExecutionRequest request) [0x00014] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:2826 \r\n  at Unity.Pipeline.BasePipelineServer.HandleExecRequest (System.Net.HttpListenerRequest request, System.Net.HttpListenerResponse response) [0x019a4] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:2750 \r\n  at Unity.Pipeline.BasePipelineServer.ProcessRequest (System.Net.HttpListenerContext context) [0x00678] in .\\Library\\PackageCache\\com.unity.pipeline@5d81101b7228\\Runtime\\Common\\BasePipelineServer.cs:826 ",
+      "stack": ""
+    }
+  ],
+  "no_new_console_errors": false
+}

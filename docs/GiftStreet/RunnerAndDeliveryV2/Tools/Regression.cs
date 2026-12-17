@@ -1,0 +1,39 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using SantaEndless.UI;
+using SantaEndless.Gifts;
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using Object=UnityEngine.Object;
+public static class FURegression {
+ static Key key;
+ static readonly List<object> checks=new List<object>();
+ static void Input(){if(InputState.currentUpdateType==InputUpdateType.Dynamic&&Keyboard.current!=null)InputState.Change(Keyboard.current,key==Key.None?new KeyboardState():new KeyboardState(key));}
+ static void Is(bool ok,string check,object detail=null){checks.Add(new{check,status=ok?"passed":"failed",detail,frame=Time.frameCount});FU.Save("REGRESSION.json",checks);if(!ok)throw new Exception(check);}
+ static void Rendering(string label){var rs=Object.FindObjectsByType<Renderer>().Where(r=>r.enabled&&r.gameObject.activeInHierarchy).ToArray();var bad=rs.SelectMany(r=>r.sharedMaterials.Select(m=>new{renderer=r.name,m})).Where(x=>!x.m||!x.m.shader||!x.m.shader.isSupported||x.m.shader.name.Contains("InternalError")).Select(x=>new{x.renderer,material=x.m?x.m.name:null,shader=x.m&&x.m.shader?x.m.shader.name:null}).ToArray();Is(bad.Length==0,label+" supported active materials",bad);Is(Object.FindObjectsByType<AudioListener>().Count(l=>l.isActiveAndEnabled)==1,label+" one active listener");Is(UnityEngine.SceneManagement.SceneManager.sceneCount==1,label+" one production scene");}
+ static async Task DriveSeconds(double seconds){var drive=(Func<Key>)Delegate.CreateDelegate(typeof(Func<Key>),typeof(FUPerformance).GetMethod("Drive",BindingFlags.Static|BindingFlags.NonPublic));double end=Time.realtimeSinceStartupAsDouble+seconds;while(Time.realtimeSinceStartupAsDouble<end){key=drive();await FU.Frames(1);}key=Key.None;}
+ static async Task Grounded(){await FU.Until(()=>D3Controller.instace&&D3Controller.instace.characterController.isGrounded&&!D3Controller.instace.IsHoverboard&&!D3Controller.instace.IsSpecial&&!D3Controller.instace.isSprint,50);await FU.Frames(20);}
+ public static async Task<string> Run(){
+  FU.Safe();if(Time.captureDeltaTime>0)throw new Exception("No capture clock for functional regression");InputSystem.onAfterUpdate+=Input;
+  try{
+   PlayerPrefs.SetInt("SelectPlayer",0);D3GameData.SaveLife(10000);D3GameData.SaveCoin(100000);FUProfile.Full(1,10);GiftWallet.Book.FinishPaid();
+   foreach(string route in new[]{"Infinity","NoEnemy","Levels1","Levels2","Levels3"}){await FU.Enter(7,route);await DriveSeconds(24);var a=D3GameAttribute.gameAttribute;var ui=FU.Find<SantaGameUI>();Is(a.distance>11&&a.isPlaying&&a.life>0,route+" actual running beyond 11 m",new{a.distance,a.coin,a.life,ui.CurrentPanel});Is(route!="NoEnemy"||Object.FindObjectsByType<D3EnemyController>().Length==0,"No Chaser remains police-free on "+route,new{chasers=Object.FindObjectsByType<D3EnemyController>().Length});Rendering(route);await FU.Shot("Regression/"+route+"-Later.png");await FU.Home();}
+   await FU.Enter();var game=FU.Find<SantaGameUI>();var p=D3Controller.instace;var attr=D3GameAttribute.gameAttribute;await DriveSeconds(2);game.Command("board");await FU.Frames(12);Is(p.IsHoverboard,"Real HUD board control activates existing mount");await FU.Shot("Regression/Board.png");p.DisebleHoverboard();await Grounded();
+   p.Magnet(1.5f);await FU.Frames(25);Is(p.timeMagnet>0&&p.magnetCollider.activeSelf,"Production magnet path active");await FU.Shot("Regression/Magnet.png");await FU.Until(()=>p.timeMagnet<=0,12);await Grounded();
+   p.Sprint(18,1.5f);await FU.Until(()=>p.isSprint,15);Is(p.HoverBike&&p.HoverBike.activeInHierarchy,"Production bike sprint mount");await FU.Shot("Regression/Bike.png");await FU.Until(()=>!p.isSprint&&p.EnableControl,25);await Grounded();
+   p.ItemSpecial(7,1.5f);await FU.Until(()=>p.IsSpecial,15);Is(p.SpecialItem&&p.SpecialItem.activeInHierarchy,"Production jetpack mount");await FU.Shot("Regression/Jetpack.png");await FU.Until(()=>!p.IsSpecial&&p.EnableControl,30);await Grounded();
+   p.JumpDouble(1.5f);p.Multiply(1.5f);p.ItemImmortality(1.5f);await FU.Frames(5);Is(p.timeJump>0&&p.timeMultiply>0&&p._ImmortalityTime>0,"Existing double-jump/multiplier/shield paths");await DriveSeconds(3);await Grounded();await FU.Shot("Regression/AfterEquipment.png");
+   game.Command("pause");float d=attr.distance;await FU.Frames(45);Is(attr.pause&&Mathf.Abs(d-attr.distance)<.001f,"Pause after equipment freezes score");game.Command("settings");game.Command("settingsDone");Is(game.CurrentPanel=="PausePanel"&&attr.pause,"Settings returns to pause");game.Command("upgrades");game.Command("upgradesDone");Is(game.CurrentPanel=="PausePanel"&&attr.pause,"Game upgrades returns to pause");game.Command("resume");await DriveSeconds(1);
+   int livesBeforeFailure=D3GameData.LoadLife();float before=attr.distance;attr.life=0;await FU.Until(()=>game.CurrentPanel=="FailPanel",12);int lives=D3GameData.LoadLife();Is(lives==livesBeforeFailure-1,"Existing failure charges its own life",new{before=livesBeforeFailure,after=lives});int coins=D3GameData.LoadCoin();string state=GiftWallet.Book.Encode();game.reviveButton.onClick.Invoke();game.reviveButton.onClick.Invoke();await FU.Until(()=>game.CurrentPanel=="GameplayHUD"&&!attr.pause&&attr.life>0,15);Is(D3GameData.LoadLife()==lives-1,"One revive cost despite repeated real button callback",new{before=lives,after=D3GameData.LoadLife()});Is(attr.distance>=before-.01f,"Revive retains distance",new{before,after=attr.distance});Is(D3GameData.LoadCoin()==coins&&GiftWallet.Book.Encode()==state,"Revive itself does not credit a second result");await DriveSeconds(3);Rendering("Post-revive");await FU.Shot("Regression/Revived.png");
+   for(int i=0;i<2;i++){game=FU.Find<SantaGameUI>();game.Command("retry");await FU.Until(()=>FU.Find<SantaGameUI>()&&FU.Find<SantaGameUI>()!=game&&FU.Find<SantaGameUI>().Ready&&!SantaFlow.Busy);game=FU.Find<SantaGameUI>();if(!game.gui.AutoRun){Is(D3GameAttribute.gameAttribute.distance==0,"Fresh restart stays zero "+i);game.Command("start");}await DriveSeconds(1);Is(D3GameAttribute.gameAttribute.isPlaying,"Restart running "+i);}
+   await FU.Home();var main=FU.Find<SantaMainUI>();foreach(string action in new[]{"settings","shop","upgrades"}){main.Command(action);if(action=="settings")main.Command("settingsDone");else if(action=="upgrades")main.Command("upgradesDone");else main.Command("home");await FU.Frames(30);var preview=main.previewRoot.GetComponentsInChildren<Animator>().First(a=>a.enabled);float phase=preview.GetCurrentAnimatorStateInfo(0).normalizedTime;await FU.Frames(30);Is(preview.GetCurrentAnimatorStateInfo(0).normalizedTime!=phase,"Home idle continues after "+action);}
+   main.Command("characters");main.Command("browse",1);await FU.Frames(40);await FU.Shot("Regression/SecondCharacterPreview.png");Rendering("Second character preview");main.Command("confirmCharacter");main.Command("home");Is(PlayerPrefs.GetInt("SelectPlayer")==1,"Existing second character selected through native catalog callback");await FU.Enter(7,"NoEnemy");await DriveSeconds(8);Is(D3Controller.instace.GetComponent<SantaEndlessRunner.SantaAthleticRun>()==null,"Second character keeps original motion owner");await FU.Shot("Regression/SecondCharacterGame.png");Rendering("Second character running");await FU.Home();FU.Find<SantaMainUI>().Command("characters");FU.Find<SantaMainUI>().Command("browse",0);FU.Find<SantaMainUI>().Command("confirmCharacter");FU.Find<SantaMainUI>().Command("home");Is(PlayerPrefs.GetInt("SelectPlayer")==0,"Santa selection restored in fixture");return checks.Count+" real Editor regression assertions passed";
+  }finally{key=Key.None;InputSystem.onAfterUpdate-=Input;if(Keyboard.current!=null)InputState.Change(Keyboard.current,new KeyboardState());}
+ }
+}

@@ -70,14 +70,15 @@ namespace SantaEndless.Gifts.Tests
             Is(b.Read().Pending && !b.Read().FinaleSeen, "Finale survives restart");
             b.FinishPaid();
             new GiftRun().Result(b,"Infinity",500,true);
-            Is(b.Read().FinaleSeen && !b.Read().Pending && small.Bank==20504-cost, "Completed city refunds excess");
+            Is(b.ReadStreet(WishList.FirstStreet).FinaleSeen && b.Read().StreetIndex==1 && b.Read().Purchased==1 && b.Read().Saved==75 && small.Bank==20504-cost-125, "Completed first street unlocks the second without a second intro gift");
             foreach (string damaged in new[]{"v2:0:0:0:0:0","v1:1:0:-1:0:0","v1:1:2:0:0:0","v1:1:0:100:0:0",
                 "v1:11:0:0:0:0","v1:0:0:0:0:1","v1:10:10:3:2:0","v1:0:0:0:0:2","invalid"})
                 Reject(()=>GiftProgress.Parse(damaged),"Unexpected save " + damaged);
             // Stop after the journal was persisted. Simulate either, both or neither final write landing.
             var src = new Memory{Bank=141}; Memory snapshot=null;
+            var crashBook=new GiftBook(src);crashBook.Read();var crashRun=new GiftRun();crashRun.Begin(crashBook);
             src.Saved=()=> { if (snapshot==null) snapshot=src.Copy(); };
-            new GiftRun().Result(new GiftBook(src),"Infinity",801,true);
+            crashRun.Result(crashBook,"Infinity",801,true);
             for(int mask=0;mask<4;mask++)
             {
                 var torn=snapshot.Copy();

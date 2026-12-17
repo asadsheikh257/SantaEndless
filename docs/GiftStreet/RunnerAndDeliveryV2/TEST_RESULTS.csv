@@ -1,0 +1,44 @@
+check,status,evidence,notes
+Existing production accounting assertions,passed,CORE_RESULTS.json,553 actual assertions
+V2 crash/migration/receipt/lease assertions,passed,CORE_RESULTS.json,132 actual assertions
+Independent 98-state trace,passed,ActualGiftStates.csv,98 observed outputs; supplied comparer zero mismatches
+Native migration/type protection,passed,NATIVE_MIGRATION.json,18 native assertions
+Native result/manual dispatch/recovery,passed,GIFT_FLOW_CHECKS.json,48 assertions
+Gameplay/equipment/menu/second-character regression,passed,REGRESSION.json,56 assertions
+Native UI layout/state checks,passed,UI_LAYOUT_CHECKS.json,17 cases
+Before actual running 7,passed,Performance/Before-7-Summary.json,300.001529s in 1 logged segments
+After actual running 7,passed,Performance/After-7-Summary.json,300.005468s in 1 logged segments
+Before actual running 12.5,passed,Performance/Before-12.5-Summary.json,300.006524s in 5 logged segments
+After actual running 12.5,passed,Performance/After-12.5-Summary.json,300.010941s in 5 logged segments
+Before actual running 18,passed,Performance/Before-18-Summary.json,300.011334s in 4 logged segments
+After actual running 18,passed,Performance/After-18-Summary.json,300.005591s in 4 logged segments
+Ten Home cycles,passed,Performance/HomeCycles.json,Zero tracked surviving native worlds/stages after settling
+Ten mixed street cycles,passed,Performance/GiftCycles.json,Zero tracked surviving native worlds/stages after settling
+Natural 900-second runtime,passed,Performance/Natural900-Summary.json,"4 segments, no splice claimed as continuous"
+Existing chaser behavior,passed,CHASER_CHECKS.json,Production callback instrumentation explicitly distinguished from natural collisions
+Final media Run_7_30,passed,Videos/Run_7_30.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Run_7_60,passed,Videos/Run_7_60.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Run_12p5_30,passed,Videos/Run_12p5_30.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Run_12p5_60,passed,Videos/Run_12p5_60.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Run_18_30,passed,Videos/Run_18_30.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Run_18_60,passed,Videos/Run_18_60.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Natural_Acceleration_Chase_60,passed,Videos/Natural_Acceleration_Chase_60.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media GiftStreet_1x,passed,Videos/GiftStreet_1x.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media GiftStreet_2x,passed,Videos/GiftStreet_2x.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media LanternLane_1x,passed,Videos/LanternLane_1x.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media LanternLane_2x,passed,Videos/LanternLane_2x.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media House7_Contact_60,passed,Videos/House7_Contact_60.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+Final media Automatic_Funding_Manual_Send_30,passed,Videos/Automatic_Funding_Manual_Send_30.mp4,Final encoded metadata and actual review required; existing intermediate files alone are not passes
+City independent fresh import/rebuild/routes/finales before final Lane fit,passed,CITY_COPY_RESULTS.json,Original folder/meta and both production stages absent before fresh import; owner folder retained. Predates final Lane framing/UV fit; see separate blocked recheck.
+Final-layout city-free recheck,blocked,CITY_DEPENDENCIES.md,Disposable Editor blocked by Mobile Dependency Resolver dialog behind Windows Security Alert; no security-dialog automation. No final-layout city-free rerun claimed.
+Android device profiling,unverified,ANDROID_AVAILABILITY.json,No authorized connected device; no build/install performed
+New private restore bundle,passed,RESTORE_BUNDLE.json,Explicit receipt fields checked; raw private save values never published
+Owner state restored,passed,RESTORATION_RECEIPT.json,Explicit receipt fields checked; raw private save values never published
+Every-house production shot visibility,passed,STREET_VISIBILITY.json,"140 native phase views, five shot roles; static baked-block triangles checked"
+Unexpected Console errors after corrections,failed,CONSOLE_VERIFICATION.json,Intentional missing-stage test logged separately
+Final actual mesh contacts,passed,CONTACT_COVERAGE.json,Baseline failures retained separately; no blanket proxy-only pass
+Subjective audio listening,unverified,AUDIO_VERIFICATION.json,Audio review input unsupported; native PCM signal/timing and clipping metrics are separate
+Game script and compilation errors after corrections,passed,CONSOLE_VERIFICATION.json,One separately retained Pipeline HTTP response error prevents the stricter clean-Console assertion; no SDK/package fix introduced.
+Final Lane finale framing at both rates,passed,FINALE_FIT.json,Native tree renderer bounds and completed renders checked at seven times for each rate
+Protected source bytes and owner edits,passed,SOURCE_PRESERVATION.json,Original artwork/audio/shaders/materials/metas and unrelated owner-local bytes
+Final scene/loaders/bindings/missing scripts,passed,FINAL_NATIVE_CONTRACT.json,"Three saved production scenes, two loaders, native Home cleanup"

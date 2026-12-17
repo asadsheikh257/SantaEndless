@@ -6,6 +6,7 @@ namespace SantaEndless.Gifts
     {
         [Header("Stable identity in route order, 0 to 9")]
         public int index;
+        public string houseId;
         [Range(0,7)] public int resident;
         [Range(0,4)] public int reaction;
         public string family;

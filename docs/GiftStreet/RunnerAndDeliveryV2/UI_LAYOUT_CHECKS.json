@@ -1,0 +1,2449 @@
+[
+  {
+    "label": "Home",
+    "width": 720,
+    "height": 1280,
+    "panel": "HomePanel",
+    "frame": 10049,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "10,000",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584076,
+        "rectH": 39.96799
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.600037,
+        "rectH": 49.5499878
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.66,
+        "rectH": 47.29921
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 64.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.864014,
+        "rectH": 92.7809753
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.648,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 26.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 47.5319824
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "0 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 40.0969849
+      },
+      {
+        "name": "GiftBadge",
+        "text": "2 READY",
+        "fontSize": 15.25,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.2439957,
+        "rectH": 26.6619873
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 58.7999268,
+        "height": 65.3999
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 87.6001,
+        "height": 83.25
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 145.200073,
+        "height": 124.8999
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 354.0,
+        "height": 60.6400146
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 526.800049,
+        "height": 118.949982
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 209.999985,
+        "height": 110.619995
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 145.200012,
+        "height": 148.699951
+      }
+    ]
+  },
+  {
+    "label": "Ready progress",
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "frame": 10057,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT   |   2 GIFTS READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "NEXT: TOY CAR   149 / 150 coins\nQuarter remainder: 3 / 4",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 289.2,
+        "height": 89.19995
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 289.199951,
+        "height": 89.19995
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 526.800049,
+        "height": 118.950012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 354.0,
+        "height": 89.20001
+      }
+    ]
+  },
+  {
+    "label": "Locked second",
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "frame": 10065,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "LOCKED – FINISH GIFT STREET FIRST",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Your first neighborhood's celebration unlocks this route.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 289.2,
+        "height": 89.19995
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 289.199951,
+        "height": 89.19995
+      },
+      {
+        "button": "SendSanta",
+        "interactable": false,
+        "width": 526.800049,
+        "height": 118.950012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 354.0,
+        "height": 89.20001
+      }
+    ]
+  },
+  {
+    "label": "Home",
+    "width": 768,
+    "height": 1024,
+    "panel": "HomePanel",
+    "frame": 10075,
+    "actualSafeArea": "(x:0.00, y:0.00, width:768.00, height:1024.00)",
+    "topReferenceUnits": 90.00005,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "10,000",
+        "fontSize": 37.45,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 42.8219681
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 37.45,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 42.8219681
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584015,
+        "rectH": 28.7039948
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.6,
+        "rectH": 35.1499939
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.659943,
+        "rectH": 33.3216
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 58.2,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.863968,
+        "rectH": 66.57298
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 26.1557941
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 22.85,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 26.1557941
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.647949,
+        "rectH": 26.1557941
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.487991,
+        "rectH": 32.5559845
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "0 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.487991,
+        "rectH": 27.2009811
+      },
+      {
+        "name": "GiftBadge",
+        "text": "2 READY",
+        "fontSize": 13.85,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.243988,
+        "rectH": 15.8459854
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 62.71997,
+        "height": 49.2799072
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 93.44006,
+        "height": 63.19995
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 154.88,
+        "height": 95.67996
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 377.5999,
+        "height": 45.5679932
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 561.9199,
+        "height": 91.03998
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 227.84,
+        "height": 84.5439758
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 224.0,
+        "height": 84.5439758
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 227.839966,
+        "height": 84.5439758
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 154.88,
+        "height": 114.23996
+      }
+    ]
+  },
+  {
+    "label": "Ready progress",
+    "width": 768,
+    "height": 1024,
+    "panel": "GiftProgressPanel",
+    "frame": 10083,
+    "actualSafeArea": "(x:0.00, y:0.00, width:768.00, height:1024.00)",
+    "topReferenceUnits": 90.00005,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.7999,
+        "rectH": 67.95001
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 33.1500244
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 24.8,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 44.87998
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 23.95,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 44.87998
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.7999,
+        "rectH": 54.8999634
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT   |   2 GIFTS READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.399963,
+        "rectH": 72.29999
+      },
+      {
+        "name": "StreetSavings",
+        "text": "NEXT: TOY CAR   149 / 150 coins\nQuarter remainder: 3 / 4",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 76.64996
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 128.85
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.6559,
+        "rectH": 62.28
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.679932,
+        "rectH": 44.8800049
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 308.47998,
+        "height": 67.8399658
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 308.48,
+        "height": 67.8399658
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 561.9199,
+        "height": 91.04001
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 377.5999,
+        "height": 67.84001
+      }
+    ]
+  },
+  {
+    "label": "Locked second",
+    "width": 768,
+    "height": 1024,
+    "panel": "GiftProgressPanel",
+    "frame": 10091,
+    "actualSafeArea": "(x:0.00, y:0.00, width:768.00, height:1024.00)",
+    "topReferenceUnits": 90.00005,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.7999,
+        "rectH": 67.95001
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 33.1500244
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 44.87998
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 23.95,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 44.87998
+      },
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.7999,
+        "rectH": 54.8999634
+      },
+      {
+        "name": "StreetStatus",
+        "text": "LOCKED – FINISH GIFT STREET FIRST",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.399963,
+        "rectH": 72.29999
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Your first neighborhood's celebration unlocks this route.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 76.64996
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 569.999939,
+        "rectH": 128.85
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.6559,
+        "rectH": 62.28
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.679932,
+        "rectH": 44.8800049
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 308.47998,
+        "height": 67.8399658
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 308.48,
+        "height": 67.8399658
+      },
+      {
+        "button": "SendSanta",
+        "interactable": false,
+        "width": 561.9199,
+        "height": 91.04001
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 377.5999,
+        "height": 67.84001
+      }
+    ]
+  },
+  {
+    "label": "Home",
+    "width": 1080,
+    "height": 2400,
+    "panel": "HomePanel",
+    "frame": 10101,
+    "actualSafeArea": "(x:0.00, y:0.00, width:1080.00, height:2400.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "10,000",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 77.76596
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 77.76596
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584076,
+        "rectH": 51.2319946
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.600037,
+        "rectH": 63.94998
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.66,
+        "rectH": 61.27682
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 64.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.864014,
+        "rectH": 118.988983
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.648,
+        "rectH": 46.8534164
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 26.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 46.8534164
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 46.8534164
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 62.5079651
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "0 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 52.9929771
+      },
+      {
+        "name": "GiftBadge",
+        "text": "2 READY",
+        "fontSize": 16.35,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.2439957,
+        "rectH": 37.47798
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 88.19995,
+        "height": 126.8999
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 131.400085,
+        "height": 160.875
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 217.800049,
+        "height": 240.1499
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 531.0,
+        "height": 117.840057
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 790.2001,
+        "height": 228.824966
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 320.399963,
+        "height": 212.970062
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 314.999969,
+        "height": 212.970062
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 320.3999,
+        "height": 212.970062
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 217.800018,
+        "height": 285.449951
+      }
+    ]
+  },
+  {
+    "label": "Ready progress",
+    "width": 1080,
+    "height": 2400,
+    "panel": "GiftProgressPanel",
+    "frame": 10109,
+    "actualSafeArea": "(x:0.00, y:0.00, width:1080.00, height:2400.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 122.349976
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 61.9500732
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 85.8399353
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 85.8399353
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 99.69995
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT   |   2 GIFTS READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 129.899963
+      },
+      {
+        "name": "StreetSavings",
+        "text": "NEXT: TOY CAR   149 / 150 coins\nQuarter remainder: 3 / 4",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 137.449951
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 228.050018
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 116.040009
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 85.83998
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 433.800049,
+        "height": 172.199951
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 433.799927,
+        "height": 172.199951
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 790.2001,
+        "height": 228.825012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 531.0,
+        "height": 172.199982
+      }
+    ]
+  },
+  {
+    "label": "Locked second",
+    "width": 1080,
+    "height": 2400,
+    "panel": "GiftProgressPanel",
+    "frame": 10117,
+    "actualSafeArea": "(x:0.00, y:0.00, width:1080.00, height:2400.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 122.349976
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 61.9500732
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 85.8399353
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 85.8399353
+      },
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 99.69995
+      },
+      {
+        "name": "StreetStatus",
+        "text": "LOCKED – FINISH GIFT STREET FIRST",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 129.899963
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Your first neighborhood's celebration unlocks this route.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 137.449951
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 228.050018
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 116.040009
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 85.83998
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 433.800049,
+        "height": 172.199951
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 433.799927,
+        "height": 172.199951
+      },
+      {
+        "button": "SendSanta",
+        "interactable": false,
+        "width": 790.2001,
+        "height": 228.825012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 531.0,
+        "height": 172.199982
+      }
+    ]
+  },
+  {
+    "label": "Home",
+    "width": 360,
+    "height": 640,
+    "panel": "HomePanel",
+    "frame": 10127,
+    "actualSafeArea": "(x:0.00, y:0.00, width:360.00, height:640.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "10,000",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584076,
+        "rectH": 39.96799
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.600037,
+        "rectH": 49.5499878
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.66,
+        "rectH": 47.29921
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 64.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.864014,
+        "rectH": 92.7809753
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.648,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 26.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 47.5319824
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "0 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 40.0969849
+      },
+      {
+        "name": "GiftBadge",
+        "text": "2 READY",
+        "fontSize": 15.25,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.2439957,
+        "rectH": 26.6619873
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 29.3999634,
+        "height": 32.69995
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 43.80005,
+        "height": 41.625
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 72.60004,
+        "height": 62.44995
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 177.0,
+        "height": 30.3200073
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 263.400024,
+        "height": 59.47499
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 106.799988,
+        "height": 55.3099976
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 104.999992,
+        "height": 55.3099976
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 106.799988,
+        "height": 55.3099976
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 72.6000061,
+        "height": 74.3499756
+      }
+    ]
+  },
+  {
+    "label": "Ready progress",
+    "width": 360,
+    "height": 640,
+    "panel": "GiftProgressPanel",
+    "frame": 10135,
+    "actualSafeArea": "(x:0.00, y:0.00, width:360.00, height:640.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT   |   2 GIFTS READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "NEXT: TOY CAR   149 / 150 coins\nQuarter remainder: 3 / 4",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 144.6,
+        "height": 44.5999756
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 144.599976,
+        "height": 44.5999756
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 263.400024,
+        "height": 59.4750061
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 177.0,
+        "height": 44.6000061
+      }
+    ]
+  },
+  {
+    "label": "Locked second",
+    "width": 360,
+    "height": 640,
+    "panel": "GiftProgressPanel",
+    "frame": 10143,
+    "actualSafeArea": "(x:0.00, y:0.00, width:360.00, height:640.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "LOCKED – FINISH GIFT STREET FIRST",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Your first neighborhood's celebration unlocks this route.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 144.6,
+        "height": 44.5999756
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 144.599976,
+        "height": 44.5999756
+      },
+      {
+        "button": "SendSanta",
+        "interactable": false,
+        "width": 263.400024,
+        "height": 59.4750061
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 177.0,
+        "height": 44.6000061
+      }
+    ]
+  },
+  {
+    "label": "Synthetic tight safe-area root (not a phone test)",
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "frame": 10153,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 550.416,
+        "rectH": 83.18201
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 523.920044,
+        "rectH": 41.21399
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 24.6,
+        "overflow": false,
+        "outside": false,
+        "rectW": 238.33725,
+        "rectH": 56.34883
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 24.6,
+        "overflow": false,
+        "outside": false,
+        "rectW": 238.337311,
+        "rectH": 56.34883
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 550.416,
+        "rectH": 67.44397
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT   |   2 GIFTS READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 537.1681,
+        "rectH": 88.42798
+      },
+      {
+        "name": "StreetSavings",
+        "text": "NEXT: TOY CAR   149 / 150 coins\nQuarter remainder: 3 / 4",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 523.920044,
+        "rectH": 93.67395
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 523.920044,
+        "rectH": 156.625977
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 439.441925,
+        "rectH": 77.33281
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 293.184021,
+        "rectH": 56.348774
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 265.583984,
+        "height": 77.9360352
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 265.584045,
+        "height": 77.9360352
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 484.176025,
+        "height": 104.166016
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 325.199982,
+        "height": 77.9359741
+      }
+    ]
+  },
+  {
+    "label": "Home pending finale",
+    "width": 720,
+    "height": 1280,
+    "panel": "HomePanel",
+    "frame": 10161,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "10,000",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584076,
+        "rectH": 39.96799
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.600037,
+        "rectH": 49.5499878
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.66,
+        "rectH": 47.29921
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 64.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.864014,
+        "rectH": 92.7809753
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.648,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 26.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 47.5319824
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "10 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 40.0969849
+      },
+      {
+        "name": "GiftBadge",
+        "text": "FINALE",
+        "fontSize": 17.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.2439957,
+        "rectH": 26.6619873
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 58.7999268,
+        "height": 65.3999
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 87.6001,
+        "height": 83.25
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 145.200073,
+        "height": 124.8999
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 354.0,
+        "height": 60.6400146
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 526.800049,
+        "height": 118.949982
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 209.999985,
+        "height": 110.619995
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 145.200012,
+        "height": 148.699951
+      }
+    ]
+  },
+  {
+    "label": "Pending finale",
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "frame": 10169,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET  – SELECTED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – LOCKED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "ALL HOMES LIT – CELEBRATION READY",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Every wish purchased.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "WATCH CELEBRATION",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 289.2,
+        "height": 89.19995
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 289.199951,
+        "height": 89.19995
+      },
+      {
+        "button": "SendSanta",
+        "interactable": true,
+        "width": 526.800049,
+        "height": 118.950012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 354.0,
+        "height": 89.20001
+      }
+    ]
+  },
+  {
+    "label": "Home both complete",
+    "width": 720,
+    "height": 1280,
+    "panel": "HomePanel",
+    "frame": 10177,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Coins",
+        "text": "15,400",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 162.12,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Lives",
+        "text": "9999",
+        "fontSize": 42.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 126.84,
+        "rectH": 60.2939377
+      },
+      {
+        "name": "Caption",
+        "text": "LEVELS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 133.584076,
+        "rectH": 39.96799
+      },
+      {
+        "name": "Best",
+        "text": "BEST: 100,000 m",
+        "fontSize": 27.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 269.600037,
+        "rectH": 49.5499878
+      },
+      {
+        "name": "Caption",
+        "text": "MODE: ENDLESS",
+        "fontSize": 25.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 279.66,
+        "rectH": 47.29921
+      },
+      {
+        "name": "Caption",
+        "text": "PLAY",
+        "fontSize": 64.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 252.864014,
+        "rectH": 92.7809753
+      },
+      {
+        "name": "Caption",
+        "text": "CHARACTERS",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.648,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "SHOP",
+        "fontSize": 26.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 195.299957,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "UPGRADES",
+        "fontSize": 22.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 198.64798,
+        "rectH": 36.5046
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 21.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 47.5319824
+      },
+      {
+        "name": "GiftDelivered",
+        "text": "10 / 10 LIT",
+        "fontSize": 18.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 130.488,
+        "rectH": 40.0969849
+      },
+      {
+        "name": "GiftBadge",
+        "text": "DONE",
+        "fontSize": 17.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 56.2439957,
+        "rectH": 26.6619873
+      },
+      {
+        "button": "GetLives",
+        "interactable": true,
+        "width": 58.7999268,
+        "height": 65.3999
+      },
+      {
+        "button": "Settings",
+        "interactable": true,
+        "width": 87.6001,
+        "height": 83.25
+      },
+      {
+        "button": "Levels",
+        "interactable": true,
+        "width": 145.200073,
+        "height": 124.8999
+      },
+      {
+        "button": "Mode",
+        "interactable": true,
+        "width": 354.0,
+        "height": 60.6400146
+      },
+      {
+        "button": "Play",
+        "interactable": true,
+        "width": 526.800049,
+        "height": 118.949982
+      },
+      {
+        "button": "Characters",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "Shop",
+        "interactable": true,
+        "width": 209.999985,
+        "height": 110.619995
+      },
+      {
+        "button": "Upgrades",
+        "interactable": true,
+        "width": 213.599976,
+        "height": 110.619995
+      },
+      {
+        "button": "GiftStreet",
+        "interactable": true,
+        "width": 145.200012,
+        "height": 148.699951
+      }
+    ]
+  },
+  {
+    "label": "Both complete",
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "frame": 10185,
+    "actualSafeArea": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "topReferenceUnits": 90.0,
+    "foreground": 1,
+    "issues": [],
+    "details": [
+      {
+        "name": "Heading",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 43.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 95.1500244
+      },
+      {
+        "name": "Subtitle",
+        "text": "Save wishes. Light every home.",
+        "fontSize": 23.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 47.55005
+      },
+      {
+        "name": "Caption",
+        "text": "GIFT STREET",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064026,
+        "rectH": 65.36
+      },
+      {
+        "name": "Caption",
+        "text": "LANTERN LANE  – SELECTED",
+        "fontSize": 28.55,
+        "overflow": false,
+        "outside": false,
+        "rectW": 260.064,
+        "rectH": 65.36
+      },
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 598.800049,
+        "rectH": 77.29999
+      },
+      {
+        "name": "StreetStatus",
+        "text": "NEIGHBORHOOD COMPLETE",
+        "fontSize": 30.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 584.4,
+        "rectH": 101.099976
+      },
+      {
+        "name": "StreetSavings",
+        "text": "Every wish purchased.",
+        "fontSize": 28.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 107.049927
+      },
+      {
+        "name": "StreetRule",
+        "text": "Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.",
+        "fontSize": 24.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 570.0,
+        "rectH": 178.450012
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 478.656,
+        "rectH": 89.16
+      },
+      {
+        "name": "Caption",
+        "text": "LATER",
+        "fontSize": 32.0,
+        "overflow": false,
+        "outside": false,
+        "rectW": 319.68,
+        "rectH": 65.36
+      },
+      {
+        "button": "FirstNeighborhood",
+        "interactable": true,
+        "width": 289.2,
+        "height": 89.19995
+      },
+      {
+        "button": "SecondNeighborhood",
+        "interactable": true,
+        "width": 289.199951,
+        "height": 89.19995
+      },
+      {
+        "button": "SendSanta",
+        "interactable": false,
+        "width": 526.800049,
+        "height": 118.950012
+      },
+      {
+        "button": "Later",
+        "interactable": true,
+        "width": 354.0,
+        "height": 89.20001
+      }
+    ]
+  }
+]

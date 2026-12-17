@@ -22,6 +22,7 @@ public class D3AnimationManager : MonoBehaviour {
     bool normalAction;
     Transform santaVisual;
     Vector3 restPosition;
+    SantaEndlessRunner.SantaAthleticRun athleticRun;
     static readonly int RunId = Animator.StringToHash("Rum");
     bool supportsGrounded, grounded, pausedAction;
     int pausedState;
@@ -32,6 +33,7 @@ public class D3AnimationManager : MonoBehaviour {
 
 	void Start() {
         controller = GetComponent<D3Controller>();
+        athleticRun=GetComponent<SantaEndlessRunner.SantaAthleticRun>();
         if (controller)
         {
             santaVisual = transform.Find("SantaVisual");
@@ -239,6 +241,7 @@ public class D3AnimationManager : MonoBehaviour {
         float lift;
         if (state.shortNameHash == RunId)
         {
+            if(athleticRun && athleticRun.enabled && controller.timeMagnet<=0f) return;
             float phase = Mathf.Repeat(state.normalizedTime, 1f);
             lift = .022f * Contact(phase, .245f, .31f, .51f, .56f);
         }

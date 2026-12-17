@@ -1,0 +1,3466 @@
+{
+  "first": 0,
+  "last": 118,
+  "direct": {
+    "Main Thread/PlayerLoop/UpdateScene/Update.ScriptRunDelayedTasks/UnityEngine.CoreModule.dll!UnityEngine::UnitySynchronizationContext.ExecuteTasks() [Invoke]": 4176,
+    "Main Thread/PlayerLoop/UpdateScene/Update.ScriptRunBehaviourUpdate/BehaviourUpdate/Assembly-CSharp.dll!::D3GUIManager.Update() [Invoke]": 898,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_RecordRenderGraph/Inl_On Record Render Graph/Inl_Setup Additional Shadows": 560,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects/UnityEditor.CoreModule.dll!UnityEditor::MaterialEditor.ApplyMaterialPropertyDrawersFromNative() [Invoke]": 432,
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3CoinRotation.OnTriggerEnter() [Invoke]": 186,
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents": 80,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_UniversalRenderPipeline.CreateRenderingData/Inl_UniversalRenderPipeline.CreateShadowData": 40,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_UniversalRenderPipeline.BuildAdditionalLightsShadowAtlasLayout": 40,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects": 40,
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3Item.OnTriggerEnter() [Invoke]": 40,
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3Controller.OnTriggerEnter() [Invoke]": 30,
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects/UnityEditor.Android.Extensions.dll!UnityEditor.Android::AndroidPlatformBuildSettings.get_androidBuildSubtarget() [Invoke]": 20
+  },
+  "stacks": {
+    "Main Thread/PlayerLoop/UpdateScene/Update.ScriptRunBehaviourUpdate/BehaviourUpdate/Assembly-CSharp.dll!::D3GUIManager.Update() [Invoke]": {
+      "bytes": 38,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154E75",
+        "7FFA9F0C28F2",
+        "7FFA9F0C295B",
+        "264ACFD162E",
+        "2662E0F074B",
+        "2662E0ED82B",
+        "2662E0ED433",
+        "2663F3BDD1B",
+        "2663F3BD5B3",
+        "2663F3A500B",
+        "2663F3A32D3",
+        "25BC9962C18",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB61AA95F",
+        "7FFAB61AAA94",
+        "7FFAB66DB48E",
+        "7FFAB66E2588",
+        "7FFAB6440EA5",
+        "7FFAB645D2EF",
+        "7FFAB645D40A",
+        "7FFAB6462598",
+        "7FFAB4828B1A",
+        "7FFAB48224DC"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.TextMeshPro.dll!TMPro::TMP_Text.InternalTextBackingArrayToString()",
+          "sourceFileName": "TMP_Text.cs",
+          "sourceFileLine": "3809"
+        },
+        {
+          "methodName": "Unity.TextMeshPro.dll!TMPro::TMP_Text.SetText()",
+          "sourceFileName": "TMP_Text.cs",
+          "sourceFileLine": "2789"
+        },
+        {
+          "methodName": "Unity.TextMeshPro.dll!TMPro::TMP_Text.SetText()",
+          "sourceFileName": "TMP_Text.cs",
+          "sourceFileLine": "2677"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!SantaEndless.UI::SantaGameUI.Number()",
+          "sourceFileName": "SantaGameUI.cs",
+          "sourceFileLine": "51"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!SantaEndless.UI::SantaGameUI.Refresh()",
+          "sourceFileName": "SantaGameUI.cs",
+          "sourceFileLine": "164"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!SantaEndless.UI::SantaGameUI.EngineTick()",
+          "sourceFileName": "SantaGameUI.cs",
+          "sourceFileLine": "143"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!::D3GUIManager.Update()",
+          "sourceFileName": "D3GUIManager.cs",
+          "sourceFileLine": "839"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/UpdateScene/Update.ScriptRunDelayedTasks/UnityEngine.CoreModule.dll!UnityEngine::UnitySynchronizationContext.ExecuteTasks() [Invoke]": {
+      "bytes": 120,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C11CA",
+        "264ACFD112B",
+        "264AF9E73AB",
+        "264AF9E6CFB",
+        "2653E8E0D6B",
+        "2662E1152F2",
+        "264AF573ACE",
+        "264AF57382B",
+        "2662E11515B",
+        "2662E11500A",
+        "2662E114F44",
+        "2662E114453",
+        "2662E11424B",
+        "2663F211DD5",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9E21",
+        "7FFAB5C8E4EE",
+        "7FFAB6440F9B",
+        "7FFAB645D2EF",
+        "7FFAB645D40A",
+        "7FFAB6462598"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System.Threading.Tasks::Task.Delay()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System.Threading.Tasks::Task.Delay()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.AI.Search.Editor.dll!::<ModelReadiness>d__9.MoveNext()",
+          "sourceFileName": "SigLip2ModelService.cs",
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!::MoveNextRunner.InvokeMoveNext()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System.Threading::ExecutionContext.RunInternal()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System.Threading::ExecutionContext.Run()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!::MoveNextRunner.Run()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!::<>c.<.cctor>b__7_0()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!::WorkRequest.Invoke()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::UnitySynchronizationContext.Exec()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::UnitySynchronizationContext.ExecuteTasks()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3Controller.OnTriggerEnter() [Invoke]": {
+      "bytes": 30,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F155035",
+        "7FFA9F0C2FF2",
+        "7FFA9F02ACFD",
+        "2663F217BFA",
+        "2663F20EF73",
+        "2663F20EEA3",
+        "2663F20EE2B",
+        "2663F256AF3",
+        "2663F3DD17B",
+        "2663F3DD013",
+        "2663F40AFEB",
+        "2663F3DCF23",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB61AE515",
+        "7FFAB681A001",
+        "7FFAB5854394",
+        "7FFAB58548E6",
+        "7FFAB5853933",
+        "7FFAB58ADBDF",
+        "7FFAB58A0D12",
+        "7FFAB645D2EF",
+        "7FFAB645D40A",
+        "7FFAB6462598"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System::String.Ctor()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "mscorlib.dll!System::String.CreateString()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.ScriptingModule.dll!UnityEngine.Bindings::OutStringMarshaller.GetStringAndDispose()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::GameObject.get_tag()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_tag()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!::D3Controller.OnTriggerEnter()",
+          "sourceFileName": "D3Controller.cs",
+          "sourceFileLine": "317"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_UniversalRenderPipeline.CreateRenderingData/Inl_UniversalRenderPipeline.CreateShadowData": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB5D6B78F",
+        "26541941B1A",
+        "2654194188B",
+        "2663409E7CB",
+        "26634090F93",
+        "2663407D563",
+        "26633EC040B",
+        "26633EBFE4B",
+        "26633EBFD48",
+        "26633E8F5F3",
+        "26633E8F988",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9E21",
+        "7FFAB5C8E339",
+        "7FFAB64F3806",
+        "7FFAB6770F67",
+        "7FFAB6770782"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_gameObject()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.CreateShadowData()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "2146"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderSingleCamera()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1014"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameraStack()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1206"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameras()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "638"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.Render()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "629"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipeline.InternalRender()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_UniversalRenderPipeline.BuildAdditionalLightsShadowAtlasLayout": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB5E42C19",
+        "7FFAB5D67B5D",
+        "265A9C2D83A",
+        "265A9C2D5DB",
+        "2663F3F955B",
+        "2663F3F83DB",
+        "266340A0B03",
+        "26634091283",
+        "2663407D563",
+        "26633EC040B",
+        "26633EBFE4B",
+        "26633EBFD48",
+        "26633E8F5F3",
+        "26633E8F988",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9E21",
+        "7FFAB5C8E339"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_transform()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::AdditionalLightsShadowAtlasLayout..ctor()",
+          "sourceFileName": "AdditionalLightsShadowAtlasLayout.cs",
+          "sourceFileLine": "82"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.BuildAdditionalLightsShadowAtlasLayout()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "3042"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.CreateShadowAtlasAndCullShadowCasters()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1181"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderSingleCamera()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1014"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameraStack()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1206"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameras()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "638"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.Render()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "629"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipeline.InternalRender()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/Inl_RecordRenderGraph/Inl_On Record Render Graph/Inl_Setup Additional Shadows": {
+      "bytes": 100,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154E75",
+        "7FFA9F0C28F2",
+        "7FFA9F0C295B",
+        "264ACFD162E",
+        "2663F40AD3B",
+        "2663F40AC9B",
+        "2663F3FF4D3",
+        "2663F3FEF4B",
+        "266340CB6CB",
+        "266340BAB13",
+        "266340AA18B",
+        "266340A5A6A",
+        "266340A1863",
+        "2663409133B",
+        "2663407D563",
+        "26633EC040B",
+        "26633EBFE4B",
+        "26633EBFD48",
+        "26633E8F5F3",
+        "26633E8F988",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9E21",
+        "7FFAB5C8E339"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal.Internal::AdditionalLightsShadowCasterPass.Setup()",
+          "sourceFileName": "AdditionalLightsShadowCasterPass.cs",
+          "sourceFileLine": "368"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderer.OnBeforeRendering()",
+          "sourceFileName": "UniversalRendererRenderGraph.cs",
+          "sourceFileLine": "786"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderer.OnRecordRenderGraph()",
+          "sourceFileName": "UniversalRendererRenderGraph.cs",
+          "sourceFileLine": "635"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::ScriptableRenderer.RecordRenderGraph()",
+          "sourceFileName": "ScriptableRenderer.cs",
+          "sourceFileLine": "953"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RecordAndExecuteRenderGraph()",
+          "sourceFileName": "UniversalRenderPipelineRenderGraph.cs",
+          "sourceFileLine": "10"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderSingleCamera()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1014"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameraStack()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1206"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameras()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "638"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.Render()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "629"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipeline.InternalRender()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB61B1DD7",
+        "7FFAB61AE4F3",
+        "7FFAB681A001",
+        "7FFAB5854328",
+        "7FFAB58548E6",
+        "7FFAB5853933",
+        "7FFAB58ADBDF",
+        "7FFAB58A0D12",
+        "7FFAB645D2EF",
+        "7FFAB645D40A",
+        "7FFAB6462598",
+        "7FFAB4828A75",
+        "7FFAB48224DC",
+        "7FFAB48247EA",
+        "7FFAB483BF7F",
+        "7FFAB40E9D3B",
+        "7FFAB40F2AF1",
+        "7FF7C8B1260A",
+        "7FFB23317374",
+        "7FFB246DCC91"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3CoinRotation.OnTriggerEnter() [Invoke]": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB5D6B78F",
+        "26541941B1A",
+        "2654194188B",
+        "2663F3DCFFB",
+        "2663F3DCCA3",
+        "2663F3DCF23",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB61AE515",
+        "7FFAB681A001",
+        "7FFAB5854328",
+        "7FFAB58548E6",
+        "7FFAB5853933",
+        "7FFAB58ADBDF",
+        "7FFAB58A0D12",
+        "7FFAB645D2EF",
+        "7FFAB645D40A",
+        "7FFAB6462598"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_gameObject()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_tag()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!::D3CoinRotation.OnTriggerEnter()",
+          "sourceFileName": "D3CoinRotation.cs",
+          "sourceFileLine": "7"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects/UnityEditor.Android.Extensions.dll!UnityEditor.Android::AndroidPlatformBuildSettings.get_androidBuildSubtarget() [Invoke]": {
+      "bytes": 20,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C11CA",
+        "264ACFD112B",
+        "265AAFC1DC3",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9C76",
+        "7FFAB496DDB0",
+        "7FFAB4997841",
+        "7FFAB49970AA",
+        "7FFAB6383F1A",
+        "7FFAB62E4615",
+        "7FFAB6386238",
+        "7FFAB636F2EE",
+        "7FFAB636D3F1",
+        "7FFAB67F7090",
+        "7FFAB65F496D",
+        "7FFAB652A8AA",
+        "7FFAB676F829",
+        "7FFAB676FC8A",
+        "7FFAB676CF49",
+        "7FFAB676D63C",
+        "7FFAB678EC6E"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB6383FBA",
+        "7FFAB636F44F",
+        "7FFAB636D3F1",
+        "7FFAB67F7090",
+        "7FFAB65F496D",
+        "7FFAB652A8AA",
+        "7FFAB676F829",
+        "7FFAB676FC8A",
+        "7FFAB676CF49",
+        "7FFAB676D63C",
+        "7FFAB678EC6E",
+        "7FFAB64FBC25",
+        "7FFAB5E23E5D",
+        "2663409B6A8",
+        "2663409B5EB",
+        "2663409B53B",
+        "26634090C83",
+        "2663407D563",
+        "26633EC040B",
+        "26633EBFE4B",
+        "26633EBFD48"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::ScriptableRenderContext.Internal_Cull()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::ScriptableRenderContext.Cull()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderSingleCamera()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1014"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameraStack()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "1206"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.RenderCameras()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "638"
+        },
+        {
+          "methodName": "Unity.RenderPipelines.Universal.Runtime.dll!UnityEngine.Rendering.Universal::UniversalRenderPipeline.Render()",
+          "sourceFileName": "UniversalRenderPipeline.cs",
+          "sourceFileLine": "629"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipeline.InternalRender()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/RenderPlayModeViewCameras/UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke]/Inl_UniversalRenderTotal/Inl_RenderCameraStack/Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera/CullScriptable/CullResults.CreateSharedRendererScene/EndRenderQueueExtraction/QueuePrepareIntegrateMainThreadObjects/UnityEditor.CoreModule.dll!UnityEditor::MaterialEditor.ApplyMaterialPropertyDrawersFromNative() [Invoke]": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154E75",
+        "7FFA9F0C28F2",
+        "7FFA9F0C295B",
+        "264ACFD162E",
+        "26644D1420B",
+        "2663F255188",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB68C9E21",
+        "7FFAB3DB82CC",
+        "7FFAB6383FCB",
+        "7FFAB636F44F",
+        "7FFAB636D3F1",
+        "7FFAB67F7090",
+        "7FFAB65F496D",
+        "7FFAB652A8AA",
+        "7FFAB676F829",
+        "7FFAB676FC8A",
+        "7FFAB676CF49",
+        "7FFAB676D63C",
+        "7FFAB678EC6E",
+        "7FFAB64FBC25",
+        "7FFAB5E23E5D",
+        "2663409B6A8"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEditor.CoreModule.dll!UnityEditor::MaterialEditor.ApplyMaterialPropertyDrawersFromNative()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    },
+    "Main Thread/PlayerLoop/UpdateScene/FixedUpdate.PhysicsFixedUpdate/Physics.PublishResultsStage/Physics.SendEvents/Physics.SendTriggerEvents/Assembly-CSharp.dll!::D3Item.OnTriggerEnter() [Invoke]": {
+      "bytes": 40,
+      "addresses": [
+        "7FFAB68EFFCC",
+        "7FFAB68F4040",
+        "7FFAB63EEA0A",
+        "7FFAB60FCD1E",
+        "7FFAB60FC4F9",
+        "7FFA9F154D56",
+        "7FFA9F0C0FB8",
+        "7FFA9F0C0A25",
+        "7FFAB68C892F",
+        "7FFAB60EDA25",
+        "7FFAB60E6E37",
+        "7FFAB60ED1D1",
+        "7FFAB5D6C7EA",
+        "2654197F58D",
+        "2654197F4CB",
+        "2654197F393",
+        "2663F40AB03",
+        "2663F3DCF23",
+        "7FFA9F177E4E",
+        "7FFA9F0B9244",
+        "7FFA9F0B9330",
+        "7FFAB68C873A",
+        "7FFAB68CC45E",
+        "7FFAB61AE515",
+        "7FFAB681A001",
+        "7FFAB5854328",
+        "7FFAB58548E6",
+        "7FFAB5853933",
+        "7FFAB58ADBDF",
+        "7FFAB58A0D12",
+        "7FFAB645D2EF",
+        "7FFAB645D40A"
+      ],
+      "methods": [
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.GetComponentFastPath()",
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": "Assembly-CSharp.dll!::D3Item.OnTriggerEnter()",
+          "sourceFileName": "D3Item.cs",
+          "sourceFileLine": "72"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        },
+        {
+          "methodName": null,
+          "sourceFileName": null,
+          "sourceFileLine": "0"
+        }
+      ]
+    }
+  },
+  "counters": [
+    {
+      "frame": 1,
+      "frameTimeMs": 20.0927,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 94.0,
+      "batches": 0.0,
+      "gc": 790.0
+    },
+    {
+      "frame": 2,
+      "frameTimeMs": 12.5814,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 175.0
+    },
+    {
+      "frame": 3,
+      "frameTimeMs": 9.3925,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 4,
+      "frameTimeMs": 19.7434,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 5,
+      "frameTimeMs": 17.1854,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 6,
+      "frameTimeMs": 14.6797,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 0.0
+    },
+    {
+      "frame": 7,
+      "frameTimeMs": 16.9153,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 93.0,
+      "batches": 0.0,
+      "gc": 2009.0
+    },
+    {
+      "frame": 8,
+      "frameTimeMs": 16.8512,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 97.0,
+      "batches": 0.0,
+      "gc": 1361.0
+    },
+    {
+      "frame": 9,
+      "frameTimeMs": 15.5002,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 97.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 10,
+      "frameTimeMs": 18.2792,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 97.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 11,
+      "frameTimeMs": 14.9822,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 97.0,
+      "batches": 0.0,
+      "gc": 558.0
+    },
+    {
+      "frame": 12,
+      "frameTimeMs": 18.9483,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 99.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 13,
+      "frameTimeMs": 14.6902,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 98.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 14,
+      "frameTimeMs": 17.0167,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 98.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 15,
+      "frameTimeMs": 17.2652,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 99.0,
+      "batches": 0.0,
+      "gc": 377.0
+    },
+    {
+      "frame": 16,
+      "frameTimeMs": 16.1735,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 98.0,
+      "batches": 0.0,
+      "gc": 637.0
+    },
+    {
+      "frame": 17,
+      "frameTimeMs": 16.6496,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 102.0,
+      "batches": 0.0,
+      "gc": 553.0
+    },
+    {
+      "frame": 18,
+      "frameTimeMs": 16.9159,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 725.0
+    },
+    {
+      "frame": 19,
+      "frameTimeMs": 17.0103,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 20,
+      "frameTimeMs": 16.5422,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 145.0
+    },
+    {
+      "frame": 21,
+      "frameTimeMs": 16.7584,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 1080.0
+    },
+    {
+      "frame": 22,
+      "frameTimeMs": 15.1356,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 1514.0
+    },
+    {
+      "frame": 23,
+      "frameTimeMs": 16.4944,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 24,
+      "frameTimeMs": 16.4753,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 435.0
+    },
+    {
+      "frame": 25,
+      "frameTimeMs": 18.8149,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 26,
+      "frameTimeMs": 15.7908,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 103.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 27,
+      "frameTimeMs": 17.0586,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 105.0,
+      "batches": 0.0,
+      "gc": 984.0
+    },
+    {
+      "frame": 28,
+      "frameTimeMs": 16.9035,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 1216.0
+    },
+    {
+      "frame": 29,
+      "frameTimeMs": 15.9685,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 109.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 30,
+      "frameTimeMs": 17.232,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 110.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 31,
+      "frameTimeMs": 16.3691,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 108.0,
+      "batches": 0.0,
+      "gc": 215.0
+    },
+    {
+      "frame": 32,
+      "frameTimeMs": 16.5714,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 108.0,
+      "batches": 0.0,
+      "gc": 725.0
+    },
+    {
+      "frame": 33,
+      "frameTimeMs": 16.7023,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 108.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 34,
+      "frameTimeMs": 16.5543,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 108.0,
+      "batches": 0.0,
+      "gc": 1041.0
+    },
+    {
+      "frame": 35,
+      "frameTimeMs": 16.0315,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 667.0
+    },
+    {
+      "frame": 36,
+      "frameTimeMs": 17.4321,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 37,
+      "frameTimeMs": 17.0882,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 1079.0
+    },
+    {
+      "frame": 38,
+      "frameTimeMs": 16.2286,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 39,
+      "frameTimeMs": 16.1993,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 145.0
+    },
+    {
+      "frame": 40,
+      "frameTimeMs": 17.0149,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 549.0
+    },
+    {
+      "frame": 41,
+      "frameTimeMs": 17.5498,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 1431.0
+    },
+    {
+      "frame": 42,
+      "frameTimeMs": 14.7202,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 106.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 43,
+      "frameTimeMs": 18.958,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 110.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 44,
+      "frameTimeMs": 24.616,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 114.0,
+      "batches": 0.0,
+      "gc": 3104.0
+    },
+    {
+      "frame": 45,
+      "frameTimeMs": 11.3766,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 115.0,
+      "batches": 0.0,
+      "gc": 549.0
+    },
+    {
+      "frame": 46,
+      "frameTimeMs": 9.8728,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 114.0,
+      "batches": 0.0,
+      "gc": 0.0
+    },
+    {
+      "frame": 47,
+      "frameTimeMs": 21.1872,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 116.0,
+      "batches": 0.0,
+      "gc": 1129.0
+    },
+    {
+      "frame": 48,
+      "frameTimeMs": 16.2036,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 120.0,
+      "batches": 0.0,
+      "gc": 869.0
+    },
+    {
+      "frame": 49,
+      "frameTimeMs": 15.7977,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 120.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 50,
+      "frameTimeMs": 15.9237,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 119.0,
+      "batches": 0.0,
+      "gc": 505.0
+    },
+    {
+      "frame": 51,
+      "frameTimeMs": 17.9601,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 119.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 52,
+      "frameTimeMs": 15.3117,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 123.0,
+      "batches": 0.0,
+      "gc": 1426.0
+    },
+    {
+      "frame": 53,
+      "frameTimeMs": 16.82,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 123.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 54,
+      "frameTimeMs": 17.0505,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 782.0
+    },
+    {
+      "frame": 55,
+      "frameTimeMs": 17.7434,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 724.0
+    },
+    {
+      "frame": 56,
+      "frameTimeMs": 15.0194,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 145.0
+    },
+    {
+      "frame": 57,
+      "frameTimeMs": 17.3866,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 58,
+      "frameTimeMs": 18.2755,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 59,
+      "frameTimeMs": 16.3857,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 125.0,
+      "batches": 0.0,
+      "gc": 562.0
+    },
+    {
+      "frame": 60,
+      "frameTimeMs": 17.3477,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 128.0,
+      "batches": 0.0,
+      "gc": 290.0
+    },
+    {
+      "frame": 61,
+      "frameTimeMs": 17.1208,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 127.0,
+      "batches": 0.0,
+      "gc": 1361.0
+    },
+    {
+      "frame": 62,
+      "frameTimeMs": 15.2732,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 129.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 63,
+      "frameTimeMs": 14.9163,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 129.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 64,
+      "frameTimeMs": 18.8878,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 129.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 65,
+      "frameTimeMs": 14.9890995,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 131.0,
+      "batches": 0.0,
+      "gc": 435.0
+    },
+    {
+      "frame": 66,
+      "frameTimeMs": 17.4363,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 131.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 67,
+      "frameTimeMs": 15.1833,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 131.0,
+      "batches": 0.0,
+      "gc": 1716.0
+    },
+    {
+      "frame": 68,
+      "frameTimeMs": 19.204,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 132.0,
+      "batches": 0.0,
+      "gc": 869.0
+    },
+    {
+      "frame": 69,
+      "frameTimeMs": 15.2509,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 130.0,
+      "batches": 0.0,
+      "gc": 417.0
+    },
+    {
+      "frame": 70,
+      "frameTimeMs": 16.7982,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 130.0,
+      "batches": 0.0,
+      "gc": 637.0
+    },
+    {
+      "frame": 71,
+      "frameTimeMs": 15.9825,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 132.0,
+      "batches": 0.0,
+      "gc": 435.0
+    },
+    {
+      "frame": 72,
+      "frameTimeMs": 17.2491,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 135.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 73,
+      "frameTimeMs": 17.5584,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 140.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 74,
+      "frameTimeMs": 15.1632,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 140.0,
+      "batches": 0.0,
+      "gc": 724.0
+    },
+    {
+      "frame": 75,
+      "frameTimeMs": 17.4333,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 144.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 76,
+      "frameTimeMs": 15.4966,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 143.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 77,
+      "frameTimeMs": 17.085,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 144.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 78,
+      "frameTimeMs": 17.6877,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 146.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 79,
+      "frameTimeMs": 17.4236,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 417.0
+    },
+    {
+      "frame": 80,
+      "frameTimeMs": 15.2138,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 1129.0
+    },
+    {
+      "frame": 81,
+      "frameTimeMs": 17.2579,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 146.0,
+      "batches": 0.0,
+      "gc": 724.0
+    },
+    {
+      "frame": 82,
+      "frameTimeMs": 18.6104,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 147.0,
+      "batches": 0.0,
+      "gc": 1571.0
+    },
+    {
+      "frame": 83,
+      "frameTimeMs": 17.0614,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 84,
+      "frameTimeMs": 10.4305,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 146.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 85,
+      "frameTimeMs": 20.9983,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 146.0,
+      "batches": 0.0,
+      "gc": 755.0
+    },
+    {
+      "frame": 86,
+      "frameTimeMs": 15.0437,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 87,
+      "frameTimeMs": 17.1773,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 88,
+      "frameTimeMs": 18.3933,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 147.0,
+      "batches": 0.0,
+      "gc": 1159.0
+    },
+    {
+      "frame": 89,
+      "frameTimeMs": 17.5433,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 148.0,
+      "batches": 0.0,
+      "gc": 417.0
+    },
+    {
+      "frame": 90,
+      "frameTimeMs": 16.8816,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 91,
+      "frameTimeMs": 17.7943,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 152.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 92,
+      "frameTimeMs": 9.397,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 154.0,
+      "batches": 0.0,
+      "gc": 145.0
+    },
+    {
+      "frame": 93,
+      "frameTimeMs": 19.848999,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 154.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 94,
+      "frameTimeMs": 16.35,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 154.0,
+      "batches": 0.0,
+      "gc": 1331.0
+    },
+    {
+      "frame": 95,
+      "frameTimeMs": 17.6402,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 155.0,
+      "batches": 0.0,
+      "gc": 869.0
+    },
+    {
+      "frame": 96,
+      "frameTimeMs": 17.064,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 97,
+      "frameTimeMs": 16.0858,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 1369.0
+    },
+    {
+      "frame": 98,
+      "frameTimeMs": 17.3439,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 99,
+      "frameTimeMs": 18.4162,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 152.0,
+      "batches": 0.0,
+      "gc": 417.0
+    },
+    {
+      "frame": 100,
+      "frameTimeMs": 17.186,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 839.0
+    },
+    {
+      "frame": 101,
+      "frameTimeMs": 14.6641,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 377.0
+    },
+    {
+      "frame": 102,
+      "frameTimeMs": 15.1657,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 150.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 103,
+      "frameTimeMs": 17.2767,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 150.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 104,
+      "frameTimeMs": 17.0951,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 105,
+      "frameTimeMs": 17.9172,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 153.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 106,
+      "frameTimeMs": 17.6182,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 152.0,
+      "batches": 0.0,
+      "gc": 637.0
+    },
+    {
+      "frame": 107,
+      "frameTimeMs": 14.416,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 153.0,
+      "batches": 0.0,
+      "gc": 1072.0
+    },
+    {
+      "frame": 108,
+      "frameTimeMs": 15.1147995,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 869.0
+    },
+    {
+      "frame": 109,
+      "frameTimeMs": 12.8775,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 150.0,
+      "batches": 0.0,
+      "gc": 360.0
+    },
+    {
+      "frame": 110,
+      "frameTimeMs": 21.3663,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 150.0,
+      "batches": 0.0,
+      "gc": 650.0
+    },
+    {
+      "frame": 111,
+      "frameTimeMs": 18.6085,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 151.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 112,
+      "frameTimeMs": 16.6198,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 152.0,
+      "batches": 0.0,
+      "gc": 1571.0
+    },
+    {
+      "frame": 113,
+      "frameTimeMs": 15.1813,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 152.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 114,
+      "frameTimeMs": 17.2274,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 153.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 115,
+      "frameTimeMs": 17.1741,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 156.0,
+      "batches": 0.0,
+      "gc": 1014.0
+    },
+    {
+      "frame": 116,
+      "frameTimeMs": 29.7416,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 156.0,
+      "batches": 0.0,
+      "gc": 492.0
+    },
+    {
+      "frame": 117,
+      "frameTimeMs": 10.0626,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 154.0,
+      "batches": 0.0,
+      "gc": 347.0
+    },
+    {
+      "frame": 118,
+      "frameTimeMs": 13.3672,
+      "main": "NaN",
+      "render": "NaN",
+      "draws": 154.0,
+      "batches": 0.0,
+      "gc": 417.0
+    }
+  ]
+}

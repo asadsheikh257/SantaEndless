@@ -26,6 +26,9 @@ namespace SantaEndless.UI
         readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
         void SaveEndlessResult()
         {
+            if(!World || !gui || gui!=D3GUIManager.instance || !isActiveAndEnabled || !World.activeInHierarchy) return;
+            var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
+            if(attributes!=D3GameAttribute.gameAttribute) return;
             SantaEndless.Gifts.GiftWallet.Result(giftRun, Route, D3GameAttribute.gameAttribute);
         }
         bool result, revived;
@@ -134,7 +137,7 @@ namespace SantaEndless.UI
             suspendedPlayers.Clear(); suspendedScripts.Clear();
             base.Restore();
         }
-        public void OnRunning() { if(readyPrompt) readyPrompt.SetActive(false); }
+        public void OnRunning() { SantaEndless.Gifts.GiftWallet.BeginRun(giftRun); if(readyPrompt) readyPrompt.SetActive(false); }
         public void EngineTick()
         {
             if(!Ready || SantaFlow.Busy || !gui || !D3Controller.instace) return;

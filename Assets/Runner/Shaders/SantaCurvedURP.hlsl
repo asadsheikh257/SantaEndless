@@ -20,6 +20,13 @@ CBUFFER_START(UnityPerMaterial)
         half _SantaPart, _SantaStudio;
     #endif
 CBUFFER_END
+#if !defined(SE_CHARACTER)
+// Per-renderer opt-in permits compatible repeated route meshes to use GPU
+// instancing instead of one SRP draw per object. Zero preserves the exact pose.
+UNITY_INSTANCING_BUFFER_START(SantaRouteInstances)
+    UNITY_DEFINE_INSTANCED_PROP(float, _SantaRouteInstanceOffset)
+UNITY_INSTANCING_BUFFER_END(SantaRouteInstances)
+#endif
 float3 _Curvature;
 float _Distance;
 #if defined(SE_SHADOW)
@@ -71,7 +78,11 @@ SEVaryings SEVertex(SEInput v)
     UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);
     o.uv = v.uv;
     o.color = v.color;
-    o.positionWS = SEBend(TransformObjectToWorld(v.positionOS.xyz));
+    float3 world = TransformObjectToWorld(v.positionOS.xyz);
+    #if !defined(SE_CHARACTER)
+        world.y += UNITY_ACCESS_INSTANCED_PROP(SantaRouteInstances, _SantaRouteInstanceOffset);
+    #endif
+    o.positionWS = SEBend(world);
     o.normalWS = TransformObjectToWorldNormal(v.normalOS);
     #if defined(SE_SHADOW)
         #if defined(_CASTING_PUNCTUAL_LIGHT_SHADOW)

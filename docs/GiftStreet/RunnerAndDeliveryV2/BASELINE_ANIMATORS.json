@@ -1,0 +1,942 @@
+[
+  {
+    "p": "Assets/Runner/Characters/Santa/Player(1).prefab",
+    "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+    "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+    "normalRunStrideScale": 1.90663779,
+    "states": [
+      {
+        "name": "Rum",
+        "speed": 1.0,
+        "speedParameter": "NormalRunCadence",
+        "speedParameterActive": true,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "tree",
+                "name": "SantaMotion_AvatarStride",
+                "blendParameter": "GroundedRunStride",
+                "children": [
+                  {
+                    "threshold": 1.90663779,
+                    "timeScale": 1.0,
+                    "motion": {
+                      "kind": "tree",
+                      "name": "SantaMotion_Santa_Cadence",
+                      "blendParameter": "NormalRunCadence",
+                      "children": [
+                        {
+                          "threshold": 1.0,
+                          "timeScale": 1.58333349,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.4,
+                          "timeScale": 1.379762,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.8,
+                          "timeScale": 1.24907422,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 2.15254378,
+                    "timeScale": 1.0,
+                    "motion": {
+                      "kind": "tree",
+                      "name": "SantaMotion_Sofia_Cadence",
+                      "blendParameter": "NormalRunCadence",
+                      "children": [
+                        {
+                          "threshold": 1.0,
+                          "timeScale": 1.68234193,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.4,
+                          "timeScale": 1.466041,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.8,
+                          "timeScale": 1.32718086,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 2.15606976,
+                    "timeScale": 1.0,
+                    "motion": {
+                      "kind": "tree",
+                      "name": "SantaMotion_Karen_Cadence",
+                      "blendParameter": "NormalRunCadence",
+                      "children": [
+                        {
+                          "threshold": 1.0,
+                          "timeScale": 1.6837194,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.4,
+                          "timeScale": 1.46724117,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.8,
+                          "timeScale": 1.32826746,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 2.22431445,
+                    "timeScale": 1.0,
+                    "motion": {
+                      "kind": "tree",
+                      "name": "SantaMotion_Brad_Cadence",
+                      "blendParameter": "NormalRunCadence",
+                      "children": [
+                        {
+                          "threshold": 1.0,
+                          "timeScale": 1.71015859,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.4,
+                          "timeScale": 1.490281,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.8,
+                          "timeScale": 1.34912515,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 2.26272416,
+                    "timeScale": 1.0,
+                    "motion": {
+                      "kind": "tree",
+                      "name": "SantaMotion_Mark_Cadence",
+                      "blendParameter": "NormalRunCadence",
+                      "children": [
+                        {
+                          "threshold": 1.0,
+                          "timeScale": 1.724861,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.4,
+                          "timeScale": 1.50309312,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        },
+                        {
+                          "threshold": 1.8,
+                          "timeScale": 1.36072361,
+                          "motion": {
+                            "kind": "clip",
+                            "name": "Santa_Running",
+                            "length": 0.6333334,
+                            "path": "Assets/SantaUI/Animation/Running.fbx"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-RunMagnet",
+                "length": 0.5999999,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Jump",
+        "speed": 1.0,
+        "speedParameter": "JumpSpeed",
+        "speedParameterActive": true,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "Santa_Running_Jump",
+                "length": 0.900000036,
+                "path": "Assets/SantaUI/Animation/Running Jump.fbx"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.11111164,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-JumpMagnetA",
+                "length": 1.00000048,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Dead",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFeel-Lose",
+          "length": 10.000001,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX"
+        }
+      },
+      {
+        "name": "Sliding",
+        "speed": 1.53333342,
+        "speedParameter": "JumpSpeed",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "Santa_Running_Slide",
+                "length": 1.53333342,
+                "path": "Assets/SantaUI/Animation/Running Slide.fbx"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 0.6086963,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-ScrollMagnet",
+                "length": 0.933334351,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Left",
+        "speed": 1.0,
+        "speedParameter": "JumpSpeed",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-Left",
+                "length": 0.5000001,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-LeftMagnet",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Right",
+        "speed": 1.0,
+        "speedParameter": "JumpSpeed",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-Right",
+                "length": 0.5000001,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxFree-RightMagnet",
+                "length": 0.5000005,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "JumpSecond",
+        "speed": 1.0,
+        "speedParameter": "JumpSpeed",
+        "speedParameterActive": true,
+        "motion": {
+          "kind": "clip",
+          "name": "Santa_Running_Forward_Flip",
+          "length": 1.1,
+          "path": "Assets/SantaUI/Animation/Running Forward Flip.fbx"
+        }
+      },
+      {
+        "name": "HoverLoop",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-Run",
+                "length": 1.33333337,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-RunMagnet",
+                "length": 1.33333373,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverLeft",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-Left",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-LeftMagnet",
+                "length": 0.5000005,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverRight",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-Right",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBike-RightMagnet",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Floating",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxJetpack-Jump",
+          "length": 0.8333335,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX"
+        }
+      },
+      {
+        "name": "HoverBoardRum",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-Run",
+                "length": 2.0,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-RunMagnet",
+                "length": 2.00000048,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverBoardLeft",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-Left",
+                "length": 0.500000238,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-LeftMagnet",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverBoardRight",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-Right",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-RightMagnet",
+                "length": 0.500000954,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverBoardJump",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-JumpHighA",
+                "length": 1.00000048,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-JumpHighMagnetA",
+                "length": 1.000001,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "HoverBoardScroll",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-Scroll",
+                "length": 0.8333335,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxHoverBoard-ScrollMagnet",
+                "length": 0.833333969,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Idle",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "Santa_Happy_Idle",
+          "length": 2.0,
+          "path": "Assets/SantaUI/Animation/Happy Idle.fbx"
+        }
+      },
+      {
+        "name": "TransitionForRocket",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFeel-Win",
+          "length": 5.00000048,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX"
+        }
+      },
+      {
+        "name": "GetItemSpecial",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxJetpack-Run",
+          "length": 2.0,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX"
+        }
+      },
+      {
+        "name": "IsSpecialRum",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RunB",
+                "length": 0.6666667,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RunMagnetB",
+                "length": 0.666666746,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "IsSpecialRight",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RightB",
+                "length": 0.50000006,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RightMagnetB",
+                "length": 0.500000238,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "IsSpecialJump",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-Jump",
+                "length": 0.8333335,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-JumpMagnet",
+                "length": 0.833333969,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "IsSpecialScroll",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RunB",
+                "length": 0.6666667,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-RunMagnetB",
+                "length": 0.666666746,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "IsSpecialLeft",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "tree",
+          "name": "Blend Tree",
+          "blendParameter": "IsMagnet",
+          "children": [
+            {
+              "threshold": 0.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-LeftB",
+                "length": 0.5,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            },
+            {
+              "threshold": 1.0,
+              "timeScale": 1.0,
+              "motion": {
+                "kind": "clip",
+                "name": "MaxJetpack-LeftMagnetB",
+                "length": 0.500000238,
+                "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "GameOverUI",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFeel-Lose",
+          "length": 10.000001,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX"
+        }
+      },
+      {
+        "name": "WinGameUI",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFeel-Win",
+          "length": 5.00000048,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX"
+        }
+      },
+      {
+        "name": "BestScoreUI",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFree-Run",
+          "length": 0.6,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX"
+        }
+      },
+      {
+        "name": "IsCatch",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "MaxFeel-Lose",
+          "length": 10.000001,
+          "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX"
+        }
+      },
+      {
+        "name": "PauseUI",
+        "speed": 1.0,
+        "speedParameter": "",
+        "speedParameterActive": false,
+        "motion": {
+          "kind": "clip",
+          "name": "Santa_Happy_Idle",
+          "length": 2.0,
+          "path": "Assets/SantaUI/Animation/Happy Idle.fbx"
+        }
+      }
+    ]
+  }
+]

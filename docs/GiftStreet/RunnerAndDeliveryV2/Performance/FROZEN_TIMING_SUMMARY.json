@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "phase": 0,
+      "optIn": false,
+      "changed_rgb_bytes": 0,
+      "unique_timestamps": 180,
+      "draws": 1105,
+      "setpass": 26,
+      "triangles": 543089,
+      "stats": {
+        "cpuFrameTime": {
+          "n": 180,
+          "mean": 16.668040555555557,
+          "p95": 18.4429,
+          "worst": 20.113
+        },
+        "cpuMainThreadFrameTime": {
+          "n": 180,
+          "mean": 3.604687222222222,
+          "p95": 4.2936,
+          "worst": 5.915
+        },
+        "cpuMainThreadPresentWaitTime": {
+          "n": 180,
+          "mean": 1.7904894444444444,
+          "p95": 3.4003,
+          "worst": 5.5155
+        },
+        "cpuRenderThreadFrameTime": {
+          "n": 180,
+          "mean": 1.8015105555555555,
+          "p95": 2.1009,
+          "worst": 3.9149
+        },
+        "gpuFrameTime": {
+          "n": 180,
+          "mean": 0.562654,
+          "p95": 0.8208,
+          "worst": 1.11392
+        }
+      }
+    },
+    {
+      "phase": 1,
+      "optIn": true,
+      "changed_rgb_bytes": 0,
+      "unique_timestamps": 180,
+      "draws": 152,
+      "setpass": 75,
+      "triangles": 543089,
+      "stats": {
+        "cpuFrameTime": {
+          "n": 180,
+          "mean": 16.699016666666665,
+          "p95": 18.359,
+          "worst": 29.3604
+        },
+        "cpuMainThreadFrameTime": {
+          "n": 180,
+          "mean": 4.658363888888889,
+          "p95": 6.5379,
+          "worst": 8.4833
+        },
+        "cpuMainThreadPresentWaitTime": {
+          "n": 180,
+          "mean": 0.8302216666666666,
+          "p95": 2.2207,
+          "worst": 2.9767
+        },
+        "cpuRenderThreadFrameTime": {
+          "n": 180,
+          "mean": 2.7179016666666667,
+          "p95": 3.3814,
+          "worst": 5.4526
+        },
+        "gpuFrameTime": {
+          "n": 179,
+          "mean": 0.23751597765363128,
+          "p95": 0.66304,
+          "worst": 1.19824
+        }
+      }
+    },
+    {
+      "phase": 2,
+      "optIn": false,
+      "changed_rgb_bytes": 0,
+      "unique_timestamps": 180,
+      "draws": 1105,
+      "setpass": 26,
+      "triangles": 543089,
+      "stats": {
+        "cpuFrameTime": {
+          "n": 180,
+          "mean": 16.661472777777778,
+          "p95": 17.984,
+          "worst": 18.7179
+        },
+        "cpuMainThreadFrameTime": {
+          "n": 180,
+          "mean": 3.6482494444444447,
+          "p95": 4.8402,
+          "worst": 5.373
+        },
+        "cpuMainThreadPresentWaitTime": {
+          "n": 180,
+          "mean": 1.0645344444444444,
+          "p95": 2.3407,
+          "worst": 2.9285
+        },
+        "cpuRenderThreadFrameTime": {
+          "n": 180,
+          "mean": 1.762278888888889,
+          "p95": 2.0907,
+          "worst": 2.4232
+        },
+        "gpuFrameTime": {
+          "n": 180,
+          "mean": 0.2715751111111111,
+          "p95": 0.6496,
+          "worst": 0.784
+        }
+      }
+    }
+  ],
+  "interpretation": "Unique native frame-start timestamps checked. Capped frame times remain similar; instancing increases main/render-thread time and SetPass in this Editor sample. Positive GPU times are lower than the first off window but similar to the final off control; no stable GPU benefit inferred. No FPS claim."
+}

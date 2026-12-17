@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "speed": 7.0,
+      "frames": 90,
+      "mean": 16.650365427550341,
+      "p95": 18.766198307275772,
+      "worst": 25.037102401256561,
+      "draws": 106.2,
+      "triangles": 530895.0
+    },
+    {
+      "speed": 12.5,
+      "frames": 90,
+      "mean": 16.655733250081539,
+      "p95": 18.623001873493195,
+      "worst": 22.17540331184864,
+      "draws": 133.0888888888889,
+      "triangles": 540964.43333333335
+    },
+    {
+      "speed": 18.0,
+      "frames": 90,
+      "mean": 16.619573367966545,
+      "p95": 19.564399495720863,
+      "worst": 20.929301157593727,
+      "draws": 145.95555555555555,
+      "triangles": 548820.54444444447
+    }
+  ],
+  "homeAnimationManagers": 0,
+  "conditions": "Final preview compatibility guard and native layout correction. 40 warm + 90 sampled frames per speed, actual Editor wall clock, no video/mesh probe/Profiler. Short follow-up is not a replacement for the matched 300-second windows; the final guard changes preview teardown/Awake handling, not the running solver or instancing behavior."
+}

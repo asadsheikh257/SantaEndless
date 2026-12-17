@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "phase": "clean",
+      "gap": 2.86287236,
+      "mesh": true,
+      "statusPlay": true,
+      "hitPlayer": 0,
+      "player": "(0.0000, 0.0300, 57.3500)",
+      "police": "(0.0000, 0.0000, 54.4871)"
+    },
+    {
+      "phase": "production-Mistake-callback-1",
+      "gap": 1.5,
+      "mesh": true,
+      "statusPlay": true,
+      "hitPlayer": 1,
+      "life": 1.0,
+      "panel": "GameplayHUD"
+    },
+    {
+      "phase": "production-Mistake-callback-2",
+      "gap": 0.95,
+      "mesh": true,
+      "statusPlay": true,
+      "hitPlayer": 2,
+      "life": 1.0,
+      "panel": "GameplayHUD"
+    },
+    {
+      "phase": "production-Mistake-callback-3",
+      "gap": 0.52,
+      "mesh": true,
+      "statusPlay": false,
+      "hitPlayer": 3,
+      "life": 0.0,
+      "panel": "GameplayHUD"
+    }
+  ],
+  "passed": true,
+  "method": "Actual production clean-running update, then three explicitly instrumented calls to the existing Mistake feedback API, without changing camera, collision or pursuit rules. Catch performed by production LateUpdate/TryCatch. Natural collision/restart segments are separately logged in the 900-second run."
+}

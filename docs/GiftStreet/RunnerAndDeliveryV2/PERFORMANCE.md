@@ -1,0 +1,49 @@
+# Editor performance and memory
+
+These are Windows Unity Editor observations, not phone results. Unity 6000.6.12f1, URP 17.6.0, Fantastic, Gamma, DX11, RX 570, 720×1280, vSync 1, target 60. The exact benchmark conditions and samples are in [Performance](Performance/).
+
+Each before/after speed accumulated at least 300 seconds of actual, unpaused ordinary running after warmup. Both versions use seed 12345, the same production route/controller, real keyboard actions and collisions. Ended runs are logged as segments. There is no fixed capture clock, encoder, diagnostic camera, skin probe, deep profiler or forced collection in those windows. Capture recordings are separate deterministic visual tests.
+
+| Speed | Before mean / p95 / p99 ms | After mean / p95 / p99 ms | Mean draws before → after | Submitted triangles before → after |
+|---:|---|---|---|---|
+| 7 | 16.689 / 18.788 / 20.408 | 16.675 / 19.341 / 20.801 | 1,169.92 → 165.41 | 602,427 → 602,125 |
+| 12.5 | 16.670 / 19.051 / 20.929 | 16.668 / 19.575 / 21.656 | 1,177.63 → 184.06 | 620,480 → 620,244 |
+| 18 | 16.667 / 18.774 / 20.433 | 16.668 / 19.424 / 21.330 | 1,166.02 → 167.19 | 603,959 → 604,666 |
+
+The capped mean frame time is essentially unchanged and the final p95/p99 are slightly higher. This is **not an FPS improvement claim**. Long-window draws fell approximately 84–86%. Minor triangle differences reflect sampled positions/animation/content timing; the frozen comparison below holds geometry exactly constant. The 30/60 budgets are 33.33/16.67 ms.
+
+## Implemented submission optimization
+
+The five route prefabs share `SantaRouteInstancing`. After existing pools initialize, it sets one zero-valued instanced property on eligible existing curved mesh renderers, including recycled/inactive pool members. It preserves shared materials, existing property blocks and the owner's instancing flags. No per-frame material cloning, new Update loop, shortened view, hidden mesh, LOD/detail reduction, shadow downgrade or global pipeline change is introduced.
+
+`SantaCurvedURP.hlsl` declares the per-instance property and adds its zero value to non-character world Y. This permits route-only instancing while keeping the global SRP Batcher enabled. [Frozen native A/B](Performance/InstancingNativeAB.json): **1,109 → 150 draws**, **549,269 submitted triangles in both**, **zero changed RGB bytes**. SetPass increases **26 → 75**; that tradeoff is reported. Removing the opt-in property blocks with the final include returns to 1,109 draws. The third row's `optIn:false` is authoritative; its original descriptive `source` string was imprecise.
+
+[Before](After/InstancingBefore.png), [after](After/InstancingAfter.png), [without opt-in](After/InstancingNoBlocks.png). The final [native Frame Debugger export](Performance/FrameDraws-Infinity-GameplayHUD.json) contains 152 events for the production camera. [Ranks](Performance/FRAME_RANKS.json) retain native aggregate index counts without multiplying instancing twice; UnityStats is authoritative for submitted triangles. Repeated building `modelB001` leads both forward and shadow passes, followed by buses, gravestones and stone. [Material attribution](Performance/FRAME_EVENT_MATERIALS.csv) joins mesh names to the [native renderer/material catalogue](Performance/FRAME_RENDERER_CATALOG.json); ambiguous candidates remain explicit rather than invented exact IDs.
+
+## Longer runtime and ownership
+
+A later [off/on/off native timing control](Performance/FROZEN_TIMING_SUMMARY.json) holds the same final frozen world and tests 180 frames per condition, with **180 distinct native frame-start timestamps per window**. Draws are 1,105 → 152 → 1,105; triangles and RGB pixels match. Mean main-thread time is **3.605 → 4.658 → 3.648 ms**, render-thread **1.802 → 2.718 → 1.762 ms**, and capped frame time **16.668 → 16.699 → 16.661 ms**. Present-wait is recorded separately. GPU means are 0.563 → 0.238 → 0.272 ms (one zero sample excluded in the middle), so the first-off GPU difference does not survive the final-off control as a clear instancing benefit. This is a draw-submission reduction with an Editor CPU/SetPass tradeoff, not an overall frame-time optimization claim. The [raw native fields](Performance/FROZEN_NATIVE_TIMINGS.json) are retained.
+
+The [final short real-time follow-up](Performance/FINAL_SHORT_CHECK.json), after correcting preview teardown, samples 90 frames per speed after 40 warm frames: means 16.650 / 16.656 / 16.620 ms and p95 18.766 / 18.623 / 19.564 ms. Home retains zero `D3AnimationManager` instances. This short check does not replace the matched 300-second windows. The subsequent Lane-only finale/road fitting changes neither the runner animation nor its submission optimization.
+
+[Natural 900-second session](Performance/Natural900-Summary.json): 900.010 actual running seconds across four explicitly logged death/restart segments; maximum intended speed 18; 53,981 samples; mean 16.673, p95 19.372, p99 21.155 ms; eight frames over 33.33 ms. It is not represented as one uninterrupted 15-minute video.
+
+[Ten Home/game/Home cycles](Performance/HomeCycles.json) cover all five routes twice. [Ten mixed street cycles](Performance/GiftCycles.json) cover cancel-loading, confirmed interruption, 2× Skip, Run and normal completion. Settled Home has one production scene, two intended cameras, one active listener and no stage. Tracked old native worlds/stages have zero surviving native objects. Some managed wrappers can remain alive through engine statics/harness references; they are not counted as live native worlds.
+
+## Allocation and memory interpretation
+
+Whole-frame GC averages before → after are about 42.8 → 35.9 KB, 40.7 → 33.9 KB and 43.9 → 35.7 KB. Those totals include Editor/harness/CSV work and are **not player-script allocation rates**. Actual CPU/GC allocation stacks are exported in [Home](Performance/Home-NativeAllocations.json) and [running](Performance/Running-NativeAllocations.json). Running direct samples include synchronization-context/harness work, TMP backing-array growth in `D3GUIManager.Update`, URP shadow setup and Editor material drawers. Native addresses without resolved names remain unresolved.
+
+Whole-Editor used memory was already much higher before the final timed windows: roughly 976 MiB baseline warm Home versus 2,320 MiB final warm Home. It is invalid to call that entire difference a game leak or subtract it as an optimization saving. The [native ownership snapshot aggregate](Performance/NATIVE_MEMORY_AREAS.json) identifies large **ProfilerSession (~761 MiB)** and **Mono VM (~904 MiB)** roots after extensive profiling, dynamic script compilation and diagnostics. The raw heap remains private. Root-area accounting and runtime asset estimates use different accounting boundaries and must not be added/subtracted indiscriminately.
+
+Within the final 3×300-second sequence, used memory rises about 47.5 MiB. The subsequent 900-second sequence adds about 16.6 MiB while texture/mesh/material/clip/RT groups plateau; managed used memory fluctuates downward as well. Authored animation clips add about 2.24 MiB to the clip resource estimate. This evidence supports warm-cache/high-water and Editor-tool costs; it does not establish a persistent native stage/world leak. No per-frame GC or forced unloading was added to conceal growth. Gift-stage cleanup remains an exit-time operation.
+
+A separate fresh Editor on the same Android import target then ran all five routes and both street finales. Its [native ownership snapshot](Performance/NATIVE_MEMORY_AREAS_CITY_FRESH.json) reports about **1,277 MiB** used, about **624 MiB Mono VM** and **5.8 MiB Profiling** roots. The long-lived owner Editor had approximately **895 MiB in the Profiling area**, despite a smaller native asset-object subtotal (about 190 versus 212 MiB). This directly identifies a major Editor/tool contribution; it is not a player-build A/B saving. [Seven runtime inventories](Performance/) identify live pools, static references, preview textures and stage ownership across Home, runner and both streets. Raw heaps remain private.
+
+Main-thread values come from Unity's `Main Thread` recorder, which can include waits; it is not isolated script-active CPU time. Elapsed frame time uses unscaled real-time frames and rendering counts use UnityStats. [Complete counter aggregates](Performance/COUNTER_SUMMARY.json) retain mean/p50/p95/p99/worst and valid sample counts. Long-window SetPass means rise approximately **35.94 → 92.38**, **36.73 → 92.77**, **35.98 → 92.45**. Positive native GPU observations have means **0.481 → 0.691**, **0.557 → 0.748**, **0.563 → 0.722 ms**; those increases are retained, not called GPU savings. The long trace does not record a freshness timestamp for each GPU poll, so these are observations from GetLatestTimings, not a guarantee of independent GPU samples. The batches recorder reports only zero despite a valid handle and is treated as unavailable. Render-thread recorder samples are unavailable. Unsupported counters are not claimed as zero cost.
+
+## Android
+
+[ADB availability](ANDROID_AVAILABILITY.json) found zero authorized and zero unauthorized devices; rechecked 18 December. **No APK was built or installed and no phone was tested.** Android performance, thermals and achieved phone frame rate remain unverified.
+
+Repeatable procedure when a suitable authorized phone is connected: use a disposable project copy and unique local test package/company, Development build with production ads/purchases disabled, never reuse the installed production package or its data, retain the original build settings, record device/OS/SoC/GPU/API/quality/render size and thermal state, repeat matched 7/12.5/18 runs at 30 and 60 targets, sustained cap-speed and street/route memory round trips, then restore settings. Development and profiler overhead must be identified. No publishing or production signing is part of this procedure.
