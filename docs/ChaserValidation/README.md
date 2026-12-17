@@ -4,6 +4,8 @@ Publication requested on December 17, 2026. The pursuit implementation is saved;
 
 Starting revision: `4840b5946ceede6bd6b3498806bdd804900c7e62`, branch `main`, [SantaEndless](https://github.com/asadsheikh257/SantaEndless). No reset or history rewrite. Unity 6000.6.12f1, RX 570 / Direct3D 11, Fantastic quality, shadow distance 60. These are Editor checks, not phone or GPU performance results.
 
+Implementation commit [a7ec209839735481adf99572d30aab958ad8e36d](https://github.com/asadsheikh257/SantaEndless/commit/a7ec209839735481adf99572d30aab958ad8e36d) was pushed to origin/main and independently resolved through GitHub. [RemoteBytes.json](Verification/RemoteBytes.json) records successful public HTTPS retrieval and matching SHA-256/byte counts for all fifteen videos, all four pursuit scripts, README and Tests.csv at that exact revision. The subsequent publication-verification commit changes reports/tools only; it does not change those source or video blobs. [RemoteBranch.json](Verification/RemoteBranch.json) records the branch readback before that reporting commit.
+
 ## Cause and behavior
 
 The old officer spawned ten metres ahead, used Santa's live lateral position for its visible body, hid after a short presentation timer, and mixed follow distance, display offsets and catch eligibility. The live serialized gaps were 1.5 / 1.5 / 0.5 / -1 metres. The recorded baseline crosses ahead and has about 1.79 metres of trail error.
