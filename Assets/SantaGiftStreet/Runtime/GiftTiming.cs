@@ -30,6 +30,15 @@ namespace SantaEndless.Gifts
             return t * t * (3f - 2f * t);
         }
 
+        // Move along the underside before easing back to the free animation.
+        // Support, release path and animator weight are deliberately separate.
+        public static float GripWeight(float reach) => Ease(reach, 0f, .46f);
+        public static float GripExit(float reach) => 1f - Ease(reach, .46f, 1f);
+        public static float KnockSupport(float t) =>
+            Ease(t, -.66f, -.24f) - Ease(t, Offer, Offer + .38f);
+        public static float Donor(float t) => 1f - Ease(t, Handoff, Release);
+        public static float Receiver(float t) => Ease(t, Offer + .24f, Touch);
+
         public static int Shot(float t)
         {
             return t < -.2f ? 0 : t < Open ? 1 : t < Thanks ? 2 : t < Inside ? 3 : 4;

@@ -11,6 +11,10 @@ namespace SantaEndless.Gifts
         public GiftActor santa;
         public GiftActor[] residents; // eight live, initially inactive children of the stage
         public GiftParcel[] packages; // one child per Present enum, in order
+        [Tooltip("Enable after fitting each palm and parcel on the private street prefab.")]
+        public bool fittedPalms;
+        [Tooltip("Left palm shift in parcel-local metres during the three knocks.")]
+        public Vector3 knockSupportShift = new Vector3(.034f, 0f, .054f);
         public Camera output;
         public AudioListener listener;
         public AudioSource effects, doorAudio;
@@ -58,7 +62,23 @@ namespace SantaEndless.Gifts
             foreach (var r in residents)
                 if (!r || !r.carry || !r.Rig.avatar || !r.Rig.avatar.isHuman || !r.Rig.runtimeAnimatorController) return "Resident rig";
             foreach (var p in packages) if (!p || !p.Complete) return "Parcel grips";
+            if (fittedPalms)
+            {
+                if (!PadsReady(santa)) return "Missing Santa palm calibration";
+                if (!santa.rightStrikePad) return "Missing Santa knuckle calibration";
+                foreach (var r in residents)
+                    if (!PadsReady(r)) return "Missing resident palm calibration";
+                foreach (var p in packages)
+                    if (p.body.size.x <= 0 || p.body.size.y <= 0 || p.body.size.z <= 0) return "Missing parcel measurements";
+            }
             return null;
+        }
+
+        static bool PadsReady(GiftActor a)
+        {
+            if (!a.leftPad || !a.rightPad) return false;
+            return a.leftPad.parent == a.Rig.GetBoneTransform(HumanBodyBones.LeftHand)
+                && a.rightPad.parent == a.Rig.GetBoneTransform(HumanBodyBones.RightHand);
         }
 
         public void Begin(GiftProgress progress)
@@ -161,6 +181,11 @@ namespace SantaEndless.Gifts
             parcel.gameObject.SetActive(true);
             View(door.views[0]);
             Move();
+            if (fittedPalms)
+            {
+                santa.EvaluateInitialPose();
+                guest.EvaluateInitialPose();
+            }
         }
 
         public void Tick(float unscaledDelta)
@@ -240,23 +265,26 @@ namespace SantaEndless.Gifts
             else Blend(parcel.transform,door.exchange,guest.carry,Ease(time,Release,GiftTiming.Light));
 
             // The parcel is independent of wrist bones. Both rigs reach for opposite edges of one mesh.
-            float give = 1f-Ease(time,Handoff,Release);
-            float receive = Ease(time,Offer+.24f,GiftTiming.Touch);
+            float give = Donor(time);
+            float receive = Receiver(time);
             float punch = Ease(time,Knock-.32f,Knock) - Ease(time,Knock+contacts.z+.04f,Knock+contacts.z+.29f);
             float touch = Mathf.Max(Hit(contacts.x),Mathf.Max(Hit(contacts.y),Hit(contacts.z)));
+            Vector3 under = fittedPalms
+                ? parcel.transform.TransformVector(knockSupportShift * KnockSupport(time))
+                : Vector3.zero;
             if(time < Knock-.35f)
-                santa.Pose(parcel.santaLeft,1,parcel.santaRight,1-Ease(time,-.24f,Knock-.35f),Vector3.zero);
+                santa.Pose(parcel.santaLeft,1,parcel.santaRight,1-Ease(time,-.24f,Knock-.35f),Vector3.zero,fittedPalms,fittedPalms,under);
             else if (time < Open)
-                santa.Pose(parcel.santaLeft,1,door.knockWrist,punch,door.knockWrist.forward*(.128f*(1f-touch)));
+                santa.Pose(parcel.santaLeft,1,door.knockWrist,punch,-door.transform.forward*(.128f*(1f-touch)),fittedPalms,fittedPalms,under,fittedPalms);
             else if (time >= Wave)
             {
                 float clock=time-Wave;
                 float w=Ease(clock,0,.36f)-Ease(clock,1.56f,2.06f);
                 waveHand.localPosition=new Vector3(.227f+.065f*Mathf.Sin(clock*10f),1.142f,.182f);
-                santa.Pose(null,0,waveHand,w,Vector3.zero);
+                santa.Pose(null,0,waveHand,w,Vector3.zero,false,fittedPalms);
             }
-            else santa.Pose(parcel.santaLeft,give,parcel.santaRight,give*Ease(time,Open,Offer),Vector3.zero);
-            guest.Pose(parcel.residentLeft,receive,parcel.residentRight,receive,Vector3.zero);
+            else santa.Pose(parcel.santaLeft,give,parcel.santaRight,give*Ease(time,Open,Offer),Vector3.zero,fittedPalms,fittedPalms,under);
+            guest.Pose(parcel.residentLeft,receive,parcel.residentRight,receive,Vector3.zero,fittedPalms,fittedPalms);
         }
         static void Blend(Transform target, Transform from, Transform to, float t)
         {

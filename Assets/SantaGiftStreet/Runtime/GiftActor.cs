@@ -11,6 +11,24 @@ namespace SantaEndless.Gifts
         public GameObject alternate;
         public bool faceTarget = true;
         [Range(0,1)] public float wristRotation = 1f;
+        [Tooltip("Markers on the actual hand bones at the load-bearing skin surface. +Y is the palm normal, +Z follows the fingers.")]
+        public Transform leftPad, rightPad;
+        public Transform rightStrikePad;
+        [Range(0f, 1f)] public float elbowWeight = .65f;
+        [Tooltip("Right elbow pole relative to the upper arm in actor axes, in world metres. X mirrors for the left arm.")]
+        public Vector3 elbowPole = new Vector3(.25f, -.31f, -.035f);
+        [Tooltip("Out, down and back for the free approach. Values are positive distances in metres.")]
+        public Vector3 clearance = new Vector3(.084f, .079f, .027f);
+        [Tooltip("Additional palm-surface offsets for the walk pose, in metres. Fitted from the dressed hand vertices.")]
+        public Vector2 walkPalmOffset;
+        Transform leftArm, rightArm, leftBone, rightBone;
+        bool palmLeft, palmRight;
+        bool rightStrike;
+        Vector3 leftOffset;
+        Quaternion leftGoalFrame, rightGoalFrame;
+        bool goalFramesReady;
+        bool pendingGoalFrames;
+        Quaternion pendingLeftGoal, pendingRightGoal;
         Animator anim;
         Transform left, right;
         float leftWeight, rightWeight;
@@ -19,6 +37,11 @@ namespace SantaEndless.Gifts
 
         public void Initialize()
         {
+            goalFramesReady = false;
+            leftArm = Rig.GetBoneTransform(HumanBodyBones.LeftUpperArm);
+            rightArm = Rig.GetBoneTransform(HumanBodyBones.RightUpperArm);
+            leftBone = Rig.GetBoneTransform(HumanBodyBones.LeftHand);
+            rightBone = Rig.GetBoneTransform(HumanBodyBones.RightHand);
             Rig.applyRootMotion = false;
             Rig.cullingMode = AnimatorCullingMode.AlwaysAnimate;
             Rig.updateMode = GiftTiming.Recording ? AnimatorUpdateMode.Normal : AnimatorUpdateMode.UnscaledTime;
@@ -28,27 +51,100 @@ namespace SantaEndless.Gifts
         {
             Rig.CrossFadeInFixedTime(Animator.StringToHash("Base Layer." + state), fade, 0, 0f);
         }
-        public void Pose(Transform l, float lw, Transform r, float rw, Vector3 rightOffset)
+        public void Pose(Transform l, float lw, Transform r, float rw, Vector3 rightOffset,
+            bool fitLeft = false, bool fitRight = false, Vector3 supportShift = default, bool strike = false)
         {
+            rightStrike = strike;
+            palmLeft = fitLeft; palmRight = fitRight; leftOffset = supportShift;
             left = l; leftWeight = lw; right = r; rightWeight = rw; offset = rightOffset;
         }
 
         void OnAnimatorIK(int layer)
         {
             if (layer != 0) return; // Enable IK Pass on the base layer of each delivery Animator.
-            Set(AvatarIKGoal.LeftHand, left, leftWeight, Vector3.zero);
+            if (!goalFramesReady && leftPad && rightPad)
+            {
+                // Capture the goal and its matching evaluated bone in the same
+                // frame. Transform reads in this callback can still hold the
+                // previous solved pose on a newly enabled imported Avatar.
+                pendingLeftGoal = Rig.GetIKRotation(AvatarIKGoal.LeftHand);
+                pendingRightGoal = Rig.GetIKRotation(AvatarIKGoal.RightHand);
+                Rig.SetIKPositionWeight(AvatarIKGoal.LeftHand, 0);
+                Rig.SetIKPositionWeight(AvatarIKGoal.RightHand, 0);
+                Rig.SetIKRotationWeight(AvatarIKGoal.LeftHand, 0);
+                Rig.SetIKRotationWeight(AvatarIKGoal.RightHand, 0);
+                pendingGoalFrames = true;
+                return;
+            }
+            Set(AvatarIKGoal.LeftHand, left, leftWeight, leftOffset);
             Set(AvatarIKGoal.RightHand, right, rightWeight, offset);
             Rig.SetLookAtWeight(faceTarget && gaze ? .64f : 0f, .15f, .75f, .5f, .55f);
             if (faceTarget && gaze) Rig.SetLookAtPosition(gaze.position);
         }
+        void LateUpdate()
+        {
+            if (!pendingGoalFrames) return;
+            leftGoalFrame = Quaternion.Inverse(leftBone.rotation) * pendingLeftGoal;
+            rightGoalFrame = Quaternion.Inverse(rightBone.rotation) * pendingRightGoal;
+            goalFramesReady = true;
+            pendingGoalFrames = false;
+        }
+        public void EvaluateInitialPose()
+        {
+            // A newly instantiated actor has not completed its first animation
+            // loop yet. Resolve calibration and support before the cover opens.
+            Rig.Update(0f);
+            LateUpdate();
+            Rig.Update(0f);
+        }
         void Set(AvatarIKGoal side, Transform target, float weight, Vector3 shift)
         {
-            float w = target ? Mathf.Clamp01(weight) : 0f;
+            bool isLeft = side == AvatarIKGoal.LeftHand;
+            AvatarIKHint hint = isLeft ? AvatarIKHint.LeftElbow : AvatarIKHint.RightElbow;
+            float u = target ? Mathf.Clamp01(weight) : 0f;
+            bool fit = isLeft ? palmLeft : palmRight;
+            float w = fit ? GiftTiming.GripWeight(u) : u;
+            Rig.SetIKHintPositionWeight(hint, fit ? w * elbowWeight : 0f);
+            if (w <= 0f)
+            {
+                Rig.SetIKPositionWeight(side, 0f);
+                Rig.SetIKRotationWeight(side, 0f);
+                return;
+            }
+
+            Vector3 p = target.position + shift;
+            Quaternion q = target.rotation;
+            if (fit)
+            {
+                bool striking = !isLeft && rightStrike;
+                Transform pad = isLeft ? leftPad : striking ? rightStrikePad : rightPad;
+                Transform wrist = isLeft ? leftBone : rightBone;
+                Transform upper = isLeft ? leftArm : rightArm;
+                float sign = isLeft ? -1f : 1f;
+                // The goal-to-bone frame is calibrated once before IK. Reusing
+                // a previously solved wrist here would feed IK back into itself.
+                Quaternion boneRotation = q * Quaternion.Inverse(pad.localRotation);
+                p -= boneRotation * Vector3.Scale(pad.localPosition, wrist.lossyScale);
+                q = boneRotation * (isLeft ? leftGoalFrame : rightGoalFrame);
+                float walking = Rig.GetCurrentAnimatorStateInfo(0).shortNameHash == Animator.StringToHash("Walk") ? 1f : 0f;
+                if (Rig.IsInTransition(0))
+                {
+                    float next = Rig.GetNextAnimatorStateInfo(0).shortNameHash == Animator.StringToHash("Walk") ? 1f : 0f;
+                    walking = Mathf.Lerp(walking, next, Mathf.Clamp01(Rig.GetAnimatorTransitionInfo(0).normalizedTime));
+                }
+                if (!striking) p -= target.up * (walking * (isLeft ? walkPalmOffset.x : walkPalmOffset.y));
+                float exit = GiftTiming.GripExit(u);
+                // Lower the palm before pulling it sideways past the edge.
+                Vector3 arc = new Vector3(sign * clearance.x * exit * exit,
+                    -clearance.y * (2f - exit) * exit, -clearance.z * exit);
+                if (!striking) p += transform.rotation * arc;
+                Vector3 pole = new Vector3(sign * elbowPole.x, elbowPole.y, elbowPole.z);
+                Rig.SetIKHintPosition(hint, upper.position + transform.rotation * pole);
+            }
             Rig.SetIKPositionWeight(side, w);
-            Rig.SetIKRotationWeight(side, w * wristRotation);
-            if (w <= 0f) return;
-            Rig.SetIKPosition(side, target.position + shift);
-            Rig.SetIKRotation(side, target.rotation);
+            Rig.SetIKRotationWeight(side, fit ? w : w * wristRotation);
+            Rig.SetIKPosition(side, p);
+            Rig.SetIKRotation(side, q);
         }
     }
 }

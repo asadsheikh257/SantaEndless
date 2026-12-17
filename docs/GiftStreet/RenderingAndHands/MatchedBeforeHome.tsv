@@ -1,0 +1,11 @@
+frame=92960 quality=Fantastic override=Fantastic effective=Fantastic type=UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset gpu=Direct3D11
+camera	enabled	displayIndex	texture	mask	depth
+MainCamera/PlayerView/Camera	True	0	TempBuffer 929 768x768	80000000	0
+MainCamera	True	0	(none)	00000000	0
+Display1ScreenCandidates=1 (confirm actual Base output and camera stack separately)
+listener	MainCamera
+renderer	slot	material	shader	supported	pipelineTag	queue
+MainCamera/PlayerView/Player/SantaVisual/santa	0	Santa Cloth	Runner/Curved Character	True	(untagged)	2000
+MainCamera/PlayerView/Player/SantaVisual/santa	1	Santa Face and Hands	Runner/Curved Character	True	(untagged)	2000
+MainCamera/PlayerView/Player/SantaVisual/santa	2	Santa Beard and Eyes	Runner/Curved Character Transparent	True	(untagged)	3000
+MainCamera/PlayerView/Player/ExplosionFlash02	0	ExplosionMini01-Default	Legacy Shaders/Particles/Additive	True	(untagged)	3000

@@ -4,6 +4,30 @@
         _MainTex ("Albedo (RGB)", 2D) = "white" { }     
     }
 
+    SubShader
+    {
+        Tags { "RenderPipeline"="UniversalPipeline" "RenderType"="Transparent" "Queue"="Transparent" "IgnoreProjector"="True" }
+        LOD 200
+        Pass
+        {
+            Name "SEUniversalForwardOnly"
+            Tags { "LightMode"="UniversalForwardOnly" }
+            Cull Off
+            ZWrite Off
+            Blend SrcAlpha One
+            HLSLPROGRAM
+            #pragma target 3.5
+            #pragma vertex SEVertex
+            #pragma fragment SEFragment
+            #pragma multi_compile_instancing
+            #define SE_ADDITIVE 1
+            #define _SURFACE_TYPE_TRANSPARENT 1
+            #include_with_pragmas "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Fog.hlsl"
+            #include "Assets/Runner/Shaders/SantaCurvedURP.hlsl"
+            ENDHLSL
+        }
+    }
+
     SubShader {
         Tags { "Queue"="Transparent" "IgnoreProjector"="True" "RenderType"="Transparent" }
 

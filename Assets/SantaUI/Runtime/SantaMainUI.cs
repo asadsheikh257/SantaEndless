@@ -60,7 +60,9 @@ namespace SantaEndless.UI
             bool home=id=="HomePanel", character=id=="CharacterSelectionPanel";
             if(homePreview) homePreview.gameObject.SetActive(home);
             if(characterPreview) characterPreview.gameObject.SetActive(character);
-            if(previewRoot) previewRoot.SetActive(home||character);
+            // The root owns Main's screen output and listener. The child RT camera
+            // already follows RawImage visibility in SantaPreviewCamera.LateUpdate.
+            if(previewRoot) previewRoot.SetActive(true);
             if(shop && (home||character)) shop.ShowSantaPreview(character?browsed:shop.selectPlayer);
             if(shop && shop.PlayerCam) shop.PlayerCam.SetActive(home||character);
             if(home||character) foreach(var camera in previewCameras) if(camera) camera.RefreshMenuIdle();

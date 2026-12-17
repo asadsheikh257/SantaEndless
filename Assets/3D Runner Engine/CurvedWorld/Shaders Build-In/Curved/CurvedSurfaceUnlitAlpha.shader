@@ -5,6 +5,30 @@
 		//_Glossiness ("Smoothness", Range(0,1)) = 0.5
 		//_Metallic ("Metallic", Range(0,1)) = 0.0
 	}
+    SubShader
+    {
+        Tags { "RenderPipeline"="UniversalPipeline" "RenderType"="Transparent" "Queue"="Transparent" }
+        LOD 200
+        Pass
+        {
+            Name "SEUniversalForwardOnly"
+            Tags { "LightMode"="UniversalForwardOnly" }
+            Cull Back
+            ZWrite Off
+            Blend SrcAlpha OneMinusSrcAlpha
+            HLSLPROGRAM
+            #pragma target 3.5
+            #pragma vertex SEVertex
+            #pragma fragment SEFragment
+            #pragma multi_compile_instancing
+            #define SE_UNLIT 1
+            #define _SURFACE_TYPE_TRANSPARENT 1
+            #include_with_pragmas "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Fog.hlsl"
+            #include "Assets/Runner/Shaders/SantaCurvedURP.hlsl"
+            ENDHLSL
+        }
+    }
+
 	SubShader {
 		Tags {"Queue"="Transparent" "RenderType"="Transparent"}
         Blend SrcAlpha OneMinusSrcAlpha
