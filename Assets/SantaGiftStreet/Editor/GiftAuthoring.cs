@@ -6,6 +6,8 @@ using UnityEditor;
 using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using Button = UnityEngine.UI.Button;
+using TMP_Text = TMPro.TMP_Text;
 
 namespace SantaEndless.Gifts.Editor
 {
@@ -61,10 +63,9 @@ namespace SantaEndless.Gifts.Editor
             foreach (string id in needed)
                 Check(ac.layers[0].stateMachine.states.Any(s=>s.state.name==id && s.state.motion),actor.name+" missing motion "+id);
         }
-        // Use the existing MainScene, input convention, linked button art and TMP fonts.
-        // This command is deliberately Editor-only and must be invoked once on a backed-up scene.
-        [MenuItem(Menu+"6  Install Buy Gift on Home")]
-        public static void InstallBuyGift()
+        // Migrate the saved scene in place, including previously installed Home buttons.
+        [MenuItem(Menu+"6  Install Gift Progress actions")]
+        public static void InstallGiftProgress()
         {
             Check(!EditorApplication.isPlayingOrWillChangePlaymode, "Exit Play Mode first");
             var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
@@ -72,55 +73,70 @@ namespace SantaEndless.Gifts.Editor
                 "Open the saved MainScene with no pending edits");
             var host = scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<GiftHome>(true)).Single();
             var ui = host.GetComponent<SantaMainUI>();
-            Check(ui && host.Bound && ui.Panel("HomePanel") && ui.Panel("GiftProgressPanel")==host.progressPanel,
+            Check(ui && ui.Panel("HomePanel") && host.progressPanel && ui.Panel("GiftProgressPanel")==host.progressPanel,
                 "Check Home and Gift Street bindings");
-            var actions = ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true);
-            var entry = actions.Single(a => a.action == "giftStreet");
-            var template = host.progressPanel.GetComponentsInChildren<SantaAction>(true).Single(a => a.action == "laterGifts");
-            var button = actions.SingleOrDefault(a => a.action == "buySendGift");
-            Check(template.GetComponent<UnityEngine.UI.Button>() && template.GetComponentsInChildren<TMPro.TMP_Text>(true).Length==1,
-                "Check Later button template");
-            Check(!button || button.transform.parent == entry.transform.parent, "Unexpected Buy Gift parent");
-            var reference = (RectTransform)entry.transform;
-            Check(reference.anchorMin.y >= .455f && reference.anchorMax.x <= .25f,
-                "Home layout changed. Review placement below Gift Street.");
-            if(!button)
+            var homePanel = ui.Panel("HomePanel");
+            var entry = FindAction(homePanel,"giftStreet");
+            var legacy = homePanel.GetComponentsInChildren<SantaAction>(true)
+                .SingleOrDefault(a => a.action=="buySendGift");
+            Check(!legacy || legacy.name=="BuySendGift" && legacy.transform.parent==entry.transform.parent,
+                "Unexpected legacy Buy Gift object");
+            Check(homePanel.GetComponentsInChildren<Transform>(true).Count(t=>t.name=="BuySendGift")== (legacy?1:0),
+                "Inspect an unbound legacy Buy Gift before installation");
+
+            var send = FindAction(host.progressPanel,"sendGifts");
+            var later = FindAction(host.progressPanel,"laterGifts");
+            var sendLabel = send.GetComponentsInChildren<TMP_Text>(true).Single();
+            Check(host.send==send && send.image && later.image && later.image.sprite &&
+                sendLabel.name=="SendCaption" && host.progressPanel.values.Contains(sendLabel),
+                "Check existing progress actions and caption");
+            var existing = host.progressPanel.GetComponentsInChildren<SantaAction>(true)
+                .SingleOrDefault(a=>a.action=="buyAndSendGifts");
+            Check(!existing || existing.transform.parent==send.transform.parent,"Unexpected purchase action parent");
+
+            Undo.RecordObjects(new UnityEngine.Object[]{host,host.progressPanel,send.transform,sendLabel},"Install Gift Progress actions");
+            if(legacy) Undo.DestroyObjectImmediate(legacy.gameObject);
+            if(!existing)
             {
-                Check(!entry.transform.parent.Find("BuySendGift"), "Unbound BuySendGift exists. Inspect it first.");
-                button = UnityEngine.Object.Instantiate(template,entry.transform.parent,false);
-                Undo.RegisterCreatedObjectUndo(button.gameObject, "Create Buy Gift");
+                var go = UnityEngine.Object.Instantiate(send.gameObject,send.transform.parent,false);
+                Undo.RegisterCreatedObjectUndo(go,"Create progress purchase action");
+                existing = go.GetComponent<SantaAction>();
             }
-            button.gameObject.name = "BuySendGift";
-            button.action = "buySendGift";
-            button.argument = 0;
-            var rect = (RectTransform)button.transform;
-            rect.anchorMin = new Vector2(reference.anchorMin.x,.37f);
-            rect.anchorMax = new Vector2(reference.anchorMax.x,.45f);
-            rect.pivot = new Vector2(.5f,.5f);
-            rect.anchoredPosition = Vector2.zero;
-            rect.sizeDelta = new Vector2(-6,-6);
-            var label = button.GetComponentInChildren<TMPro.TMP_Text>(true);
-            label.text = "BUY GIFT";
-            label.enableAutoSizing = true;
-            label.fontSizeMin = 16;
-            label.fontSizeMax = 23;
-            label.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
-            label.raycastTarget = false;
-            host.buyFromHome = button.GetComponent<UnityEngine.UI.Button>();
-            host.buyFromHomeLabel = label;
-            Check(host.buyFromHome.onClick.GetPersistentEventCount()==0, "Template also contains a serialized callback");
-            host.buyFromHome.interactable = true;
-            button.gameObject.SetActive(true);
-            host.progressPanel.Put("StreetRule","All modes split new coins equally.\nYou decide when Santa goes.");
-            host.progressPanel.Put("StreetSavings","Gift savings");
-            var edited = new List<UnityEngine.Object>{host,button,button.gameObject,host.buyFromHome,rect,label};
-            foreach (var value in host.progressPanel.values)
-                if (value && (value.name=="StreetRule" || value.name=="StreetSavings" || value.name=="SendCaption"))
-                {
-                    value.enableAutoSizing=true;
-                    value.fontSizeMin=18;
-                    edited.Add(value);
-                }
+            var buy = existing.GetComponent<Button>();
+            var buyLabel = existing.GetComponentsInChildren<TMP_Text>(true).Single();
+            Check(buy && buy.image && buy.onClick.GetPersistentEventCount()==0,"Check purchase action template");
+            Undo.RecordObjects(new UnityEngine.Object[]{existing,existing.gameObject,buy,buy.image,buy.transform,buyLabel,buyLabel.gameObject},"Bind progress purchase action");
+            existing.gameObject.name="BuyAndSend";
+            existing.action="buyAndSendGifts";
+            existing.argument=0;
+            buyLabel.gameObject.name="BuyCaption";
+            buyLabel.text="BUY & SEND";
+            sendLabel.text="SEND SANTA\nNO CHARGE";
+            buyLabel.enableAutoSizing=sendLabel.enableAutoSizing=true;
+            buyLabel.fontSizeMin=sendLabel.fontSizeMin=18;
+            buyLabel.textWrappingMode=sendLabel.textWrappingMode=TMPro.TextWrappingModes.NoWrap;
+            buyLabel.raycastTarget=false;
+            host.buyAndSend=buy;
+            host.secondaryPurchaseSprite=later.image.sprite;
+            buy.image.sprite=host.secondaryPurchaseSprite;
+            Check(!host.progressPanel.values.Any(t=>t && t!=buyLabel && t.name=="BuyCaption"),
+                "Unexpected purchase caption");
+            host.progressPanel.values=host.progressPanel.values.Where(t=>t!=buyLabel).Append(buyLabel).ToArray();
+            var left = (RectTransform)send.transform;
+            var right = (RectTransform)buy.transform;
+            left.anchorMin=new Vector2(.07f,left.anchorMin.y);
+            left.anchorMax=new Vector2(.48f,left.anchorMax.y);
+            right.anchorMin=new Vector2(.52f,left.anchorMin.y);
+            right.anchorMax=new Vector2(.93f,left.anchorMax.y);
+            right.pivot=left.pivot;
+            right.sizeDelta=left.sizeDelta;
+            right.anchoredPosition=left.anchoredPosition;
+            send.gameObject.SetActive(true);
+            buy.gameObject.SetActive(true);
+
+            ValidateProgressControls(host,ui);
+            var edited = new UnityEngine.Object[]{host,host.progressPanel,left,right,sendLabel,buyLabel,buyLabel.gameObject,
+                existing,existing.gameObject,buy,buy.image,send.gameObject};
             foreach (var item in edited)
             {
                 EditorUtility.SetDirty(item);
@@ -128,7 +144,44 @@ namespace SantaEndless.Gifts.Editor
             }
             UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
             Check(UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene),"Could not save MainScene");
-            Debug.Log("Buy Gift saved under Gift Street. Reopen, validate and check Home at the supported sizes.");
+            Debug.Log("Gift Progress actions saved. Gift Street is the single entry on Home.");
+        }
+
+        static Button FindAction(SantaPanel panel,string id)
+        {
+            Check(panel,"Missing panel for "+id);
+            var matches=panel.GetComponentsInChildren<SantaAction>(true).Where(a=>a.action==id).ToArray();
+            Check(matches.Length==1,panel.id+" needs exactly one "+id+" action");
+            var button=matches[0].GetComponent<Button>();
+            Check(button && button.onClick.GetPersistentEventCount()==0,"Invalid or duplicate callback for "+id);
+            return button;
+        }
+
+        static void ValidateProgressControls(GiftHome host,SantaMainUI ui)
+        {
+            Check(host.Bound,"Gift Progress controls are not fully bound");
+            var homePanel=ui.Panel("HomePanel");
+            var entry=FindAction(homePanel,"giftStreet");
+            Check(host.homeBadge.transform.IsChildOf(entry.transform) && host.homeDelivered.transform.IsChildOf(entry.transform),
+                "Keep the gift-ready badge and lit-house counter on Gift Street");
+            Check(!homePanel.GetComponentsInChildren<Transform>(true).Any(t=>t.name=="BuySendGift") &&
+                !homePanel.GetComponentsInChildren<SantaAction>(true).Any(a=>a.action=="buySendGift" ||
+                    a.action=="buyAndSendGifts" || a.action=="sendGifts"),"Only Gift Street may open gift progress from Home");
+            Check(!ui.GetComponentsInChildren<SantaAction>(true).Any(a=>a.action=="buySendGift"),
+                "Remove obsolete Home purchase actions");
+            Check(FindAction(host.progressPanel,"sendGifts")==host.send &&
+                FindAction(host.progressPanel,"buyAndSendGifts")==host.buyAndSend,"Bind separate confirm and ready-queue actions");
+            var later=FindAction(host.progressPanel,"laterGifts");
+            Check(host.secondaryPurchaseSprite==later.image.sprite,"Use the existing secondary button artwork");
+            foreach(var id in new[]{"SendCaption","BuyCaption"})
+                Check(host.progressPanel.values.Count(t=>t && t.name==id)==1,"Bind one "+id);
+            for(int i=0;i<host.streetButtons.Length;i++)
+            {
+                var tab=host.streetButtons[i];
+                Check(tab && tab.transform.IsChildOf(host.progressPanel.transform) && tab.GetComponent<SantaAction>() &&
+                    tab.GetComponent<SantaAction>().action=="giftNeighborhood" && tab.GetComponent<SantaAction>().argument==i,
+                    "Neighborhood tab "+i);
+            }
         }
 
         static void Validate()
@@ -146,10 +199,7 @@ namespace SantaEndless.Gifts.Editor
             Check(!host.panel.gameObject.activeSelf && host.panel.transform.IsChildOf(ui.canvas.transform) &&
                 !host.transform.IsChildOf(host.panel.transform),"Wrong panel hierarchy");
             Check(ui.panels.Count(p=>p&&p.id=="GiftProgressPanel")==1&&ui.Panel("GiftProgressPanel")==host.progressPanel,"Register saved progress panel once");
-            Check(host.buyFromHome && host.buyFromHomeLabel && host.buyFromHome.GetComponent<SantaAction>() &&
-                host.buyFromHome.GetComponent<SantaAction>().action=="buySendGift" &&
-                ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true).Count(a=>a.action=="buySendGift")==1,
-                "Install and verify the single Buy Gift button using step 6");
+            ValidateProgressControls(host,ui);
             Tests.GiftV2Checks.Run();
             for(int street=0;street<WishList.StreetCount;street++)
             {

@@ -1,0 +1,86 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Security.Cryptography;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+using SantaEndless.UI;
+using SantaEndless.Gifts;
+using SantaEndless.Gifts.Editor;
+using SantaEndless.Gifts.Tests;
+using Newtonsoft.Json;
+using Object = UnityEngine.Object;
+public static class Author
+{
+    const string Main = "Assets/SantaUI/Scenes/MainScene.unity";
+    const string Docs = "docs/GiftStreet/BuyAndSend/HomeSimplification/";
+    static string Sha(string path)
+    {
+        using (var hash=SHA256.Create()) return BitConverter.ToString(hash.ComputeHash(File.ReadAllBytes(path))).Replace("-","").ToLowerInvariant();
+    }
+    static string Id(Object o) => GlobalObjectId.GetGlobalObjectIdSlow(o).ToString();
+    static void Check(bool test,string error) { if(!test) throw new InvalidOperationException(error); }
+    static GiftHome Host() => Object.FindObjectsByType<GiftHome>(FindObjectsInactive.Include,FindObjectsSortMode.None).Single();
+    static object HomeControls(GiftHome h)
+    {
+        var ui=h.GetComponent<SantaMainUI>();
+        var entry=ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true).Single(a=>a.action=="giftStreet");
+        return new { entry=Id(entry), badge=Id(h.homeBadge), counter=Id(h.homeDelivered),
+            otherActions=ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true).Where(a=>a.action!="buySendGift")
+                .Select(a=>new {a.action,a.argument, id=Id(a), min=((RectTransform)a.transform).anchorMin.ToString("F4"),
+                max=((RectTransform)a.transform).anchorMax.ToString("F4")}).ToArray()};
+    }
+    static object VerifyScene()
+    {
+        var h=Host();var ui=h.GetComponent<SantaMainUI>();var pp=h.progressPanel;var home=ui.Panel("HomePanel");
+        var old=home.GetComponentsInChildren<Transform>(true).Any(t=>t.name=="BuySendGift");
+        var actions=home.GetComponentsInChildren<SantaAction>(true);
+        Check(!old && !actions.Any(a=>a.action is "buySendGift" or "buyAndSendGifts" or "sendGifts"),"Home still contains purchase/dispatch path");
+        Check(h.Bound && h.buyAndSend && h.send && h.buyAndSend!=h.send,"Missing progress references");
+        Check(ui.Panel("GiftProgressPanel")==pp && h.buyAndSend.transform.IsChildOf(pp.transform),"Purchase must be in progress");
+        var newButtons=pp.GetComponentsInChildren<SantaAction>(true).Where(a=>a.action=="buyAndSendGifts").ToArray();
+        Check(newButtons.Length==1 && newButtons[0].GetComponent<Button>()==h.buyAndSend,"Duplicate purchase action");
+        Check(pp.values.Count(t=>t&&t.name=="BuyCaption")==1 && pp.values.Count(t=>t&&t.name=="SendCaption")==1,"Caption references");
+        Check(h.buyAndSend.onClick.GetPersistentEventCount()==0 && h.send.onClick.GetPersistentEventCount()==0,"Unexpected serialized callbacks");
+        return new {oldHomeButton=old, homeEntryCount=actions.Count(a=>a.action=="giftStreet"),
+            readyId=Id(h.send), buyId=Id(h.buyAndSend), buyParent=h.buyAndSend.transform.parent.name,
+            badgeId=Id(h.homeBadge),counterId=Id(h.homeDelivered), purchaseButtonCount=newButtons.Length,
+            readySprite=h.send.image.sprite.name,buySprite=h.buyAndSend.image.sprite.name,
+            readyCaptionId=Id(pp.values.Single(t=>t&&t.name=="SendCaption")),buyCaptionId=Id(pp.values.Single(t=>t&&t.name=="BuyCaption")),
+            scene=ui.gameObject.scene.path,dirty=ui.gameObject.scene.isDirty,hash=Sha(Main),guid=AssetDatabase.AssetPathToGUID(Main)};
+    }
+    public static object Run()
+    {
+        Check(!EditorApplication.isPlayingOrWillChangePlaymode&&!EditorSceneManager.GetActiveScene().isDirty,"Protected Edit Mode");
+        EditorSceneManager.OpenScene(Main,OpenSceneMode.Single);
+        var oldHome=HomeControls(Host());
+        var before=Sha(Main);
+        var hadLegacy=Host().GetComponent<SantaMainUI>().Panel("HomePanel").GetComponentsInChildren<SantaAction>(true).Count(a=>a.action=="buySendGift");
+        Check(hadLegacy==1,"Inspect the expected baseline before installation");
+        GiftAuthoring.InstallGiftProgress();
+        EditorSceneManager.OpenScene(Main,OpenSceneMode.Single);
+        GiftAuthoring.ValidateMenu();
+        var first=VerifyScene();
+        GiftAuthoring.InstallGiftProgress();
+        EditorSceneManager.OpenScene(Main,OpenSceneMode.Single);
+        GiftAuthoring.ValidateMenu();
+        var second=VerifyScene();
+        bool same=JsonConvert.SerializeObject(first)==JsonConvert.SerializeObject(second);
+        bool homeMatch=JsonConvert.SerializeObject(oldHome)==JsonConvert.SerializeObject(HomeControls(Host()));
+        Check(same,"Repeated installer changed the saved actions or native scene");
+        Check(homeMatch,"Existing Home controls changed");
+        var names=typeof(GiftAuthoring).GetMethods(BindingFlags.Public|BindingFlags.Static)
+            .Where(m=>m.GetCustomAttributes(typeof(MenuItem),false).Length>0).Select(m=>m.Name).ToArray();
+        Check(names.Contains("InstallGiftProgress")&&!names.Contains("InstallBuyGift"),"Old installer entry remains");
+        var result=new {utc=DateTime.UtcNow,unity=Application.unityVersion,before,hadLegacy,saved=second,
+            secondInstallSame=same,homeControlsAndLayoutPreserved=homeMatch, menuMethods=names,
+            accounting=GiftChecks.Run(),persistence=GiftV2Checks.Run(), validatedTwice=true};
+        File.WriteAllText(Docs+"SceneVerification.json",JsonConvert.SerializeObject(result,Formatting.Indented));
+        return result;
+    }
+}

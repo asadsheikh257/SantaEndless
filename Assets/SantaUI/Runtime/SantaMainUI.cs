@@ -145,7 +145,7 @@ namespace SantaEndless.UI
             {
                 case "home": Show("HomePanel"); Refresh(); break;
                 case "giftStreet": if(gifts) gifts.Open(); break;
-                case "buySendGift": if(gifts) gifts.OpenPurchase(); break;
+                case "buyAndSendGifts": if(gifts) gifts.BuyAndSend(); break;
                 case "sendGifts": if(gifts) gifts.Dispatch(); break;
                 case "laterGifts": if(gifts) gifts.Later(); break;
                 case "giftNeighborhood": if(gifts) gifts.Choose(argument); break;

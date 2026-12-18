@@ -1,0 +1,101 @@
+{
+  "utc": "2026-12-18T08:45:48.7752642Z",
+  "frame": 18837,
+  "width": 720,
+  "height": 1280,
+  "panel": "GiftProgressPanel",
+  "sha256": "89bade692320cf9f47a0bf92dafe6ff42acdcc2ea34f8dd8e309516f9837230e",
+  "geometry": {
+    "panel": "GiftProgressPanel",
+    "active": [
+      "GiftProgressPanel"
+    ],
+    "screenRect": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "content": "(x:0.00, y:0.00, width:720.00, height:1190.00)",
+    "buttons": [
+      {
+        "name": "BuyAndSend",
+        "interactable": true,
+        "bounds": "(x:96.60, y:133.90, width:526.80, height:118.95)"
+      },
+      {
+        "name": "Later",
+        "interactable": true,
+        "bounds": "(x:183.00, y:32.75, width:354.00, height:89.20)"
+      },
+      {
+        "name": "FirstNeighborhood",
+        "interactable": true,
+        "bounds": "(x:53.40, y:871.70, width:289.20, height:89.20)"
+      },
+      {
+        "name": "SecondNeighborhood",
+        "interactable": true,
+        "bounds": "(x:377.40, y:871.70, width:289.20, height:89.20)"
+      }
+    ],
+    "texts": [
+      {
+        "name": "StreetTitle",
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "rect": "(598.80, 77.30)",
+        "rendered": "(223.65, 40.01)",
+        "bounds": "(x:60.60, y:770.55, width:598.80, height:77.30)"
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT    |    0 GIFTS READY",
+        "fontSize": 30.0,
+        "rect": "(584.40, 101.10)",
+        "rendered": "(489.49, 34.29)",
+        "bounds": "(x:67.80, y:645.60, width:584.40, height:101.10)"
+      },
+      {
+        "name": "StreetSavings",
+        "text": "CHOCOLATES   50 coins\nGift savings   40 coins",
+        "fontSize": 28.0,
+        "rect": "(570.00, 107.05)",
+        "rendered": "(323.33, 76.38)",
+        "bounds": "(x:75.00, y:520.65, width:570.00, height:107.05)"
+      },
+      {
+        "name": "StreetRule",
+        "text": "Balance   1,790   TO   1,780\nUse 40 saved + 10 balance coins?\n50% of new run coins go to gifts.",
+        "fontSize": 24.0,
+        "rect": "(570.00, 178.45)",
+        "rendered": "(377.35, 98.21)",
+        "bounds": "(x:75.00, y:258.85, width:570.00, height:178.45)"
+      },
+      {
+        "name": "BuyCaption",
+        "text": "BUY & SEND   10 COINS",
+        "fontSize": 32.0,
+        "rect": "(478.66, 89.16)",
+        "rendered": "(314.55, 36.58)",
+        "bounds": "(x:120.67, y:148.80, width:478.66, height:89.16)"
+      }
+    ]
+  },
+  "state": {
+    "utc": "2026-12-18T08:45:48.7883626Z",
+    "frame": 18837,
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "bank": 1790,
+    "lives": 50,
+    "street": "lantern-lane",
+    "purchased": 0,
+    "delivered": 0,
+    "ready": 0,
+    "saved": 40,
+    "quarter": 0,
+    "held": 0,
+    "completed": 1,
+    "stage": null,
+    "house": 0,
+    "time": 0.0,
+    "parade": false
+  }
+}

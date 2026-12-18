@@ -1,0 +1,509 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Security.Cryptography;
+using System.Threading.Tasks;
+using Newtonsoft.Json;
+using SantaEndless.Gifts;
+using SantaEndless.UI;
+using TMPro;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+using Object = UnityEngine.Object;
+
+public static class PlayChecks
+{
+    const string Output = "docs/GiftStreet/BuyAndSend/HomeSimplification/";
+    const string Purchase = "buyAndSendGifts";
+    static SantaMainUI UI => Object.FindAnyObjectByType<SantaMainUI>();
+    static GiftHome Host => Object.FindAnyObjectByType<GiftHome>();
+    static GiftStage Stage => Object.FindAnyObjectByType<GiftStage>();
+    static GiftBook Book => GiftWallet.Book;
+    static GiftProgress Progress => Book.Read();
+    static int Balance => D3GameData.LoadCoin();
+    static string Panel => UI?.CurrentPanel;
+    static Touchscreen touch;
+    static int touchId;
+    static string suite;
+    static readonly List<object> records = new List<object>();
+    static object State() => new
+    {
+        utc=DateTime.UtcNow,frame=Time.frameCount,width=Screen.width,height=Screen.height,
+        panel=Panel,bank=Balance,lives=D3GameData.LoadLife(),street=Progress.StreetId,
+        purchased=Progress.Purchased,delivered=Progress.Delivered,ready=Progress.Ready,
+        saved=Progress.Saved,quarter=Progress.Quarter,held=Book.WaitingCoins,
+        completed=Book.CompletedStreets,stage=Stage?.streetId,house=Stage?Stage.CurrentHouse+1:0,
+        time=Stage?Stage.Elapsed:0,parade=Stage&&Stage.Parade
+    };
+    static void Write(string name,object data)
+    {
+        Directory.CreateDirectory(Path.GetDirectoryName(Output+name));
+        File.WriteAllText(Output+name,JsonConvert.SerializeObject(data,Formatting.Indented));
+    }
+    static void Log(string what,object detail=null)
+    {
+        records.Add(new {what,detail,state=State()});
+        Write("Traces/"+suite+".json",records);
+    }
+    static void Check(bool value,string what,object detail=null)
+    {
+        Log(what,new {pass=value,detail});
+        if(!value) throw new InvalidOperationException(what+" at "+Panel);
+    }
+    static void Safe()
+    {
+        if(!Application.isPlaying || !File.Exists("Temp/HomeSimplification/Profile.active"))
+            throw new InvalidOperationException("Protected isolated Play Mode required");
+    }
+    static async Task Frames(int count)
+    {
+        for(int i=0;i<count;i++) await Awaitable.NextFrameAsync();
+    }
+    static async Task Wait(Func<bool> ready,double timeout=45)
+    {
+        double deadline=Time.realtimeSinceStartupAsDouble+timeout;
+        while(!ready())
+        {
+            if(Time.realtimeSinceStartupAsDouble>deadline) throw new TimeoutException("Wait at "+Panel);
+            await Frames(1);
+        }
+    }
+    static async Task To(string name)
+    {
+        await Wait(()=>UI && UI.Ready && !SantaFlow.Busy && Panel==name,40);
+        await Frames(3);
+    }
+    static async Task Home()
+    {
+        await To("HomePanel");
+        Check(!Stage && !Host.Showing && GiftWallet.Ready,"Idle Home with valid Gift Street");
+    }
+    static async Task<string> Run(string name,Func<Task> checks)
+    {
+        Safe();suite=name;records.Clear();
+        touch=InputSystem.AddDevice<Touchscreen>();
+        InputSystem.EnableDevice(touch);
+        try
+        {
+            await Frames(4);
+            Check(EventSystem.current && EventSystem.current.currentInputModule is UnityEngine.InputSystem.UI.InputSystemUIInputModule,
+                "Live Input System event module");
+            await checks();
+            Log("Finished");
+            return name+" passed with "+records.Count+" trace entries";
+        }
+        catch(Exception e){Log("Failure",e.Message);throw;}
+        finally{if(touch!=null&&touch.added)InputSystem.RemoveDevice(touch);}
+    }
+    sealed class Memory : IGiftStore
+    {
+        public int Bank {get;set;}
+        public string State {get;set;}="";
+        public string Journal {get;set;}="";
+        public void Flush(){}
+    }
+    static void Seed(int balance,string oldState="",int lives=50)
+    {
+        Safe();
+        if(!UI || Host.Showing || Stage || SantaFlow.Busy || Panel!="HomePanel")
+            throw new InvalidOperationException("Seed only on idle isolated Home");
+        var value=new GiftBook(new Memory{State=oldState}).Encode();
+        PlayerPrefs.SetString(GiftWallet.StateKey,value);
+        PlayerPrefs.SetInt(GiftWallet.MigrationKey,3);
+        PlayerPrefs.DeleteKey(GiftWallet.PendingKey);
+        GiftWallet.RestorePresentation();
+        D3GameData.SaveCoin(balance);
+        D3GameData.SaveLife(lives);
+        PlayerPrefs.Save();
+        Host.Schedule();
+        UI.Refresh();
+        Log("Isolated fixture");
+    }
+    static Button Action(string name,int argument=-1)
+    {
+        var match=UI.Panel(Panel).GetComponentsInChildren<SantaAction>(false).Where(a=>a.action==name &&
+            (argument<0 || a.argument==argument)).ToArray();
+        if(match.Length!=1) throw new InvalidOperationException("Expected one active "+name+" action in "+Panel);
+        return match[0].GetComponent<Button>();
+    }
+    static Vector2 Center(Button b) => RectTransformUtility.WorldToScreenPoint(null,
+        b.transform.TransformPoint(((RectTransform)b.transform).rect.center));
+    static Button Hit(Vector2 pos)
+    {
+        var hits=new List<RaycastResult>();
+        EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current){position=pos},hits);
+        return hits.Count>0?hits[0].gameObject.GetComponentInParent<Button>():null;
+    }
+    static string Value(string name) => UI.Panel(Panel).GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name==name).text;
+    static void Down(Vector2 p) => InputSystem.QueueStateEvent(touch,new TouchState{touchId=++touchId,position=p,phase=UnityEngine.InputSystem.TouchPhase.Began,pressure=1});
+    static void Up(Vector2 p) => InputSystem.QueueStateEvent(touch,new TouchState{touchId=touchId,position=p,phase=UnityEngine.InputSystem.TouchPhase.Ended});
+    static async Task Tap(string name,int argument=-1) => await Tap(Action(name,argument),name);
+    static async Task Tap(Button b,string what,bool enabled=true,bool repeat=false)
+    {
+        Canvas.ForceUpdateCanvases();
+        var pos=Center(b);
+        Check(Hit(pos)==b && b.IsInteractable()==enabled,"Raycast and interactable "+what);
+        int clicks=0;void Click(){clicks++;}
+        var source=Panel;
+        b.onClick.AddListener(Click);
+        try
+        {
+            Down(pos);await Frames(3);Up(pos);await Frames(3);
+            if(repeat){Down(pos);await Frames(2);Up(pos);await Frames(3);}
+            Check(clicks==(enabled?1:0),"Touch "+what,new{source,x=pos.x,y=pos.y,clicks,repeat});
+        }
+        finally{if(b)b.onClick.RemoveListener(Click);}
+    }
+    static async Task OpenProgress()
+    {
+        int before=Balance;string ledger=Book.Encode();
+        var h=UI.Panel("HomePanel");
+        Check(h.GetComponentsInChildren<SantaAction>(true).Count(a=>a.action=="giftStreet")==1 &&
+            !h.GetComponentsInChildren<SantaAction>(true).Any(a=>a.action=="buySendGift" || a.action==Purchase || a.action=="sendGifts") &&
+            !h.GetComponentsInChildren<Transform>(true).Any(t=>t.name=="BuySendGift"),
+            "Only Gift Street on Home");
+        await Tap("giftStreet");await To("GiftProgressPanel");
+        Check(Balance==before && Book.Encode()==ledger && !Stage && !Host.Showing,"Opening progress has no financial effect");
+    }
+    static async Task Later()
+    {
+        var value=Book.Encode();int bank=Balance;
+        await Tap("laterGifts");await Home();
+        Check(Book.Encode()==value && Balance==bank,"Later leaves saves and balance alone");
+    }
+    static void Actions(bool sendVisible,bool sendEnabled,bool buyVisible,bool buyEnabled)
+    {
+        Check(Host.send.gameObject.activeSelf==sendVisible && (!sendVisible || Host.send.IsInteractable()==sendEnabled) &&
+            Host.buyAndSend.gameObject.activeSelf==buyVisible && (!buyVisible || Host.buyAndSend.IsInteractable()==buyEnabled),
+            "Expected contextual actions",new{sendVisible,sendEnabled,buyVisible,buyEnabled,
+                send=Value("SendCaption"),purchase=Value("BuyCaption"),status=Value("StreetStatus"),
+                savings=Value("StreetSavings"),rule=Value("StreetRule")});
+    }
+    static async Task Resolution(int width,int height)
+    {
+        var flags=BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
+        var asm=typeof(EditorWindow).Assembly;
+        var type=asm.GetType("UnityEditor.GameView");
+        var sizesType=asm.GetType("UnityEditor.GameViewSizes");
+        var view=Resources.FindObjectsOfTypeAll(type).Cast<EditorWindow>().First();
+        var singleton=sizesType.GetProperty("instance",BindingFlags.Static|BindingFlags.Public|BindingFlags.FlattenHierarchy).GetValue(null);
+        var group=sizesType.GetProperty("currentGroup",flags).GetValue(singleton);
+        var gt=group.GetType();
+        int count=(int)gt.GetMethod("GetTotalCount",flags).Invoke(group,null),chosen=-1;
+        for(int i=0;i<count;i++)
+        {
+            var size=gt.GetMethod("GetGameViewSize",flags).Invoke(group,new object[]{i});
+            if((int)size.GetType().GetProperty("width",flags).GetValue(size)==width &&
+               (int)size.GetType().GetProperty("height",flags).GetValue(size)==height) {chosen=i;break;}
+        }
+        if(chosen<0)
+        {
+            var sizeType=asm.GetType("UnityEditor.GameViewSize");
+            var mode=asm.GetType("UnityEditor.GameViewSizeType");
+            var ctor=sizeType.GetConstructors(flags).Single(c=>c.GetParameters().Length==4);
+            var custom=ctor.Invoke(new object[]{Enum.ToObject(mode,1),width,height,"GiftProgress-"+width+"x"+height});
+            gt.GetMethod("AddCustomSize",flags).Invoke(group,new[]{custom});chosen=count;
+        }
+        type.GetProperty("selectedSizeIndex",flags).SetValue(view,chosen);view.Repaint();
+        await Wait(()=>Screen.width==width&&Screen.height==height);
+    }
+    static Rect ScreenRect(RectTransform t)
+    {
+        var corners=new Vector3[4];t.GetWorldCorners(corners);
+        var xy=corners.Select(p=>RectTransformUtility.WorldToScreenPoint(null,p)).ToArray();
+        return Rect.MinMaxRect(xy.Min(p=>p.x),xy.Min(p=>p.y),xy.Max(p=>p.x),xy.Max(p=>p.y));
+    }
+    static bool Inside(Rect a,Rect b) => a.xMin>=b.xMin-1 && a.xMax<=b.xMax+1 && a.yMin>=b.yMin-1 && a.yMax<=b.yMax+1;
+    static object Geometry()
+    {
+        var active=UI.panels.Where(p=>p && p.gameObject.activeInHierarchy).Select(p=>p.id).ToArray();
+        Check(active.Length==1 && active[0]==Panel,"Exactly one foreground panel");
+        Check(Object.FindObjectsByType<EventSystem>().Length==1,"Exactly one EventSystem");
+        var selectedPanel=UI.Panel(Panel);
+        var screenRect=Screen.safeArea;
+        var content=ScreenRect((RectTransform)selectedPanel.transform);
+        Check(Inside(content,screenRect) && content.width>0 && content.height>0,"Panel within safe area");
+        var buttons=Panel=="HomePanel"?new[]{Action("giftStreet")}:
+            Panel=="GiftProgressPanel"?new[]{Host.send,Host.buyAndSend,Action("laterGifts"),Action("giftNeighborhood",0),Action("giftNeighborhood",1)}.Where(b=>b.gameObject.activeInHierarchy).ToArray():null;
+        if(buttons==null)return new{active,screenRect=screenRect.ToString(),content=content.ToString()};
+        var names=buttons.Select(b=>b.name).ToArray();
+        for(int i=0;i<buttons.Length;i++)
+        {
+            Rect r=ScreenRect((RectTransform)buttons[i].transform);
+            Check(r.width>0 && r.height>0 && Inside(r,content),"Button fits "+names[i],r.ToString());
+            if(buttons[i].IsInteractable())Check(Hit(Center(buttons[i]))==buttons[i],"Unobstructed "+names[i]);
+            for(int j=0;j<i;j++)
+                Check(!r.Overlaps(ScreenRect((RectTransform)buttons[j].transform)),"Separate "+names[i]+" and "+names[j]);
+        }
+        TMP_Text[] texts;
+        if(Panel=="HomePanel")texts=new[]{Host.homeBadge,Host.homeDelivered};
+        else texts=selectedPanel.GetComponentsInChildren<TMP_Text>(false).Where(t=>t.name is
+            "StreetTitle" or "StreetStatus" or "StreetSavings" or "StreetRule" or "SendCaption" or "BuyCaption").ToArray();
+        var sizes=new List<object>();
+        foreach(var t in texts)
+        {
+            t.ForceMeshUpdate();
+            var rect=t.rectTransform.rect;
+            var rendered=t.GetRenderedValues(false);
+            Check(!t.isTextOverflowing && rendered.x<=rect.width+2 && rendered.y<=rect.height+2 && rect.width>0 && rect.height>0,
+                "Text fits "+t.name,new{t.text,t.fontSize,rect=rect.size.ToString("F2"),rendered=rendered.ToString("F2")});
+            sizes.Add(new{t.name,t.text,t.fontSize,rect=rect.size.ToString("F2"),rendered=rendered.ToString("F2"),bounds=ScreenRect(t.rectTransform).ToString()});
+        }
+        return new{panel=Panel,active,screenRect=screenRect.ToString(),content=content.ToString(),
+            buttons=buttons.Select(b=>new{b.name,b.interactable,bounds=ScreenRect((RectTransform)b.transform).ToString()}).ToArray(),texts=sizes};
+    }
+    static async Task Shot(string name,string expected,bool layout=true)
+    {
+        await Frames(3);
+        Canvas.ForceUpdateCanvases();
+        await Awaitable.EndOfFrameAsync();
+        Check(Panel==expected,"Capture expected "+expected);
+        var geometry=layout?Geometry():null;
+        var texture=ScreenCapture.CaptureScreenshotAsTexture();
+        Check(texture.width==Screen.width&&texture.height==Screen.height,"Native capture size "+name);
+        var bytes=texture.EncodeToPNG();Object.Destroy(texture);
+        var file="Screens/"+name+".png";
+        File.WriteAllBytes(Output+file,bytes);
+        using(var hash=SHA256.Create())Write(file+".capture.json",new{utc=DateTime.UtcNow,frame=Time.frameCount,
+            width=Screen.width,height=Screen.height,panel=Panel,sha256=BitConverter.ToString(hash.ComputeHash(bytes)).Replace("-","").ToLowerInvariant(),
+            geometry,state=State()});
+        Log("Native capture "+file);
+    }
+    static async Task<GiftStage> Loaded(string street,int purchased,int delivered,int saved,int balance)
+    {
+        await Wait(()=>Stage && Host.Showing && !Host.loadingCover.activeSelf,35);
+        var stage=Stage;var p=Book.ReadStreet(street);
+        Check(stage.streetId==street && stage.CurrentHouse==delivered && p.Purchased==purchased &&
+            p.Delivered==delivered && p.Saved==saved && Balance==balance && stage.fittedPalms,
+            "Loaded fitted production visit and expected ledger");
+        await Tap(Host.speed,"2X");
+        Check(stage.santa.Rig.speed==2,"Delivery speed control works");
+        return stage;
+    }
+    static async Task Deliver(GiftStage stage,int first,int last,int balance,bool finaleCapture=false)
+    {
+        string street=stage.streetId;
+        for(int house=first;house<=last;house++)
+        {
+            await Wait(()=>Stage==stage && stage.CurrentHouse==house-1 && !stage.Parade,25);
+            Check(!stage.doors[house-1].festive.activeSelf && Book.ReadStreet(street).Delivered==house-1,
+                "Unlit approach "+street+" house "+house);
+            await Wait(()=>Stage==stage && stage.doors[house-1].festive.activeSelf,25);
+            Check(Book.ReadStreet(street).Delivered==house && Balance==balance,
+                "One confirmed delivery "+street+" house "+house,new{stage.Elapsed,stage.doors[house-1].family});
+        }
+        if(last==WishList.Count)
+        {
+            await Wait(()=>Stage==stage && stage.Parade,20);
+            Check(Book.ReadStreet(street).Delivered==10 && stage.treeLighting.activeSelf,
+                "Ten houses and existing finale "+street);
+            if(finaleCapture)await Shot(street+"-Finale","GiftStreetPanel",false);
+        }
+        await Home();
+        Check(Book.ReadStreet(street).Delivered==last && Balance==balance &&
+            (last!=WishList.Count || Book.ReadStreet(street).FinaleSeen),"Returned Home with persisted visit "+street);
+    }
+    public static Task<string> Core()=>Run("Core",async()=>{
+        await Home();await Resolution(720,1280);
+        Check(Progress.Purchased==0 && Progress.Delivered==0,"Fresh-profile cold entry with no gift visit");
+        Seed(0,"",0);
+        await Frames(40);
+        Check(!Stage&&!Host.Showing && Host.homeBadge.text=="FREE" && Host.homeDelivered.text=="0 / 10 LIT","Free badge and zero-life entry");
+        await Shot("Home-Free","HomePanel");
+        await OpenProgress();
+        Actions(false,false,true,true);
+        Check(Value("BuyCaption")=="SEND FREE GIFT","Free quote visible");
+        await Shot("Progress-Free","GiftProgressPanel");
+        await Tap("giftNeighborhood",1);
+        Actions(true,false,false,false);
+        Check(Value("StreetStatus")=="NEIGHBORHOOD LOCKED","Lantern Lane locked");
+        await Shot("Progress-Locked","GiftProgressPanel");
+        await Tap("giftNeighborhood",0);
+        await Later();
+        await OpenProgress();
+        await Tap(Purchase);
+        var first=await Loaded(WishList.FirstStreet,1,0,0,0);
+        await Deliver(first,1,1,0);
+        Check(Progress.Purchased==1&&Progress.NextCost==100&&D3GameData.LoadLife()==0,"Free gift granted once without spending life or coin");
+        await OpenProgress();Actions(false,false,true,false);
+        Check(Value("BuyCaption").Contains("NEED 100"),"Next gift is paid");
+        await Later();
+
+        Seed(130,"v1:1:1:30:0:0");
+        await OpenProgress();Actions(false,false,true,true);
+        Check(Value("StreetRule").Contains("Use 30 saved + 70 balance coins?"),"Savings before balance confirmation");
+        await Shot("Progress-Purchase","GiftProgressPanel");
+        await Later();
+        await OpenProgress();await Tap(Host.buyAndSend,Purchase,true,true);
+        var bought=await Loaded(WishList.FirstStreet,2,1,0,60);
+        await Deliver(bought,2,2,60);
+
+        Seed(500,"v1:2:1:40:0:0");
+        await Shot("Home-Ready","HomePanel");
+        await OpenProgress();Actions(true,true,true,true);
+        Check(Value("SendCaption").Contains("NO CHARGE") && Value("StreetRule").Contains("40 saved + 110 balance coins?"),"Both choices and additional price");
+        await Shot("Progress-TwoChoices","GiftProgressPanel");
+        await Tap("sendGifts");
+        var ready=await Loaded(WishList.FirstStreet,2,1,40,500);
+        await Deliver(ready,2,2,500);
+        Check(Progress.Purchased==2&&Progress.Saved==40,"Ready action ignored visible quote and preserved savings");
+
+        Seed(500,"v1:2:1:40:0:0");
+        await OpenProgress();
+        await Tap(Purchase);
+        var additional=await Loaded(WishList.FirstStreet,3,1,0,390);
+        await Deliver(additional,2,3,390);
+        Check(Progress.Purchased==3 && Progress.Delivered==3,"Purchase with an existing ready queue delivered both");
+
+        Seed(20,"v1:1:1:30:0:0");
+        await OpenProgress();Actions(false,false,true,false);
+        Check(Value("BuyCaption").Contains("NEED 50"),"Insufficient balance and no ready gifts");
+        await Shot("Progress-Insufficient","GiftProgressPanel");
+        var saved=Book.Encode();await Tap(Host.buyAndSend,"disabled purchase",false);
+        Check(Book.Encode()==saved && Balance==20 && !Stage,"Disabled purchase has no side effects");
+        await Later();
+
+        Seed(10,"v1:2:1:40:0:0");
+        await OpenProgress();Actions(true,true,true,false);
+        Check(Value("BuyCaption").Contains("NEED 100"),"Insufficient additional balance leaves ready action enabled");
+        await Shot("Progress-InsufficientWithReady","GiftProgressPanel");
+        var ledger=Book.Encode();await Tap(Host.buyAndSend,"disabled additional purchase",false);
+        Check(ledger==Book.Encode()&&Balance==10&&!Stage,"Existing paid gifts protected");
+        await Tap("sendGifts");
+        var paid=await Loaded(WishList.FirstStreet,2,1,40,10);
+        await Tap(Host.skip,"Skip");await Home();
+        Check(Progress.Delivered==2&&Progress.Purchased==2&&Progress.Saved==40&&Balance==10,"Skip applied only the paid queue");
+
+        Seed(130,"v1:1:1:30:0:0");
+        await OpenProgress();Actions(false,false,true,true);
+        D3GameData.SaveCoin(129);
+        await Tap(Purchase);await To("ExistingFeedback");
+        Check(Progress.Purchased==1&&Progress.Delivered==1&&Progress.Saved==30&&Balance==129&&!Stage&&
+            Value("Heading")=="GIFT UPDATED","Stale displayed quote rejected after real tap");
+        await Tap("feedbackDone");await Home();
+    });
+    public static Task<string> Layout()=>Run("Layout",async()=>{
+        await Home();
+        foreach(var size in new[]{(w:720,h:1280),(w:768,h:1024),(w:1080,h:2400),(w:360,h:640)})
+        {
+            await Resolution(size.w,size.h);
+            string tag=size.w+"x"+size.h;
+            Seed(int.MaxValue,"v1:9:7:499:3:0");
+            Check(Host.homeBadge.text=="2 READY"&&Host.homeDelivered.text=="7 / 10 LIT","Live Home badges "+tag);
+            await Shot(tag+"-Home","HomePanel");
+            await OpenProgress();Actions(true,true,true,true);
+            Check(Value("StreetRule").Contains("499 saved + 1 balance coin?"),"Long balance and singular quote");
+            await Shot(tag+"-TwoChoices","GiftProgressPanel");
+            await Later();
+            Seed(0,"v1:9:7:0:0:0");
+            await OpenProgress();Actions(true,true,true,false);
+            await Shot(tag+"-Needs500","GiftProgressPanel");
+            await Later();
+        }
+        await Resolution(720,1280);
+    });
+    static void Earn(string route,int amount,int expectedGiftCoins)
+    {
+        int old=Balance;var run=new GiftRun();
+        Check(run.Result(Book,route,amount,GiftWallet.Ready) && run.ForGifts==expectedGiftCoins &&
+            Balance==old+amount-expectedGiftCoins,"Actual result accounting "+route,
+            new{amount,expectedGiftCoins,kept=amount-expectedGiftCoins});
+        UI.Refresh();
+    }
+    public static Task<string> Tours()=>Run("Tours",async()=>{
+        await Home();await Resolution(720,1280);
+        Seed(0,"v1:1:1:0:0:0");
+        foreach(string route in new[]{"Infinity","NoEnemy","Levels1","Levels2","Levels3"}) Earn(route,2,1);
+        Check(Balance==5&&Progress.Saved==5,"Half of result coins in all five eligible modes");
+        Seed(0);
+        Earn("Infinity",3580,1790);
+        Check(Progress.Purchased==10&&Progress.Ready==10&&Book.WaitingCoins==40&&!Book.Unlocked(WishList.SecondStreet),
+            "First street fully funded and later savings held");
+        await OpenProgress();Actions(true,true,false,false);
+        await Shot("Progress-AllFunded","GiftProgressPanel");
+        await Tap("sendGifts");
+        var street=await Loaded(WishList.FirstStreet,10,0,0,1790);
+        await Deliver(street,1,10,1790,true);
+        Check(Book.CompletedStreets==1&&Progress.StreetId==WishList.SecondStreet&&Progress.Saved==40&&
+            Progress.Purchased==0&&Book.WaitingCoins==0,"First finale unlocks Lantern Lane and carries the 40 savings");
+        await OpenProgress();Actions(false,false,true,true);
+        Check(Value("StreetTitle")=="LANTERN LANE"&&Value("StreetRule").Contains("Use 40 saved + 10 balance coins?")&&
+            Value("BuyCaption").Contains("10 COINS"),"Lantern Lane first gift requires its paid quote");
+        await Shot("Progress-LanternPurchase","GiftProgressPanel");
+        await Tap("giftNeighborhood",0);
+        Actions(true,false,false,false);
+        Check(Value("StreetStatus")=="NEIGHBORHOOD COMPLETE","Completed first street view");
+        await Tap("giftNeighborhood",1);
+        await Tap(Purchase);
+        var laneFirst=await Loaded(WishList.SecondStreet,1,0,0,1780);
+        await Deliver(laneFirst,1,1,1780);
+        Earn("NoEnemy",3500,1750);
+        Check(Progress.Purchased==10&&Progress.Ready==9,"Remaining Lantern Lane gifts funded");
+        Earn("Levels1",101,0);
+        Check(Balance==3631&&Book.CompletedStreets==1,"All twenty funded, all new coins kept while delivery pending");
+        await OpenProgress();Actions(true,true,false,false);
+        await Shot("Progress-LanternReady","GiftProgressPanel");
+        await Tap("sendGifts");
+        var lane=await Loaded(WishList.SecondStreet,10,1,0,3631);
+        await Deliver(lane,2,10,3631,true);
+        Check(Book.CompletedStreets==2&&Progress.Delivered==10&&Host.homeBadge.text=="DONE","All twenty complete");
+        Earn("Levels3",107,0);
+        Check(Balance==3738,"100% of new coins after both neighborhoods");
+        await Shot("Home-Complete","HomePanel");
+        await OpenProgress();Actions(true,false,false,false);
+        Check(Value("StreetRule").Contains("100%")&&Value("StreetRule").Contains("All 20 homes"),"Completed progression and 100% rule");
+        await Shot("Progress-Complete","GiftProgressPanel");
+        await Tap("giftNeighborhood",0);Actions(true,false,false,false);
+        await Shot("Progress-FirstComplete","GiftProgressPanel");
+        await Later();
+    });
+    public static Task<string> Reload()=>Run("Reload",async()=>{
+        await Home();await Resolution(720,1280);await Frames(45);
+        Check(Book.CompletedStreets==2 && Balance==3738 && Host.homeBadge.text=="DONE" &&
+            Enumerable.Range(0,2).All(i=>Book.ReadStreet(WishList.Street(i).Id).Delivered==10),"Both completed streets survived reload");
+        await OpenProgress();Actions(true,false,false,false);
+        await Shot("Progress-CompleteAfterReload","GiftProgressPanel");
+        await Later();
+    });
+    static async Task PendingFinale(string street,int balance)
+    {
+        await OpenProgress();Actions(true,true,false,false);
+        Check(Value("SendCaption")=="WATCH CELEBRATION" &&
+            Book.ReadStreet(street).FinalePending,"Pending celebration is a single non-purchase action");
+        await Tap("sendGifts");
+        await Wait(()=>Stage && Stage.streetId==street && Stage.Parade && !Host.loadingCover.activeSelf,35);
+        var stage=Stage;
+        Check(Balance==balance && stage.treeLighting.activeSelf,"Reloaded celebration has no charge");
+        await Wait(()=>Stage==stage && stage.Parade && stage.Elapsed>=2.5f,12);
+        await Shot(street+"-Celebration","GiftStreetPanel",false);
+        await Home();
+        Check(Book.ReadStreet(street).FinaleSeen&&Balance==balance,"Celebration completion persisted "+street);
+    }
+    public static Task<string> DeliveryViews()=>Run("DeliveryViews",async()=>{
+        await Home();await Resolution(720,1280);
+        Seed(500,"v1:3:2:0:0:0");
+        await OpenProgress();Actions(true,true,true,true);
+        await Tap("sendGifts");
+        await Wait(()=>Stage && !Host.loadingCover.activeSelf,35);
+        var stage=Stage;
+        Check(stage.fittedPalms&&stage.CurrentHouse==2&&Balance==500&&Progress.Purchased==3,
+            "Chens no-charge production delivery at normal speed");
+        await Wait(()=>Stage==stage&&stage.Elapsed>=6.36f,25);
+        await Shot("GiftStreet-SharedHold","GiftStreetPanel",false);
+        await Deliver(stage,3,3,500);
+        Seed(500,"v1:10:10:0:0:0");
+        await PendingFinale(WishList.FirstStreet,500);
+        var store=new Memory{State="v1:10:10:0:0:1"};
+        var fixture=new GiftBook(store);
+        Check(new GiftRun().Result(fixture,"Infinity",3600,true),"Fund isolated Lantern Lane recovery fixture");
+        for(int i=0;i<10;i++)if(!fixture.Confirm(i))throw new InvalidOperationException("Recovery fixture");
+        Seed(500,store.State);
+        await PendingFinale(WishList.SecondStreet,500);
+    });
+}

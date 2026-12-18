@@ -1,0 +1,114 @@
+{
+  "utc": "2026-12-18T08:43:51.7550833Z",
+  "frame": 11993,
+  "width": 1080,
+  "height": 2400,
+  "panel": "GiftProgressPanel",
+  "sha256": "be575e296e9081e1e5ad0f5e08a26f09e245902c3e83127d2adfbf0e204a29cb",
+  "geometry": {
+    "panel": "GiftProgressPanel",
+    "active": [
+      "GiftProgressPanel"
+    ],
+    "screenRect": "(x:0.00, y:0.00, width:1080.00, height:2400.00)",
+    "content": "(x:0.00, y:0.00, width:1080.00, height:2265.00)",
+    "buttons": [
+      {
+        "name": "SendSanta",
+        "interactable": true,
+        "bounds": "(x:80.10, y:253.65, width:433.80, height:228.83)"
+      },
+      {
+        "name": "BuyAndSend",
+        "interactable": false,
+        "bounds": "(x:566.10, y:253.65, width:433.80, height:228.83)"
+      },
+      {
+        "name": "Later",
+        "interactable": true,
+        "bounds": "(x:274.50, y:61.13, width:531.00, height:172.20)"
+      },
+      {
+        "name": "FirstNeighborhood",
+        "interactable": true,
+        "bounds": "(x:80.10, y:1657.95, width:433.80, height:172.20)"
+      },
+      {
+        "name": "SecondNeighborhood",
+        "interactable": true,
+        "bounds": "(x:566.10, y:1657.95, width:433.80, height:172.20)"
+      }
+    ],
+    "texts": [
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "rect": "(598.80, 99.70)",
+        "rendered": "(325.81, 40.01)",
+        "bounds": "(x:90.90, y:1465.43, width:898.20, height:149.55)"
+      },
+      {
+        "name": "StreetStatus",
+        "text": "7 / 10 HOMES LIT    |    2 GIFTS READY",
+        "fontSize": 30.0,
+        "rect": "(584.40, 129.90)",
+        "rendered": "(481.90, 34.29)",
+        "bounds": "(x:101.70, y:1227.60, width:876.60, height:194.85)"
+      },
+      {
+        "name": "StreetSavings",
+        "text": "BICYCLE   500 coins\nGift savings   0 coins",
+        "fontSize": 28.0,
+        "rect": "(570.00, 137.45)",
+        "rendered": "(272.20, 76.38)",
+        "bounds": "(x:112.50, y:989.78, width:855.00, height:206.18)"
+      },
+      {
+        "name": "StreetRule",
+        "text": "Balance   0     Needed   500\nUse 0 saved coins first.\nSend ready gifts at no charge.",
+        "fontSize": 24.0,
+        "rect": "(570.00, 228.05)",
+        "rendered": "(340.22, 98.21)",
+        "bounds": "(x:112.50, y:491.47, width:855.00, height:342.08)"
+      },
+      {
+        "name": "SendCaption",
+        "text": "SEND SANTA\nNO CHARGE",
+        "fontSize": 32.0,
+        "rect": "(260.06, 116.04)",
+        "rendered": "(174.14, 73.15)",
+        "bounds": "(x:101.95, y:281.03, width:390.10, height:174.06)"
+      },
+      {
+        "name": "BuyCaption",
+        "text": "NEED 500\nMORE COINS",
+        "fontSize": 32.0,
+        "rect": "(260.06, 116.04)",
+        "rendered": "(183.65, 73.15)",
+        "bounds": "(x:587.95, y:281.03, width:390.10, height:174.06)"
+      }
+    ]
+  },
+  "state": {
+    "utc": "2026-12-18T08:43:51.7818954Z",
+    "frame": 11993,
+    "width": 1080,
+    "height": 2400,
+    "panel": "GiftProgressPanel",
+    "bank": 0,
+    "lives": 50,
+    "street": "gift-street",
+    "purchased": 9,
+    "delivered": 7,
+    "ready": 2,
+    "saved": 0,
+    "quarter": 0,
+    "held": 0,
+    "completed": 0,
+    "stage": null,
+    "house": 0,
+    "time": 0.0,
+    "parade": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "utc": "2026-12-18T08:42:39.0668056Z",
+  "frame": 8143,
+  "width": 720,
+  "height": 1280,
+  "panel": "GiftProgressPanel",
+  "sha256": "02dcbdc0950d06745a091afa03e0d9d01a7828aa67a84cc5267a15bce4897b0b",
+  "geometry": {
+    "panel": "GiftProgressPanel",
+    "active": [
+      "GiftProgressPanel"
+    ],
+    "screenRect": "(x:0.00, y:0.00, width:720.00, height:1280.00)",
+    "content": "(x:0.00, y:0.00, width:720.00, height:1190.00)",
+    "buttons": [
+      {
+        "name": "BuyAndSend",
+        "interactable": true,
+        "bounds": "(x:96.60, y:133.90, width:526.80, height:118.95)"
+      },
+      {
+        "name": "Later",
+        "interactable": true,
+        "bounds": "(x:183.00, y:32.75, width:354.00, height:89.20)"
+      },
+      {
+        "name": "FirstNeighborhood",
+        "interactable": true,
+        "bounds": "(x:53.40, y:871.70, width:289.20, height:89.20)"
+      },
+      {
+        "name": "SecondNeighborhood",
+        "interactable": true,
+        "bounds": "(x:377.40, y:871.70, width:289.20, height:89.20)"
+      }
+    ],
+    "texts": [
+      {
+        "name": "StreetTitle",
+        "text": "SANTA'S GIFT STREET",
+        "fontSize": 35.0,
+        "rect": "(598.80, 77.30)",
+        "rendered": "(325.81, 40.01)",
+        "bounds": "(x:60.60, y:770.55, width:598.80, height:77.30)"
+      },
+      {
+        "name": "StreetStatus",
+        "text": "0 / 10 HOMES LIT    |    0 GIFTS READY",
+        "fontSize": 30.0,
+        "rect": "(584.40, 101.10)",
+        "rendered": "(489.49, 34.29)",
+        "bounds": "(x:67.80, y:645.60, width:584.40, height:101.10)"
+      },
+      {
+        "name": "StreetSavings",
+        "text": "FREE CHOCOLATES\nYour first gift is on us.",
+        "fontSize": 28.0,
+        "rect": "(570.00, 107.05)",
+        "rendered": "(291.24, 76.38)",
+        "bounds": "(x:75.00, y:520.65, width:570.00, height:107.05)"
+      },
+      {
+        "name": "StreetRule",
+        "text": "No coins needed.\nSanta delivers when you confirm.",
+        "fontSize": 24.0,
+        "rect": "(570.00, 178.45)",
+        "rendered": "(378.34, 65.47)",
+        "bounds": "(x:75.00, y:258.85, width:570.00, height:178.45)"
+      },
+      {
+        "name": "BuyCaption",
+        "text": "SEND FREE GIFT",
+        "fontSize": 32.0,
+        "rect": "(478.66, 89.16)",
+        "rendered": "(215.54, 36.58)",
+        "bounds": "(x:120.67, y:148.80, width:478.66, height:89.16)"
+      }
+    ]
+  },
+  "state": {
+    "utc": "2026-12-18T08:42:39.0808185Z",
+    "frame": 8143,
+    "width": 720,
+    "height": 1280,
+    "panel": "GiftProgressPanel",
+    "bank": 0,
+    "lives": 0,
+    "street": "gift-street",
+    "purchased": 0,
+    "delivered": 0,
+    "ready": 0,
+    "saved": 0,
+    "quarter": 0,
+    "held": 0,
+    "completed": 0,
+    "stage": null,
+    "house": 0,
+    "time": 0.0,
+    "parade": false
+  }
+}

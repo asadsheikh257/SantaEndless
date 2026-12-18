@@ -1,0 +1,1079 @@
+[
+  {
+    "what": "Live Input System event module",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:38.5185038Z",
+      "frame": 192,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Idle Home with valid Gift Street",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:38.5957048Z",
+      "frame": 195,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Both completed streets survived reload",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.3468184Z",
+      "frame": 240,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Only Gift Street on Home",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.3508918Z",
+      "frame": 240,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Raycast and interactable giftStreet",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.3640526Z",
+      "frame": 240,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch giftStreet",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "source": "HomePanel",
+        "x": 90.0,
+        "y": 624.75,
+        "clicks": 1,
+        "repeat": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.485078Z",
+      "frame": 246,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Opening progress has no financial effect",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.5357796Z",
+      "frame": 249,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Expected contextual actions",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "sendVisible": true,
+        "sendEnabled": false,
+        "buyVisible": false,
+        "buyEnabled": false,
+        "send": "COMPLETE",
+        "purchase": "BUY & SEND",
+        "status": "NEIGHBORHOOD COMPLETE",
+        "savings": "Every wish purchased.",
+        "rule": "All 20 homes are lit.\nYou keep 100% of new coins until more homes arrive."
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.5403025Z",
+      "frame": 249,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Capture expected GiftProgressPanel",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.5888765Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Exactly one foreground panel",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.5952844Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Exactly one EventSystem",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.5994075Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Panel within safe area",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6130989Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Button fits SendSanta",
+    "detail": {
+      "pass": true,
+      "detail": "(x:96.60, y:133.90, width:526.80, height:118.95)"
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6186202Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Button fits Later",
+    "detail": {
+      "pass": true,
+      "detail": "(x:183.00, y:32.75, width:354.00, height:89.20)"
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6241765Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Unobstructed Later",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6322118Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate Later and SendSanta",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6412257Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Button fits FirstNeighborhood",
+    "detail": {
+      "pass": true,
+      "detail": "(x:53.40, y:871.70, width:289.20, height:89.20)"
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6482351Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Unobstructed FirstNeighborhood",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6567373Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate FirstNeighborhood and SendSanta",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6654451Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate FirstNeighborhood and Later",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6740036Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Button fits SecondNeighborhood",
+    "detail": {
+      "pass": true,
+      "detail": "(x:377.40, y:871.70, width:289.20, height:89.20)"
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6825234Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Unobstructed SecondNeighborhood",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.6916516Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate SecondNeighborhood and SendSanta",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7010769Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate SecondNeighborhood and Later",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7106298Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Separate SecondNeighborhood and FirstNeighborhood",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7186388Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Text fits StreetTitle",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "text": "LANTERN LANE",
+        "fontSize": 35.0,
+        "rect": "(598.80, 77.30)",
+        "rendered": "(223.65, 40.01)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7303452Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Text fits StreetStatus",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "text": "NEIGHBORHOOD COMPLETE",
+        "fontSize": 30.0,
+        "rect": "(584.40, 101.10)",
+        "rendered": "(366.36, 34.29)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7359048Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Text fits StreetSavings",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "text": "Every wish purchased.",
+        "fontSize": 28.0,
+        "rect": "(570.00, 107.05)",
+        "rendered": "(295.75, 38.19)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7456646Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Text fits StreetRule",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "text": "All 20 homes are lit.\nYou keep 100% of new coins until more homes arrive.",
+        "fontSize": 24.0,
+        "rect": "(570.00, 178.45)",
+        "rendered": "(536.96, 98.21)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.754674Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Text fits SendCaption",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "text": "COMPLETE",
+        "fontSize": 32.0,
+        "rect": "(478.66, 89.16)",
+        "rendered": "(149.02, 36.58)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7641191Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Native capture size Progress-CompleteAfterReload",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.7828887Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Native capture Screens/Progress-CompleteAfterReload.png",
+    "detail": null,
+    "state": {
+      "utc": "2026-12-18T08:48:39.909983Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Raycast and interactable laterGifts",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:39.9134865Z",
+      "frame": 252,
+      "width": 720,
+      "height": 1280,
+      "panel": "GiftProgressPanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch laterGifts",
+    "detail": {
+      "pass": true,
+      "detail": {
+        "source": "GiftProgressPanel",
+        "x": 360.0,
+        "y": 77.3499756,
+        "clicks": 1,
+        "repeat": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:40.0088104Z",
+      "frame": 258,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Idle Home with valid Gift Street",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:40.0616116Z",
+      "frame": 261,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Later leaves saves and balance alone",
+    "detail": {
+      "pass": true,
+      "detail": null
+    },
+    "state": {
+      "utc": "2026-12-18T08:48:40.0671197Z",
+      "frame": 261,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Finished",
+    "detail": null,
+    "state": {
+      "utc": "2026-12-18T08:48:40.0754275Z",
+      "frame": 261,
+      "width": 720,
+      "height": 1280,
+      "panel": "HomePanel",
+      "bank": 3738,
+      "lives": 50,
+      "street": "lantern-lane",
+      "purchased": 10,
+      "delivered": 10,
+      "ready": 0,
+      "saved": 0,
+      "quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "stage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  }
+]
