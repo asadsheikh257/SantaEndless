@@ -1,0 +1,27 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.Animations;
+using AnimatorController=UnityEditor.Animations.AnimatorController;
+using BlendTree=UnityEditor.Animations.BlendTree;
+using SantaEndless.Gifts;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Newtonsoft.Json;
+public static class FUMeshCache {
+ const string Folder="Temp/Hands/MeshCache/";
+ static string PathFor(Mesh m){AssetDatabase.TryGetGUIDAndLocalFileIdentifier(m,out string g,out long id);return Folder+g+"_"+id+".bin";}
+ public sealed class Data {public Vector3[] vertices;public int[] triangles;public BoneWeight[] weights;}
+ static readonly Dictionary<Mesh,Data> cache=new Dictionary<Mesh,Data>();
+ static void Write(Mesh m){
+  var v=m.vertices;var t=m.triangles;var weights=m.boneWeights;
+  using(var w=new BinaryWriter(File.Create(PathFor(m)))){w.Write(v.Length);foreach(var p in v){w.Write(p.x);w.Write(p.y);w.Write(p.z);}w.Write(t.Length);foreach(int i in t)w.Write(i);w.Write(weights.Length);foreach(var b in weights){w.Write(b.boneIndex0);w.Write(b.weight0);w.Write(b.boneIndex1);w.Write(b.weight1);w.Write(b.boneIndex2);w.Write(b.weight2);w.Write(b.boneIndex3);w.Write(b.weight3);}}
+ }
+ public static Data Get(Mesh m){
+  if(cache.TryGetValue(m,out var d))return d;
+  using(var r=new BinaryReader(File.OpenRead(PathFor(m)))){
+   d=new Data{vertices=new Vector3[r.ReadInt32()]};for(int i=0;i<d.vertices.Length;i++)d.vertices[i]=new Vector3(r.ReadSingle(),r.ReadSingle(),r.ReadSingle());d.triangles=new int[r.ReadInt32()];for(int i=0;i<d.triangles.Length;i++)d.triangles[i]=r.ReadInt32();d.weights=new BoneWeight[r.ReadInt32()];for(int i=0;i<d.weights.Length;i++)d.weights[i]=new BoneWeight{boneIndex0=r.ReadInt32(),weight0=r.ReadSingle(),boneIndex1=r.ReadInt32(),weight1=r.ReadSingle(),boneIndex2=r.ReadInt32(),weight2=r.ReadSingle(),boneIndex3=r.ReadInt32(),weight3=r.ReadSingle()};}
+  if(d.vertices.Length!=m.vertexCount)throw new Exception("Source topology changed "+m.name);cache[m]=d;return d;
+ }
+}

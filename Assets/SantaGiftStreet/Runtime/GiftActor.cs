@@ -33,12 +33,18 @@ namespace SantaEndless.Gifts
         Quaternion pendingLeftGoal, pendingRightGoal;
         Animator anim;
         Transform left, right;
+        GiftReach leftReach, rightReach;
+        bool delivering;
+        internal float LastKnock { get; private set; }
+        Vector3 focus;
+        float attention;
         float leftWeight, rightWeight;
         Vector3 offset;
         public Animator Rig => anim ? anim : (anim = GetComponent<Animator>());
 
         public void Initialize()
         {
+            delivering = false;
             goalFramesReady = false;
             leftArm = Rig.GetBoneTransform(HumanBodyBones.LeftUpperArm);
             rightArm = Rig.GetBoneTransform(HumanBodyBones.RightUpperArm);
@@ -56,9 +62,24 @@ namespace SantaEndless.Gifts
         public void Pose(Transform l, float lw, Transform r, float rw, Vector3 rightOffset,
             bool fitLeft = false, bool fitRight = false, Vector3 supportShift = default, bool strike = false)
         {
+            delivering = false;
             rightStrike = strike;
             palmLeft = fitLeft; palmRight = fitRight; leftOffset = supportShift;
             left = l; leftWeight = lw; right = r; rightWeight = rw; offset = rightOffset;
+        }
+
+        internal void Deliver(GiftParcel gift, Present kind, Transform strike, Vector3 retreat, float lastKnock, float time)
+        {
+            leftReach ??= new GiftReach(this, true);
+            rightReach ??= new GiftReach(this, false);
+            delivering = true;
+            LastKnock = lastKnock;
+            leftReach.Target(gift,kind,strike,retreat,time);
+            rightReach.Target(gift,kind,strike,retreat,time);
+            bool donor = rightStrikePad;
+            float look = donor ? 0 : GiftTiming.Ease(time,4.52f,5.65f)-GiftTiming.Ease(time,8.36f,9.24f);
+            focus = Vector3.Lerp(gaze ? gaze.position : gift.transform.position, gift.transform.position,look);
+            attention = gaze && faceTarget ? (donor ? .64f : .73f) : 0;
         }
 
         void OnAnimatorIK(int layer)
@@ -78,6 +99,14 @@ namespace SantaEndless.Gifts
                 pendingGoalFrames = true;
                 return;
             }
+            if (delivering)
+            {
+                leftReach.Guide(leftGoalFrame);
+                rightReach.Guide(rightGoalFrame);
+                Rig.SetLookAtWeight(attention,.14f,.78f,.45f,.55f);
+                if (attention > 0) Rig.SetLookAtPosition(focus);
+                return;
+            }
             Set(AvatarIKGoal.LeftHand, left, leftWeight, leftOffset);
             Set(AvatarIKGoal.RightHand, right, rightWeight, offset);
             Rig.SetLookAtWeight(faceTarget && gaze ? .64f : 0f, .15f, .75f, .5f, .55f);
@@ -85,7 +114,15 @@ namespace SantaEndless.Gifts
         }
         void LateUpdate()
         {
-            if (!pendingGoalFrames) return;
+            if (!pendingGoalFrames)
+            {
+                if (delivering)
+                {
+                    leftReach.Finish();
+                    rightReach.Finish();
+                }
+                return;
+            }
             leftGoalFrame = Quaternion.Inverse(leftBone.rotation) * pendingLeftGoal;
             rightGoalFrame = Quaternion.Inverse(rightBone.rotation) * pendingRightGoal;
             goalFramesReady = true;
@@ -98,6 +135,7 @@ namespace SantaEndless.Gifts
             Rig.Update(0f);
             LateUpdate();
             Rig.Update(0f);
+            LateUpdate();
         }
         void Set(AvatarIKGoal side, Transform target, float weight, Vector3 shift)
         {

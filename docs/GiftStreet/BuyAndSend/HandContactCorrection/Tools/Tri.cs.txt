@@ -1,0 +1,35 @@
+using UnityEngine;
+using System.IO;
+using SantaEndless.Gifts;
+using System;
+using Object=UnityEngine.Object;
+using Process=System.Diagnostics.Process;
+using ProcessStartInfo=System.Diagnostics.ProcessStartInfo;
+using static FU;
+sealed class Triptych : IDisposable{
+ const int W=512,H=384;
+ readonly Camera c;
+ readonly Texture2D screen;
+ readonly RenderTexture rt;
+ readonly Process proc;
+ int frames,previous;
+ readonly byte[] raw=new byte[W*H*9];
+ public Triptych(string name,int fps){
+ c=new GameObject("QA: three simultaneous hand cameras").AddComponent<Camera>();
+ c.enabled=false;c.fieldOfView=61;c.nearClipPlane=.009f;c.farClipPlane=35;
+ screen=new Texture2D(W*3,H,TextureFormat.RGB24,false);rt=RenderTexture.GetTemporary(W,H,24);c.targetTexture=rt;
+ var ff=File.ReadAllText("Temp/Hands/Encoder.txt").Trim();var p=D+"Videos/"+name+"-hands.mp4";
+ proc=Process.Start(new ProcessStartInfo(ff,"-v error -y -f rawvideo -pixel_format rgb24 -video_size "+(W*3)+"x"+H+" -framerate "+fps+" -i pipe:0 -an -vf vflip,scale=out_color_matrix=bt709,format=yuv420p -c:v libx264 -threads 3 -preset veryfast -crf 17 -maxrate 3900k -bufsize 5400k -colorspace bt709 -color_trc bt709 -color_primaries bt709 -movflags +faststart "+p){UseShellExecute=false,CreateNoWindow=true,RedirectStandardInput=true});
+ }
+ public void Frame(GiftParcel g){
+ if(previous!=0&&Time.frameCount!=previous+1)throw new Exception("Interrupted hand views");previous=Time.frameCount;
+ var old=RenderTexture.active;var p=g.transform;var target=new Vector3(0,g.body.min.y,0);
+ void Draw(int column,Vector3 from,float lift){
+ c.transform.position=p.TransformPoint(target+from);c.transform.LookAt(p.TransformPoint(target+Vector3.up*lift));c.Render();RenderTexture.active=rt;screen.ReadPixels(new Rect(0,0,W,H),W*column,0,false);
+ }
+ try{Draw(0,new Vector3(.41f,.23f,-.43f),.085f);Draw(1,new Vector3(.512f,-.015f,.016f),.042f);Draw(2,new Vector3(-.19f,-.47f,.021f),0);}
+ finally{RenderTexture.active=old;}
+ screen.GetRawTextureData<byte>().CopyTo(raw);proc.StandardInput.BaseStream.Write(raw,0,raw.Length);frames++;
+ }
+ public void Dispose(){c.targetTexture=null;Object.Destroy(c.gameObject);Object.Destroy(screen);RenderTexture.ReleaseTemporary(rt);proc.StandardInput.Close();if(!proc.WaitForExit(30000)||proc.ExitCode!=0)throw new Exception("Encoder failed");proc.Dispose();}
+}

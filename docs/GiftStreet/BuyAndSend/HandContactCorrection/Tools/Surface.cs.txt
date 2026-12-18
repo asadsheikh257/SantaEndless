@@ -1,0 +1,81 @@
+using System;
+using System.Linq;
+using System.IO;
+using System.Collections.Generic;
+using UnityEngine;
+using SantaEndless.Gifts;
+using Object=UnityEngine.Object;
+using static FU;
+public static partial class QA{
+ // Private binary stream for the offline triangle checks. Never commit posed meshes.
+ sealed class Surfaces:IDisposable{
+ readonly BinaryWriter w;
+ readonly GiftStage st;
+ readonly GiftActor[] actors;
+ readonly GiftParcel gift;
+ readonly SkinnedMeshRenderer[] skins;
+ readonly Mesh[] baked={new Mesh(),new Mesh()};
+ readonly MeshFilter[] bags;
+ readonly Vector3[][] raw;
+ readonly Dictionary<int,Quaternion> previous=new Dictionary<int,Quaternion>();
+ readonly List<Vector3> verts=new List<Vector3>(16000);
+ readonly float[] floats=new float[90000];readonly byte[] bytes=new byte[360000];
+ void Write(Vector3 a){w.Write(a.x);w.Write(a.y);w.Write(a.z);}
+ void Pack(IList<Vector3> data,Matrix4x4 m){
+ int n=data.Count,i=0;
+ for(int k=0;k<n;k++){var v=m.MultiplyPoint3x4(data[k]);floats[i++]=v.x;floats[i++]=v.y;floats[i++]=v.z;}
+ Buffer.BlockCopy(floats,0,bytes,0,i*4);w.Write(bytes,0,i*4);
+ }
+ void Indices(int[] tri){w.Write(tri.Length);foreach(var i in tri)w.Write(i);}
+ void Body(GiftActor a,SkinnedMeshRenderer skin){
+ var data=FUMeshCache.Get(skin.sharedMesh);var bones=skin.bones;
+ w.Write(data.weights.Length);
+ var region=new int[bones.Length];var digit=new int[bones.Length];
+ for(int i=0;i<bones.Length;i++){
+ var bone=bones[i];region[i]=5;if(!bone)continue;
+ if(bone==B(a,HumanBodyBones.Spine)||bone==B(a,HumanBodyBones.Hips)||bone==B(a,HumanBodyBones.Chest)||bone==B(a,HumanBodyBones.UpperChest))region[i]=4;
+ for(int k=0;k<2;k++){
+ if(bone.IsChildOf(B(a,k==0?HumanBodyBones.LeftLowerArm:HumanBodyBones.RightLowerArm)))region[i]=2+k;
+ if(bone.IsChildOf(B(a,k==0?HumanBodyBones.LeftHand:HumanBodyBones.RightHand))){
+ region[i]=k;for(int j=0;j<5;j++){var p=B(a,(HumanBodyBones)((int)HumanBodyBones.LeftThumbProximal+15*k+j*3));if(p&&bone.IsChildOf(p))digit[i]=1+j;}
+ }
+ }}
+ foreach(var b in data.weights){int i=b.boneIndex0;float weight=b.weight0;if(b.weight1>weight){weight=b.weight1;i=b.boneIndex1;}if(b.weight2>weight){weight=b.weight2;i=b.boneIndex2;}if(b.weight3>weight)i=b.boneIndex3;w.Write((byte)region[i]);w.Write((byte)digit[i]);}
+ Indices(data.triangles);
+ }
+ public Surfaces(GiftStage s,string location,int fps,int speed){
+ st=s;actors=new[]{s.santa,s.residents[s.doors[s.CurrentHouse].resident]};gift=Parcel(s);skins=actors.Select(Skin).ToArray();
+ Directory.CreateDirectory(Path.GetDirectoryName(location));w=new BinaryWriter(File.Create(location));w.Write(s.streetId);w.Write(s.CurrentHouse+1);w.Write(gift.name);w.Write(s.doors[s.CurrentHouse].resident+1);w.Write(fps);w.Write(speed);
+ for(int j=0;j<2;j++)Body(actors[j],skins[j]);
+ var parts=gift.GetComponentsInChildren<MeshFilter>().Where(x=>x.GetComponent<MeshRenderer>().enabled).ToArray();
+ w.Write(parts.Length);
+ foreach(var part in parts){
+ var data=FUMeshCache.Get(part.sharedMesh);w.Write(data.vertices.Length);Pack(data.vertices,gift.transform.worldToLocalMatrix*part.transform.localToWorldMatrix);Indices(data.triangles);
+ }
+ bags=s.sack.GetComponentsInChildren<MeshFilter>().Where(x=>x.GetComponent<MeshRenderer>().enabled).ToArray();
+ raw=bags.Select(m=>FUMeshCache.Get(m.sharedMesh).vertices).ToArray();w.Write(bags.Length);
+ foreach(var bag in bags){var b=FUMeshCache.Get(bag.sharedMesh);w.Write(b.vertices.Length);Indices(b.triangles);}
+ }
+ public void Frame(){
+ w.Write(Time.frameCount);w.Write(st.Elapsed);w.Write(st.santa.Rig.speed);w.Write(st.doors[st.CurrentHouse].festive.activeSelf);
+ var m=gift.transform.worldToLocalMatrix;
+ for(int i=0;i<2;i++){
+ var actor=actors[i];var sk=skins[i];sk.BakeMesh(baked[i],true);baked[i].GetVertices(verts);Pack(verts,m*sk.transform.localToWorldMatrix);
+ for(int j=0;j<2;j++){
+ bool l=j==0;var u=B(actor,l?HumanBodyBones.LeftUpperArm:HumanBodyBones.RightUpperArm);
+ var e=B(actor,l?HumanBodyBones.LeftLowerArm:HumanBodyBones.RightLowerArm);var z=B(actor,l?HumanBodyBones.LeftMiddleProximal:HumanBodyBones.RightMiddleProximal);
+ var p=l?actor.leftPad:actor.rightPad;var b=p.parent;
+ var a=e.position-u.position;var f=b.position-e.position;
+ w.Write(Vector3.Angle(Vector3.down,a));w.Write(Vector3.Angle(a,f));w.Write(Vector3.Angle(f,z.position-b.position));w.Write(Vector3.Distance(b.position,u.position)/(a.magnitude+f.magnitude));
+ int k=i*2+j;w.Write(previous.TryGetValue(k,out var rot)?Quaternion.Angle(rot,b.localRotation):0f);previous[k]=b.localRotation;
+ Write(m.MultiplyPoint3x4(b.position));Write(m.MultiplyPoint3x4(p.position));
+ var mark=i==0?(l?gift.santaLeft:gift.santaRight):(l?gift.residentLeft:gift.residentRight);
+ w.Write(Vector3.Distance(p.position,mark.position));w.Write(Vector3.Dot(p.up,gift.transform.up));
+ w.Write(i==0&&!l?Vector3.Distance(actor.rightStrikePad.position,st.doors[st.CurrentHouse].knockWrist.position):-1f);
+ }
+ }
+ for(int i=0;i<bags.Length;i++)Pack(raw[i],m*bags[i].transform.localToWorldMatrix);
+ }
+ public void Dispose(){w.Dispose();foreach(var b in baked)Object.DestroyImmediate(b);}
+ }
+}

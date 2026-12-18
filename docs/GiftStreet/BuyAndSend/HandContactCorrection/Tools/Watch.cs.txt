@@ -1,0 +1,81 @@
+using UnityEngine;
+using SantaEndless.Gifts;
+using System;
+using System.Threading.Tasks;
+using System.Collections.Generic;
+using System.Linq;
+using System.IO;
+using static FU;
+public static partial class QA{
+ static async Task Tour(int street,int speed,int first=1,int last=10,string title=null,int fps=30,bool switchRate=false,bool comparison=false,bool dirs=false){
+  await Home();await Resolution(720,1280);
+  string prefix=(comparison?"Pair"+first:"")+(street==0?"G":"L")+speed+"-"+fps+"-";
+  string path=D+"Videos/";Directory.CreateDirectory(path);Directory.CreateDirectory(D+"Checks/");
+  int frames=0,previous=0,next=first,confirms=0,visits=0;bool parade=false,switched=false;int epoch=0,held=0,current=0;float prevT=-999;
+  Surfaces rec=null;Triptych tri=null;FUMovie movie=null;StreamWriter trace=null;Vector2 xy=default;
+  if(Time.captureFramerate!=0)throw new Exception("Clock busy");
+  try{
+   if(title!=null){movie=new FUMovie(title,fps);trace=new StreamWriter(path+title+".csv");trace.WriteLine("frame,unityFrame,seconds,house,visit_time,speed,lit,views,rawSha256");}
+   else Time.captureFramerate=fps;
+   await StartVisit(first,last,street);
+   var stage=S;var h=H;var amount=Bank;int rate=1;
+   Is(stage.fittedPalms&&stage.CurrentHouse==first-1&&stage.streetId==WishList.Street(street).Id&&P.Purchased==last,"Manual departure",new{amount,first,last,street,speed,fps});
+   if(speed==2){await Tap(h.speed,"2X");Is(stage.santa.Rig.speed==2,"Double speed before knock");rate=2;}
+   using(var snap=new StreamWriter(D+"Checks/"+prefix+(fps==60?first+"-":"")+"visit.csv")){
+    snap.WriteLine("frame,house,time,speed,lit,delivered,confirmed,event");
+    while(h.Showing&&stage){
+     await Awaitable.EndOfFrameAsync();
+     if(!stage||!h.Showing||stage.Complete)break;
+     int f=Time.frameCount;if(f==previous)continue;if(previous>0&&f!=previous+1)throw new Exception("Frame gap "+f+"/"+previous);
+     previous=f;frames++;
+     int n=stage.CurrentHouse+1;float t=stage.Elapsed;bool lit=!stage.Parade&&stage.doors[n-1].festive.activeSelf;
+     string ev="";
+     if(dirs&&n>=first&&n<=last&&t>=4.25f&&tri==null&&t<9.06f)tri=new Triptych(title+"-"+n,fps);
+     if(tri!=null&&t>=9.06f){tri.Dispose();tri=null;}
+     if(movie!=null){
+      if(!movie.Capture())throw new Exception("duplicate");
+      trace.WriteLine(FormattableString.Invariant($"{movie.Frames-1},{f},{(movie.Frames-1)/(double)fps:F6},{n},{t:F6},{stage.santa.Rig.speed},{(lit?1:0)},{(tri!=null?1:0)},{movie.RawHash}"));
+     }
+     if(stage.Parade){
+      if(!parade){rec?.Dispose();rec=null;Is(P.Delivered==10&&stage.treeLighting.activeSelf,"Finale after ten confirmations");parade=true;ev="parade";}
+     }else{
+      if(current!=n){
+       rec?.Dispose();rec=null;
+       Is(n==first+visits&&P.Delivered==n-1&&t<0,"Approach "+n,new{door=stage.doors[n-1].family,receiver=stage.doors[n-1].resident+1,gift=Parcel(stage).name});
+       current=n;visits++;epoch=0;prevT=-999;
+       if(!comparison)rec=new Surfaces(stage,T+"Review/"+prefix+n+".bin",fps,speed);ev="approach";
+      }
+      rec?.Frame();
+      if(tri!=null)tri.Frame(Parcel(stage));
+      if(comparison&&epoch<epochs.Length&&t>=epochs[epoch]){
+       var label=D+"BEFORE_AFTER/after-"+n+"-"+Mathf.RoundToInt(epochs[epoch]*1000);
+       RecordPics(stage,Parcel(stage),label);
+       ev="comparison_"+epochs[epoch];epoch++;
+      }
+      if(!comparison&&(n==10||n==7||n==4||n==3)&&((t>=6.39&&prevT<6.39)||(t>=6.854&&prevT<6.854)||(t>=8.42&&prevT<8.42))){
+       var tex=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes(D+"Checks/"+prefix+n+"-"+f+".jpg",tex.EncodeToJPG(94));UnityEngine.Object.Destroy(tex);
+      }
+      if(prevT<GiftTiming.Light&&t>=GiftTiming.Light){Is(lit&&P.Delivered==n&&n==next&&Bank==amount,"One confirmation "+n);next++;confirms++;ev="confirmed";}
+      if(lit!=(t>=GiftTiming.Light)||P.Delivered!=(lit?n:n-1))throw new Exception("Confirmation state "+n+" "+t);
+      if(switchRate&&!switched){
+       if(t>=6.21f&&held==0){xy=Center(h.speed);if(Hit(xy)!=h.speed)throw new Exception("speed");Down(xy);held=1;ev="down";}
+       else if(held>0&&++held==4){Up(xy);ev="up";}
+       if(stage.santa.Rig.speed==2){Is(t>6.12f&&t<6.62f,"Switched in shared hold",new{t});switched=true;rate=2;ev="switched";}
+      }
+      prevT=t;
+     }
+     snap.WriteLine(FormattableString.Invariant($"{f},{n},{t:F6},{stage.santa.Rig.speed},{(lit?1:0)},{P.Delivered},{confirms},{ev}"));
+     if(frames>fps*260)throw new Exception("stalled");
+    }
+    await Home();
+    Is(Bank==amount&&visits==last-first+1&&confirms==visits&&(!switchRate||switched)&&(last!=10||parade&&Book.ReadStreet(WishList.Street(street).Id).FinaleSeen),"Visit returned with expected confirmations and no charge",new{frames,visits,confirms,rate,switched,parade,amount});
+    if(movie!=null){movie.Save(new{first,last,street,switched,parade,confirms});Is(movie.Frames==frames&&movie.Dropped==0,"Continuous "+title);}
+   }
+  }finally{rec?.Dispose();trace?.Dispose();try{tri?.Dispose();}finally{movie?.Dispose();Time.captureFramerate=0;}}
+ }
+ public static Task<string> First()=>Test("First",()=>Tour(0,1,1,10,"GiftStreet30"));
+ public static Task<string> Second()=>Test("Second",()=>Tour(1,2,1,10,"LanternLane30"));
+ public static Task<string> Other()=>Test("Other",async()=>{await Tour(0,2);await Tour(1,1);});
+ public static Task<string> Focus()=>Test("Focus",async()=>{await Tour(0,1,3,4,"Chens-Riveras60",60,false,false,true);await Tour(0,1,7,7,"House7-switch60",60,true,false,true);});
+ public static Task<string> Pairs()=>Test("Pairs",async()=>{foreach(int n in new[]{4,3,7}) await Tour(0,1,n,n,null,30,false,true);});
+}

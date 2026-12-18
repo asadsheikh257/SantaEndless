@@ -1,0 +1,47 @@
+{
+  "beforeStop": {
+    "sampledUtc": "2026-12-18T08:11:11.1344582Z",
+    "ageMs": 111,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 2,
+    "seeded": true
+  },
+  "cursor": 4050,
+  "errorQuerySince": 4019,
+  "errors": [
+    {
+      "seq": 4023,
+      "level": "error",
+      "message": "Assets\\SantaGiftStreet\\Runtime\\GiftStage.cs(315,45): error CS0229: Ambiguity between 'GiftTiming.Touch' and 'Touch'"
+    },
+    {
+      "seq": 4024,
+      "level": "error",
+      "message": "Assets\\SantaGiftStreet\\Runtime\\GiftStage.cs(317,38): error CS0229: Ambiguity between 'GiftTiming.Touch' and 'Touch'"
+    },
+    {
+      "seq": 4025,
+      "level": "error",
+      "message": "Assets\\SantaGiftStreet\\Runtime\\GiftReach.cs(73,92): error CS0229: Ambiguity between 'GiftTiming.Touch' and 'Touch'"
+    },
+    {
+      "seq": 4026,
+      "level": "error",
+      "message": "All compiler errors have to be fixed before you can enter playmode!"
+    }
+  ],
+  "afterStop": {
+    "sampledUtc": "2026-12-18T08:11:42.7298851Z",
+    "ageMs": 59,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 2,
+    "seeded": true
+  },
+  "dropped": false
+}

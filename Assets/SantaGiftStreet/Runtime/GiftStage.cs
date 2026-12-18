@@ -40,6 +40,7 @@ namespace SantaEndless.Gifts
         GameObject view;
         GiftActor guest;
         GiftParcel parcel;
+        Present present;
         GiftDoor door;
         GiftVisit visit;
         static readonly string[] Responses = { "Delight", "Nod", "Surprise", "Happy", "ThankYou" };
@@ -172,7 +173,8 @@ namespace SantaEndless.Gifts
                 return;
             }
             door = doors[CurrentHouse];
-            parcel = packages[(int)WishList.At(WishList.StreetIndex(streetId),CurrentHouse)];
+            present = WishList.At(WishList.StreetIndex(streetId),CurrentHouse);
+            parcel = packages[(int)present];
             guest = residents[door.resident];
             guest.transform.SetPositionAndRotation(door.behindDoor.position,door.behindDoor.rotation);
             guest.gameObject.SetActive(true);
@@ -274,6 +276,11 @@ namespace SantaEndless.Gifts
             door.Open(open);
             float enter = Ease(time,Step,Offer) - Ease(time,Inside,Shut);
             Blend(guest.transform,door.behindDoor,door.greet,enter);
+            if (fittedPalms)
+            {
+                Carry(sway);
+                return;
+            }
             if (time < Handoff) Blend(parcel.transform,santa.carry,door.exchange,Ease(time,Offer,GiftTiming.Touch));
             else Blend(parcel.transform,door.exchange,guest.carry,Ease(time,Release,GiftTiming.Light));
 
@@ -298,6 +305,31 @@ namespace SantaEndless.Gifts
             }
             else santa.Pose(parcel.santaLeft,give,parcel.santaRight,give*Ease(time,Open,Offer),Vector3.zero,fittedPalms,fittedPalms,under);
             guest.Pose(parcel.residentLeft,receive,parcel.residentRight,receive,Vector3.zero,fittedPalms,fittedPalms);
+        }
+        void Carry(float sway)
+        {
+            // Keep the underside at carrying height regardless of lid height.
+            float depth = parcel.body.extents.y - parcel.body.center.y;
+            var start = santa.carry.position;
+            start.y = santa.transform.position.y + 1.215f + depth + .008f*sway;
+            var shared = door.exchange.position;
+            shared.y = santa.transform.position.y + 1.218f + depth;
+            float forward = Ease(time,Offer,GiftTiming.Touch);
+            float take = Ease(time,Release,GiftTiming.Light);
+            float weight = Ease(time,GiftTiming.Touch,Release) - Ease(time,Release,Thanks);
+            float thanks = Ease(time,Thanks,Thanks+.48f) - Ease(time,Thanks+.48f,Wave);
+            var actor = guest.transform;
+            float size = actor.lossyScale.y;
+            actor.position += actor.rotation * new Vector3(.012f*thanks, 0, .012f*weight);
+            var held = actor.position + actor.rotation * new Vector3(0,1.208f*size + .018f*thanks,.365f*size);
+            held.y += depth;
+            var offer = Vector3.Lerp(start,shared,forward);
+            var direction = Quaternion.Slerp(santa.carry.rotation,door.exchange.rotation,forward);
+            parcel.transform.SetPositionAndRotation(Vector3.Lerp(offer,held,take),
+                Quaternion.Slerp(direction,guest.carry.rotation,take));
+            float hit = Mathf.Max(Hit(contacts.x),Mathf.Max(Hit(contacts.y),Hit(contacts.z)));
+            santa.Deliver(parcel,present,door.knockWrist,-door.transform.forward*(.112f*(1-hit)),contacts.z,time);
+            guest.Deliver(parcel,present,null,Vector3.zero,0,time);
         }
         static void Blend(Transform target, Transform from, Transform to, float t)
         {

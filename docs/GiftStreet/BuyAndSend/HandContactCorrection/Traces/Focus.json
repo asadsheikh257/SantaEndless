@@ -1,0 +1,637 @@
+[
+  {
+    "what": "Initial",
+    "data": {
+      "module": "InputSystemUIInputModule",
+      "isFocused": true,
+      "enabled": true
+    },
+    "state": {
+      "frame": 6054,
+      "utc": "2026-12-18T08:02:53.2710504Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 7,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Isolated fixture",
+    "data": null,
+    "state": {
+      "frame": 6064,
+      "utc": "2026-12-18T08:02:53.5061201Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 2,
+      "Ready": 2,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch giftStreet",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 6074,
+        "x": 90.0,
+        "y": 624.75,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 6079,
+      "utc": "2026-12-18T08:02:53.751683Z",
+      "size": "720x1280",
+      "panel": "GiftProgressPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 2,
+      "Ready": 2,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch sendGifts",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "GiftProgressPanel",
+        "frame": 6084,
+        "x": 360.000031,
+        "y": 193.375,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 6089,
+      "utc": "2026-12-18T08:02:53.9405418Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 2,
+      "Ready": 2,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Manual departure",
+    "data": {
+      "ok": true,
+      "detail": {
+        "amount": 500,
+        "first": 3,
+        "last": 4,
+        "street": 0,
+        "speed": 1,
+        "fps": 60
+      }
+    },
+    "state": {
+      "frame": 6091,
+      "utc": "2026-12-18T08:02:54.0019386Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 2,
+      "Ready": 2,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 3,
+      "time": -6.16604042,
+      "parade": false
+    }
+  },
+  {
+    "what": "Approach 3",
+    "data": {
+      "ok": true,
+      "detail": {
+        "door": "THE CHENS",
+        "receiver": 3,
+        "gift": "ToyCar"
+      }
+    },
+    "state": {
+      "frame": 6091,
+      "utc": "2026-12-18T08:02:54.1094461Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 2,
+      "Ready": 2,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 3,
+      "time": -6.16604042,
+      "parade": false
+    }
+  },
+  {
+    "what": "One confirmation 3",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 6940,
+      "utc": "2026-12-18T08:03:11.5136558Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 3,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 3,
+      "time": 7.98403549,
+      "parade": false
+    }
+  },
+  {
+    "what": "Approach 4",
+    "data": {
+      "ok": true,
+      "detail": {
+        "door": "THE RIVERAS",
+        "receiver": 4,
+        "gift": "Football"
+      }
+    },
+    "state": {
+      "frame": 7270,
+      "utc": "2026-12-18T08:03:18.0046019Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 3,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 4,
+      "time": -5.79202938,
+      "parade": false
+    }
+  },
+  {
+    "what": "One confirmation 4",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 8097,
+      "utc": "2026-12-18T08:03:35.3772701Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 4,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 4,
+      "time": 7.991375,
+      "parade": false
+    }
+  },
+  {
+    "what": "Visit returned with expected confirmations and no charge",
+    "data": {
+      "ok": true,
+      "detail": {
+        "frames": 2336,
+        "visits": 2,
+        "confirms": 2,
+        "rate": 1,
+        "switched": false,
+        "parade": false,
+        "amount": 500
+      }
+    },
+    "state": {
+      "frame": 8432,
+      "utc": "2026-12-18T08:03:42.2598489Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 4,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Continuous Chens-Riveras60",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 8432,
+      "utc": "2026-12-18T08:03:42.282845Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 4,
+      "Delivered": 4,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Isolated fixture",
+    "data": null,
+    "state": {
+      "frame": 8442,
+      "utc": "2026-12-18T08:03:42.6545822Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch giftStreet",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 8452,
+        "x": 90.0,
+        "y": 624.75,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 8457,
+      "utc": "2026-12-18T08:03:42.9010319Z",
+      "size": "720x1280",
+      "panel": "GiftProgressPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch sendGifts",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "GiftProgressPanel",
+        "frame": 8462,
+        "x": 360.000031,
+        "y": 193.375,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 8467,
+      "utc": "2026-12-18T08:03:43.0939527Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Manual departure",
+    "data": {
+      "ok": true,
+      "detail": {
+        "amount": 500,
+        "first": 7,
+        "last": 7,
+        "street": 0,
+        "speed": 1,
+        "fps": 60
+      }
+    },
+    "state": {
+      "frame": 8469,
+      "utc": "2026-12-18T08:03:43.1569454Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 7,
+      "time": -5.779243,
+      "parade": false
+    }
+  },
+  {
+    "what": "Approach 7",
+    "data": {
+      "ok": true,
+      "detail": {
+        "door": "THE AHMEDS",
+        "receiver": 7,
+        "gift": "Teddy"
+      }
+    },
+    "state": {
+      "frame": 8469,
+      "utc": "2026-12-18T08:03:43.2329459Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 7,
+      "time": -5.779243,
+      "parade": false
+    }
+  },
+  {
+    "what": "Switched in shared hold",
+    "data": {
+      "ok": true,
+      "detail": {
+        "t": 6.304138
+      }
+    },
+    "state": {
+      "frame": 9193,
+      "utc": "2026-12-18T08:03:57.6528189Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 6,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 7,
+      "time": 6.304138,
+      "parade": false
+    }
+  },
+  {
+    "what": "One confirmation 7",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 9244,
+      "utc": "2026-12-18T08:03:59.1008837Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 7,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 7,
+      "time": 8.004137,
+      "parade": false
+    }
+  },
+  {
+    "what": "Visit returned with expected confirmations and no charge",
+    "data": {
+      "ok": true,
+      "detail": {
+        "frames": 940,
+        "visits": 1,
+        "confirms": 1,
+        "rate": 2,
+        "switched": true,
+        "parade": false,
+        "amount": 500
+      }
+    },
+    "state": {
+      "frame": 9414,
+      "utc": "2026-12-18T08:04:02.7398749Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 7,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Continuous House7-switch60",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 9414,
+      "utc": "2026-12-18T08:04:02.7428689Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 7,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "frame": 9414,
+      "utc": "2026-12-18T08:04:02.947427Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 500,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 7,
+      "Delivered": 7,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  }
+]
