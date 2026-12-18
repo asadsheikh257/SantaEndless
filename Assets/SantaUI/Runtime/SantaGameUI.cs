@@ -26,7 +26,7 @@ namespace SantaEndless.UI
         public int DistanceLevel { get; private set; }
         bool levelReached;
         D3AnimationManager introAnimation;
-        bool turning, introCollider;
+        bool turning, introCollider, configuredAutoRun;
         public string RetryRoute => DistanceLevel > 0 ? "Distance" + DistanceLevel : Route;
         readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
         void SaveRunResult()
@@ -104,6 +104,10 @@ namespace SantaEndless.UI
             if(!load.asset) throw new InvalidOperationException("Missing route resource "+config.resource);
             World=Instantiate((GameObject)load.asset);
             gui=World.GetComponentInChildren<D3GUIManager>(true); gui.santaUI=this;
+            // Even the older automatically starting routes must wait for the
+            // shared visual intro before the engine can create a pursuer.
+            configuredAutoRun=gui.AutoRun;
+            gui.AutoRun=false;
             var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
             attributes.gateUntilUiReady=true;
             attributes.pause=true; attributes.isPlaying=false;
@@ -126,6 +130,9 @@ namespace SantaEndless.UI
             {
                 introCollider=D3Controller.instace.ColActivate;
                 D3Controller.instace.ColActivate=false;
+                // Allow native Humanoid evaluation before revealing the held pose.
+                yield return null;
+                introAnimation.HoldPreparedIntro();
             }
             Show("GameplayHUD"); Refresh(); Ready=true;
         }
@@ -138,6 +145,8 @@ namespace SantaEndless.UI
                 if(Route.StartsWith("Levels")) D3LevelSystemManager.Instance.CurrentLevel=int.Parse(Route.Substring(6))-1;
             }
             var a=D3GameAttribute.gameAttribute; a.pause=turning; a.isPlaying=!turning;
+            if(!turning && configuredAutoRun)
+                D3Controller.instace.BeginRunningAfterIntro();
             Show("GameplayHUD"); Refresh();
         }
         public override void Suspend()
@@ -162,6 +171,7 @@ namespace SantaEndless.UI
             // The router has restored its exact pre-overlap owner ledger. Do not
             // substitute the first pooled child or reconstruct global ownership here.
             D3GameAttribute.gameAttribute.pause=priorPause;
+            if(turning && D3Controller.instace) D3Controller.instace.ColActivate=false;
             foreach(var player in suspendedPlayers) if(player) player.tag="Player";
             foreach(var script in suspendedScripts) if(script) script.enabled=true;
             suspendedPlayers.Clear(); suspendedScripts.Clear();
@@ -318,11 +328,19 @@ namespace SantaEndless.UI
         }
         public IEnumerator FadeBack()
         {
+            bool initialLoad=!Ready;
             yield return new WaitForSeconds(gui.TimeFade);
             if(fade) fade.gameObject.SetActive(false);
-            if(D3Controller.instace) D3Controller.instace.ColActivate=true;
+            // The pool's initial fade can finish after the turn has been
+            // paused, or even after rollback. The start gate owns that collider
+            // and the first chaser/receipt; a revive fade owns recovery only.
+            if(initialLoad || turning || gui!=D3GUIManager.instance) yield break;
+            var player=D3Controller.instace;
+            if(!player || player.gameObject.scene!=gameObject.scene) yield break;
+            player.ColActivate=true;
             if(CurrentPanel=="GameplayHUD" && !SantaFlow.Busy) gui.resumeInSpecial();
-            if(D3EnemyController.instance) { D3EnemyController.instance.statusPlay=true; D3EnemyController.instance.ReStart(); }
+            if(D3EnemyController.instance && D3EnemyController.instance.gameObject.scene==gameObject.scene)
+            { D3EnemyController.instance.statusPlay=true; D3EnemyController.instance.ReStart(); }
         }
         public void FadeIn() { if(fade) fade.gameObject.SetActive(true); }
         public override void Command(string action,int argument=0)

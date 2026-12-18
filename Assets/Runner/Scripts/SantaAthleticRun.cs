@@ -59,7 +59,7 @@ namespace SantaEndlessRunner
             resumedFrame=Time.frameCount;
         }
 
-        internal void FitGroundContact(AnimatorStateInfo state)
+        internal void FitGroundContact(AnimatorStateInfo state,float weight=1f)
         {
             if (!leftFoot || !rightFoot || leftHeelSole == null || leftHeelSole.Length == 0) return;
             float phase=state.normalizedTime;
@@ -76,12 +76,12 @@ namespace SantaEndlessRunner
                 travel=Mathf.Lerp(travel,Mathf.Clamp(distance/step,1.5f,5.5f),.25f);
             runBlend=Mathf.MoveTowards(runBlend,1,Time.deltaTime/.10f);
             float reach=Mathf.Lerp(.235f,.26f,Mathf.InverseLerp(7f,18f,controller.speedMove));
-            FitLeg(phase-.33f,reach,leftHip,leftKnee,leftFoot,leftToe,leftFootRest,leftToeRest,leftLane,leftHeelSole,leftToeSole);
-            FitLeg(phase-.83f,reach,rightHip,rightKnee,rightFoot,rightToe,rightFootRest,rightToeRest,rightLane,rightHeelSole,rightToeSole);
+            FitLeg(phase-.33f,reach,leftHip,leftKnee,leftFoot,leftToe,leftFootRest,leftToeRest,leftLane,leftHeelSole,leftToeSole,weight);
+            FitLeg(phase-.83f,reach,rightHip,rightKnee,rightFoot,rightToe,rightFootRest,rightToeRest,rightLane,rightHeelSole,rightToeSole,weight);
         }
 
         void FitLeg(float phase,float reach,Transform hip,Transform knee,Transform foot,Transform toe,
-            Quaternion footRest,Quaternion toeRest,float lane,Vector3[] heelPoints,Vector3[] toePoints)
+            Quaternion footRest,Quaternion toeRest,float lane,Vector3[] heelPoints,Vector3[] toePoints,float weight)
         {
             float p=Mathf.Repeat(phase+.5f,1)-.5f;
             float half=reach/travel;
@@ -127,12 +127,13 @@ namespace SantaEndlessRunner
             hip.rotation=Segment(h,joint,transform.right);
             knee.rotation=Segment(knee.position,h+axis*length,transform.right);
             foot.rotation=qFoot; toe.rotation=qToe;
-            if(runBlend<1)
+            float blend=runBlend*weight;
+            if(blend<1)
             {
-                hip.localRotation=Quaternion.Slerp(h0,hip.localRotation,runBlend);
-                knee.localRotation=Quaternion.Slerp(k0,knee.localRotation,runBlend);
-                foot.localRotation=Quaternion.Slerp(f0,foot.localRotation,runBlend);
-                toe.localRotation=Quaternion.Slerp(t0,toe.localRotation,runBlend);
+                hip.localRotation=Quaternion.Slerp(h0,hip.localRotation,blend);
+                knee.localRotation=Quaternion.Slerp(k0,knee.localRotation,blend);
+                foot.localRotation=Quaternion.Slerp(f0,foot.localRotation,blend);
+                toe.localRotation=Quaternion.Slerp(t0,toe.localRotation,blend);
             }
         }
     }

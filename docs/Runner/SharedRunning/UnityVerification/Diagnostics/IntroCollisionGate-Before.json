@@ -1,0 +1,440 @@
+[
+  {
+    "what": "Start",
+    "data": {
+      "isolatedInputSettings": true,
+      "syntheticKeyboard": 168,
+      "syntheticTouch": 167
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:42.6162567Z",
+      "frame": 30053,
+      "panel": "HomePanel",
+      "completed": 500,
+      "chosen": 0,
+      "route": null,
+      "bank": 998200,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 187.43)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:42.905292Z",
+      "frame": 30065,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 998200,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:43.0548689Z",
+      "frame": 30070,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 998200,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "First visible frame is held intro, zero score/collision/receipt",
+    "data": {
+      "pass": true,
+      "data": {
+        "pose": {
+          "frame": 30166,
+          "time": 396.373444,
+          "health": 1.0,
+          "distance": 0.0,
+          "coin": 0.0,
+          "speed": 7.0,
+          "root": "(0.0000, 0.0000, 32.0000)",
+          "state": "SantaRunIntro",
+          "next": "",
+          "IsPowerMounting": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "IsHoverboard": false,
+          "timeSprint": 0.0,
+          "timeSpecial": 0.0,
+          "timeMagnet": 0.0,
+          "timeJump": 0.0,
+          "timeMultiply": 0.0,
+          "_ImmortalityTime": 0.0,
+          "rocket": false,
+          "special": false,
+          "magnet": false,
+          "magnetProp": false,
+          "sprintParam": false,
+          "magnetParam": 0.0,
+          "EnableControl": true,
+          "pause": true,
+          "isGrounded": false
+        },
+        "yaw": -99.4217
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:46.0407736Z",
+      "frame": 30166,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Actual paused intro freezes phase, score, collision and receipt",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:46.8661761Z",
+      "frame": 30194,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target settings",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(244.80, 139.83)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:46.8681964Z",
+      "frame": 30194,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback settings",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:46.9511446Z",
+      "frame": 30199,
+      "panel": "SettingsPanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target settingsDone",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 166.60)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:47.1007128Z",
+      "frame": 30202,
+      "panel": "SettingsPanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback settingsDone",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:47.1719337Z",
+      "frame": 30207,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Settings return retains intro phase",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:47.1748425Z",
+      "frame": 30207,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target retry",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 481.95)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:47.1833572Z",
+      "frame": 30207,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback retry",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:47.3019977Z",
+      "frame": 30212,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Failed destination registered owners then restored the exact paused intro",
+    "data": {
+      "pass": false,
+      "data": {
+        "injected": true,
+        "player": true,
+        "attributes": true,
+        "game": true,
+        "building": true,
+        "item": true,
+        "pattern": true,
+        "camera": true,
+        "events": true,
+        "enemy": true,
+        "auto": false,
+        "begun": false,
+        "ColActivate": true,
+        "distance": 0.0,
+        "log": "transition failed; source retained: Object reference not set to an instance of an object"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:31:49.0624637Z",
+      "frame": 30306,
+      "panel": "ExistingFeedback",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 998200,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 948979781,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Failed",
+    "data": "Failed destination registered owners then restored the exact paused intro at ExistingFeedback",
+    "state": {
+      "utc": "2026-12-18T12:31:50.2505459Z",
+      "frame": 30350,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 998200,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  }
+]

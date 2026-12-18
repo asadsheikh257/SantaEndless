@@ -1,0 +1,248 @@
+[
+  {
+    "what": "Start",
+    "data": {
+      "isolatedInputSettings": true,
+      "syntheticKeyboard": 126,
+      "syntheticTouch": 125
+    },
+    "state": {
+      "utc": "2026-12-18T11:51:55.2767638Z",
+      "frame": 7908,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 187.43)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T11:51:55.4249902Z",
+      "frame": 7914,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T11:51:55.5694151Z",
+      "frame": 7919,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "State query",
+    "data": {
+      "layer": "CharacterAnimationGame",
+      "state": 1432961145,
+      "name": "Idle",
+      "controller": "SantaAthletic",
+      "rootAnimator": "SantaAthletic",
+      "clips": [
+        "Shared_Run",
+        "Santa_EasyRun_7_Magnet",
+        "Santa_CruiseRun_12p5_Magnet",
+        "Santa_FastRun_18_Magnet",
+        "Santa_Running_Jump",
+        "MaxFree-JumpMagnetA",
+        "MaxFeel-Lose",
+        "Santa_Running_Slide",
+        "MaxFree-ScrollMagnet",
+        "MaxFree-Left",
+        "MaxFree-LeftMagnet",
+        "MaxFree-Right",
+        "MaxFree-RightMagnet",
+        "Santa_Running_Forward_Flip",
+        "MaxHoverBike-Run",
+        "MaxHoverBike-RunMagnet",
+        "MaxHoverBike-Left",
+        "MaxHoverBike-LeftMagnet",
+        "MaxHoverBike-Right",
+        "MaxHoverBike-RightMagnet",
+        "MaxJetpack-Jump",
+        "MaxHoverBoard-Run",
+        "MaxHoverBoard-RunMagnet",
+        "MaxHoverBoard-Left",
+        "MaxHoverBoard-LeftMagnet",
+        "MaxHoverBoard-Right",
+        "MaxHoverBoard-RightMagnet",
+        "MaxHoverBoard-JumpHighA",
+        "MaxHoverBoard-JumpHighMagnetA",
+        "MaxHoverBoard-Scroll",
+        "MaxHoverBoard-ScrollMagnet",
+        "Santa_Happy_Idle",
+        "MaxHoverBike-Run",
+        "MaxHoverBike-RunMagnet",
+        "MaxJetpack-Run",
+        "MaxJetpack-RunB",
+        "MaxJetpack-RunMagnetB",
+        "MaxJetpack-RightB",
+        "MaxJetpack-RightMagnetB",
+        "MaxJetpack-Jump",
+        "MaxJetpack-JumpMagnet",
+        "MaxJetpack-RunB",
+        "MaxJetpack-RunMagnetB",
+        "MaxJetpack-LeftB",
+        "MaxJetpack-LeftMagnetB",
+        "MaxFeel-Lose",
+        "MaxFeel-Win",
+        "MaxFree-Run",
+        "MaxFeel-Lose",
+        "Santa_Happy_Idle",
+        "Shared_TurnToRun",
+        "Shared_ForwardFlip"
+      ],
+      "fields": [
+        {
+          "Name": "introId",
+          "value": "2116766640"
+        },
+        {
+          "Name": "flipFullId",
+          "value": "-1044752610"
+        },
+        {
+          "Name": "turnClip",
+          "value": null
+        },
+        {
+          "Name": "flipClip",
+          "value": null
+        },
+        {
+          "Name": "sharedRunInstalled",
+          "value": "False"
+        },
+        {
+          "Name": "introElapsed",
+          "value": "0"
+        },
+        {
+          "Name": "introActive",
+          "value": "False"
+        }
+      ],
+      "hasStates": [
+        {
+          "n": "SantaRunIntro",
+          "hash": 948979781,
+          "has": true
+        },
+        {
+          "n": "Base Layer.SantaRunIntro",
+          "hash": -1705952633,
+          "has": true
+        },
+        {
+          "n": "CharacterAnimationGame.SantaRunIntro",
+          "hash": 2116766640,
+          "has": false
+        },
+        {
+          "n": "Rum",
+          "hash": -248335462,
+          "has": true
+        },
+        {
+          "n": "Base Layer.Rum",
+          "hash": 1470200291,
+          "has": true
+        },
+        {
+          "n": "CharacterAnimationGame.Rum",
+          "hash": 1541177958,
+          "has": false
+        },
+        {
+          "n": "SantaRunningFlip",
+          "hash": 86761380,
+          "has": true
+        },
+        {
+          "n": "Base Layer.SantaRunningFlip",
+          "hash": 1718252666,
+          "has": true
+        },
+        {
+          "n": "CharacterAnimationGame.SantaRunningFlip",
+          "hash": -1044752610,
+          "has": false
+        }
+      ]
+    },
+    "state": {
+      "utc": "2026-12-18T11:51:58.4327911Z",
+      "frame": 8014,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0000, 32.0000)",
+      "state": 2081823275,
+      "playing": true,
+      "auto": false
+    }
+  }
+]

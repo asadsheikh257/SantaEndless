@@ -1,0 +1,7 @@
+# Verification tools
+
+These are the C# script fragments and Python analysis used in the connected Unity Editor. They are documentation-side tools requiring the existing project and native Editor bridge. They are not automatically compiled into the game.
+
+The C# runner fragments declare partial `RunnerQA` classes; combine the shared dependencies using Combine.py into a temporary script, and invoke the requested entry through the connected Unity CLI. The native suites, entry names and actual outcomes are documented in the report and Traces directory. Use a protected, isolated test profile, a pre-existing backup and the proper capture settings. Several controlled checks select catalog items, force a preferred speed, stage an existing pooled pickup, shorten an equipment timer to its final 0.35 seconds, or isolate obstacles so actual state transitions can be inspected. Full-duration checks and normal camera footage are separate. Native diagnostic cameras are temporary.
+
+The native import/prefab/bind-pose tools read and compare actual Unity assets. The integrity verifier requires the privately retained baseline inventory and local source copy. The capture review utilities expect the real native captures, FFmpeg and Pillow. The baseline and final performance comparison reads the earlier Distance500 evidence and the current raw profile CSVs. Owner preference values, backup bytes, raw scratch media and private packs are excluded.

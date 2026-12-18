@@ -31,6 +31,7 @@ namespace SantaEndless.Editor
                 Apply(graph,run,intro,flip);
                 AssetDatabase.SaveAssetIfDirty(graph.controller);
             }
+            SantaSharedContactAuthoring.CalibratePlayers();
             Debug.Log("[Santa] Shared running clips installed on both existing player controllers. Verify all eight characters and native contacts before approval.");
         }
 
@@ -59,11 +60,20 @@ namespace SantaEndless.Editor
                 cfg.firstFrame=first+9;
                 cfg.lastFrame=first+27;
             }
+            if(clipName=="Shared_TurnToRun")
+            {
+                // In the supplied 52-frame take the body is already facing
+                // the road at frame 30. The remaining frames contain ordinary
+                // running steps, which must begin with real world movement.
+                if(cfg.lastFrame-cfg.firstFrame<29)
+                    throw new InvalidOperationException("Unexpected turn frame range: "+path);
+                cfg.lastFrame=cfg.firstFrame+29;
+            }
             cfg.loopTime=loop;
             cfg.loopPose=loop;
             cfg.lockRootRotation=true;
             cfg.lockRootPositionXZ=true;
-            cfg.lockRootHeight=true;
+            cfg.lockRootHeightY=true;
             cfg.keepOriginalOrientation=true;
             cfg.keepOriginalPositionXZ=true;
             cfg.keepOriginalPositionY=true;
@@ -89,7 +99,7 @@ namespace SantaEndless.Editor
         static Graph ValidateController(string path)
         {
             var c=AssetDatabase.LoadAssetAtPath<AnimatorController>(path);
-            if(!c || c.layers.Length==0 || c.layers[0].name!="Base Layer")
+            if(!c || c.layers.Length==0 || c.layers[0].stateMachine==null)
                 throw new InvalidOperationException("Unexpected player controller: "+path);
             var m=c.layers[0].stateMachine;
             var run=Find(m,"Rum");var jump=Find(m,"Jump");
@@ -115,7 +125,7 @@ namespace SantaEndless.Editor
             var children=g.runMagnet.children;
             var child=children[g.runChild];
             child.motion=run;
-            child.timeScale=1.10f;
+            child.timeScale=1.50f;
             children[g.runChild]=child;
             g.runMagnet.children=children;
             EditorUtility.SetDirty(g.runMagnet);
@@ -123,7 +133,7 @@ namespace SantaEndless.Editor
             var turn=Find(g.machine,"SantaRunIntro")??g.machine.AddState("SantaRunIntro");
             Undo.RecordObject(turn,"Set run intro");
             turn.motion=intro;
-            turn.speed=1.45f;
+            turn.speed=.93f;
             turn.speedParameterActive=false;
             turn.iKOnFeet=false;
             turn.writeDefaultValues=g.run.writeDefaultValues;

@@ -24,6 +24,7 @@ public class D3AnimationManager : MonoBehaviour {
     Transform santaVisual;
     Vector3 restPosition;
     SantaEndlessRunner.SantaAthleticRun athleticRun;
+    [SerializeField] public SantaEndlessRunner.SharedRunningContact sharedContact;
     static readonly int RunId = Animator.StringToHash("Rum");
     bool supportsGrounded, grounded, pausedAction, menuPaused;
     float menuAnimatorSpeed;
@@ -34,24 +35,31 @@ public class D3AnimationManager : MonoBehaviour {
         public Quaternion rotation;
     }
     FrozenBone[] menuBones;
-    static readonly int IntroId = Animator.StringToHash("Base Layer.SantaRunIntro");
-    static readonly int FlipFullId = Animator.StringToHash("Base Layer.SantaRunningFlip");
+    static readonly int IntroId=Animator.StringToHash("SantaRunIntro");
     static readonly int FlipId = Animator.StringToHash("SantaRunningFlip");
     AnimationClip turnClip, flipClip;
     bool sharedRunInstalled, useFlipNext;
     float introOriginalSpeed=1f, introElapsed;
+    AnimatorCullingMode introOriginalCulling;
     bool introActive;
     public bool PrepareRunningIntro()
     {
         if (!sharedRunInstalled || !turnClip || !m_Animator || !m_Animator.HasState(0, IntroId)) return false;
         introOriginalSpeed=m_Animator.speed;
+        introOriginalCulling=m_Animator.cullingMode;
         introElapsed=0;
         introActive=true;
+        m_Animator.cullingMode=AnimatorCullingMode.AlwaysAnimate;
         m_Animator.SetBool("IsPause",false);
-        m_Animator.Play(IntroId,0,0);
-        m_Animator.Update(0);
-        m_Animator.speed=0;
+        // Evaluate the first authored sideways pose while the loader still
+        // covers the world. The exact zero-time evaluation can retain bind pose.
+        m_Animator.Play(IntroId,0,.02f);
+        m_Animator.Update(.001f);
         return true;
+    }
+    public void HoldPreparedIntro()
+    {
+        if(introActive && m_Animator) m_Animator.speed=0;
     }
     public void PauseRunningIntro(bool paused)
     {
@@ -65,14 +73,18 @@ public class D3AnimationManager : MonoBehaviour {
         PauseRunningIntro(false);
         introElapsed+=Time.deltaTime;
         var state=m_Animator.GetCurrentAnimatorStateInfo(0);
-        return (state.fullPathHash==IntroId && state.normalizedTime>=.98f)
+        return (state.shortNameHash==IntroId && state.normalizedTime>=.98f)
              || introElapsed>=turnClip.length+0.5f;
     }
     public void FinishRunningIntro()
     {
         if(!introActive) return;
         introActive=false;
-        if(m_Animator) m_Animator.speed=introOriginalSpeed;
+        if(m_Animator)
+        {
+            m_Animator.speed=introOriginalSpeed;
+            m_Animator.cullingMode=introOriginalCulling;
+        }
     }
     int pausedState;
     float pausedTime, groundY;
@@ -121,6 +133,7 @@ public class D3AnimationManager : MonoBehaviour {
                     else if(clip.name=="Shared_ForwardFlip") flipClip=clip;
                 }
         }
+        if(sharedRunInstalled && sharedContact!=null) sharedContact.Bind(m_Animator,transform);
         if(normalJumpMotion && D3GUIManager.instance && !D3GUIManager.instance.AutoRun)
         { m_Animator.SetBool("IsPause",true); m_Animator.Play("Idle",0,0); }
         UpdateRunCadence();
@@ -184,6 +197,8 @@ public class D3AnimationManager : MonoBehaviour {
         float cadence = controller && attributes && game
             ? EvaluateNormalRunCadence(attributes.speed, attributes.starterSpeed, game.speedMax)
             : 1f;
+        if(sharedRunInstalled && sharedContact!=null && sharedContact.Valid)
+            cadence*=Mathf.Lerp(sharedContact.cadenceScale,1f,supportsMagnet?m_Animator.GetFloat(MagnetId):0f);
         if (Mathf.Approximately(appliedRunCadence, cadence)) return;
         m_Animator.SetFloat(NormalRunCadenceId, cadence);
         appliedRunCadence = cadence;
@@ -204,11 +219,11 @@ public class D3AnimationManager : MonoBehaviour {
 	public void Jump() {
         // Keep the original jump as the first and default action. Alternate
         // only when the optional flip asset/state is available.
-        if(sharedRunInstalled && useFlipNext && controller && controller.timeMagnet<=0 && flipClip && m_Animator.HasState(0,FlipFullId))
+        if(sharedRunInstalled && useFlipNext && controller && controller.timeMagnet<=0 && flipClip && m_Animator.HasState(0,FlipId))
         {
             useFlipNext=false;
             FitJump(flipClip,1f);
-            m_Animator.CrossFadeInFixedTime(FlipFullId,.065f,0,0f);
+            m_Animator.CrossFadeInFixedTime(FlipId,.065f,0,0f);
         }
         else
         {
@@ -338,24 +353,66 @@ public class D3AnimationManager : MonoBehaviour {
         }
         if (visualAdjusted && santaVisual) santaVisual.localPosition=restPosition;
         visualAdjusted=false;
+        var state=m_Animator.GetCurrentAnimatorStateInfo(0);
+        if(introActive && sharedContact!=null && sharedContact.Valid && state.shortNameHash==IntroId)
+        {
+            sharedContact.Intro(state.normalizedTime*turnClip.length/1.70f,groundY);
+            return;
+        }
+        bool transition=m_Animator.IsInTransition(0);
+        var next=transition?m_Animator.GetNextAnimatorStateInfo(0):state;
+        if(sharedRunInstalled && sharedContact!=null && sharedContact.Valid &&
+            (IsAerialMotion(state.shortNameHash)||IsAerialMotion(next.shortNameHash)) &&
+            !controller.IsHoverboard && !controller.isSprint && !controller.IsSpecial &&
+            !controller.IsPowerMounting && !controller.PowerPresentationPaused)
+        {
+            float height=Mathf.Max(0,transform.position.y-groundY);
+            bool landed=capsule && capsule.isGrounded && Time.frameCount>actionStartedFrame+1;
+            float flipPhase=state.shortNameHash==FlipId?state.normalizedTime:next.shortNameHash==FlipId?next.normalizedTime:0;
+            bool approachingFlipLanding=flipPhase>.85f&&height<.30f&&controller.AnimationVerticalVelocity<=0;
+            if(landed||approachingFlipLanding)
+            {
+                float landingWeight=landed?1:Mathf.SmoothStep(0,1,Mathf.InverseLerp(.30f,0,height));
+                sharedContact.LandingPose(groundY-.03f+height,landingWeight);
+                if(transition&&next.shortNameHash==RunId) sharedContact.PrimeRun(next);
+                return;
+            }
+            sharedContact.Landing(groundY-.03f);
+        }
         if (!grounded || controller.IsHoverboard || controller.isSprint || controller.IsSpecial ||
             controller.IsPowerMounting || controller.PowerPresentationPaused ||
             (D3GameAttribute.gameAttribute && D3GameAttribute.gameAttribute.pause))
         { return; }
 
-        var state=m_Animator.GetCurrentAnimatorStateInfo(0);
         float lift=0;
-        if (state.shortNameHash==RunId)
+        if(sharedRunInstalled && sharedContact!=null && sharedContact.Valid &&
+            (state.shortNameHash==RunId || next.shortNameHash==RunId))
+        {
+            float blend=1;
+            if(transition)
+            {
+                float progress=Mathf.Clamp01(m_Animator.GetAnimatorTransitionInfo(0).normalizedTime);
+                blend=next.shortNameHash==RunId?progress:1-progress;
+            }
+            var run=next.shortNameHash==RunId?next:state;
+            float magnet=supportsMagnet?m_Animator.GetFloat(MagnetId):0f;
+            if(magnet<.65f)
+                sharedContact.Run(run,controller.speedMove,appliedRunCadence,groundY-.03f,
+                    blend*(1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(0,.65f,magnet))));
+            else if(athleticRun && athleticRun.enabled && !transition)
+                athleticRun.FitGroundContact(state,Mathf.SmoothStep(0,1,Mathf.InverseLerp(.65f,1,magnet)));
+        }
+        else if (state.shortNameHash==RunId)
         {
             if (athleticRun && (!sharedRunInstalled || m_Animator.GetFloat(MagnetId) >= .95f))
             {
-                if(athleticRun.enabled && !m_Animator.IsInTransition(0)) athleticRun.FitGroundContact(state);
+                if(athleticRun.enabled && !transition) athleticRun.FitGroundContact(state);
             }
             else if(!sharedRunInstalled)
             {
                 float phase=Mathf.Repeat(state.normalizedTime,1f);
                 lift=.022f*Contact(phase,.245f,.31f,.51f,.56f);
-                if(!m_Animator.IsInTransition(0)&&controller.timeMagnet<=0) AlignStride(state);
+                if(!transition&&controller.timeMagnet<=0) AlignStride(state);
             }
         }
         else if (state.shortNameHash==SlideStateId)
@@ -374,6 +431,8 @@ public class D3AnimationManager : MonoBehaviour {
         float weight = Mathf.Min(Mathf.InverseLerp(start, planted, t), Mathf.InverseLerp(end, release, t));
         return weight * weight * (3f - 2f * weight);
     }
+
+    static bool IsAerialMotion(int state)=>state==JumpStateId||state==SecondStateId||state==FlipId||state==FloatingStateId;
 
     void OnDisable()
     {
@@ -525,6 +584,7 @@ public class D3AnimationManager : MonoBehaviour {
         var state=m_Animator.GetCurrentAnimatorStateInfo(0);
         if(grounded && state.shortNameHash==RunId && !m_Animator.IsInTransition(0))
         {
+            if(sharedRunInstalled && sharedContact!=null && sharedContact.Valid) sharedContact.Resume(state);
             if(athleticRun) athleticRun.ResumeGroundContact(state);
             else
             {

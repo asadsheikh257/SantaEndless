@@ -1,0 +1,590 @@
+[
+  {
+    "what": "Start",
+    "data": {
+      "isolatedInputSettings": true,
+      "syntheticKeyboard": 160,
+      "syntheticTouch": 159
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:13.1028201Z",
+      "frame": 22019,
+      "panel": "HomePanel",
+      "completed": 2,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 187.43)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:13.3025553Z",
+      "frame": 22031,
+      "panel": "HomePanel",
+      "completed": 2,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:13.4306428Z",
+      "frame": 22036,
+      "panel": "HomePanel",
+      "completed": 2,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger ItemMagnet",
+    "data": {
+      "name": "Item[5][0]",
+      "position": "(0.000, 1.316, 34.425)",
+      "duration": 10.0,
+      "itemEffectValue": 0.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:17.6451137Z",
+      "frame": 22187,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 1.09541464,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.3967, 33.0954)",
+      "state": 125937960,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Production trigger consumed ItemMagnet",
+    "data": {
+      "pass": true,
+      "data": {
+        "item": "Item[5][0]",
+        "power": {
+          "frame": 22196,
+          "time": 271.051025,
+          "health": 1.0,
+          "distance": 2.14541459,
+          "coin": 0.0,
+          "speed": 7.0,
+          "root": "(0.0000, 1.1967, 34.1454)",
+          "state": "Jump",
+          "next": "",
+          "IsPowerMounting": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "IsHoverboard": false,
+          "timeSprint": 0.0,
+          "timeSpecial": 0.0,
+          "timeMagnet": 9.98,
+          "timeJump": 0.0,
+          "timeMultiply": 0.0,
+          "_ImmortalityTime": 0.0,
+          "rocket": false,
+          "special": false,
+          "magnet": true,
+          "magnetProp": true,
+          "sprintParam": false,
+          "magnetParam": 0.142857149,
+          "EnableControl": true,
+          "pause": false,
+          "isGrounded": false
+        }
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:17.7930542Z",
+      "frame": 22196,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.14541459,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 1.1967, 34.1454)",
+      "state": 125937960,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Actual magnet pickup during airborne Jump",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 22196,
+        "time": 271.051025,
+        "health": 1.0,
+        "distance": 2.14541459,
+        "coin": 0.0,
+        "speed": 7.0,
+        "root": "(0.0000, 1.1967, 34.1454)",
+        "state": "Jump",
+        "next": "",
+        "IsPowerMounting": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 9.98,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": false,
+        "magnetParam": 0.142857149,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:17.7945699Z",
+      "frame": 22196,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.14541459,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 1.1967, 34.1454)",
+      "state": 125937960,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Entered actual slide",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:18.4909677Z",
+      "frame": 22235,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 6.695416,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 38.6954)",
+      "state": -1078995872,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger ItemMagnet",
+    "data": {
+      "name": "Item[5][1]",
+      "position": "(0.000, -0.120, 40.025)",
+      "duration": 10.0,
+      "itemEffectValue": 0.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:18.4970183Z",
+      "frame": 22235,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 6.695416,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 38.6954)",
+      "state": -1078995872,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Production trigger consumed ItemMagnet",
+    "data": {
+      "pass": true,
+      "data": {
+        "item": "Item[5][1]",
+        "power": {
+          "frame": 22244,
+          "time": 271.851,
+          "health": 1.0,
+          "distance": 7.745417,
+          "coin": 0.0,
+          "speed": 7.0,
+          "root": "(0.0000, 0.0300, 39.7454)",
+          "state": "Sliding",
+          "next": "",
+          "IsPowerMounting": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "IsHoverboard": false,
+          "timeSprint": 0.0,
+          "timeSpecial": 0.0,
+          "timeMagnet": 9.98,
+          "timeJump": 0.0,
+          "timeMultiply": 0.0,
+          "_ImmortalityTime": 0.0,
+          "rocket": false,
+          "special": false,
+          "magnet": true,
+          "magnetProp": true,
+          "sprintParam": false,
+          "magnetParam": 1.0,
+          "EnableControl": true,
+          "pause": false,
+          "isGrounded": true
+        }
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:18.6444807Z",
+      "frame": 22244,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 7.745417,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 39.7454)",
+      "state": -1078995872,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Actual magnet refresh while sliding",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 22244,
+        "time": 271.851,
+        "health": 1.0,
+        "distance": 7.745417,
+        "coin": 0.0,
+        "speed": 7.0,
+        "root": "(0.0000, 0.0300, 39.7454)",
+        "state": "Sliding",
+        "next": "",
+        "IsPowerMounting": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 9.98,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": false,
+        "magnetParam": 1.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": true
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:18.6465574Z",
+      "frame": 22244,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 7.745417,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 39.7454)",
+      "state": -1078995872,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger Obstacle",
+    "data": {
+      "name": "Item[0][4]",
+      "position": "(0.000, 0.060, 46.722)",
+      "duration": 0.0,
+      "itemEffectValue": 0.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:19.5099257Z",
+      "frame": 22293,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 13.46209,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 45.4621)",
+      "state": -1078995872,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target revive",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 464.10)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:20.686321Z",
+      "frame": 22364,
+      "panel": "FailPanel",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 99,
+      "health": 0.0,
+      "distance": 14.6287575,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 46.1920)",
+      "state": 1293411866,
+      "playing": false,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback revive",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:20.8023068Z",
+      "frame": 22369,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 98,
+      "health": 1.0,
+      "distance": 14.8620911,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 32.2333)",
+      "state": 1293411866,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Actual death/revive clears magnet timer and authority",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 22369,
+        "time": 273.934357,
+        "health": 1.0,
+        "distance": 14.8620911,
+        "coin": 0.0,
+        "speed": 7.0,
+        "root": "(0.0000, 0.0300, 32.2333)",
+        "state": "Dead",
+        "next": "Rum",
+        "IsPowerMounting": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 0.0,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 1.95,
+        "rocket": false,
+        "special": false,
+        "magnet": false,
+        "magnetProp": false,
+        "sprintParam": false,
+        "magnetParam": 0.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": true
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:20.8058106Z",
+      "frame": 22369,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 98,
+      "health": 1.0,
+      "distance": 14.8620911,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 32.2333)",
+      "state": 1293411866,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "No lingering magnet renderer after revive",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T12:29:21.0915408Z",
+      "frame": 22386,
+      "panel": "GameplayHUD",
+      "completed": 2,
+      "chosen": 3,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 98,
+      "health": 1.0,
+      "distance": 16.8454266,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 34.2167)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "utc": "2026-12-18T12:29:22.3198474Z",
+      "frame": 22430,
+      "panel": "HomePanel",
+      "completed": 2,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 98,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  }
+]
