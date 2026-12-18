@@ -17,6 +17,7 @@ namespace SantaEndlessRunner
                 public Vector3 position;
                 public Quaternion footRotation,toeRotation;
                 public float support;
+                public float upperLength,lowerLength;
             }
             public float phase, lane, contactCenter, reach;
             public Quaternion upperAlignment, lowerAlignment, footRest, toeRest;
@@ -24,6 +25,9 @@ namespace SantaEndlessRunner
             [NonSerialized] public Transform hip, knee, foot, toe;
             [NonSerialized] bool introAnchorActive;
             [NonSerialized] Vector3 introAnchor;
+            [NonSerialized] bool runAnchorActive;
+            [NonSerialized] int runAnchorCycle;
+            [NonSerialized] Vector3 runAnchor;
 
             internal bool Bind(Animator animator, bool left)
             {
@@ -45,11 +49,52 @@ namespace SantaEndlessRunner
                 return bottom;
             }
 
+            // The sole point supporting the rolled boot keeps the same planar
+            // location it has in the flat footprint. This accounts for heel
+            // strike and toe-off instead of rotating around the moving ankle.
+            float RolledSole(Quaternion footRotation, Quaternion toeRotation,
+                Quaternion flatFoot, Quaternion flatToe, out Vector3 planarCorrection)
+            {
+                Vector3 localToe=Quaternion.Inverse(foot.rotation)*(toe.position-foot.position);
+                Vector3 rotatedToe=footRotation*localToe;
+                Vector3 lowest=Vector3.zero;
+                Vector3 neutral=Vector3.zero;
+                float bottom=float.PositiveInfinity;
+                foreach(var point in heelEnvelope)
+                {
+                    Vector3 offset=footRotation*point;
+                    if(offset.y>=bottom) continue;
+                    bottom=offset.y;
+                    lowest=offset;
+                    neutral=flatFoot*point;
+                }
+                foreach(var point in toeEnvelope)
+                {
+                    Vector3 offset=rotatedToe+toeRotation*point;
+                    if(offset.y>=bottom) continue;
+                    bottom=offset.y;
+                    lowest=offset;
+                    neutral=flatFoot*localToe+flatToe*point;
+                }
+                planarCorrection=neutral-lowest;
+                planarCorrection.y=0;
+                return bottom;
+            }
+
+            internal void ResetRunAnchor()=>runAnchorActive=false;
+
             void Fit(Vector3 target, Quaternion footRotation, Quaternion toeRotation,
-                Vector3 forward, Vector3 right, float weight)
+                Vector3 forward, Vector3 right, float weight, bool preserveFootprint=false,
+                float upperLength=0,float lowerLength=0)
             {
                 Vector3 h=hip.position;
-                float a=Vector3.Distance(h,knee.position), b=Vector3.Distance(knee.position,foot.position);
+                float a=upperLength,b=lowerLength;
+                if(a<=0||b<=0)
+                {
+                    Vector3 k=knee.position;
+                    a=Vector3.Distance(h,k);
+                    b=Vector3.Distance(k,foot.position);
+                }
                 if(a<.01f || b<.01f) return;
                 float maximum=(a+b)*.994f;
                 float minimum=Mathf.Max(Mathf.Abs(a-b)+.002f,(a+b)*.43f);
@@ -59,6 +104,16 @@ namespace SantaEndlessRunner
                 float vertical=Vector3.Dot(delta,Vector3.up);
                 float lateral=Vector3.Dot(delta,right);
                 float longitudinal=Vector3.Dot(delta,forward);
+                if(preserveFootprint && vertical<0)
+                {
+                    // When the root has passed beyond the available leg
+                    // reach, end support by lifting the already anchored
+                    // boot. Pulling a flat boot toward the hip would skate.
+                    float verticalRoom=maximum*maximum-lateral*lateral-longitudinal*longitudinal;
+                    if(verticalRoom>0)
+                        vertical=Mathf.Max(vertical,-Mathf.Sqrt(verticalRoom)+.001f);
+                    delta=vertical*Vector3.up+lateral*right+longitudinal*forward;
+                }
                 float room=maximum*maximum-vertical*vertical-lateral*lateral;
                 if(room>0)
                 {
@@ -77,19 +132,33 @@ namespace SantaEndlessRunner
                 Vector3 end=h+axis*length;
                 Quaternion upper=SegmentBasis(joint-h,right)*upperAlignment;
                 Quaternion lower=SegmentBasis(end-joint,right)*lowerAlignment;
-                Quaternion rawUpper=hip.rotation,rawLower=knee.rotation,rawFoot=foot.rotation,rawToe=toe.rotation;
-                hip.rotation=Quaternion.Slerp(rawUpper,upper,weight);
-                knee.rotation=Quaternion.Slerp(rawLower,lower,weight);
-                foot.rotation=Quaternion.Slerp(rawFoot,footRotation,weight);
-                toe.rotation=Quaternion.Slerp(rawToe,toeRotation,weight);
+                if(weight>=1f)
+                {
+                    hip.rotation=upper;
+                    knee.rotation=lower;
+                    foot.rotation=footRotation;
+                    toe.rotation=toeRotation;
+                }
+                else
+                {
+                    Quaternion rawUpper=hip.rotation,rawLower=knee.rotation,rawFoot=foot.rotation,rawToe=toe.rotation;
+                    hip.rotation=Quaternion.Slerp(rawUpper,upper,weight);
+                    knee.rotation=Quaternion.Slerp(rawLower,lower,weight);
+                    foot.rotation=Quaternion.Slerp(rawFoot,footRotation,weight);
+                    toe.rotation=Quaternion.Slerp(rawToe,toeRotation,weight);
+                }
             }
 
             internal Target RunTarget(Transform root,float normalizedTime,float travel,float floor)
             {
-                float phaseOffset=Mathf.Repeat(normalizedTime-phase+.5f,1f)-.5f;
+                float relativePhase=normalizedTime-phase;
+                int cycle=Mathf.FloorToInt(relativePhase+.5f);
+                float phaseOffset=relativePhase-cycle;
                 float half=Mathf.Clamp(reach/travel,.035f,.11f);
                 float distance=Mathf.Abs(phaseOffset);
-                float planted=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(half,half+.105f,distance));
+                float over=Mathf.Max(0,distance-half);
+                float swingBlend=Mathf.SmoothStep(0,1,Mathf.InverseLerp(0,.105f,over));
+                float planted=1-swingBlend;
                 // The brief flat-load window is surrounded by heel strike and
                 // toe-off. Outside it, the authored swing trajectory survives.
                 float pitch;
@@ -104,20 +173,35 @@ namespace SantaEndlessRunner
                     float swing=Mathf.InverseLerp(half,1-half,phaseOffset<0?phaseOffset+1:phaseOffset);
                     pitch=Mathf.Lerp(19,-9,Mathf.SmoothStep(0,1,swing))+24*Mathf.Sin(2*Mathf.PI*swing);
                 }
-                Quaternion facing=root.rotation*Quaternion.AngleAxis(pitch,Vector3.right);
+                Quaternion flatFacing=root.rotation;
+                Quaternion facing=flatFacing*Quaternion.AngleAxis(pitch,Vector3.right);
                 Quaternion qFoot=facing*footRest, qToe=facing*toeRest;
-                float sole=Sole(qFoot,qToe);
+                float sole=RolledSole(qFoot,qToe,flatFacing*footRest,flatFacing*toeRest,out var correction);
                 Vector3 raw=root.InverseTransformPoint(foot.position);
-                float over=Mathf.Max(0,distance-half);
-                float extension=travel*over/(1+60*over);
-                float z=contactCenter-Mathf.Sign(phaseOffset)*(Mathf.Min(distance*travel,reach)+extension);
-                raw.z=Mathf.Lerp(raw.z,z,planted);
                 raw.x=Mathf.Clamp(raw.x,lane-.042f,lane+.042f);
                 Vector3 target=root.TransformPoint(raw);
+                if(planted>0)
+                {
+                    if(!runAnchorActive || runAnchorCycle!=cycle)
+                    {
+                        runAnchor=root.TransformPoint(new Vector3(lane,0,contactCenter-phaseOffset*travel));
+                        runAnchorCycle=cycle;
+                        runAnchorActive=true;
+                    }
+                    Vector3 rolledAnchor=runAnchor+correction;
+                    target.x=Mathf.Lerp(rolledAnchor.x,target.x,swingBlend);
+                    target.z=Mathf.Lerp(rolledAnchor.z,target.z,swingBlend);
+                }
+                else runAnchorActive=false;
                 float support=floor+.005f-sole;
-                float clearance=.05f*Mathf.SmoothStep(0,1,Mathf.InverseLerp(half,half+.16f,distance));
-                target.y=Mathf.Max(support+clearance,Mathf.Lerp(target.y,support,planted));
-                return new Target {position=target,footRotation=qFoot,toeRotation=qToe,support=planted};
+                // Move into the authored swing at the end of the physical
+                // footprint. The clearance ramp is continuous, and the
+                // support anchor remains in the world through the roll.
+                float clearance=.075f*Mathf.SmoothStep(0,1,Mathf.InverseLerp(0,.085f,over));
+                target.y=Mathf.Max(support+clearance,Mathf.Lerp(support+clearance,target.y,swingBlend));
+                Vector3 k=knee.position;
+                return new Target {position=target,footRotation=qFoot,toeRotation=qToe,support=planted,
+                    upperLength=Vector3.Distance(hip.position,k),lowerLength=Vector3.Distance(k,foot.position)};
             }
 
             internal float RequiredDrop(Target target)
@@ -125,14 +209,20 @@ namespace SantaEndlessRunner
                 if(target.support<=0) return 0;
                 Vector3 delta=target.position-hip.position;
                 if(delta.y>=0) return 0;
-                float reach=(Vector3.Distance(hip.position,knee.position)+
-                    Vector3.Distance(knee.position,foot.position))*.994f;
+                float reach=target.upperLength+target.lowerLength;
+                if(reach<=0)
+                {
+                    Vector3 k=knee.position;
+                    reach=Vector3.Distance(hip.position,k)+Vector3.Distance(k,foot.position);
+                }
+                reach*=.994f;
                 float limit=Mathf.Sqrt(Mathf.Max(0,reach*reach-delta.x*delta.x-delta.z*delta.z));
                 return Mathf.Max(0,-delta.y-limit+.002f)*target.support;
             }
 
-            internal void Apply(Target target,Vector3 forward,Vector3 right,float weight)
-                =>Fit(target.position,target.footRotation,target.toeRotation,forward,right,weight);
+            internal void Apply(Target target,Vector3 forward,Vector3 right,float weight,bool running=false)
+                =>Fit(target.position,target.footRotation,target.toeRotation,forward,right,weight,
+                    running&&target.support>.65f,target.upperLength,target.lowerLength);
 
             internal float RawSole()=>foot.position.y+Sole(foot.rotation,toe.rotation);
 
@@ -223,6 +313,8 @@ namespace SantaEndlessRunner
             previousZ=root.position.z;
             previousFrame=Time.frameCount;
             strength=1;
+            left.ResetRunAnchor();
+            right.ResetRunAnchor();
         }
 
         public void Run(AnimatorStateInfo state,float speed,float cadence,float floor,float weight)
@@ -233,7 +325,12 @@ namespace SantaEndlessRunner
             if(previousFrame!=Time.frameCount-1 || cycles<=.0001f || cycles>.35f || distance<=0)
             {
                 travel=Mathf.Max(1,speed*.633333f/(1.50f*Mathf.Max(.1f,cadence)));
-                if(previousFrame!=Time.frameCount-1) strength=0;
+                if(previousFrame!=Time.frameCount-1 || cycles<-.0001f || cycles>.35f)
+                {
+                    strength=0;
+                    left.ResetRunAnchor();
+                    right.ResetRunAnchor();
+                }
             }
             else travel=Mathf.Clamp(distance/cycles,1f,7f);
             previousPhase=phase;previousZ=z;previousFrame=Time.frameCount;
@@ -241,18 +338,18 @@ namespace SantaEndlessRunner
             float applied=strength*weight;
             var leftTarget=left.RunTarget(root,phase,travel,floor);
             var rightTarget=right.RunTarget(root,phase,travel,floor);
-            FitPair(leftTarget,rightTarget,root.forward,root.right,applied);
+            FitPair(leftTarget,rightTarget,root.forward,root.right,applied,true);
         }
 
-        void FitPair(Leg.Target leftTarget,Leg.Target rightTarget,Vector3 forward,Vector3 lateral,float weight)
+        void FitPair(Leg.Target leftTarget,Leg.Target rightTarget,Vector3 forward,Vector3 lateral,float weight,bool running=false)
         {
             // A tall source pose can make a flat shoe unreachable. Lower only
             // the animated pelvis by the needed amount, up to 85 mm, so both
             // legs retain their original lengths and the player root stays put.
             float drop=Mathf.Min(.085f,Mathf.Max(left.RequiredDrop(leftTarget),right.RequiredDrop(rightTarget)));
             if(hips&&drop>0) hips.position-=Vector3.up*(drop*weight);
-            left.Apply(leftTarget,forward,lateral,weight);
-            right.Apply(rightTarget,forward,lateral,weight);
+            left.Apply(leftTarget,forward,lateral,weight,running);
+            right.Apply(rightTarget,forward,lateral,weight,running);
         }
 
         public void Intro(float sourcePhase,float floor)

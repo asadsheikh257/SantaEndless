@@ -1,0 +1,1786 @@
+{
+  "versions": {
+    "HistoricalNative": {
+      "conditions": {
+        "width": 720,
+        "height": 1280,
+        "vSyncCount": 1,
+        "targetFrameRate": 60,
+        "captureFramerate": 0,
+        "unityVersion": "6000.6.12f1",
+        "gpu": "Radeon RX 570 Series",
+        "api": "Direct3D11",
+        "quality": "Fantastic",
+        "shadowDistance": 60.0,
+        "pipeline": "Fantastic",
+        "seed": 12345,
+        "startDistance": 6,
+        "duration": 30,
+        "testFixture": "Straight ordinary running at actual physical speed. Pickup/impact gate, Player/Item layer collision isolation and death protection used temporarily in matched profile only. The position-driven floor spawner, actual pooled world/chaser/camera and HUD continue; no render capture, mesh baking, forced collection or native profiler recording in timed windows."
+      },
+      "memory": {
+        "warm_home": {
+          "used_MiB": 1019.353401184082,
+          "reserved_MiB": 2074.9140625,
+          "managed_MiB": 121.8046875,
+          "heap_MiB": 218.7890625,
+          "gfx_MiB": 248.60747241973877,
+          "private_MiB": null,
+          "pid": 14868,
+          "uptime_s": 608.742675,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 96616,
+            "clipCount": 45,
+            "clipBytes": 10134588
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_first_retry": {
+          "used_MiB": 1132.8349237442017,
+          "reserved_MiB": 2332.9765625,
+          "managed_MiB": 152.12109375,
+          "heap_MiB": 218.7890625,
+          "gfx_MiB": 309.52629566192627,
+          "private_MiB": null,
+          "pid": 14868,
+          "uptime_s": 729.0926243,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 10137084
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_fifth_retry": {
+          "used_MiB": 1135.326247215271,
+          "reserved_MiB": 2332.9765625,
+          "managed_MiB": 162.4609375,
+          "heap_MiB": 220.7890625,
+          "gfx_MiB": 309.5839738845825,
+          "private_MiB": null,
+          "pid": 14868,
+          "uptime_s": 765.2475234,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 10137084
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "retry_used_delta_MiB": 2.491323471069336,
+        "warm_to_final_used_delta_MiB": 115.97284603118896
+      },
+      "real_time": {
+        "7": {
+          "speed": 7.0,
+          "samples": 1798,
+          "firstDistance": 11.7114143,
+          "end": 221.740829,
+          "mean": 16.686324631014177,
+          "p50": 16.436699777841568,
+          "p95": 21.775495260953903,
+          "p99": 23.581398651003838,
+          "draws": 158.69076751946608,
+          "triangles": 608873.9860956619,
+          "gcBytes": 42277.77308120133,
+          "usedMiB": 1139.5932603937897,
+          "managedMiB": 134.03721148498332,
+          "mainNs": 16671410.511679644,
+          "renderNs": -1.0,
+          "gpuAvailable": 1549
+        },
+        "12p5": {
+          "speed": 12.5,
+          "samples": 1798,
+          "firstDistance": 16.363203,
+          "end": 391.4014,
+          "mean": 16.689943656267328,
+          "p50": 16.502302139997482,
+          "p95": 21.61489427089691,
+          "p99": 23.341404274106026,
+          "draws": 152.940489432703,
+          "triangles": 582601.8492769744,
+          "gcBytes": 41164.51890989989,
+          "usedMiB": 1144.8944509790524,
+          "managedMiB": 147.04192375208564,
+          "mainNs": 16673843.437152391,
+          "renderNs": -1.0,
+          "gpuAvailable": 1543
+        },
+        "18": {
+          "speed": 18.0,
+          "samples": 1799,
+          "firstDistance": 21.5287552,
+          "end": 561.7472,
+          "mean": 16.682376939101374,
+          "p50": 16.44810102880001,
+          "p95": 22.11100421845913,
+          "p99": 23.24109897017479,
+          "draws": 153.79488604780434,
+          "triangles": 569544.3529738744,
+          "gcBytes": 44634.673707615344,
+          "usedMiB": 1146.222299199425,
+          "managedMiB": 146.06641493538078,
+          "mainNs": 16668922.67926626,
+          "renderNs": -1.0,
+          "gpuAvailable": 1525
+        }
+      },
+      "native_roots": {
+        "measured_used_MiB": 1125.3711891174316,
+        "root_records": 25957,
+        "raw_capture_bytes": 33020128,
+        "mono_VM_MiB": 500.8096809387207,
+        "profiler_session_MiB": 0.0011444091796875,
+        "profiler_MiB": 5.632682800292969,
+        "native_object_roots_MiB": 254.1400899887085,
+        "asset_database_MiB": 108.61706638336182,
+        "regions": {
+          "Managers": 546.5885190963745,
+          "System": 344.0,
+          "Objects": 254.1400899887085,
+          "AssetDatabase": 108.61706638336182,
+          "UIElements": 41.18133544921875,
+          "UnsafeUtility": 29.57614517211914,
+          "Hierarchy": 22.090713500976562,
+          "Rendering": 16.895346641540527,
+          "Job System": 16.44683837890625,
+          "Physics": 8.765120506286621,
+          "PersistentManager.Remapper": 6.752098083496094,
+          "Profiling": 5.632682800292969,
+          "MemoryProfiling": 5.419902801513672,
+          "TextRendering": 4.6231794357299805,
+          "Asset Database": 3.384857177734375,
+          "PackageManager": 1.3997735977172852,
+          "GfxDevice": 1.1446380615234375,
+          "MemoryPools": 0.8981704711914062,
+          "IMGUI": 0.8197240829467773,
+          "Text Engine": 0.7107295989990234,
+          "Menus": 0.5011911392211914,
+          "Insights Module": 0.5008220672607422,
+          "Camera": 0.45539093017578125,
+          "Analytics": 0.43901538848876953,
+          "Physics2D": 0.29022979736328125,
+          "PhysicsCore2D": 0.27802276611328125,
+          "Serialization": 0.2715606689453125,
+          "ScriptingCore": 0.0806264877319336,
+          "Font Engine": 0.07781696319580078,
+          "Playables": 0.07321929931640625,
+          "Editor Resources": 0.07293701171875,
+          "Logging": 0.07085132598876953,
+          "Navigation": 0.05692291259765625,
+          "Kernel": 0.05179405212402344,
+          "Licensing": 0.047809600830078125,
+          "Input": 0.03488922119140625,
+          "Animation": 0.012218475341796875,
+          "SerializedFile": 0.01099395751953125,
+          "UnityWebRequest": 0.009768486022949219,
+          "Editor": 0.008261680603027344,
+          "EditorUtilities": 0.0069713592529296875,
+          "Skinning": 0.005855560302734375,
+          "UnityConsent": 0.003448486328125,
+          "Virtual Texturing Module": 0.00186920166015625,
+          "Plugins": 0.00152587890625,
+          "File System": 0.001312255859375,
+          "CrashReporting": 0.0010690689086914062,
+          "RayTracing": 0.00090789794921875,
+          "Undo": 0.0008392333984375,
+          "Animation Module": 0.00078582763671875,
+          "Text": 0.0007476806640625,
+          "Audio Module": 0.00061798095703125,
+          "Identifiers": 0.0005741119384765625,
+          "ParticleSystem Module": 0.00055694580078125,
+          "ProfilerUnsafeUtility": 0.00044155120849609375,
+          "Tilemap Module": 0.000152587890625,
+          "Diagnostics": 0.00014495849609375,
+          "Log System": 0.0001068115234375,
+          "ClusterInput Module": 9.918212890625e-05,
+          "Terrain Module": 6.866455078125e-05,
+          "Transform": 6.103515625e-05,
+          "2D": 5.91278076171875e-05,
+          "AssetPackage": 4.57763671875e-05,
+          "ForceFieldManager": 3.0517578125e-05,
+          "Tetgen": 1.52587890625e-05,
+          "ClusterRenderer Module": 1.52587890625e-05,
+          "TextRendering Module": 7.62939453125e-06,
+          "IMGUI Module": 7.62939453125e-06,
+          "Physics Module": 7.62939453125e-06,
+          "Input Module Impl": 7.62939453125e-06,
+          "Cloth Module": 7.62939453125e-06,
+          "CaptureScreenshot Module": 7.62939453125e-06,
+          "Vehicles Module": 7.62939453125e-06,
+          "TerrainPhysics Module": 7.62939453125e-06,
+          "TextRenderingEditor Module": 7.62939453125e-06,
+          "U2D": 7.62939453125e-06,
+          "Umbra Module": 7.62939453125e-06,
+          "Mesh": 7.62939453125e-06,
+          "Services": 9.5367431640625e-07,
+          "ClothEditor Module": 9.5367431640625e-07,
+          "PhysicsEditor Module": 9.5367431640625e-07
+        }
+      },
+      "allocation_paths": null,
+      "item_control": {
+        "cycles": 1024,
+        "visibilityBytes": 65536,
+        "tagBytes": 30720,
+        "toggleMs": 22.0806,
+        "tagMs": 8.5866,
+        "visibilitySamples": 1,
+        "tagSamples": 1,
+        "visibilityEvents": 2048,
+        "tagEvents": 1024,
+        "exampleStacks": {
+          "visibility": {
+            "bytes": 32,
+            "methods": [
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Transform.GetEnumerator()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "Assembly-CSharp.dll!::D3Item.HideMesh()",
+                "sourceFileName": "D3Item.cs",
+                "sourceFileLine": "183"
+              },
+              {
+                "methodName": "PipelineRunScript_Run_e76526dc3c0b4a86b919c6a27f5b2718.dll!::<<ItemAllocationControl>b__64_0>d.MoveNext()",
+                "sourceFileName": "Run.cs",
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.InvokeMoveNext()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.RunInternal()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::AwaitTaskContinuation.InvokeAction()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::AwaitTaskContinuation.RunCallback()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::SynchronizationContextAwaitTaskContinuation.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::Task.FinishContinuations()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::Task.FinishStageThree()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Runtime.CompilerServices::AsyncTaskMethodBuilder.SetResult()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "PipelineRunScript_Run_e76526dc3c0b4a86b919c6a27f5b2718.dll!::<Frames>d__2.MoveNext()",
+                "sourceFileName": "Run.cs",
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.InvokeMoveNext()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.RunInternal()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Awaitable.RunOrScheduleContinuation()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Awaitable.RaiseManagedCompletion()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              }
+            ]
+          },
+          "tag": {
+            "bytes": 30,
+            "methods": [
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System::String.Ctor()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System::String.CreateString()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.ScriptingModule.dll!UnityEngine.Bindings::OutStringMarshaller.GetStringAndDispose()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.CoreModule.dll!UnityEngine::GameObject.get_tag()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "UnityEngine.CoreModule.dll!UnityEngine::Component.get_tag()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "Assembly-CSharp.dll!::D3CoinRotation.OnTriggerEnter()",
+                "sourceFileName": "D3CoinRotation.cs",
+                "sourceFileLine": "7"
+              },
+              {
+                "methodName": "PipelineRunScript_Run_e76526dc3c0b4a86b919c6a27f5b2718.dll!::<<ItemAllocationControl>b__64_0>d.MoveNext()",
+                "sourceFileName": "Run.cs",
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.InvokeMoveNext()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.RunInternal()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading::ExecutionContext.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::AwaitTaskContinuation.InvokeAction()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::AwaitTaskContinuation.RunCallback()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::SynchronizationContextAwaitTaskContinuation.Run()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::Task.FinishContinuations()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Threading.Tasks::Task.FinishStageThree()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": null,
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!System.Runtime.CompilerServices::AsyncTaskMethodBuilder.SetResult()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "PipelineRunScript_Run_e76526dc3c0b4a86b919c6a27f5b2718.dll!::<Frames>d__2.MoveNext()",
+                "sourceFileName": "Run.cs",
+                "sourceFileLine": "0"
+              },
+              {
+                "methodName": "mscorlib.dll!::MoveNextRunner.InvokeMoveNext()",
+                "sourceFileName": null,
+                "sourceFileLine": "0"
+              }
+            ]
+          }
+        },
+        "realPooledItem": "Coin",
+        "children": 1,
+        "actualTrigger": "Obstacle",
+        "finalChildrenVisible": true,
+        "method": "Actual live pooled item HideMesh/ShowMesh in repeated pairs, and installed D3CoinRotation trigger delegate on a nonmoving Item-tagged collider without a rotation animation. Warmed calls enclosed in distinct native profiler markers; direct GC.Alloc events and addresses resolved from RawFrameDataView. Real pickup and obstacle tests are separate."
+      }
+    },
+    "Before": {
+      "conditions": {
+        "width": 720,
+        "height": 1280,
+        "vSyncCount": 1,
+        "targetFrameRate": 60,
+        "captureFramerate": 0,
+        "unityVersion": "6000.6.12f1",
+        "gpu": "Radeon RX 570 Series",
+        "api": "Direct3D11",
+        "quality": "Fantastic",
+        "shadowDistance": 60.0,
+        "pipeline": "Fantastic",
+        "seed": 12345,
+        "startDistance": 6,
+        "duration": 30,
+        "testFixture": "Straight ordinary running at actual physical speed. Pickup/impact gate, Player/Item layer collision isolation and death protection used temporarily in matched profile only. The position-driven floor spawner, actual pooled world/chaser/camera and HUD continue; no render capture, mesh baking, forced collection or native profiler recording in timed windows."
+      },
+      "memory": {
+        "warm_home": {
+          "used_MiB": 1015.5657138824463,
+          "reserved_MiB": 2076.8515625,
+          "managed_MiB": 142.6953125,
+          "heap_MiB": 218.4375,
+          "gfx_MiB": 248.63908863067627,
+          "private_MiB": null,
+          "pid": 28984,
+          "uptime_s": 128.9661357,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 96616,
+            "clipCount": 45,
+            "clipBytes": 8385020
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_first_retry": {
+          "used_MiB": 1121.749912261963,
+          "reserved_MiB": 2334.9140625,
+          "managed_MiB": 170.75390625,
+          "heap_MiB": 218.4375,
+          "gfx_MiB": 309.51387882232666,
+          "private_MiB": null,
+          "pid": 28984,
+          "uptime_s": 254.2276436,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 8387708
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_fifth_retry": {
+          "used_MiB": 1124.3442935943604,
+          "reserved_MiB": 2334.9140625,
+          "managed_MiB": 168.7578125,
+          "heap_MiB": 220.4375,
+          "gfx_MiB": 309.56621646881104,
+          "private_MiB": null,
+          "pid": 28984,
+          "uptime_s": 294.424369,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 8387708
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "retry_used_delta_MiB": 2.594381332397461,
+        "warm_to_final_used_delta_MiB": 108.77857971191406
+      },
+      "real_time": {
+        "7": {
+          "speed": 7.0,
+          "samples": 1717,
+          "firstDistance": 13.9198961,
+          "end": 221.2165,
+          "mean": 17.479041544096756,
+          "p50": 16.79939776659012,
+          "p95": 21.926799789071083,
+          "p99": 27.650000527501106,
+          "draws": 160.73267326732673,
+          "triangles": 611048.4571927781,
+          "gcBytes": 37387.12405358183,
+          "usedMiB": 1139.596163464759,
+          "managedMiB": 147.07053090419336,
+          "mainNs": 17464426.499708794,
+          "renderNs": -1.0,
+          "gpuAvailable": 1486
+        },
+        "12p5": {
+          "speed": 12.5,
+          "samples": 1795,
+          "firstDistance": 16.29168,
+          "end": 391.528381,
+          "mean": 16.718228301941352,
+          "p50": 16.52800478041172,
+          "p95": 21.871507167816162,
+          "p99": 23.68920110166073,
+          "draws": 153.91364902506965,
+          "triangles": 582950.5955431755,
+          "gcBytes": 41570.54038997214,
+          "usedMiB": 1144.2118478185287,
+          "managedMiB": 149.18983722144847,
+          "mainNs": 16705867.29805014,
+          "renderNs": -1.0,
+          "gpuAvailable": 1490
+        },
+        "18": {
+          "speed": 18.0,
+          "samples": 1800,
+          "firstDistance": 20.7011662,
+          "end": 561.021,
+          "mean": 16.67061200313684,
+          "p50": 16.383497044444084,
+          "p95": 21.778499707579613,
+          "p99": 23.15800078213215,
+          "draws": 154.61222222222221,
+          "triangles": 569839.5122222222,
+          "gcBytes": 43377.485,
+          "usedMiB": 1147.0344754955504,
+          "managedMiB": 161.38567491319444,
+          "mainNs": 16656324.666666666,
+          "renderNs": -1.0,
+          "gpuAvailable": 1513
+        }
+      },
+      "native_roots": {
+        "measured_used_MiB": 1125.1985483169556,
+        "root_records": 26000,
+        "raw_capture_bytes": 33139902,
+        "mono_VM_MiB": 500.2411689758301,
+        "profiler_session_MiB": 0.0011444091796875,
+        "profiler_MiB": 5.543235778808594,
+        "native_object_roots_MiB": 252.40653324127197,
+        "asset_database_MiB": 108.62353038787842,
+        "regions": {
+          "Managers": 546.0144100189209,
+          "System": 344.0,
+          "Objects": 252.40653324127197,
+          "AssetDatabase": 108.62353038787842,
+          "UIElements": 41.177703857421875,
+          "UnsafeUtility": 29.578433990478516,
+          "Hierarchy": 22.355365753173828,
+          "Rendering": 16.90592098236084,
+          "Job System": 16.45367431640625,
+          "Physics": 8.709944725036621,
+          "PersistentManager.Remapper": 6.752098083496094,
+          "Profiling": 5.543235778808594,
+          "MemoryProfiling": 5.420980453491211,
+          "TextRendering": 4.623532295227051,
+          "Asset Database": 3.382904052734375,
+          "PackageManager": 1.3997735977172852,
+          "GfxDevice": 1.1456069946289062,
+          "MemoryPools": 0.8981704711914062,
+          "IMGUI": 0.8197240829467773,
+          "Text Engine": 0.7147712707519531,
+          "Menus": 0.5016698837280273,
+          "Insights Module": 0.5008220672607422,
+          "Camera": 0.45539093017578125,
+          "Analytics": 0.42188358306884766,
+          "Physics2D": 0.29022979736328125,
+          "PhysicsCore2D": 0.27802276611328125,
+          "Serialization": 0.2715606689453125,
+          "ScriptingCore": 0.0806264877319336,
+          "Font Engine": 0.07781696319580078,
+          "Editor Resources": 0.07293701171875,
+          "Playables": 0.07010650634765625,
+          "Logging": 0.06766128540039062,
+          "Navigation": 0.05692291259765625,
+          "Kernel": 0.05179405212402344,
+          "Licensing": 0.04757976531982422,
+          "Input": 0.03488922119140625,
+          "Animation": 0.012218475341796875,
+          "SerializedFile": 0.0107574462890625,
+          "UnityWebRequest": 0.0098724365234375,
+          "Editor": 0.008261680603027344,
+          "EditorUtilities": 0.0069713592529296875,
+          "Skinning": 0.005855560302734375,
+          "UnityConsent": 0.003448486328125,
+          "Virtual Texturing Module": 0.00186920166015625,
+          "Plugins": 0.00152587890625,
+          "File System": 0.001312255859375,
+          "CrashReporting": 0.0010690689086914062,
+          "RayTracing": 0.00090789794921875,
+          "Undo": 0.0008392333984375,
+          "Animation Module": 0.00078582763671875,
+          "Text": 0.0007476806640625,
+          "Audio Module": 0.00061798095703125,
+          "Identifiers": 0.0005741119384765625,
+          "ParticleSystem Module": 0.00055694580078125,
+          "ProfilerUnsafeUtility": 0.00044155120849609375,
+          "Tilemap Module": 0.000152587890625,
+          "Diagnostics": 0.00014495849609375,
+          "Log System": 0.0001068115234375,
+          "ClusterInput Module": 9.918212890625e-05,
+          "Terrain Module": 6.866455078125e-05,
+          "Transform": 6.103515625e-05,
+          "2D": 5.91278076171875e-05,
+          "AssetPackage": 4.57763671875e-05,
+          "ForceFieldManager": 3.0517578125e-05,
+          "Tetgen": 1.52587890625e-05,
+          "ClusterRenderer Module": 1.52587890625e-05,
+          "TextRendering Module": 7.62939453125e-06,
+          "IMGUI Module": 7.62939453125e-06,
+          "Physics Module": 7.62939453125e-06,
+          "Input Module Impl": 7.62939453125e-06,
+          "Cloth Module": 7.62939453125e-06,
+          "CaptureScreenshot Module": 7.62939453125e-06,
+          "Vehicles Module": 7.62939453125e-06,
+          "TerrainPhysics Module": 7.62939453125e-06,
+          "TextRenderingEditor Module": 7.62939453125e-06,
+          "U2D": 7.62939453125e-06,
+          "Umbra Module": 7.62939453125e-06,
+          "Mesh": 7.62939453125e-06,
+          "Services": 9.5367431640625e-07,
+          "ClothEditor Module": 9.5367431640625e-07,
+          "PhysicsEditor Module": 9.5367431640625e-07
+        }
+      },
+      "allocation_paths": {
+        "frames": 102,
+        "direct_player_loop_bytes": 20090,
+        "item_update_bytes": 1472,
+        "item_start_bytes": 400,
+        "item_trigger_bytes": 320,
+        "coin_rotation_trigger_bytes": 1018,
+        "animation_manager_bytes": 0,
+        "animation_manager_ms": {
+          "count": 102,
+          "meanMs": 0.04818333333333332,
+          "maxMs": 0.1002
+        }
+      },
+      "item_control": null
+    },
+    "After": {
+      "conditions": {
+        "width": 720,
+        "height": 1280,
+        "vSyncCount": 1,
+        "targetFrameRate": 60,
+        "captureFramerate": 0,
+        "unityVersion": "6000.6.12f1",
+        "gpu": "Radeon RX 570 Series",
+        "api": "Direct3D11",
+        "quality": "Fantastic",
+        "shadowDistance": 60.0,
+        "pipeline": "Fantastic",
+        "seed": 12345,
+        "startDistance": 6,
+        "duration": 30,
+        "testFixture": "Straight ordinary running at actual physical speed. Pickup/impact gate, Player/Item layer collision isolation and death protection used temporarily in matched profile only. The position-driven floor spawner, actual pooled world/chaser/camera and HUD continue; no render capture, mesh baking, forced collection or native profiler recording in timed windows."
+      },
+      "memory": {
+        "warm_home": {
+          "used_MiB": 1028.868309020996,
+          "reserved_MiB": 2075.8515625,
+          "managed_MiB": 143.625,
+          "heap_MiB": 218.7890625,
+          "gfx_MiB": 248.65647220611572,
+          "private_MiB": null,
+          "pid": 21624,
+          "uptime_s": 92.5796884,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 96616,
+            "clipCount": 45,
+            "clipBytes": 8385020
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_first_retry": {
+          "used_MiB": 1120.4248704910278,
+          "reserved_MiB": 2333.9140625,
+          "managed_MiB": 173.19921875,
+          "heap_MiB": 218.7890625,
+          "gfx_MiB": 309.5003938674927,
+          "private_MiB": null,
+          "pid": 21624,
+          "uptime_s": 216.71657259999998,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 8387708
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "home_after_fifth_retry": {
+          "used_MiB": 1123.0750608444214,
+          "reserved_MiB": 2333.9140625,
+          "managed_MiB": 174.9921875,
+          "heap_MiB": 220.7890625,
+          "gfx_MiB": 309.5501947402954,
+          "private_MiB": null,
+          "pid": 21624,
+          "uptime_s": 256.9262879,
+          "scene_referenced": {
+            "renderers": 37,
+            "meshCount": 15,
+            "meshBytes": 3542136,
+            "materialCount": 25,
+            "materialBytes": 97352,
+            "clipCount": 45,
+            "clipBytes": 8387708
+          },
+          "owners": [
+            {
+              "name": "game",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "player",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "attributes",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "pattern",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "gui",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "item",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "building",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "officer",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "camera",
+              "hasManagedWrapper": false,
+              "nativeAlive": false
+            },
+            {
+              "name": "sound",
+              "hasManagedWrapper": true,
+              "nativeAlive": true
+            }
+          ],
+          "cameras": 2,
+          "scenes": 1,
+          "listeners": 1
+        },
+        "retry_used_delta_MiB": 2.6501903533935547,
+        "warm_to_final_used_delta_MiB": 94.2067518234253
+      },
+      "real_time": {
+        "7": {
+          "speed": 7.0,
+          "samples": 1798,
+          "firstDistance": 11.7723026,
+          "end": 221.876877,
+          "mean": 16.69165650092571,
+          "p50": 16.477005556225777,
+          "p95": 21.519599482417107,
+          "p99": 23.048702627420425,
+          "draws": 159.36373748609566,
+          "triangles": 609710.469410456,
+          "gcBytes": 41426.637374860955,
+          "usedMiB": 1139.185001731847,
+          "managedMiB": 143.07276096704672,
+          "mainNs": 16675748.776418243,
+          "renderNs": -1.0,
+          "gpuAvailable": 1535
+        },
+        "12p5": {
+          "speed": 12.5,
+          "samples": 1800,
+          "firstDistance": 16.05678,
+          "end": 391.165924,
+          "mean": 16.672121105819112,
+          "p50": 16.407901421189308,
+          "p95": 21.875502541661263,
+          "p99": 23.211203515529633,
+          "draws": 153.9427777777778,
+          "triangles": 582951.8733333333,
+          "gcBytes": 44311.56444444445,
+          "usedMiB": 1144.1851829295688,
+          "managedMiB": 151.07606553819446,
+          "mainNs": 16657820.722222222,
+          "renderNs": -1.0,
+          "gpuAvailable": 1547
+        },
+        "18": {
+          "speed": 18.0,
+          "samples": 1799,
+          "firstDistance": 21.0084953,
+          "end": 561.1553,
+          "mean": 16.684019551397597,
+          "p50": 16.412705183029175,
+          "p95": 21.875206381082535,
+          "p99": 23.600304499268532,
+          "draws": 154.60033351862145,
+          "triangles": 569876.0950528071,
+          "gcBytes": 43291.01334074486,
+          "usedMiB": 1146.8527547127012,
+          "managedMiB": 160.41657474638689,
+          "mainNs": 16667049.193996664,
+          "renderNs": -1.0,
+          "gpuAvailable": 1504
+        }
+      },
+      "native_roots": {
+        "measured_used_MiB": 1123.858850479126,
+        "root_records": 26000,
+        "raw_capture_bytes": 33019436,
+        "mono_VM_MiB": 500.5849494934082,
+        "profiler_session_MiB": 0.0011444091796875,
+        "profiler_MiB": 5.036216735839844,
+        "native_object_roots_MiB": 252.44795417785645,
+        "asset_database_MiB": 108.92936706542969,
+        "regions": {
+          "Managers": 546.356517791748,
+          "System": 344.0,
+          "Objects": 252.44795417785645,
+          "AssetDatabase": 108.92936706542969,
+          "UIElements": 41.17893981933594,
+          "UnsafeUtility": 29.578357696533203,
+          "Hierarchy": 22.362030029296875,
+          "Rendering": 16.906378746032715,
+          "Job System": 16.449066162109375,
+          "Physics": 8.709944725036621,
+          "PersistentManager.Remapper": 6.752098083496094,
+          "MemoryProfiling": 5.420324325561523,
+          "Profiling": 5.036216735839844,
+          "TextRendering": 4.623532295227051,
+          "Asset Database": 3.384857177734375,
+          "PackageManager": 1.3997735977172852,
+          "GfxDevice": 1.1431808471679688,
+          "MemoryPools": 0.8981704711914062,
+          "IMGUI": 0.8199529647827148,
+          "Text Engine": 0.694758415222168,
+          "Menus": 0.5016698837280273,
+          "Insights Module": 0.5008220672607422,
+          "Camera": 0.45539093017578125,
+          "Analytics": 0.42566585540771484,
+          "Physics2D": 0.29022979736328125,
+          "PhysicsCore2D": 0.27802276611328125,
+          "Serialization": 0.2715606689453125,
+          "ScriptingCore": 0.0806264877319336,
+          "Font Engine": 0.07781696319580078,
+          "Playables": 0.07303619384765625,
+          "Editor Resources": 0.07293701171875,
+          "Logging": 0.06766128540039062,
+          "Navigation": 0.05692291259765625,
+          "Kernel": 0.05179405212402344,
+          "Licensing": 0.04791069030761719,
+          "Input": 0.03488922119140625,
+          "Animation": 0.012218475341796875,
+          "SerializedFile": 0.0107574462890625,
+          "UnityWebRequest": 0.009767532348632812,
+          "Editor": 0.008261680603027344,
+          "EditorUtilities": 0.0069713592529296875,
+          "Skinning": 0.005855560302734375,
+          "UnityConsent": 0.003448486328125,
+          "Virtual Texturing Module": 0.00186920166015625,
+          "Plugins": 0.00152587890625,
+          "File System": 0.001312255859375,
+          "CrashReporting": 0.0010690689086914062,
+          "RayTracing": 0.00090789794921875,
+          "Undo": 0.0008392333984375,
+          "Animation Module": 0.00078582763671875,
+          "Text": 0.0007476806640625,
+          "Audio Module": 0.00061798095703125,
+          "Identifiers": 0.0005741119384765625,
+          "ParticleSystem Module": 0.00055694580078125,
+          "ProfilerUnsafeUtility": 0.00044155120849609375,
+          "Tilemap Module": 0.000152587890625,
+          "Diagnostics": 0.00014495849609375,
+          "Log System": 0.0001068115234375,
+          "ClusterInput Module": 9.918212890625e-05,
+          "Terrain Module": 6.866455078125e-05,
+          "Transform": 6.103515625e-05,
+          "2D": 5.91278076171875e-05,
+          "AssetPackage": 4.57763671875e-05,
+          "ForceFieldManager": 3.0517578125e-05,
+          "Tetgen": 1.52587890625e-05,
+          "ClusterRenderer Module": 1.52587890625e-05,
+          "TextRendering Module": 7.62939453125e-06,
+          "IMGUI Module": 7.62939453125e-06,
+          "Physics Module": 7.62939453125e-06,
+          "Input Module Impl": 7.62939453125e-06,
+          "Cloth Module": 7.62939453125e-06,
+          "CaptureScreenshot Module": 7.62939453125e-06,
+          "Vehicles Module": 7.62939453125e-06,
+          "TerrainPhysics Module": 7.62939453125e-06,
+          "TextRenderingEditor Module": 7.62939453125e-06,
+          "U2D": 7.62939453125e-06,
+          "Umbra Module": 7.62939453125e-06,
+          "Mesh": 7.62939453125e-06,
+          "Services": 9.5367431640625e-07,
+          "ClothEditor Module": 9.5367431640625e-07,
+          "PhysicsEditor Module": 9.5367431640625e-07
+        }
+      },
+      "allocation_paths": {
+        "frames": 103,
+        "direct_player_loop_bytes": 18534,
+        "item_update_bytes": 0,
+        "item_start_bytes": 800,
+        "item_trigger_bytes": 0,
+        "coin_rotation_trigger_bytes": 374,
+        "animation_manager_bytes": 0,
+        "animation_manager_ms": {
+          "count": 103,
+          "meanMs": 0.042008737864077654,
+          "maxMs": 0.0735
+        }
+      },
+      "item_control": {
+        "cycles": 1024,
+        "visibilityBytes": 0,
+        "tagBytes": 0,
+        "toggleMs": 8.5046,
+        "tagMs": 0.7496,
+        "visibilitySamples": 1,
+        "tagSamples": 1,
+        "visibilityEvents": 0,
+        "tagEvents": 0,
+        "exampleStacks": {},
+        "realPooledItem": "Coin",
+        "children": 1,
+        "actualTrigger": "Obstacle",
+        "finalChildrenVisible": true,
+        "method": "Actual live pooled item HideMesh/ShowMesh in repeated pairs, and installed D3CoinRotation trigger delegate on a nonmoving Item-tagged collider without a rotation animation. Warmed calls enclosed in distinct native profiler markers; direct GC.Alloc events and addresses resolved from RawFrameDataView. Real pickup and obstacle tests are separate."
+      }
+    }
+  },
+  "long_running_owner_failure_panel": {
+    "measured_used_MiB": 3715.0421323776245,
+    "root_records": 68285,
+    "raw_capture_bytes": 65587139,
+    "mono_VM_MiB": 2130.188934326172,
+    "profiler_session_MiB": 761.4301700592041,
+    "profiler_MiB": 895.0326328277588,
+    "native_object_roots_MiB": 256.49840354919434,
+    "asset_database_MiB": 109.07465076446533,
+    "regions": {
+      "Managers": 2178.5724954605103,
+      "Profiling": 895.0326328277588,
+      "System": 347.0,
+      "Objects": 256.49840354919434,
+      "AssetDatabase": 109.07465076446533,
+      "UIElements": 39.79450225830078,
+      "UnsafeUtility": 30.80358123779297,
+      "Hierarchy": 18.146957397460938,
+      "Rendering": 16.980624198913574,
+      "Job System": 16.575210571289062,
+      "Asset Database": 14.966888427734375,
+      "PersistentManager.Remapper": 12.050926208496094,
+      "Physics": 11.142775535583496,
+      "PackageManager": 5.863236427307129,
+      "MemoryProfiling": 5.647089004516602,
+      "TextRendering": 4.641661643981934,
+      "GfxDevice": 1.613814353942871,
+      "IMGUI": 0.8399877548217773,
+      "MemoryPools": 0.8316802978515625,
+      "Text Engine": 0.6745481491088867,
+      "Menus": 0.5363979339599609,
+      "Insights Module": 0.5008220672607422,
+      "Camera": 0.4555015563964844,
+      "Analytics": 0.41422462463378906,
+      "Physics2D": 0.29022979736328125,
+      "PhysicsCore2D": 0.27802276611328125,
+      "Serialization": 0.2686309814453125,
+      "Playables": 0.13278961181640625,
+      "ScriptingCore": 0.0806264877319336,
+      "Font Engine": 0.07781696319580078,
+      "Editor Resources": 0.07303714752197266,
+      "Input": 0.05735015869140625,
+      "Navigation": 0.05692291259765625,
+      "Licensing": 0.05499267578125,
+      "Kernel": 0.05179405212402344,
+      "Logging": 0.048346519470214844,
+      "Undo": 0.01470947265625,
+      "Skinning": 0.01236724853515625,
+      "Animation": 0.012218475341796875,
+      "UnityWebRequest": 0.009804725646972656,
+      "Editor": 0.008666038513183594,
+      "EditorUtilities": 0.0069713592529296875,
+      "File System": 0.0035247802734375,
+      "UnityConsent": 0.003448486328125,
+      "Virtual Texturing Module": 0.00186920166015625,
+      "Plugins": 0.00152587890625,
+      "ParticleSystem Module": 0.00128936767578125,
+      "CrashReporting": 0.0010690689086914062,
+      "RayTracing": 0.00090789794921875,
+      "Animation Module": 0.00078582763671875,
+      "Text": 0.0007476806640625,
+      "Audio Module": 0.00061798095703125,
+      "Identifiers": 0.0005741119384765625,
+      "SerializedFile": 0.0004730224609375,
+      "ProfilerUnsafeUtility": 0.00044155120849609375,
+      "Tilemap Module": 0.000152587890625,
+      "Diagnostics": 0.00014495849609375,
+      "Log System": 0.0001068115234375,
+      "ClusterInput Module": 9.918212890625e-05,
+      "Terrain Module": 6.866455078125e-05,
+      "Transform": 6.103515625e-05,
+      "2D": 5.91278076171875e-05,
+      "AssetPackage": 4.57763671875e-05,
+      "ForceFieldManager": 3.0517578125e-05,
+      "Tetgen": 1.52587890625e-05,
+      "ClusterRenderer Module": 1.52587890625e-05,
+      "TextRendering Module": 7.62939453125e-06,
+      "IMGUI Module": 7.62939453125e-06,
+      "Physics Module": 7.62939453125e-06,
+      "Input Module Impl": 7.62939453125e-06,
+      "Cloth Module": 7.62939453125e-06,
+      "CaptureScreenshot Module": 7.62939453125e-06,
+      "Vehicles Module": 7.62939453125e-06,
+      "TerrainPhysics Module": 7.62939453125e-06,
+      "TextRenderingEditor Module": 7.62939453125e-06,
+      "U2D": 7.62939453125e-06,
+      "Umbra Module": 7.62939453125e-06,
+      "Mesh": 7.62939453125e-06,
+      "Services": 9.5367431640625e-07,
+      "ClothEditor Module": 9.5367431640625e-07,
+      "PhysicsEditor Module": 9.5367431640625e-07
+    }
+  },
+  "original_reported_editor_delta_MiB": 318.795795440674,
+  "scope": "Native snapshots, frame counters and call stacks from Unity Editor. Native roots, aggregate profiler totals and graphics counters describe overlapping sets and cannot be summed as a reconciliation.",
+  "conditions_match": {
+    "width": true,
+    "height": true,
+    "vSyncCount": true,
+    "targetFrameRate": true,
+    "captureFramerate": true,
+    "unityVersion": true,
+    "gpu": true,
+    "api": true,
+    "quality": true,
+    "shadowDistance": true,
+    "pipeline": true,
+    "seed": true,
+    "startDistance": true,
+    "duration": true
+  },
+  "matched_distance_bins": {
+    "7": {
+      "common_distance_start": 14.0351,
+      "common_distance_end": 221.2165,
+      "common_5m_bins": 43,
+      "frame_ms": {
+        "before": 17.789646875208017,
+        "after": 16.67520377739576
+      },
+      "draws": {
+        "before": 158.6655218343538,
+        "after": 158.42350369569135
+      },
+      "triangles": {
+        "before": 608836.9877087672,
+        "after": 608861.5401194983
+      },
+      "gc_bytes": {
+        "before": 37337.732642376635,
+        "after": 41298.07034304257
+      },
+      "used_bytes": {
+        "before": 1194923830.1745458,
+        "after": 1194542743.9226146
+      }
+    },
+    "12p5": {
+      "common_distance_start": 16.5508,
+      "common_distance_end": 391.1659,
+      "common_5m_bins": 76,
+      "frame_ms": {
+        "before": 16.714759368143678,
+        "after": 16.677388291380627
+      },
+      "draws": {
+        "before": 153.86651409097027,
+        "after": 153.92361858931216
+      },
+      "triangles": {
+        "before": 582339.3404731763,
+        "after": 582373.8242837753
+      },
+      "gc_bytes": {
+        "before": 41562.37465079011,
+        "after": 44280.865922398705
+      },
+      "used_bytes": {
+        "before": 1199829329.2503412,
+        "after": 1199773020.9512467
+      }
+    },
+    "18": {
+      "common_distance_start": 21.2815,
+      "common_distance_end": 561.021,
+      "common_5m_bins": 109,
+      "frame_ms": {
+        "before": 16.668295197496782,
+        "after": 16.678689724943613
+      },
+      "draws": {
+        "before": 154.59646259703598,
+        "after": 154.59135480233024
+      },
+      "triangles": {
+        "before": 569553.8743747146,
+        "after": 569581.4870172417
+      },
+      "gc_bytes": {
+        "before": 43336.65912086429,
+        "after": 43237.48335357079
+      },
+      "used_bytes": {
+        "before": 1202754539.7428002,
+        "after": 1202585750.8127437
+      }
+    }
+  },
+  "historical_fresh_warm_home_delta_MiB": -3.787687301635742,
+  "historical_conditions_match": {
+    "width": true,
+    "height": true,
+    "vSyncCount": true,
+    "targetFrameRate": true,
+    "captureFramerate": true,
+    "unityVersion": true,
+    "gpu": true,
+    "api": true,
+    "quality": true,
+    "shadowDistance": true,
+    "pipeline": true,
+    "seed": true,
+    "startDistance": true,
+    "duration": true
+  }
+}

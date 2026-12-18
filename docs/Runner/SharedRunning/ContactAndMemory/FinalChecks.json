@@ -1,0 +1,156 @@
+{
+  "finalPass": true,
+  "checks": {
+    "Before/FootRoster": {
+      "pass": true,
+      "traceEntries": 138
+    },
+    "After/FootRoster": {
+      "pass": true,
+      "traceEntries": 134
+    },
+    "After/HighSpeedRecovery": {
+      "pass": true,
+      "traceEntries": 11
+    },
+    "After/HighSpeedFootFilm": {
+      "pass": true,
+      "traceEntries": 5
+    },
+    "After/HighSpeedFilms": {
+      "pass": true,
+      "traceEntries": 12
+    },
+    "After/ItemMotionAndVisibility": {
+      "pass": true,
+      "traceEntries": 19
+    },
+    "HistoricalNative/MatchedProfile": {
+      "pass": true,
+      "traceEntries": 43
+    },
+    "Before/MatchedProfile": {
+      "pass": true,
+      "traceEntries": 43
+    },
+    "After/MatchedProfile": {
+      "pass": true,
+      "traceEntries": 43
+    },
+    "HistoricalNative/ItemAllocationControl": {
+      "pass": true,
+      "traceEntries": 5
+    },
+    "After/ItemAllocationControl": {
+      "pass": true,
+      "traceEntries": 5
+    },
+    "Before/AllocationProbe": {
+      "pass": true,
+      "traceEntries": 4
+    },
+    "After/AllocationProbe": {
+      "pass": true,
+      "traceEntries": 4
+    },
+    "FinalJumps": {
+      "pass": true,
+      "result": "FinalJumps passed / 113 trace entries"
+    },
+    "ActionEdges": {
+      "pass": true,
+      "result": "ActionEdges passed / 54 trace entries"
+    },
+    "RosterPowerTransitions": {
+      "pass": true,
+      "result": "Roster passed / 138 trace entries"
+    },
+    "Buffs": {
+      "pass": true,
+      "result": "Buffs passed / 37 trace entries"
+    },
+    "Rocket": {
+      "pass": true,
+      "result": "Rocket passed / 26 trace entries"
+    },
+    "Special": {
+      "pass": true,
+      "result": "Special passed / 21 trace entries"
+    },
+    "RoutesIntro": {
+      "pass": true,
+      "result": "RoutesIntro passed / 12 trace entries"
+    },
+    "IntroRecovery": {
+      "pass": true,
+      "result": "IntroRecovery passed / 33 trace entries"
+    },
+    "Every shoe contact comparison": {
+      "pass": true,
+      "rows": 50
+    },
+    "Matched conditions": {
+      "pass": true,
+      "conditions": {
+        "width": true,
+        "height": true,
+        "vSyncCount": true,
+        "targetFrameRate": true,
+        "captureFramerate": true,
+        "unityVersion": true,
+        "gpu": true,
+        "api": true,
+        "quality": true,
+        "shadowDistance": true,
+        "pipeline": true,
+        "seed": true,
+        "startDistance": true,
+        "duration": true
+      }
+    },
+    "Native allocation marker control": {
+      "pass": true,
+      "originalBytes": 96256,
+      "correctedBytes": 0
+    },
+    "Shared_Run_18_30fps": {
+      "pass": true,
+      "frames": 571,
+      "fps": 30
+    },
+    "Shared_Run_18_60fps": {
+      "pass": true,
+      "frames": 1141,
+      "fps": 60
+    },
+    "HighSpeedFoot_18_60": {
+      "pass": true,
+      "frames": 180,
+      "fps": 60
+    },
+    "Asset preservation": {
+      "pass": true
+    },
+    "Owner restored": {
+      "pass": true
+    },
+    "Final private Editor console": {
+      "pass": true,
+      "consoleErrors": 0,
+      "consoleWarnings": 1
+    },
+    "Final native tested source bytes": {
+      "pass": true,
+      "paths": [
+        "Assets/3D Runner Engine/Scripts/Gameplay/D3CoinRotation.cs",
+        "Assets/3D Runner Engine/Scripts/Gameplay/D3Item.cs",
+        "Assets/Runner/Scripts/SharedRunningContact.cs"
+      ]
+    },
+    "Private raw snapshot preservation": {
+      "pass": true,
+      "files": 5
+    }
+  },
+  "scope": "Consolidated from recorded native traces, actual per-vertex data, decoded frames, save/asset integrity, exact tested source and real profiler results. Initial harness failures are retained separately with their successful retests."
+}

@@ -1,0 +1,1013 @@
+[
+  {
+    "what": "Start",
+    "data": {
+      "isolatedInputSettings": true,
+      "syntheticKeyboard": 232,
+      "syntheticTouch": 231
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:54.6186872Z",
+      "frame": 23467,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch target play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 187.43)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:54.7261278Z",
+      "frame": 23473,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Touch callback play",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:54.8586573Z",
+      "frame": 23478,
+      "panel": "HomePanel",
+      "completed": 0,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger ItemMagnet",
+    "data": {
+      "name": "Item[5][0]",
+      "position": "(0.000, -0.020, 34.002)",
+      "duration": 10.0,
+      "itemEffectValue": 0.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:58.8257996Z",
+      "frame": 23616,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 0.6719559,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 32.6720)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Production trigger consumed ItemMagnet",
+    "data": {
+      "pass": true,
+      "data": {
+        "item": "Item[5][0]",
+        "power": {
+          "frame": 23626,
+          "time": 277.650848,
+          "health": 1.0,
+          "distance": 1.84723556,
+          "coin": 0.0,
+          "speed": 7.0,
+          "root": "(0.0000, 0.0300, 33.8472)",
+          "state": "Rum",
+          "next": "",
+          "IsPowerMounting": false,
+          "isSprint": false,
+          "IsSpecial": false,
+          "IsHoverboard": false,
+          "timeSprint": 0.0,
+          "timeSpecial": 0.0,
+          "timeMagnet": 9.98,
+          "timeJump": 0.0,
+          "timeMultiply": 0.0,
+          "_ImmortalityTime": 0.0,
+          "rocket": false,
+          "special": false,
+          "magnet": true,
+          "magnetProp": true,
+          "sprintParam": false,
+          "magnetParam": 0.142857149,
+          "EnableControl": true,
+          "pause": false,
+          "isGrounded": true
+        }
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:58.9832807Z",
+      "frame": 23626,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 1.84723556,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 33.8472)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger ItemSprint",
+    "data": {
+      "name": "Item[6][0]",
+      "position": "(0.000, -0.020, 35.177)",
+      "duration": 15.0,
+      "itemEffectValue": 20.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:58.9887623Z",
+      "frame": 23626,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 1.84723556,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 33.8472)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Production trigger consumed ItemSprint",
+    "data": {
+      "pass": true,
+      "data": {
+        "item": "Item[6][0]",
+        "power": {
+          "frame": 23635,
+          "time": 277.800873,
+          "health": 1.0,
+          "distance": 2.89723468,
+          "coin": 0.0,
+          "speed": 20.0,
+          "root": "(0.0000, 0.0300, 34.8972)",
+          "state": "Rum",
+          "next": "",
+          "IsPowerMounting": true,
+          "isSprint": false,
+          "IsSpecial": false,
+          "IsHoverboard": false,
+          "timeSprint": 15.0,
+          "timeSpecial": 0.0,
+          "timeMagnet": 9.846668,
+          "timeJump": 0.0,
+          "timeMultiply": 0.0,
+          "_ImmortalityTime": 0.0,
+          "rocket": false,
+          "special": false,
+          "magnet": true,
+          "magnetProp": true,
+          "sprintParam": false,
+          "magnetParam": 0.7859417,
+          "EnableControl": false,
+          "pause": true,
+          "isGrounded": true
+        }
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:59.1415847Z",
+      "frame": 23635,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0300, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target pause",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(653.40, 1142.40)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:59.1971015Z",
+      "frame": 23636,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0300, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback pause",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:04:59.2808785Z",
+      "frame": 23641,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0495, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket mount pauses movement, timer and pose",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 23686,
+        "time": 278.650848,
+        "health": 1.0,
+        "distance": 2.89723468,
+        "coin": 0.0,
+        "speed": 20.0,
+        "root": "(0.0000, 0.0495, 34.8972)",
+        "state": "Rum",
+        "next": "TransitionForRocket",
+        "IsPowerMounting": true,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 15.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 9.780003,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": false,
+        "magnetParam": 0.865199447,
+        "EnableControl": false,
+        "pause": true,
+        "isGrounded": true
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:00.0273817Z",
+      "frame": 23686,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0495, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target resume",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 666.40)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:00.0308859Z",
+      "frame": 23686,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0495, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback resume",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:00.1156052Z",
+      "frame": 23691,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0832, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Resume preserves internal mount gate",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 23691,
+        "time": 278.7342,
+        "health": 1.0,
+        "distance": 2.89723468,
+        "coin": 0.0,
+        "speed": 20.0,
+        "root": "(0.0000, 0.0832, 34.8972)",
+        "state": "Rum",
+        "next": "TransitionForRocket",
+        "IsPowerMounting": true,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 15.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 9.74667,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": false,
+        "magnetParam": 0.915111065,
+        "EnableControl": false,
+        "pause": true,
+        "isGrounded": true
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:00.1196367Z",
+      "frame": 23691,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 2.89723468,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(0.0000, 0.0832, 34.8972)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket mount preserves root, distance, compatible magnet and actual ride speed",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 23776,
+        "time": 280.150848,
+        "health": 1.0,
+        "distance": 3.230568,
+        "coin": 0.0,
+        "speed": 20.0,
+        "root": "(0.0000, 6.0000, 35.2306)",
+        "state": "TransitionForRocket",
+        "next": "HoverLoop",
+        "IsPowerMounting": false,
+        "isSprint": true,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 14.9833336,
+        "timeSpecial": 0.0,
+        "timeMagnet": 8.330025,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": true,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": true,
+        "magnetParam": 1.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:01.5412564Z",
+      "frame": 23776,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 3.230568,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(0.0000, 6.0000, 35.2306)",
+      "state": 493603612,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket visual presentation",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:01.8978741Z",
+      "frame": 23795,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 9.563902,
+      "coins": 4.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(0.0000, 6.0000, 41.5639)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Milestone increments normal speed count while ride owns speed",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 23810,
+        "time": 280.717529,
+        "health": 1.0,
+        "distance": 14.5638971,
+        "coin": 5.0,
+        "speed": 20.0,
+        "root": "(0.0000, 6.0000, 46.5639)",
+        "state": "HoverLoop",
+        "next": "",
+        "IsPowerMounting": false,
+        "isSprint": true,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 14.4166756,
+        "timeSpecial": 0.0,
+        "timeMagnet": 7.76335955,
+        "timeJump": 0.0,
+        "timeMultiply": 0.0,
+        "_ImmortalityTime": 0.0,
+        "rocket": true,
+        "special": false,
+        "magnet": true,
+        "magnetProp": true,
+        "sprintParam": true,
+        "magnetParam": 1.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:02.1606008Z",
+      "frame": 23810,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 14.5638971,
+      "coins": 5.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(0.0000, 6.0000, 46.5639)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Ride reached final timer window",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 24643,
+        "time": 294.600861,
+        "health": 1.0,
+        "distance": 292.2301,
+        "coin": 78.0,
+        "speed": 20.0,
+        "root": "(-1.8000, 6.0000, 324.2306)",
+        "state": "HoverLoop",
+        "next": "",
+        "IsPowerMounting": false,
+        "isSprint": true,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.533390045,
+        "timeSpecial": 0.0,
+        "timeMagnet": 0.0,
+        "timeJump": 0.0,
+        "timeMultiply": 8.280102,
+        "_ImmortalityTime": 0.0,
+        "rocket": true,
+        "special": false,
+        "magnet": false,
+        "magnetProp": false,
+        "sprintParam": true,
+        "magnetParam": 0.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:16.0953589Z",
+      "frame": 24643,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 292.2301,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 324.2306)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target pause",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(653.40, 1142.40)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:16.09887Z",
+      "frame": 24643,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 292.2301,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 324.2306)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback pause",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:16.1825536Z",
+      "frame": 24648,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 293.230133,
+      "coins": 78.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 325.2306)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket before expiry pauses movement, timer and pose",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 24693,
+        "time": 295.4342,
+        "health": 1.0,
+        "distance": 293.230133,
+        "coin": 78.0,
+        "speed": 20.0,
+        "root": "(-1.8000, 6.0000, 325.2306)",
+        "state": "HoverLoop",
+        "next": "",
+        "IsPowerMounting": false,
+        "isSprint": true,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.483390063,
+        "timeSpecial": 0.0,
+        "timeMagnet": 0.0,
+        "timeJump": 0.0,
+        "timeMultiply": 8.230103,
+        "_ImmortalityTime": 0.0,
+        "rocket": true,
+        "special": false,
+        "magnet": false,
+        "magnetProp": false,
+        "sprintParam": true,
+        "magnetParam": 0.0,
+        "EnableControl": true,
+        "pause": true,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:16.9326209Z",
+      "frame": 24693,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 293.230133,
+      "coins": 78.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 325.2306)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target resume",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 666.40)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:16.9361738Z",
+      "frame": 24693,
+      "panel": "PausePanel",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 293.230133,
+      "coins": 78.0,
+      "paused": true,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 325.2306)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback resume",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:17.0225515Z",
+      "frame": 24698,
+      "panel": "GameplayHUD",
+      "completed": 0,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 293.89682,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 20.0,
+      "root": "(-1.8000, 6.0000, 325.8972)",
+      "state": -30236099,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket ends without revival side effects",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 24727,
+        "time": 296.000854,
+        "health": 1.0,
+        "distance": 303.413757,
+        "coin": 78.0,
+        "speed": 11.0,
+        "root": "(-0.9000, 5.9944, 335.4139)",
+        "state": "HoverRight",
+        "next": "Floating",
+        "IsPowerMounting": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 0.0,
+        "timeJump": 0.0,
+        "timeMultiply": 7.713435,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": false,
+        "magnetProp": false,
+        "sprintParam": false,
+        "magnetParam": 0.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:17.5089714Z",
+      "frame": 24727,
+      "panel": "GameplayHUD",
+      "completed": 1,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 303.413757,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 11.0,
+      "root": "(-0.9000, 5.9944, 335.4139)",
+      "state": -1420846139,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket recovery uses airborne Floating",
+    "data": {
+      "pass": true,
+      "data": {
+        "frame": 24728,
+        "time": 296.017517,
+        "health": 1.0,
+        "distance": 303.597076,
+        "coin": 78.0,
+        "speed": 11.0,
+        "root": "(-0.8000, 5.9833, 335.5973)",
+        "state": "HoverRight",
+        "next": "Floating",
+        "IsPowerMounting": false,
+        "isSprint": false,
+        "IsSpecial": false,
+        "IsHoverboard": false,
+        "timeSprint": 0.0,
+        "timeSpecial": 0.0,
+        "timeMagnet": 0.0,
+        "timeJump": 0.0,
+        "timeMultiply": 7.69676828,
+        "_ImmortalityTime": 0.0,
+        "rocket": false,
+        "special": false,
+        "magnet": false,
+        "magnetProp": false,
+        "sprintParam": false,
+        "magnetParam": 0.0,
+        "EnableControl": true,
+        "pause": false,
+        "isGrounded": false
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:17.5631909Z",
+      "frame": 24728,
+      "panel": "GameplayHUD",
+      "completed": 1,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 303.597076,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 11.0,
+      "root": "(-0.8000, 5.9833, 335.5973)",
+      "state": -1420846139,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Rocket visual envelope ended",
+    "data": {
+      "pass": true,
+      "data": null
+    },
+    "state": {
+      "utc": "2026-12-18T14:05:17.8155631Z",
+      "frame": 24743,
+      "panel": "GameplayHUD",
+      "completed": 1,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 5000,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 306.346863,
+      "coins": 78.0,
+      "paused": false,
+      "speed": 11.0,
+      "root": "(0.0000, 5.1500, 338.3473)",
+      "state": 281388118,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "utc": "2026-12-18T14:05:19.5437831Z",
+      "frame": 24815,
+      "panel": "HomePanel",
+      "completed": 1,
+      "chosen": 0,
+      "route": null,
+      "bank": 5000,
+      "lives": 100,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  }
+]

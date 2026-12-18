@@ -53,15 +53,11 @@ public class D3Item : MonoBehaviour {
 		instance = this;
         Mesh = true;
 
-        if (transform.childCount > 0)
+        Transform children = transform;
+        for (int i = 0; i < children.childCount; i++)
         {
-            for (int i = 0; i < transform.childCount; i++)
-            {
-				if (transform.GetChild(i).GetComponent<D3Item>())
-				{
-                    transform.GetChild(i).GetComponent<D3Item>().itemActive = true;
-                }
-            }
+            if (children.GetChild(i).TryGetComponent<D3Item>(out var item))
+                item.itemActive = true;
         }
     }
 
@@ -69,17 +65,11 @@ public class D3Item : MonoBehaviour {
 
     void OnTriggerEnter(Collider col)
     {
-		if(GetComponent<Collider>() && typeItem == TypeItem.Moving_Obstacle && itemActive)
-		{
-            if (col.tag == "Item")
-            {
-                if (col.GetComponent<D3Item>())
-                {
-                    col.GetComponent<D3Item>().HitObstacle();
-                }
-            }
-        }
-        
+        if (typeItem != TypeItem.Moving_Obstacle || !itemActive ||
+            !TryGetComponent<Collider>(out _) || !col.CompareTag("Item") ||
+            !col.TryGetComponent<D3Item>(out var other)) return;
+
+        other.HitObstacle();
     }
 
 
@@ -174,7 +164,9 @@ public class D3Item : MonoBehaviour {
         if (!Mesh)
         {
             Mesh = true;
-            foreach (Transform tran in transform) tran.gameObject.SetActive(true);
+            Transform children = transform;
+            for (int i = 0; i < children.childCount; i++)
+                children.GetChild(i).gameObject.SetActive(true);
         }
     }
 
@@ -183,7 +175,9 @@ public class D3Item : MonoBehaviour {
         if (Mesh)
         {
             Mesh = false;
-            foreach (Transform tran in transform) tran.gameObject.SetActive(false);
+            Transform children = transform;
+            for (int i = 0; i < children.childCount; i++)
+                children.GetChild(i).gameObject.SetActive(false);
         }
     }
 

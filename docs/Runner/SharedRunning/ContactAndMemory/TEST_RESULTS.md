@@ -1,0 +1,34 @@
+# Unity Editor verification
+
+The actual connected owner Editor used a backed-up and isolated PlayerPrefs profile for the motion and gameplay checks. Resource profiling uses a separate, local Editor copy. Native source models, clips, controllers, prefabs and all production scene records were retained.
+
+## Complete motion sweeps
+
+| Check | Native evidence |
+| --- | --- |
+| Eight catalog entries, three ordinary physical speeds | Before and after, 24 x 120-frame actual runs, the corresponding baked meshes and phase camera images. [Baseline trace](Before/Traces/FootRoster.json), [final trace](After/Traces/FootRoster.json). |
+| Santa high-speed detailed contact | Before and after 384 actual frames at 240 Hz, both dressed shoes. [Comparison](FootContactComparison-After.csv). |
+| Visual review | Matched camera and phase-bin close side and rear captures for every character. [Santa sheet](VisualReview/Santa-18-Contact-Comparison.jpg), [roster sheet](VisualReview/Roster-18-Rear-Comparison.jpg). |
+| Normal jump, forward flip, ordinary jump | 24 complete actual motion/landing sequences for all eight players, each returning to grounded Rum. Physical peak height 1.566668 units, minimum whole-mesh clearance 2.24 mm airborne and 1.97 mm grounded, maximum first touchdown clearance 9.43 mm. [113-entry final trace](After/Traces/FinalJumps.json), [per-frame clearance](After/Jumps/). |
+| Action edges | Actual input through paused flip, quick-ground slide, lane change, double jump interrupt, midair magnet and expiry, failure and revive retaining the same player and run receipt. [54-entry trace](After/Traces/ActionEdges.json). |
+| Equipment roster | Actual slide, magnet entry/expiry, board debit and impact exit, rocket mount/dismount and jetpack return for all eight. Individual gear durations advanced to the final 0.35 seconds after real activation. [138-entry trace](After/Traces/Roster.json), [actual roster](After/Roster/Results.json). |
+| Full-duration Santa power transitions | Actual full magnet/buff, rocket and special ride sequences, pickups, pause and expiry. [Buffs](After/Traces/Buffs.json), [rocket](After/Traces/Rocket.json), [special](After/Traces/Special.json). |
+| All five route entries | Infinity, NoEnemy, Levels1/2/3: real start, score, chaser/receipt where applicable, jump and movement smoke. [Final route trace](After/Traces/RoutesIntro.json). |
+| Paused intro and scene rollback | Exact source owners and intro gate restore, real resume and fresh Play. [Intro recovery](After/Traces/IntroRecovery.json). |
+| Actual item-activation and visibility correction | Actual coin sensor rotates the existing coin, score increases by one and the consumed coin is parked at the existing (-100,-100,-100) pool position. The controlled `itemActive` gate hides/shows every direct child. Real moving-obstacle sensor travel and movement pause pass, followed by actual zero-distance Retry. [Final retest](After/Traces/ItemMotionAndVisibility.json). |
+| Actual maximum-speed pause and lane recovery | At speed 18, both corrected shoe positions drifted 0.0 units during Pause, with root, distance, rotation and phase held. Resume preserved the original player and speed, and left/center lane transitions recovered grounded Rum. [11-entry trace](After/Traces/HighSpeedRecovery.json). |
+| High-speed gameplay evidence | Production-camera 30 and 60 FPS captures at 18, each with 18 seconds of continued running after the turn, actual lane input, pickups/impacts and Level 1 passage. Three-second rear/side native foot inspection. [Video index](VIDEO_INDEX.md). |
+
+Before the accepted flat-road baseline, a longer diagnostic approach physically climbed an existing obstacle during the speed-18 measurement. This is retained in [the initial diagnostic trace](Diagnostics/BeforeProbeHitObstacle.json). The accepted samples use the same shorter clear approaches before and after. They reject non-flat-ground or non-Rum frames. The higher-resolution Santa sample uses its own freshly launched route.
+
+The first candidate Santa test is also retained under [Candidate1](Candidate1/). The final all-roster measurements use the same approved motion solver plus the verified allocation corrections.
+
+The [initial item assertion](Diagnostics/ItemInitialVisibilityAssumption.json) passed the actual rotation and coin award but incorrectly expected the engine to change `itemActive` immediately on collection. The existing HideObj parks it off-map and the floor recycler controls the flag later. The corrected test independently verifies the production pickup and the real visibility gate. It passed all 19 trace entries. The [initial retest batch](After/FinalMotionRetests.json) also recorded a missing output-directory error before the close-foot video began. The directory was created and an actual fresh 180-frame recording [passed the retake](After/HighSpeedFootRetake.json).
+
+The completed owner Editor returned zero current console errors and no compilation failure. The exact 40-key progress snapshot was restored, all 73 identified testing-only keys were removed, and the original scene path and dirty flag matched the intake for protected Play Mode. The final raw registry name/type/value hash equals the pre-isolation hash. Editor capture settings were restored and bridge auto-tick returned to false. [Owner preservation readback](OwnerPreservation.json).
+
+The protected original asset inventory reverified 9/9 Santa source model/texture/material files, 12/12 approved original animation imports, 135/135 UI artwork/atlas/font files, 66/66 snow assets, 344/344 Gift Street files, 165/165 private RequiredAssets files, and the camera/chaser/loading/game resources. The owner's existing graphics and renderer edits matched their protected bytes. All three supplied FBX source hashes and GUIDs match the published handoff. No changes to saved Unity assets, controllers or scenes are part of this pass. The already-modified owner hierarchy/layout settings and renderer source edits are local work. [Asset integrity](AssetIntegrity.json).
+
+Each of the historical, published and corrected fresh-process native profiles passed 43 trace entries. Their three speed windows and five Retry/Home cycles completed, and the final isolated Editor also reported zero current console errors and no compilation failure. The historical and corrected warmed allocation controls both passed, with zero events inside the two final callback markers. [Final isolated console](After/EditorConsole.json), [matched performance](MatchedPerformance.json), [final consolidated status](FinalChecks.json).
+
+All tests are Editor-only. The native capture clocks provide repeatable surface measurements independently from the real-time performance profile. This targeted pass includes five route entry smokes and two actual Level 1 passages. Full legacy finite-level completion and phone performance remain unverified for this revision.
