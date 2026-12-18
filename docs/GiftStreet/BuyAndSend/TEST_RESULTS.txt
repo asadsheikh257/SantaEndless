@@ -1,0 +1,23 @@
+Reviewed source 72cced030ea4255057b2503f222c2f15eb9d082e | unmodified isolated suites
+PASS  553 accounting, recovery, conservation and timing assertions
+PASS 132 two-street migration, crash-boundary, protection, lease and receipt assertions
+
+Review branch | .NET 8.0.404 SDK | isolated harness
+PASS  553 accounting, recovery, conservation and timing assertions
+PASS 206 two-street migration, crash-boundary, protection, lease and receipt assertions
+PASS 104 wallet and Home-flow assertions with in-memory Unity test doubles
+Roslyn C# 9 syntax only, Editor and Player defines, 9 files, errors 0
+
+The nine C# files passed syntax checks. The .NET harness compiles a subset with stand-ins for Unity objects. No native Unity compilation, scene write, owner data access, Android run or device profiling was performed.
+
+Clean patch replay on the nine source files from the reviewed commit
+All nine applied files matched the working copy byte for byte.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.44
+PASS  553 accounting, recovery, conservation and timing assertions
+PASS 206 two-street migration, crash-boundary, protection, lease and receipt assertions
+PASS 104 wallet and Home-flow assertions with in-memory Unity test doubles

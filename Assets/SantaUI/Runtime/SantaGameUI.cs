@@ -24,7 +24,7 @@ namespace SantaEndless.UI
         public GameObject World { get; private set; }
         public string Route { get; private set; }
         readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
-        void SaveEndlessResult()
+        void SaveRunResult()
         {
             if(!World || !gui || gui!=D3GUIManager.instance || !isActiveAndEnabled || !World.activeInHierarchy) return;
             var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
@@ -194,14 +194,14 @@ namespace SantaEndless.UI
         string Summary()
         {
             var a=D3GameAttribute.gameAttribute;
-            string coins=result && SantaEndless.Gifts.GiftRun.Eligible(Route) && SantaEndless.Gifts.GiftWallet.Ready
+            string coins=result && SantaEndless.Gifts.GiftRun.Eligible(Route) && !SantaEndless.Gifts.GiftWallet.Blocked
                 ? (giftRun.Credited-giftRun.ForGifts)+" kept / "+giftRun.ForGifts+" gifts"
                 : ((int)a.coin)+" run coins";
             return ((int)a.distance).ToString("N0")+" m   –   "+coins+"\nBEST  "+D3GameData.LoadBestScore().ToString("N0")+" m";
         }
         void FitGiftSummary(SantaPanel panel, string key)
         {
-            if (!SantaEndless.Gifts.GiftRun.Eligible(Route) || !SantaEndless.Gifts.GiftWallet.Ready) return;
+            if (!SantaEndless.Gifts.GiftRun.Eligible(Route) || SantaEndless.Gifts.GiftWallet.Blocked) return;
             foreach (var value in panel.values)
                 if (value && value.name==key)
                 {
@@ -214,7 +214,7 @@ namespace SantaEndless.UI
         }
         public void ShowFail()
         {
-            SaveEndlessResult();
+            SaveRunResult();
             result=true; revived=false; var p=Panel("FailPanel");
             FitGiftSummary(p,"Summary"); p.Put("Summary",Summary()); p.Put("ReviveCost","REVIVE – 1 LIFE ("+D3GameData.LoadLife()+" available)");
             reviveButton.interactable=D3GameData.LoadLife()>=1;
@@ -222,7 +222,9 @@ namespace SantaEndless.UI
         }
         public void ShowComplete()
         {
+            SaveRunResult();
             result=true;
+            FitGiftSummary(Panel("CompletePanel"),"Summary");
             var a=D3GameAttribute.gameAttribute;
             int earned=Rating(a.distance,a.ScoreToWin);
             for(int i=0;i<completeStars.Length;i++) completeStars[i].sprite=i<earned?starOn:starOff;
@@ -231,7 +233,7 @@ namespace SantaEndless.UI
             Show("CompletePanel");
         }
         public static int Rating(float d,int q) => (int)d>q*4?3:(int)d>q*2&&(int)d<q*4?2:(int)d>q&&(int)d<q*2?1:0;
-        public void Record() { SaveEndlessResult(); result=true; Feedback("NEW BEST!",Summary(),()=>gui.WinGame()); FitGiftSummary(feedback,"Detail"); }
+        public void Record() { SaveRunResult(); result=true; Feedback("NEW BEST!",Summary(),()=>gui.WinGame()); FitGiftSummary(feedback,"Detail"); }
         public void RefreshUpgrades()
         {
             if(!D3GameController.instace) return;

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>9</LangVersion>
+    <DefineConstants>UNITY_5_3_OR_NEWER</DefineConstants>
+    <UseAppHost>false</UseAppHost>
+    <NoWarn>0649;0067</NoWarn>
+    <GameRoot Condition="'$(GameRoot)' == ''">../patch</GameRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Runtime/GiftBook.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Runtime/GiftTiming.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Runtime/GiftHome.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Runtime/GiftPermit.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Runtime/GiftWallet.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Editor/GiftChecks.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaGiftStreet/Editor/GiftV2Checks.cs"/>
+    <Compile Include="$(GameRoot)/Assets/SantaUI/Runtime/SantaPanel.cs"/>
+    <Compile Include="$(GameRoot)/Assets/3D Runner Engine/Scripts/Gameplay/D3GameData.cs"/>
+    <None Include="$(GameRoot)/Assets/SantaGiftStreet/Resources/GiftStreet/Catalog.json" Link="Catalog.json" CopyToOutputDirectory="Always"/>
+  </ItemGroup>
+</Project>

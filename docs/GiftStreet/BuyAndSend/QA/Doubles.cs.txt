@@ -1,0 +1,127 @@
+// Standalone .NET test doubles only. Keep this folder OUTSIDE the Unity project.
+// No device preferences, artwork, live stores or game accounts are accessed.
+using System;
+using System.Collections.Generic;
+using System.Text.Json;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using SantaEndless.Gifts;
+
+namespace UnityEngine
+{
+    public class Object
+    {
+        public static implicit operator bool(Object a)=>a!=null;
+        public string name;
+        public static T Instantiate<T>(T asset)=>asset;
+        public static void Destroy(object obj){}
+    }
+    public class ScriptableObject:Object{}
+    public class GameObject:Object
+    {
+        public bool activeSelf=true;
+        public void SetActive(bool v)=>activeSelf=v;
+        public object Attached;
+        public T GetComponent<T>() where T:class => Attached as T;
+        public Scene scene=new Scene();
+        public T[] GetComponentsInChildren<T>(bool active)=>Array.Empty<T>();
+    }
+    public class Scene { public GameObject[] GetRootGameObjects()=>Array.Empty<GameObject>(); }
+    public class Behaviour:Object
+    {
+        public bool enabled=true;
+        public bool isActiveAndEnabled=>enabled;
+        public GameObject gameObject=new GameObject();
+        public T GetComponent<T>() where T:class=>gameObject.GetComponent<T>();
+        public T GetComponentInChildren<T>(bool includeInactive) where T:class=>null;
+    }
+    public class MonoBehaviour:Behaviour{}
+    public class Camera:Behaviour{}
+    public class AudioListener:Behaviour{}
+    public class Light:Behaviour{}
+    public class RequireComponent:Attribute{public RequireComponent(Type t){}}
+    public enum RuntimeInitializeLoadType{BeforeSceneLoad}
+    public class RuntimeInitializeOnLoadMethod:Attribute{public RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType t){}}
+    public class TextAsset:Object {public string text;}
+    public class AsyncOperation {public event Action<AsyncOperation> completed;public bool isDone;}
+    public class ResourceRequest:AsyncOperation{public Object asset;}
+    public static class Resources
+    {
+        public static GiftPermit Permit=new GiftPermit{approved=true};
+        public static ResourceRequest Request;
+        public static T Load<T>(string key) where T:class
+        {
+            if(key=="GiftStreet/Catalog")
+                return new TextAsset{text=File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Catalog.json"))} as T;
+            return key=="GiftStreet/Permit"?Permit as T:null;
+        }
+        public static ResourceRequest LoadAsync<T>(string path)
+        {
+            return Request=new ResourceRequest {asset=new GameObject{Attached=new GiftStage{
+                streetId=path=="GiftStreet/Street"?WishList.FirstStreet:WishList.SecondStreet}}};
+        }
+        public static void UnloadUnusedAssets(){}
+    }
+    public static class JsonUtility { public static T FromJson<T>(string json)=>JsonSerializer.Deserialize<T>(json,new JsonSerializerOptions{IncludeFields=true}); }
+    public static class PlayerPrefs
+    {
+        public static readonly Dictionary<string,object> Keys=new Dictionary<string,object>();
+        public static bool HasKey(string key)=>Keys.ContainsKey(key);
+        public static void SetString(string k,string s)=>Keys[k]=s;
+        public static string GetString(string k,string d="")=>Keys.TryGetValue(k,out object val)?(string)val:d;
+        public static void SetInt(string k,int i)=>Keys[k]=i;
+        public static int GetInt(string k,int d=0)=>Keys.TryGetValue(k,out object val)?(int)val:d;
+        public static void DeleteKey(string k)=>Keys.Remove(k);
+        public static void Save(){}
+    }
+    public static class Debug {public static List<string> Errors=new List<string>();public static void LogError(string error)=>Errors.Add(error);}
+    public static class Time{public static int frameCount=10;public static float unscaledTime=10, captureDeltaTime=0,unscaledDeltaTime=.0167f;}
+    public static class Screen{public const int width=720,height=1280;}
+    public static class Application{public const bool isPlaying=true;}
+}
+namespace UnityEngine.UI
+{
+    public class Image:Behaviour {}
+    public class Button:Behaviour
+    {
+        public bool interactable=true;
+        public class Events{public void AddListener(Action a){} public void RemoveListener(Action a){}}
+        public Events onClick=new Events();
+    }
+}
+namespace TMPro {public class TMP_Text:Behaviour { public string text=""; }}
+namespace SantaEndless.UI
+{
+    public class SantaSlicedFill:MonoBehaviour{public float f; public void SetFraction(float v)=>f=v;}
+    public static class SantaFlow{public static bool Busy;}
+    public class SantaMainUI:MonoBehaviour
+    {
+        public string CurrentPanel="HomePanel";
+        public SantaPanel[] panels;
+        public SantaPanel Panel(string id)=>panels.First(p=>p.id==id);
+        public GameObject previewRoot=new GameObject();
+        public void Show(string id)=>CurrentPanel=id;
+        public void Refresh(){}
+        public void Command(string action){}
+        public void Feedback(string heading,string text)=>CurrentPanel="ExistingFeedback";
+    }
+}
+namespace SantaEndless.Gifts
+{
+    public class GiftDoor { public string family="House"; }
+    public class GiftStage:MonoBehaviour
+    {
+        public static GiftVisit Last;
+        public string streetId,issue;
+        public bool Complete,Parade;
+        public int CurrentHouse;
+        public GiftDoor[] doors=Enumerable.Range(0,10).Select(x=>new GiftDoor()).ToArray();
+        public string Problem()=>issue;
+        public void Begin(GiftVisit v){Last=v;CurrentHouse=v.Progress.Delivered;Parade=CurrentHouse>=10;Complete=!v.Progress.Pending;}
+        public void FitPortrait(float x){}
+        public void SetRate(float x){}
+        public void Tick(float delta){}
+    }
+}
+public class D3GameAttribute:MonoBehaviour{ public float Totalcoin,coin; }

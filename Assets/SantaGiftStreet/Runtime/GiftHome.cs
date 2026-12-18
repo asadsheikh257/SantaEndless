@@ -16,6 +16,10 @@ namespace SantaEndless.Gifts
         public TMP_Text heading,detail,speedLabel;
         public Button skip,speed,run,send;
         public TMP_Text homeBadge,homeDelivered;
+        public Button buyFromHome;
+        public TMP_Text buyFromHomeLabel;
+        bool buying;
+        GiftQuote displayedQuote, loadingQuote;
         public SantaSlicedFill savingsFill;
         public Button[] streetButtons;
         public bool Showing {get;private set;}
@@ -32,38 +36,213 @@ namespace SantaEndless.Gifts
         void Awake(){home=GetComponent<SantaMainUI>();if(!Bound)return;skip.onClick.AddListener(Skip);speed.onClick.AddListener(Faster);run.onClick.AddListener(Play);}
         void OnDestroy(){if(skip)skip.onClick.RemoveListener(Skip);if(speed)speed.onClick.RemoveListener(Faster);if(run)run.onClick.RemoveListener(Play);}
         public void Schedule(){GiftWallet.ValidatePresentation(Bound&&home&&home.Panel(panel.id)==panel&&home.Panel(progressPanel.id)==progressPanel);Refresh();}
-        public void Open(){if(Showing||SantaFlow.Busy||!home||!progressPanel||home.Panel(progressPanel.id)!=progressPanel)return;if(Bound&&!GiftWallet.Blocked)selected=WishList.StreetIndex(GiftWallet.Book.ActiveStreetId);Refresh();home.Show(progressPanel.id);}
-        public void Choose(int index){if(Showing||SantaFlow.Busy||index<0||index>=WishList.StreetCount)return;selected=index;Refresh();}
-        public void Later(){if(Showing){Close();return;}if(home){home.Show("HomePanel");home.Refresh();}}
-        public void Refresh(){
-            if(!Bound||GiftWallet.Blocked){if(homeBadge)homeBadge.text="RETRY";if(send)send.interactable=false;if(progressPanel){progressPanel.Put("StreetStatus","VISIT UNAVAILABLE");progressPanel.Put("StreetSavings","Paid gifts and savings are safe.");progressPanel.Put("StreetRule",GiftWallet.Blocked?"Gift progress needs recovery.\nGifts and balances are protected.":"Gift Street is unavailable. Please try again later.\nNew run coins go to your normal bank.");}return;}
-            try{
-                var active=GiftWallet.Book.Read();var p=GiftWallet.Book.ReadStreet(WishList.Street(selected).Id);bool unlocked=GiftWallet.Book.Unlocked(p.StreetId);
-                if(homeDelivered)homeDelivered.text=active.Delivered+" / 10 LIT";
-                savingsFill.SetFraction(!unlocked?0:p.Purchased==10?1:p.NextCost>0?(float)p.Saved/p.NextCost:0);
-                if(homeBadge)homeBadge.text=active.Ready>0?active.Ready+" READY":active.FinalePending?"FINALE":GiftWallet.Book.CompletedStreets==WishList.StreetCount?"DONE":"0 READY";
-                progressPanel.Put("StreetTitle",WishList.Street(selected).Name);
-                progressPanel.Put("StreetStatus",!unlocked?"LOCKED – FINISH GIFT STREET FIRST":p.FinaleSeen?"NEIGHBORHOOD COMPLETE":p.FinalePending?"ALL HOMES LIT – CELEBRATION READY":p.Delivered+" / 10 HOMES LIT   |   "+p.Ready+" GIFTS READY");
-                progressPanel.Put("StreetSavings",!unlocked?"Your first neighborhood's celebration unlocks this route.":p.Purchased==10?"Every wish purchased.":selected==0&&!GiftWallet.Book.IntroGranted?"FREE CHOCOLATES after your first eligible run.":"NEXT: "+WishList.Name(p.Purchased)+"   "+p.Saved+" / "+p.NextCost+" coins\nQuarter remainder: "+p.Quarter+" / 4");
-                progressPanel.Put("StreetRule",GiftWallet.Ready?"Endless / No Chaser: 25% of new run coins\nautomatically saves and buys the next wish.\nGifts wait here until you send Santa.":"Gift Street is unavailable. Run coins go to your bank.\nPaid gifts and savings are safe.\nRetry when the local neighborhood is available.");
-                progressPanel.Put("SendCaption",GiftWallet.PresentationFailed?"RETRY SANTA":p.FinalePending?"WATCH CELEBRATION":"SEND SANTA");send.interactable=unlocked&&(p.Pending||GiftWallet.PresentationFailed)&&GiftWallet.CanPresent&&p.StreetId==GiftWallet.Book.ActiveStreetId;
-                for(int i=0;i<streetButtons.Length;i++){var t=streetButtons[i].GetComponentInChildren<TMP_Text>();if(t)t.text=(i==0?"GIFT STREET":"LANTERN LANE")+(GiftWallet.Book.Unlocked(WishList.Street(i).Id)?i==selected?"  – SELECTED":"":"  – LOCKED");}
-            }catch(Exception e){GiftWallet.Fault(e);}
+        public void Open() => OpenProgress(false);
+        public void OpenPurchase() => OpenProgress(true);
+        void OpenProgress(bool buy)
+        {
+            if (Showing || SantaFlow.Busy || !home || !progressPanel ||
+                home.CurrentPanel!="HomePanel" || home.Panel(progressPanel.id)!=progressPanel) return;
+            buying=buy;
+            try
+            {
+                if (Bound && !GiftWallet.Blocked)
+                    selected=WishList.StreetIndex(GiftWallet.Book.ActiveStreetId);
+            }
+            catch(Exception e) { GiftWallet.Fault(e); }
+            Refresh();
+            home.Show(progressPanel.id);
         }
-        public void Dispatch(){
-            if(Showing||SantaFlow.Busy||!Bound||home.CurrentPanel!=progressPanel.id)return;
-            try{Schedule();var p=GiftWallet.Book.ReadStreet(WishList.Street(selected).Id);if(!GiftWallet.CanPresent||(!p.Pending&&!GiftWallet.PresentationFailed)||p.StreetId!=GiftWallet.Book.ActiveStreetId)return;visit=new GiftVisit(GiftWallet.Book,p.StreetId,++generation);Begin();}catch(Exception e){GiftWallet.PresentationFault(e.ToString());Close();}
+        public void Choose(int index)
+        {
+            if (Showing || SantaFlow.Busy || index<0 || index>=WishList.StreetCount) return;
+            buying=false;
+            selected=index;
+            Refresh();
+        }
+        public void Later()
+        {
+            buying=false;
+            displayedQuote=null;
+            if(Showing){Close();return;}
+            if(home){home.Show("HomePanel");home.Refresh();}
+        }
+        void Unavailable()
+        {
+            if(homeBadge) homeBadge.text="RETRY";
+            if(send) send.interactable=false;
+            if(buyFromHome) buyFromHome.interactable=false;
+            if(!progressPanel) return;
+            progressPanel.Put("StreetStatus","VISIT UNAVAILABLE");
+            progressPanel.Put("StreetSavings","Your saved gifts are protected.");
+            progressPanel.Put("StreetRule",GiftWallet.Blocked?
+                "Gift progress needs recovery.\nNo purchase was started.":
+                "Gift Street is unavailable.\nNew earnings go to your balance.");
+        }
+        public void Refresh()
+        {
+            displayedQuote=null;
+            if(!Bound || GiftWallet.Blocked){Unavailable();return;}
+            try
+            {
+                var book=GiftWallet.Book;
+                var active=book.Read();
+                var street=WishList.Street(selected);
+                var p=book.ReadStreet(street.Id);
+                bool unlocked=book.Unlocked(street.Id), current=active.StreetId==street.Id;
+                bool canPresent=GiftWallet.CanPresent;
+                bool retry=GiftWallet.PresentationFailed;
+                bool funded=active.Purchased==WishList.Count;
+                bool allDone=book.CompletedStreets==WishList.StreetCount;
+                if(homeDelivered) homeDelivered.text=active.Delivered+" / "+WishList.Count+" LIT";
+                if(homeBadge) homeBadge.text=allDone?"DONE":!canPresent?"CHECK":retry?"RETRY":
+                    active.Ready>0?active.Ready+" READY":active.FinalePending?"FINALE":
+                    active.NextCost==0?"FREE":buyFromHome?"0 READY":"BUY";
+                if(buyFromHome)
+                {
+                    buyFromHome.gameObject.SetActive(!funded && !allDone);
+                    buyFromHome.interactable=canPresent && !retry && !Showing;
+                    if(buyFromHomeLabel) buyFromHomeLabel.text=active.NextCost==0?"FREE GIFT":"BUY GIFT";
+                }
+                savingsFill.SetFraction(!unlocked?0:p.Purchased==WishList.Count?1:
+                    p.NextCost>0?(float)p.Saved/p.NextCost:0);
+                progressPanel.Put("StreetTitle",street.Name);
+                string status=p.Delivered+" / "+WishList.Count+" HOMES LIT    |    "+
+                    p.Ready+(p.Ready==1?" GIFT READY":" GIFTS READY");
+                string savings=p.Purchased==WishList.Count?"Every wish purchased.":
+                    "NEXT   "+WishList.Name(p.Purchased)+"\n"+p.Saved+" / "+p.NextCost+" coins saved";
+                string rule="All modes split new coins equally.\nHalf goes to your balance and half to gifts.\nYou decide when Santa goes.";
+                string caption="SEND SANTA";
+                bool enabledAction=false;
+                if(!unlocked)
+                {
+                    status="NEIGHBORHOOD LOCKED";
+                    savings="Finish the previous celebration first.";
+                    caption="LOCKED";
+                }
+                else if(p.FinaleSeen)
+                {
+                    status="NEIGHBORHOOD COMPLETE";
+                    rule=allDone?"All homes are lit.\nYou keep 100% of new coins until more homes arrive.":
+                        "Choose the next neighborhood for more deliveries.";
+                    caption="COMPLETE";
+                }
+                else if(!current || !canPresent || retry)
+                {
+                    status="VISIT UNAVAILABLE";
+                    rule="Paid gifts and savings are safe.\nNew run coins go to your balance.\nCheck the local street and retry.";
+                    caption=canPresent && retry?"RETRY SANTA":"UNAVAILABLE";
+                    enabledAction=current && canPresent && retry;
+                }
+                else if(p.FinalePending)
+                {
+                    status="ALL HOMES LIT";
+                    caption="WATCH CELEBRATION";
+                    enabledAction=true;
+                }
+                else if(!funded && (buying || p.Ready==0))
+                {
+                    var q=book.QuoteNext();
+                    if(q==null){Unavailable();return;}
+                    displayedQuote=q;
+                    enabledAction=q.Affordable;
+                    savings=WishList.Name(q.House)+"   "+q.Price+" coins\nGift savings   "+q.Savings+" coins";
+                    if(q.Due==0)
+                    {
+                        savings="FREE CHOCOLATES\nYour first gift is on us.";
+                        caption="SEND FREE GIFT";
+                        rule="No coins needed.\nSanta delivers when you confirm.";
+                    }
+                    else if(!q.Affordable)
+                    {
+                        caption="NEED "+(q.Due-q.Balance)+" MORE COINS";
+                        rule="Balance   "+q.Balance.ToString("N0")+"     Needed   "+q.Due+
+                            "\nHalf your run coins go to gifts."+
+                            (p.Ready>0?"\nUse Gift Street to send ready gifts free.":"\nPlay any mode to earn more.");
+                    }
+                    else
+                    {
+                        caption="BUY & SEND   "+q.Due;
+                        rule="Balance   "+q.Balance.ToString("N0")+"   TO   "+(q.Balance-q.Due).ToString("N0")+
+                            "\nUse "+q.Savings+" saved + "+q.Due+" balance coins?"+
+                            (p.Ready>0?"\nSend this gift and all ready gifts.":"\n50% of new run coins go to gifts.");
+                    }
+                }
+                else enabledAction=p.Ready>0;
+                if(current && funded && canPresent && !retry)
+                {
+                    int held=book.WaitingCoins;
+                    rule=selected+1<WishList.StreetCount?
+                        "Saved for the next street   "+held+" coins\nFinish this street to unlock it.":
+                        "Every gift is funded.\nYou keep 100% of new coins.";
+                }
+                progressPanel.Put("StreetStatus",status);
+                progressPanel.Put("StreetSavings",savings);
+                progressPanel.Put("StreetRule",rule);
+                progressPanel.Put("SendCaption",caption);
+                send.interactable=enabledAction && !Showing;
+                for(int i=0;i<streetButtons.Length;i++)
+                {
+                    var t=streetButtons[i].GetComponentInChildren<TMP_Text>(true);
+                    if(t) t.text=(i==0?"GIFT STREET":"LANTERN LANE")+
+                        (book.Unlocked(WishList.Street(i).Id)?i==selected?"  – SELECTED":"":"  – LOCKED");
+                }
+            }
+            catch(Exception e){GiftWallet.Fault(e);Unavailable();}
+        }
+        public void Dispatch()
+        {
+            if(Showing || SantaFlow.Busy || !Bound || !send.interactable ||
+                !home || home.CurrentPanel!=progressPanel.id) return;
+            try
+            {
+                // Never silently replace a price that the player already saw.
+                var book=GiftWallet.Book;
+                var p=book.ReadStreet(WishList.Street(selected).Id);
+                if (!GiftWallet.CanPresent || p.StreetId!=book.ActiveStreetId){Refresh();return;}
+                loadingQuote=displayedQuote;
+                displayedQuote=null;
+                if(loadingQuote!=null && (!GiftWallet.Ready || !loadingQuote.Affordable ||
+                    loadingQuote.StreetId!=p.StreetId)){loadingQuote=null;Refresh();return;}
+                if(loadingQuote==null && !p.Pending && !GiftWallet.PresentationFailed){Refresh();return;}
+                send.interactable=false;
+                ++generation;
+                // Free dispatch retains the original skip/run behavior during loading.
+                // A purchase creates the visit only after validating the requested stage.
+                if(loadingQuote==null) visit=new GiftVisit(book,p.StreetId,generation);
+                Begin();
+            }
+            catch(Exception e){GiftWallet.PresentationFault(e.ToString());Close();}
         }
         void Update(){
             if(cleanupFrame>0&&Time.frameCount>=cleanupFrame){cleanupFrame=0;if(!SantaFlow.Busy&&!Showing)Resources.UnloadUnusedAssets();}
             if(!Showing||SantaFlow.Busy)return;
             try{
                 if(loading!=null){
-                    if(visit==null||!visit.Active||visit.Generation!=loadingGeneration||generation!=loadingGeneration)throw new OperationCanceledException("Superseded neighborhood load");
+                    if(generation!=loadingGeneration || (loadingQuote==null &&
+                        (visit==null || !visit.Active || visit.Generation!=loadingGeneration)))throw new OperationCanceledException("Superseded neighborhood load");
                     if(Time.unscaledTime-started>25)throw new TimeoutException("Gift Street load");if(!loading.isDone)return;
-                    var prefab=loading.asset as GameObject;loading=null;if(!visit.Active)return;if(!prefab)throw new InvalidOperationException("Missing neighborhood stage");
+                    var prefab=loading.asset as GameObject;loading=null;if(!prefab)throw new InvalidOperationException("Missing neighborhood stage");
                     if(home.previewRoot)home.previewRoot.SetActive(false);MutePreview();instance=Instantiate(prefab);instance.SetActive(true);stage=instance.GetComponent<GiftStage>();if(!stage)throw new InvalidOperationException("Street root has no GiftStage");
-                    if(stage.streetId!=visit.StreetId)throw new InvalidOperationException("Stage/catalog street mismatch");stage.Begin(visit);stage.FitPortrait((float)Screen.width/Screen.height);GiftWallet.RestorePresentation();
+                    if(stage.streetId!=WishList.Street(selected).Id)throw new InvalidOperationException("Stage/catalog street mismatch");
+                    if(loadingQuote!=null)
+                    {
+                        string problem=stage.Problem();
+                        if(problem!=null)throw new InvalidOperationException(problem);
+                        if(!GiftWallet.Ready || generation!=loadingGeneration){Close();return;}
+                        bool paid;
+                        try { paid=GiftWallet.Book.TryBuy(loadingQuote); }
+                        catch(Exception e) { GiftWallet.Fault(e);Close();return; }
+                        if(!paid)
+                        {
+                            Close();
+                            home.Feedback("GIFT UPDATED","Check your balance and gift progress again.");
+                            return;
+                        }
+                        loadingQuote=null;
+                        visit=new GiftVisit(GiftWallet.Book,stage.streetId,generation);
+                    }
+                    if(visit==null || !visit.Active || stage.streetId!=visit.StreetId){Close();return;}
+                    stage.Begin(visit);stage.FitPortrait((float)Screen.width/Screen.height);GiftWallet.RestorePresentation();
                     if(backdrop&&backdrop.isActiveAndEnabled){suspended.Add(backdrop);backdrop.enabled=false;}loadingCover.SetActive(false);speed.interactable=true;
                 }
                 if(!stage)return;stage.Tick(GiftTiming.Delta);if(stage.Complete){Close();return;}
@@ -76,9 +255,14 @@ namespace SantaEndless.Gifts
         void Skip(){if(!Showing||SantaFlow.Busy)return;try{visit?.FinishPaid();}catch(Exception e){GiftWallet.Fault(e);}Close();}
         void Play(){if(!Showing||SantaFlow.Busy)return;Skip();if(home)home.Command("play");}
         static void ReleaseCancelledLoad(AsyncOperation finished){if(!SantaFlow.Busy&&Application.isPlaying)Resources.UnloadUnusedAssets();}
-        void Release(){Showing=false;++generation;visit?.Cancel();visit=null;if(loading!=null&&!loading.isDone)loading.completed+=ReleaseCancelledLoad;loading=null;stage=null;if(instance){instance.SetActive(false);Destroy(instance);instance=null;}foreach(var b in suspended)if(b)b.enabled=true;suspended.Clear();}
+        void Release(){Showing=false;buying=false;displayedQuote=loadingQuote=null;++generation;visit?.Cancel();visit=null;if(loading!=null&&!loading.isDone)loading.completed+=ReleaseCancelledLoad;loading=null;stage=null;if(instance){instance.SetActive(false);Destroy(instance);instance=null;}foreach(var b in suspended)if(b)b.enabled=true;suspended.Clear();}
         void Close(){Release();if(home&&home.isActiveAndEnabled&&!SantaFlow.Busy){home.Show("HomePanel");home.Refresh();Refresh();cleanupFrame=Time.frameCount+2;}}
         void OnDisable(){Release();}
-        void OnApplicationPause(bool paused){if(paused&&Showing)Close();}
+        void OnApplicationPause(bool paused)
+        {
+            if(!paused) return;
+            if(Showing) Close();
+            else if(home && progressPanel && home.CurrentPanel==progressPanel.id) Later();
+        }
     }
 }

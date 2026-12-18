@@ -61,6 +61,76 @@ namespace SantaEndless.Gifts.Editor
             foreach (string id in needed)
                 Check(ac.layers[0].stateMachine.states.Any(s=>s.state.name==id && s.state.motion),actor.name+" missing motion "+id);
         }
+        // Use the existing MainScene, input convention, linked button art and TMP fonts.
+        // This command is deliberately Editor-only and must be invoked once on a backed-up scene.
+        [MenuItem(Menu+"6  Install Buy Gift on Home")]
+        public static void InstallBuyGift()
+        {
+            Check(!EditorApplication.isPlayingOrWillChangePlaymode, "Exit Play Mode first");
+            var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+            Check(scene.path == "Assets/SantaUI/Scenes/MainScene.unity" && !scene.isDirty,
+                "Open the saved MainScene with no pending edits");
+            var host = scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<GiftHome>(true)).Single();
+            var ui = host.GetComponent<SantaMainUI>();
+            Check(ui && host.Bound && ui.Panel("HomePanel") && ui.Panel("GiftProgressPanel")==host.progressPanel,
+                "Check Home and Gift Street bindings");
+            var actions = ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true);
+            var entry = actions.Single(a => a.action == "giftStreet");
+            var template = host.progressPanel.GetComponentsInChildren<SantaAction>(true).Single(a => a.action == "laterGifts");
+            var button = actions.SingleOrDefault(a => a.action == "buySendGift");
+            Check(template.GetComponent<UnityEngine.UI.Button>() && template.GetComponentsInChildren<TMPro.TMP_Text>(true).Length==1,
+                "Check Later button template");
+            Check(!button || button.transform.parent == entry.transform.parent, "Unexpected Buy Gift parent");
+            var reference = (RectTransform)entry.transform;
+            Check(reference.anchorMin.y >= .455f && reference.anchorMax.x <= .25f,
+                "Home layout changed. Review placement below Gift Street.");
+            if(!button)
+            {
+                Check(!entry.transform.parent.Find("BuySendGift"), "Unbound BuySendGift exists. Inspect it first.");
+                button = UnityEngine.Object.Instantiate(template,entry.transform.parent,false);
+                Undo.RegisterCreatedObjectUndo(button.gameObject, "Create Buy Gift");
+            }
+            button.gameObject.name = "BuySendGift";
+            button.action = "buySendGift";
+            button.argument = 0;
+            var rect = (RectTransform)button.transform;
+            rect.anchorMin = new Vector2(reference.anchorMin.x,.37f);
+            rect.anchorMax = new Vector2(reference.anchorMax.x,.45f);
+            rect.pivot = new Vector2(.5f,.5f);
+            rect.anchoredPosition = Vector2.zero;
+            rect.sizeDelta = new Vector2(-6,-6);
+            var label = button.GetComponentInChildren<TMPro.TMP_Text>(true);
+            label.text = "BUY GIFT";
+            label.enableAutoSizing = true;
+            label.fontSizeMin = 16;
+            label.fontSizeMax = 23;
+            label.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
+            label.raycastTarget = false;
+            host.buyFromHome = button.GetComponent<UnityEngine.UI.Button>();
+            host.buyFromHomeLabel = label;
+            Check(host.buyFromHome.onClick.GetPersistentEventCount()==0, "Template also contains a serialized callback");
+            host.buyFromHome.interactable = true;
+            button.gameObject.SetActive(true);
+            host.progressPanel.Put("StreetRule","All modes split new coins equally.\nYou decide when Santa goes.");
+            host.progressPanel.Put("StreetSavings","Gift savings");
+            var edited = new List<UnityEngine.Object>{host,button,button.gameObject,host.buyFromHome,rect,label};
+            foreach (var value in host.progressPanel.values)
+                if (value && (value.name=="StreetRule" || value.name=="StreetSavings" || value.name=="SendCaption"))
+                {
+                    value.enableAutoSizing=true;
+                    value.fontSizeMin=18;
+                    edited.Add(value);
+                }
+            foreach (var item in edited)
+            {
+                EditorUtility.SetDirty(item);
+                if(PrefabUtility.IsPartOfPrefabInstance(item)) PrefabUtility.RecordPrefabInstancePropertyModifications(item);
+            }
+            UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+            Check(UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene),"Could not save MainScene");
+            Debug.Log("Buy Gift saved under Gift Street. Reopen, validate and check Home at the supported sizes.");
+        }
+
         static void Validate()
         {
             Check(!EditorApplication.isPlayingOrWillChangePlaymode,"Exit Play Mode before authoring");
@@ -76,6 +146,10 @@ namespace SantaEndless.Gifts.Editor
             Check(!host.panel.gameObject.activeSelf && host.panel.transform.IsChildOf(ui.canvas.transform) &&
                 !host.transform.IsChildOf(host.panel.transform),"Wrong panel hierarchy");
             Check(ui.panels.Count(p=>p&&p.id=="GiftProgressPanel")==1&&ui.Panel("GiftProgressPanel")==host.progressPanel,"Register saved progress panel once");
+            Check(host.buyFromHome && host.buyFromHomeLabel && host.buyFromHome.GetComponent<SantaAction>() &&
+                host.buyFromHome.GetComponent<SantaAction>().action=="buySendGift" &&
+                ui.Panel("HomePanel").GetComponentsInChildren<SantaAction>(true).Count(a=>a.action=="buySendGift")==1,
+                "Install and verify the single Buy Gift button using step 6");
             Tests.GiftV2Checks.Run();
             for(int street=0;street<WishList.StreetCount;street++)
             {

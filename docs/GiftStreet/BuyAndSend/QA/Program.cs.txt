@@ -1,0 +1,131 @@
+using System;
+using System.Linq;
+using System.Reflection;
+using System.Security.Cryptography;
+using System.Text;
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+using SantaEndless.UI;
+using SantaEndless.Gifts;
+using SantaEndless.Gifts.Tests;
+
+class Scenarios
+{
+    static int count;
+    static GiftHome view;
+    static SantaMainUI ui;
+    static GiftBook book=>GiftWallet.Book;
+    static int bank=>D3GameData.LoadCoin();
+    static void Check(bool b,string note)
+    {
+        ++count;
+        if(!b) throw new Exception(note+" / "+string.Join(" | ",Debug.Errors));
+    }
+    static void Call(string method,params object[] args)
+    {
+        typeof(GiftHome).GetMethod(method,BindingFlags.NonPublic|BindingFlags.Instance).Invoke(view,args);
+    }
+    static string Text(string id)=>view.progressPanel.values.Single(t=>t.name==id).text;
+    static void Boot()
+    {
+        typeof(GiftWallet).GetMethod("RecoverAtBoot",BindingFlags.NonPublic|BindingFlags.Static).Invoke(null,null);
+    }
+    static void Reset(int balance, string old=null)
+    {
+        if(view!=null)Call("OnDisable");
+        Debug.Errors.Clear();PlayerPrefs.Keys.Clear();D3GameData.SaveCoin(balance);
+        if(old!=null){PlayerPrefs.SetString(GiftWallet.PriorState,old);PlayerPrefs.SetInt(GiftWallet.PriorMigration,2);}
+        Resources.Permit.approved=true;GiftStage.Last=null;Resources.Request=null;
+        Boot();
+        var p=new SantaPanel{id="GiftProgressPanel",values=new[]{"StreetTitle","StreetStatus","StreetSavings","StreetRule","SendCaption"}.Select(s=>new TMP_Text{name=s}).ToArray()};
+        var panel=new SantaPanel{id="GiftStreetPanel"};
+        ui=new SantaMainUI{panels=new[]{p,panel}};
+        view=new GiftHome{panel=panel,progressPanel=p,loadingCover=new GameObject(),backdrop=new Image(),heading=new TMP_Text(),detail=new TMP_Text(),speedLabel=new TMP_Text(),skip=new Button(),speed=new Button(),run=new Button(),send=new Button(),homeBadge=new TMP_Text(),homeDelivered=new TMP_Text(),buyFromHome=new Button(),buyFromHomeLabel=new TMP_Text(),savingsFill=new SantaSlicedFill(),streetButtons=new[]{new Button(),new Button()}};
+        view.gameObject.Attached=ui; Call("Awake"); view.Schedule();
+        Check(GiftWallet.Ready && !view.Showing && ui.CurrentPanel=="HomePanel","Idle home");
+    }
+    static void Result(string route,int coins)
+    {
+        var r=new GiftRun();
+        var a=new D3GameAttribute{coin=coins};
+        GiftWallet.BeginRun(r);GiftWallet.Result(r,route,a);GiftWallet.Result(r,route,a);
+        Check(a.Totalcoin==bank && r.Credited==coins && !GiftWallet.Blocked,"Committed once "+route);
+        view.Schedule();
+    }
+    static void Load()
+    {
+        Resources.Request.isDone=true;Call("Update");
+    }
+    const string Prior="v2:1:2:Z2lmdC1zdHJlZXQ=:1:1:30:3:0:bGFudGVybi1sYW5l:0:0:0:0:0::0:0:0";
+    static void Main()
+    {
+        Console.WriteLine(GiftChecks.Run());Console.WriteLine(GiftV2Checks.Run());
+        foreach(var route in new[]{"Infinity","NoEnemy","Levels1","Levels2","Levels3"})
+        {
+            Reset(1000);Result(route,100);
+            Check(bank==1050 && book.Read().Ready==1 && book.Read().Saved==50,"100 split");
+            view.Open();Check(Text("SendCaption")=="SEND SANTA" && view.send.interactable,"Regular send");
+            view.Choose(1);Check(!view.send.interactable,"Locked");view.Later();
+            view.OpenPurchase();Check(Text("SendCaption")=="BUY & SEND   50" && view.send.interactable && bank==1050,"Shortfall quote");
+            view.Later();Check(bank==1050 && !view.Showing && book.Read().Purchased==1,"Cancel preview");
+            view.OpenPurchase();view.Dispatch();var one=Resources.Request;view.Dispatch();
+            Check(Resources.Request==one && view.Showing && bank==1050,"One load from two taps, no premature debit");
+            Load();
+            Check(bank==1000 && book.Read().Ready==2 && GiftStage.Last.Active && book.Read().Saved==0,"Buy exactly one, send both");
+            Call("Update");Check(bank==1000,"No repeated deduction");
+            Call("OnApplicationPause",true);Check(!view.Showing && book.Read().Ready==2,"OS pause preserves paid queue");
+            view.Open();view.Dispatch();Load();
+            Check(bank==1000 && GiftStage.Last.Confirm(0) && GiftStage.Last.Confirm(1),"Resume without charge");
+            Call("Skip");Check(book.Read().Delivered==2 && bank==1000,"Finish once");
+        }
+        Reset(85,Prior);
+        Check(book.Read().Saved==30 && book.Read().Quarter==3 && bank==85 && PlayerPrefs.GetString(GiftWallet.PriorState)==Prior,"Existing v2 migration");
+        view.Open();Check(Text("SendCaption")=="BUY & SEND   70","No ready present still actionable");
+        view.Dispatch();Call("OnApplicationPause",true);Load();
+        Check(bank==85 && book.Read().Ready==0,"Delayed load after cancellation");
+        view.OpenPurchase();view.Dispatch();Resources.Request.asset=null;Load();
+        Check(bank==85 && book.Read().Saved==30 && GiftWallet.PresentationFailed,"Missing stage");
+        view.Open();Check(Text("SendCaption")=="RETRY SANTA","Retry state");view.Dispatch();Load();
+        Check(GiftWallet.Ready && bank==85,"Recovery");
+        view.OpenPurchase();view.Dispatch();((GiftStage)((GameObject)Resources.Request.asset).Attached).issue="TEST bad prefab";Load();
+        Check(bank==85 && book.Read().Ready==0,"Invalid stage");
+        Reset(95,Prior);view.buyFromHome=null;view.Schedule();
+        Check(view.homeBadge.text=="BUY","Fallback on a scene without the dedicated button");
+        view.Open();view.Dispatch();Load();
+        Check(bank==25 && book.Read().Ready==1 && view.Showing,"Gift Street buy fallback");
+        Call("OnApplicationPause",true);Boot();
+        Check(bank==25 && book.Read().Ready==1 && !GiftWallet.Blocked,"Saved pending gift after restart");
+        Reset(69,Prior);
+        view.OpenPurchase();view.Dispatch();Check(!view.Showing && bank==69 && !view.send.interactable && Text("SendCaption").Contains("NEED 1 "),"Insufficient balance");
+        Reset(71,Prior);view.OpenPurchase();view.Dispatch();D3GameData.SaveCoin(70);Load();
+        Check(bank==70 && book.Read().Ready==0 && !view.Showing,"Stale quote during load");
+        Reset(0);view.OpenPurchase();Check(Text("SendCaption")=="SEND FREE GIFT","Free first dispatch");
+        view.Dispatch();Load();Check(bank==0 && book.Read().Ready==1 && book.IntroGranted,"Free intro");
+        Call("Skip");Result("Levels1",0);Check(book.Read().Ready==0,"Intro once");
+        Reset(0);Resources.Permit.approved=false;Result("Levels2",99);
+        Check(bank==99 && !book.IntroGranted && !view.buyFromHome.interactable,"Missing approval");
+        Reset(0);Result("NoEnemy",200);view.OpenPurchase();
+        Check(!view.send.interactable && book.Read().Ready==2,"Insufficient optional purchase does not consume ready queue");
+        view.Later();view.Open();Check(view.send.interactable && Text("SendCaption")=="SEND SANTA","Queued gifts remain sendable without funds");
+        Reset(0); Result("Levels3",7500);
+        Check(bank==3950 && book.WaitingCoins==1800 && book.ReadStreet(WishList.SecondStreet).Ready==0,"Never overfund or purchase locked wishes");
+        view.Open();view.Dispatch();Load();Call("Skip");
+        Check(book.Read().Ready==10 && !view.Showing && book.CompletedStreets==1,"Unlock requires new Send");
+        view.Open();view.Dispatch();Load();Call("Skip");
+        Check(book.CompletedStreets==2 && !view.buyFromHome.gameObject.activeSelf,"Hide purchases when done");
+        Result("Levels1",99);Check(bank==4049 && book.WaitingCoins==0,"All bank after twenty");
+        Boot();Check(book.CompletedStreets==2 && bank==4049 && !GiftWallet.Blocked,"Completion persists across cold restart");
+        Reset(700);
+        PlayerPrefs.Keys.Clear(); D3GameData.SaveCoin(85);
+        string post=Prior.Replace(":1:1:30:3:0:",":1:1:31:3:0:");
+        string pending="j2|85|88|"+Prior+"|"+post;
+        pending+="|"+Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(pending))).ToLowerInvariant();
+        PlayerPrefs.SetString(GiftWallet.PriorState,Prior);PlayerPrefs.SetString(GiftWallet.PriorPending,pending);
+        Boot();Boot();
+        Check(!GiftWallet.Blocked && bank==88 && book.Read().Saved==31 && !PlayerPrefs.HasKey(GiftWallet.PriorPending),"Old journal resolves exactly once");
+        PlayerPrefs.DeleteKey(GiftWallet.StateKey);Boot();
+        Check(GiftWallet.Blocked && bank==88 && !PlayerPrefs.HasKey(GiftWallet.StateKey),"Missing new save cannot replay legacy");
+        Console.WriteLine("PASS "+count+" wallet and Home-flow assertions with in-memory Unity test doubles");
+    }
+}

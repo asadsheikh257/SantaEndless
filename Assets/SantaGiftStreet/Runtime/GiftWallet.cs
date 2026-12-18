@@ -7,26 +7,41 @@ namespace SantaEndless.Gifts
     public static class GiftWallet
     {
         public const string LegacyState="Santa.GiftStreet.v1", LegacyPending="Santa.GiftStreet.Pending.v1";
-        public const string StateKey="Santa.GiftStreet.v2", PendingKey="Santa.GiftStreet.Pending.v2";
-        public const string MigrationKey="Santa.GiftStreet.Migrated.v2", RollbackKey="Santa.GiftStreet.Rollback.v1";
+        public const string PriorState="Santa.GiftStreet.v2", PriorPending="Santa.GiftStreet.Pending.v2";
+        public const string PriorMigration="Santa.GiftStreet.Migrated.v2";
+        public const string StateKey="Santa.GiftStreet.v3", PendingKey="Santa.GiftStreet.Pending.v3";
+        public const string MigrationKey="Santa.GiftStreet.Migrated.v3", RollbackKey="Santa.GiftStreet.Rollback.v1";
         public const string PresentationKey="Santa.GiftStreet.PresentationFault.v2";
         sealed class Preferences : IGiftStore
         {
-            readonly bool legacy;
-            public Preferences(bool old=false){legacy=old;}
+            readonly int version;
+            readonly string key, pending;
+            public Preferences(int version=3)
+            {
+                this.version=version;
+                key=version==1?LegacyState:version==2?PriorState:StateKey;
+                pending=version==1?LegacyPending:version==2?PriorPending:PendingKey;
+            }
             public int Bank { get=>D3GameData.LoadCoin(); set=>D3GameData.SaveCoin(value); }
             public string State {
                 get {
-                    if(legacy)return PlayerPrefs.GetString(LegacyState,"");
-                    if(PlayerPrefs.HasKey(StateKey)){var state=PlayerPrefs.GetString(StateKey,"");if(string.IsNullOrEmpty(state))throw new InvalidDataException("Empty migrated Gift Street state. Existing balances preserved.");return state;}
-                    if(PlayerPrefs.HasKey(MigrationKey))throw new InvalidDataException("Migrated Gift Street state is missing. Restore the protected v2 save; legacy progress was not reapplied.");
-                    return PlayerPrefs.GetString(LegacyState,"");
+                    if (version==1) return PlayerPrefs.GetString(key,"");
+                    if (PlayerPrefs.HasKey(key))
+                    {
+                        var state=PlayerPrefs.GetString(key,"");
+                        if (string.IsNullOrEmpty(state) || !state.StartsWith("v"+version+":",StringComparison.Ordinal))
+                            throw new InvalidDataException("Missing or invalid migrated Gift Street state");
+                        return state;
+                    }
+                    if (PlayerPrefs.HasKey(version==3?MigrationKey:PriorMigration))
+                        throw new InvalidDataException("Migrated Gift Street state is missing. Restore the protected save.");
+                    return new Preferences(version-1).State;
                 }
-                set=>PlayerPrefs.SetString(legacy?LegacyState:StateKey,value);
+                set=>PlayerPrefs.SetString(key,value);
             }
             public string Journal {
-                get=>PlayerPrefs.GetString(legacy?LegacyPending:PendingKey,"");
-                set {string key=legacy?LegacyPending:PendingKey;if(string.IsNullOrEmpty(value))PlayerPrefs.DeleteKey(key);else PlayerPrefs.SetString(key,value);}
+                get=>PlayerPrefs.GetString(pending,"");
+                set {if(string.IsNullOrEmpty(value))PlayerPrefs.DeleteKey(pending);else PlayerPrefs.SetString(pending,value);}
             }
             public void Flush()=>PlayerPrefs.Save();
         }
@@ -37,17 +52,21 @@ namespace SantaEndless.Gifts
         static bool presentationFault,frontEndValidated,catalogValid;
         public static bool PresentationFailed=>presentationFault;
         public static bool Ready=>CanPresent&&!presentationFault;
-        public static bool CanPresent {
-            get {
-                if(Blocked||!frontEndValidated||!catalogValid)return false;
-                var permit=Resources.Load<GiftPermit>(GiftPermit.Key);
-                if(!permit||!permit.Approves(Book.ActiveStreetId))return false;
+        public static bool CanPresent => !Blocked && frontEndValidated && catalogValid && Available(Book.ActiveStreetId);
+        static bool Available(string id)
+        {
+            var permit=Resources.Load<GiftPermit>(GiftPermit.Key);
+            if (!permit || !permit.Approves(id)) return false;
 #if UNITY_EDITOR
-                // The public checkout intentionally excludes licensed stages. Never reserve money for a missing local stage.
-                if(!File.Exists("Assets/SantaGiftStreet/Resources/"+WishList.Street(WishList.StreetIndex(Book.ActiveStreetId)).Resource+".prefab"))return false;
+            if (!File.Exists("Assets/SantaGiftStreet/Resources/"+WishList.Street(WishList.StreetIndex(id)).Resource+".prefab")) return false;
 #endif
-                return true;
-            }
+            return true;
+        }
+        static bool CanHoldForLater()
+        {
+            for (int i=WishList.StreetIndex(Book.ActiveStreetId)+1; i<WishList.StreetCount; i++)
+                if (!Available(WishList.Street(i).Id)) return false;
+            return true;
         }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         static void RecoverAtBoot()
@@ -61,14 +80,22 @@ namespace SantaEndless.Gifts
         }
         public static void RecoverAndMigrate()
         {
-            bool migrated=PlayerPrefs.HasKey(StateKey)||PlayerPrefs.HasKey(MigrationKey);
-            if(!migrated){
-                // Resolve j1 against its own keys before creating the independent v2 ledger.
-                if(!PlayerPrefs.HasKey(RollbackKey)){PlayerPrefs.SetString(RollbackKey,"bank="+D3GameData.LoadCoin()+"\nstate="+PlayerPrefs.GetString(LegacyState,"")+"\njournal="+PlayerPrefs.GetString(LegacyPending,""));PlayerPrefs.Save();}
-                new GiftBook(new Preferences(true)).Recover();
+            // Finish old journals against their original keys once. v1/v2 remain private rollback inputs.
+            if(!PlayerPrefs.HasKey(StateKey) && !PlayerPrefs.HasKey(MigrationKey))
+            {
+                if (!PlayerPrefs.HasKey(PriorState) && !PlayerPrefs.HasKey(PriorMigration))
+                {
+                    if (!PlayerPrefs.HasKey(RollbackKey))
+                    {
+                        PlayerPrefs.SetString(RollbackKey,"bank="+D3GameData.LoadCoin()+"\nstate="+PlayerPrefs.GetString(LegacyState,"")+"\njournal="+PlayerPrefs.GetString(LegacyPending,""));
+                        PlayerPrefs.Save();
+                    }
+                    new GiftBook(new Preferences(1)).Recover();
+                }
+                new GiftBook(new Preferences(2)).Recover();
             }
-            Book.Read(); // j2 replay and migration are absolute, journaled operations.
-            if(!PlayerPrefs.HasKey(MigrationKey)){PlayerPrefs.SetInt(MigrationKey,2);PlayerPrefs.Save();}
+            Book.Read();
+            if(!PlayerPrefs.HasKey(MigrationKey)){PlayerPrefs.SetInt(MigrationKey,3);PlayerPrefs.Save();}
         }
         public static void ValidatePresentation(bool valid){frontEndValidated=valid;}
         public static void RestorePresentation(){presentationFault=false;PlayerPrefs.DeleteKey(PresentationKey);PlayerPrefs.Save();}
@@ -78,7 +105,13 @@ namespace SantaEndless.Gifts
         public static void Result(GiftRun run,string route,D3GameAttribute a)
         {
             if(Blocked||!a||!GiftRun.Eligible(route))return;
-            try{if(run.Result(Book,route,checked((int)a.coin),Ready))a.Totalcoin=D3GameData.LoadCoin();}catch(Exception e){Fault(e);}
+            try
+            {
+                bool ready=Ready;
+                if (run.Result(Book,route,checked((int)a.coin),ready,ready && CanHoldForLater()))
+                    a.Totalcoin=D3GameData.LoadCoin();
+            }
+            catch(Exception e){Fault(e);}
         }
     }
 }

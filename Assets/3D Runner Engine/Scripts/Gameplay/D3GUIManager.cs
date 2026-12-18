@@ -1435,7 +1435,7 @@ public class D3GUIManager : MonoBehaviour
             var a=D3GameAttribute.gameAttribute;
             if (!a.UseRandomScore && !a.UseSpecificScore) { NoWinGame(); return; }
             if (santaSettled) return; santaSettled=true;
-            D3GameData.SaveCoin((int)a.Totalcoin+(int)a.coin);
+            // The Santa result screen settles this run through the same receipt as Record and Fail.
             int rating=SantaEndless.UI.SantaGameUI.Rating(a.distance,a.ScoreToWin);
             if (rating>0 && D3LevelSystemManager.Instance && D3LevelSystemManager.Instance.EnabledLevelSystem)
                 D3LevelSystemManager.Instance.CompletedLevel(D3LevelSystemManager.Instance.CurrentLevel,rating);
