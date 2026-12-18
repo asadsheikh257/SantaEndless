@@ -145,7 +145,8 @@ namespace SantaEndless.Gifts
                     if(q==null){Unavailable();return;}
                     displayedQuote=q;
                     enabledAction=q.Affordable;
-                    savings=WishList.Name(q.House)+"   "+q.Price+" coins\nGift savings   "+q.Savings+" coins";
+                    savings=WishList.Name(q.House)+"   "+q.Price+" coins\nGift savings   "+q.Savings+
+                        (q.Savings==1?" coin":" coins");
                     if(q.Due==0)
                     {
                         savings="FREE CHOCOLATES\nYour first gift is on us.";
@@ -154,7 +155,8 @@ namespace SantaEndless.Gifts
                     }
                     else if(!q.Affordable)
                     {
-                        caption="NEED "+(q.Due-q.Balance)+" MORE COINS";
+                        int missing=q.Due-q.Balance;
+                        caption="NEED "+missing+(missing==1?" MORE COIN":" MORE COINS");
                         rule="Balance   "+q.Balance.ToString("N0")+"     Needed   "+q.Due+
                             "\nHalf your run coins go to gifts."+
                             (p.Ready>0?"\nUse Gift Street to send ready gifts free.":"\nPlay any mode to earn more.");
@@ -163,7 +165,7 @@ namespace SantaEndless.Gifts
                     {
                         caption="BUY & SEND   "+q.Due;
                         rule="Balance   "+q.Balance.ToString("N0")+"   TO   "+(q.Balance-q.Due).ToString("N0")+
-                            "\nUse "+q.Savings+" saved + "+q.Due+" balance coins?"+
+                            "\nUse "+q.Savings+" saved + "+q.Due+(q.Due==1?" balance coin?":" balance coins?")+
                             (p.Ready>0?"\nSend this gift and all ready gifts.":"\n50% of new run coins go to gifts.");
                     }
                 }

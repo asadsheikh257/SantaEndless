@@ -1,0 +1,283 @@
+[
+  {
+    "what": "Initial",
+    "data": {
+      "module": "InputSystemUIInputModule",
+      "isFocused": false,
+      "enabled": true
+    },
+    "state": {
+      "frame": 11307,
+      "utc": "2026-12-18T06:06:20.8640559Z",
+      "size": "360x640",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 1,
+      "Delivered": 1,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Isolated fixture",
+    "data": null,
+    "state": {
+      "frame": 11312,
+      "utc": "2026-12-18T06:06:20.9720183Z",
+      "size": "360x640",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Fresh boot",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 11612,
+      "utc": "2026-12-18T06:06:25.9706978Z",
+      "size": "360x640",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch giftStreet",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 11675,
+        "x": 45.0,
+        "y": 312.375,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 11680,
+      "utc": "2026-12-18T06:06:27.1413921Z",
+      "size": "360x640",
+      "panel": "GiftProgressPanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Free quote without lives",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 11685,
+      "utc": "2026-12-18T06:06:27.230678Z",
+      "size": "360x640",
+      "panel": "GiftProgressPanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch sendGifts",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "GiftProgressPanel",
+        "frame": 11688,
+        "x": 180.000015,
+        "y": 96.6875,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 11693,
+      "utc": "2026-12-18T06:06:27.4093619Z",
+      "size": "360x640",
+      "panel": "GiftStreetPanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Free grant on valid load",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 11695,
+      "utc": "2026-12-18T06:06:27.4814209Z",
+      "size": "360x640",
+      "panel": "GiftStreetPanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 1,
+      "Delivered": 0,
+      "Ready": 1,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 1,
+      "time": -3.6728735,
+      "parade": false
+    }
+  },
+  {
+    "what": "Chocolate lit",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 12410,
+      "utc": "2026-12-18T06:06:39.4177151Z",
+      "size": "360x640",
+      "panel": "GiftStreetPanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 1,
+      "Delivered": 1,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 1,
+      "time": 8.30134,
+      "parade": false
+    }
+  },
+  {
+    "what": "Free once and zero lives unchanged",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 12726,
+      "utc": "2026-12-18T06:06:44.8969682Z",
+      "size": "360x640",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 1,
+      "Delivered": 1,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "frame": 12729,
+      "utc": "2026-12-18T06:06:44.990321Z",
+      "size": "360x640",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 0,
+      "street": "gift-street",
+      "Purchased": 1,
+      "Delivered": 1,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  }
+]

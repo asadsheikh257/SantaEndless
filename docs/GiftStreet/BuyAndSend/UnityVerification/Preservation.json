@@ -1,0 +1,42 @@
+{
+  "reference": "72cced030ea4255057b2503f222c2f15eb9d082e",
+  "input_files_hashed": 2791,
+  "protected_affected_files": 1119,
+  "archive_bytes": 47812539,
+  "archive_sha256": "804e607d27e217615fcd67177f599b0b422ab29d337554a7dcb773d65ad4cc1d",
+  "all_members_verified": true,
+  "private_original_preferences": "External private snapshot, never staged",
+  "temporary_play_mode_paths_removed_by_package": [
+    "Assets/Resources/GDKEditionAutoGen.meta",
+    "Assets/Resources/GDKEditionAutoGen/GDKEdition.asset",
+    "Assets/Resources/GDKEditionAutoGen/GDKEdition.asset.meta"
+  ],
+  "reason": "Microsoft GDK GdkApiPlaymodeStateListener generates the edition asset when exiting Edit Mode and removes it and the folder on exiting Play Mode. Intake was Play. Final state is Edit.",
+  "review": "e727ccea283c94530627d4054d92bd64016ab18c",
+  "intake_set": "All files under Assets, Packages, ProjectSettings and UserSettings before switching to the review branch",
+  "after_count": 2788,
+  "exact_byte_matches": 2778,
+  "review_code_paths": 9,
+  "changed_since_intake": [
+    "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+    "Assets/Resources/GDKEditionAutoGen.meta",
+    "Assets/Resources/GDKEditionAutoGen/GDKEdition.asset",
+    "Assets/Resources/GDKEditionAutoGen/GDKEdition.asset.meta",
+    "Assets/SantaGiftStreet/Editor/GiftAuthoring.cs",
+    "Assets/SantaGiftStreet/Editor/GiftChecks.cs",
+    "Assets/SantaGiftStreet/Editor/GiftV2Checks.cs",
+    "Assets/SantaGiftStreet/Runtime/GiftBook.cs",
+    "Assets/SantaGiftStreet/Runtime/GiftHome.cs",
+    "Assets/SantaGiftStreet/Runtime/GiftWallet.cs",
+    "Assets/SantaUI/Runtime/SantaGameUI.cs",
+    "Assets/SantaUI/Runtime/SantaMainUI.cs",
+    "Assets/SantaUI/Scenes/MainScene.unity"
+  ],
+  "scoped_follow_up": [
+    "Assets/SantaGiftStreet/Runtime/GiftHome.cs",
+    "Assets/SantaUI/Scenes/MainScene.unity"
+  ],
+  "other_modified_or_missing": 0,
+  "scene_meta_byte_match": true,
+  "scene_history_restored": true
+}

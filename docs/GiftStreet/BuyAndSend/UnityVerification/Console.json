@@ -1,0 +1,126 @@
+{
+  "scope": "Current Editor Console ground truth at each sample. Pipeline cumulative queue counts are not the current Console. No explicit Clear. Earlier errors predated this pass.",
+  "intakeCursor": 3912,
+  "initial": {
+    "sampledUtc": "2026-12-18T05:57:50.9325764Z",
+    "ageMs": 165,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 3,
+    "consoleWarnings": 1,
+    "consoleLogs": 2,
+    "seeded": true
+  },
+  "priorErrorSummary": [
+    "Invalid index 0 18 3",
+    "Invalid index 2 18 3",
+    "Invalid index 1 18 3",
+    "Invalid index 0 18 3"
+  ],
+  "First": {
+    "sampledUtc": "2026-12-18T06:19:41.0917519Z",
+    "ageMs": 49,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 71,
+    "seeded": true
+  },
+  "Faults": {
+    "sampledUtc": "2026-12-18T06:27:20.664908Z",
+    "ageMs": 124,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 2,
+    "consoleWarnings": 1,
+    "consoleLogs": 11,
+    "seeded": true
+  },
+  "Natural": {
+    "sampledUtc": "2026-12-18T06:30:54.2306807Z",
+    "ageMs": 103,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 5,
+    "seeded": true
+  },
+  "Final": {
+    "sampledUtc": "2026-12-18T06:34:57.3091861Z",
+    "ageMs": 136,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 5,
+    "seeded": true
+  },
+  "Restored": {
+    "sampledUtc": "2026-12-18T06:35:35.7801118Z",
+    "ageMs": 117,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 5,
+    "seeded": true
+  },
+  "Last": {
+    "sampledUtc": "2026-12-18T06:36:25.0769294Z",
+    "ageMs": 63,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleLogs": 5,
+    "seeded": true
+  },
+  "lastCursor": 4016,
+  "diagnosticsSinceIntake": [
+    {
+      "seq": 3913,
+      "utc": "2026-12-18T06:00:52.2514722Z",
+      "level": "warn",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+    },
+    {
+      "seq": 3919,
+      "utc": "2026-12-18T06:03:25.3960243Z",
+      "level": "warn",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+    },
+    {
+      "seq": 3996,
+      "utc": "2026-12-18T06:21:38.640607Z",
+      "level": "warn",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+    },
+    {
+      "seq": 4003,
+      "utc": "2026-12-18T06:27:03.5011815Z",
+      "level": "error",
+      "message": "Gift Street retained paid deliveries. System.InvalidOperationException: Missing neighborhood stage"
+    },
+    {
+      "seq": 4004,
+      "utc": "2026-12-18T06:27:05.1369108Z",
+      "level": "error",
+      "message": "Gift Street retained paid deliveries. System.InvalidOperationException: Stage/catalog street mismatch"
+    },
+    {
+      "seq": 4007,
+      "utc": "2026-12-18T06:28:21.5482535Z",
+      "level": "warn",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+    },
+    {
+      "seq": 4016,
+      "utc": "2026-12-18T06:31:39.5717412Z",
+      "level": "warn",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+    }
+  ],
+  "explanation": "Account API access warning in Unity AI Toolkit. Both exceptions deliberately exercised missing and wrong-stage recovery in Guards. No unexpected game errors found since intake. Owned fixture and temporary script diagnostics are outside the game Console count."
+}

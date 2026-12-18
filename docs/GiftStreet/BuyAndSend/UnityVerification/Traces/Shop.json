@@ -1,0 +1,275 @@
+[
+  {
+    "what": "Initial",
+    "data": {
+      "module": "InputSystemUIInputModule",
+      "isFocused": false,
+      "enabled": true
+    },
+    "state": {
+      "frame": 16824,
+      "utc": "2026-12-18T06:26:22.7894115Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 1,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Isolated fixture",
+    "data": null,
+    "state": {
+      "frame": 16829,
+      "utc": "2026-12-18T06:26:22.9135144Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 100000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch shop",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 16829,
+        "x": 360.0,
+        "y": 64.26001,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 16834,
+      "utc": "2026-12-18T06:26:22.9899112Z",
+      "size": "720x1280",
+      "panel": "ShopPanel",
+      "bank": 100000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Visible in-game currency offer only",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 16839,
+      "utc": "2026-12-18T06:26:23.0866021Z",
+      "size": "720x1280",
+      "panel": "ShopPanel",
+      "bank": 100000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch buyOffer",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "ShopPanel",
+        "frame": 16842,
+        "x": 360.0,
+        "y": 502.887451,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 16847,
+      "utc": "2026-12-18T06:26:23.3287978Z",
+      "size": "720x1280",
+      "panel": "ExistingFeedback",
+      "bank": 98000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Shop spends only bank coins, no allocation or savings change",
+    "data": {
+      "ok": true,
+      "detail": {
+        "cost": 2000,
+        "Name": "Hoverboard Key"
+      }
+    },
+    "state": {
+      "frame": 16857,
+      "utc": "2026-12-18T06:26:23.4977793Z",
+      "size": "720x1280",
+      "panel": "ExistingFeedback",
+      "bank": 98000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch feedbackDone",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "ExistingFeedback",
+        "frame": 16860,
+        "x": 360.0,
+        "y": 160.65,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 16865,
+      "utc": "2026-12-18T06:26:23.7288997Z",
+      "size": "720x1280",
+      "panel": "ShopPanel",
+      "bank": 98000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch home",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "ShopPanel",
+        "frame": 16865,
+        "x": 63.0,
+        "y": 1139.425,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 16870,
+      "utc": "2026-12-18T06:26:23.8120725Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 98000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "frame": 16875,
+      "utc": "2026-12-18T06:26:23.9004239Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 98000,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 2,
+      "Delivered": 2,
+      "Ready": 0,
+      "Saved": 38,
+      "Quarter": 3,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  }
+]

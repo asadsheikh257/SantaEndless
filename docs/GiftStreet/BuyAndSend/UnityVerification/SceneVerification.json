@@ -1,0 +1,60 @@
+{
+  "utc": "2026-12-18T06:20:30.805735Z",
+  "unityVersion": "6000.6.12f1",
+  "path": "Assets/SantaUI/Scenes/MainScene.unity",
+  "guid": "cfdaf04f9bdfe7b48b30f2494c995ad4",
+  "dirty": false,
+  "binding": [
+    {
+      "name": "BuySendGift",
+      "action": "buySendGift",
+      "parent": "HomePanel",
+      "count": 1,
+      "serializedClicks": 0
+    },
+    {
+      "name": "GiftStreet",
+      "action": "giftStreet",
+      "parent": "HomePanel",
+      "count": 1,
+      "serializedClicks": 0
+    },
+    {
+      "name": "Later",
+      "action": "laterGifts",
+      "parent": "GiftProgressPanel",
+      "count": 1,
+      "serializedClicks": 0
+    },
+    {
+      "name": "SendSanta",
+      "action": "sendGifts",
+      "parent": "GiftProgressPanel",
+      "count": 1,
+      "serializedClicks": 0
+    }
+  ],
+  "buyObjectCount": 1,
+  "caption": "BUY GIFT",
+  "sprite": "button_secondary",
+  "mode": "Sliced",
+  "font": "Santa_Display",
+  "bothHomeReferences": true,
+  "accounting": "PASS  553 accounting, recovery, conservation and timing assertions",
+  "protection": "PASS 206 two-street migration, crash-boundary, protection, lease and receipt assertions",
+  "structural": "GiftAuthoring.ValidateMenu completed",
+  "stages": [
+    {
+      "streetId": "gift-street",
+      "approved": true,
+      "problem": null,
+      "homes": 10
+    },
+    {
+      "streetId": "lantern-lane",
+      "approved": true,
+      "problem": null,
+      "homes": 10
+    }
+  ]
+}

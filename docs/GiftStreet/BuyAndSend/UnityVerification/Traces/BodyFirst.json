@@ -1,0 +1,332 @@
+[
+  {
+    "what": "Initial",
+    "data": {
+      "module": "InputSystemUIInputModule",
+      "isFocused": true,
+      "enabled": true
+    },
+    "state": {
+      "frame": 9890,
+      "utc": "2026-12-18T06:24:20.9820555Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1800,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 10,
+      "Delivered": 10,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 2,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Isolated fixture",
+    "data": null,
+    "state": {
+      "frame": 9895,
+      "utc": "2026-12-18T06:24:21.1067335Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 0,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Diagnostic tour was funded normally",
+    "data": {
+      "ok": true,
+      "detail": null
+    },
+    "state": {
+      "frame": 9905,
+      "utc": "2026-12-18T06:24:21.2668125Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 10,
+      "Delivered": 0,
+      "Ready": 10,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch giftStreet",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 9905,
+        "x": 90.0,
+        "y": 624.75,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 9910,
+      "utc": "2026-12-18T06:24:21.3513551Z",
+      "size": "720x1280",
+      "panel": "GiftProgressPanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 10,
+      "Delivered": 0,
+      "Ready": 10,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch sendGifts",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "GiftProgressPanel",
+        "frame": 9915,
+        "x": 360.000031,
+        "y": 193.375,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 9920,
+      "utc": "2026-12-18T06:24:21.5532253Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 10,
+      "Delivered": 0,
+      "Ready": 10,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch 2X",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "GiftStreetPanel",
+        "frame": 9926,
+        "x": 360.0,
+        "y": 70.0,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 9931,
+      "utc": "2026-12-18T06:24:21.7819139Z",
+      "size": "720x1280",
+      "panel": "GiftStreetPanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "gift-street",
+      "Purchased": 10,
+      "Delivered": 0,
+      "Ready": 10,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 0,
+      "activeStage": "gift-street",
+      "house": 1,
+      "time": -3.461844,
+      "parade": false
+    }
+  },
+  {
+    "what": "Sampled both rigs at 20 points per door through the finale",
+    "data": {
+      "ok": true,
+      "detail": {
+        "counts": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "delivered": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "state": {
+      "frame": 15891,
+      "utc": "2026-12-18T06:26:02.5825725Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 1,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch modes",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "HomePanel",
+        "frame": 15891,
+        "x": 360.0,
+        "y": 283.22,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 15896,
+      "utc": "2026-12-18T06:26:02.662976Z",
+      "size": "720x1280",
+      "panel": "ModeSelectionPanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 1,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Touch selectMode",
+    "data": {
+      "ok": true,
+      "detail": {
+        "start": "ModeSelectionPanel",
+        "frame": 15901,
+        "x": 360.0,
+        "y": 767.550049,
+        "clicks": 1,
+        "contacts": 1,
+        "raycast": true
+      }
+    },
+    "state": {
+      "frame": 15906,
+      "utc": "2026-12-18T06:26:02.8320204Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 1,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "frame": 15911,
+      "utc": "2026-12-18T06:26:02.9132584Z",
+      "size": "720x1280",
+      "panel": "HomePanel",
+      "bank": 1750,
+      "lives": 50,
+      "street": "lantern-lane",
+      "Purchased": 0,
+      "Delivered": 0,
+      "Ready": 0,
+      "Saved": 0,
+      "Quarter": 0,
+      "held": 0,
+      "completed": 1,
+      "activeStage": null,
+      "house": 0,
+      "time": 0.0,
+      "parade": false
+    }
+  }
+]
