@@ -134,15 +134,18 @@ public class D3Controller : MonoBehaviour {
 	float gravitysave;
 
 
-	bool ControlPosY = false;
 	bool ForRocket = false;
 	bool AnimationForRocket = false;
 
     bool ForSpecial = false;
     bool AnimationForSpecial = false;
     bool AnimationSpecial = false;
-    Coroutine magnetTimer,jumpTimer,multiplyTimer;
+    float runningSpeedBeforeRide;
+    int speedStepsBeforeRide;
+    SantaEndlessRunner.SantaEquipmentVisuals equipmentVisuals;
+    Coroutine magnetTimer,jumpTimer,multiplyTimer,rideTimer;
     public bool IsPowerMounting => ForRocket || ForSpecial;
+    public bool IsRocketMounting => ForRocket;
     // Internal pauseInSpecial keeps the HUD active during mounting. A genuine
     // menu pause or router suspension is different and must freeze effects.
     public bool PowerPresentationPaused => D3GUIManager.instance && D3GUIManager.instance.santaUI &&
@@ -399,6 +402,8 @@ public class D3Controller : MonoBehaviour {
 
             magnetCollider.SetActive(false);
         }
+        equipmentVisuals=gameObject.AddComponent<SantaEndlessRunner.SantaEquipmentVisuals>();
+        equipmentVisuals.Initialize(this);
         Invoke("WaitStart", 0.2f);
     }
 
@@ -410,57 +415,15 @@ public class D3Controller : MonoBehaviour {
 			D3PanelBestScore.instance.ResetPanel();
 
         }
-        animationManager.MagnetPose(false,true);
-        animationManager.m_Animator.SetBool("isSprint", false);
-        animationManager.m_Animator.SetBool("ForRocket", false);
+        ClearPowerEffects();
         animationManager.m_Animator.SetBool("IsCatch", false);
-        if (magnetCollider.GetComponent<D3Magnet>() != null)
-        {
-            if (magnetCollider.GetComponent<D3Magnet>().ObjectMagnet != null)
-            {
-                magnetCollider.GetComponent<D3Magnet>().ObjectMagnet.SetActive(false);
-            }
-        }
-        if (gravity <= 0 && gravitysave > 0)
-        {
-            gravity = gravitysave;
-        }
         positionStand = Position.Middle;
         EnableControl = true;
-        timeJump = 0;
         IsArrest = false;
         jumpSecond = false;
-        isRoll = false;
-        isDoubleJump = false;
-        isMultiply = false;
-        if (isSprint)
-        {
-            timeSprint = 0;
-            AniHoverBike = false;
-            if (HoverBike != null)
-            {
-                if (EffectHover != null)
-                {
-                    EffectHover.Play();
-                }
-                HoverBike.SetActive(false);
-
-            }
-            isSprint = false;
-            ForRocket = false;
-        }
-        if (ControlSpecial || IsSpecial || ForSpecial)
-        {
-            timeSpecial=0; ControlSpecial=false; IsSpecial=false; ForSpecial=false;
-            AnimationForSpecial=AnimationSpecial=false;
-            animationManager.m_Animator.SetBool("IsSpecial",false);
-            animationManager.m_Animator.SetBool("GetItemSpecial",false);
-            if(SpecialItem) SpecialItem.SetActive(false);
-        }
-        ForRocket=AnimationForRocket=false;
-        timeSprint=0;
-
-        magnetCollider.SetActive(false);
+        moveDir=Vector3.zero;
+        direction=Vector3.zero;
+        directInput=DirectionInput.Null;
 
         if (IsHoverboard)
         {
@@ -477,9 +440,38 @@ public class D3Controller : MonoBehaviour {
         }
 		LoadData();
         StopAllCoroutines();
-        magnetTimer=jumpTimer=multiplyTimer=null;
-        timeMagnet=timeMultiply=0;
         StartCoroutine(UpdateAction());
+    }
+
+    // Used when the run actually ends and when a new life is initialized.
+    // The gameplay root, result distance and gift receipt stay with the run.
+    void ClearPowerEffects()
+    {
+        if(magnetTimer!=null) StopCoroutine(magnetTimer);
+        if(jumpTimer!=null) StopCoroutine(jumpTimer);
+        if(multiplyTimer!=null) StopCoroutine(multiplyTimer);
+        if(rideTimer!=null) StopCoroutine(rideTimer);
+        magnetTimer=jumpTimer=multiplyTimer=rideTimer=null;
+        if((isSprint||ForRocket)&&EffectHover) EffectHover.Play();
+        if(gravity<=0&&gravitysave>0) gravity=gravitysave;
+        isSprint=IsSpecial=ControlSpecial=ForRocket=ForSpecial=false;
+        AniHoverBike=AnimationForRocket=AnimationForSpecial=AnimationSpecial=false;
+        isRoll=isDoubleJump=isMultiply=IsImmortality=IsImmortalityAnimation=false;
+        timeSprint=timeSpecial=timeJump=timeMagnet=timeMultiply=_ImmortalityTime=0;
+        jumpSecond=false;
+        animationManager.MagnetPose(false,true);
+        animationManager.ResetAction();
+        animationManager.m_Animator.SetBool("isSprint",false);
+        animationManager.m_Animator.SetBool("ForRocket",false);
+        animationManager.m_Animator.SetBool("IsSpecial",false);
+        animationManager.m_Animator.SetBool("GetItemSpecial",false);
+        var magnet=magnetCollider.GetComponent<D3Magnet>();
+        if(magnet&&magnet.ObjectMagnet) magnet.ObjectMagnet.SetActive(false);
+        magnetCollider.SetActive(false);
+        if(HoverBike) HoverBike.SetActive(false);
+        if(SpecialItem) SpecialItem.SetActive(false);
+        if(ImmortalityEffect) ImmortalityEffect.SetActive(false);
+        if(equipmentVisuals) equipmentVisuals.Clear();
     }
 
 	void WaitStart() {
@@ -523,16 +515,7 @@ public class D3Controller : MonoBehaviour {
         if (PowerPresentationPaused) return;
         if (isSprint)
         {
-            if (ControlPosY)
-            {
-                if (transform.position.y != D3PatternSystem.instance.PositionYItemRocket)
-                {
-                    transform.position = new Vector3(transform.position.x, D3PatternSystem.instance.PositionYItemRocket, transform.position.z);
-                }
-                ControlPosY = false;
-            }
-
-            if (!ControlPosY && transform.position.y != D3PatternSystem.instance.PositionYItemRocket)
+            if (transform.position.y != D3PatternSystem.instance.PositionYItemRocket)
             {
                 transform.position = new Vector3(transform.position.x, D3PatternSystem.instance.PositionYItemRocket, transform.position.z);
             }
@@ -562,29 +545,6 @@ public class D3Controller : MonoBehaviour {
 
                 }
 
-            }
-            if (timeSprint <= 0)
-            {
-                AniHoverBike = false;
-                if (!IsSpecial)
-                {
-                    animationManager.m_Animator.SetBool("isSprint", false);
-                    if (HoverBike != null)
-                    {
-                        if (EffectHover != null)
-                        {
-                            EffectHover.Play();
-                        }
-                        HoverBike.SetActive(false);
-
-                    }
-                }
-                if (D3EnemyController.instance)
-                {
-                    D3EnemyController.instance.statusPlay = true;
-
-                }
-                isSprint = false;
             }
         }
 
@@ -635,7 +595,7 @@ public class D3Controller : MonoBehaviour {
                         SpecialItem.SetActive(true);
                     }
                 }
-                timeSpecial -= Time.deltaTime;
+                timeSpecial = Mathf.Max(0,timeSpecial-Time.deltaTime);
                 if (D3EnemyController.instance)
                 {
                     D3EnemyController.instance.statusPlay = false;
@@ -646,7 +606,6 @@ public class D3Controller : MonoBehaviour {
             if (timeSpecial <= 0)
             {
                 IsSpecial = false;
-                D3GUIManager.instance.Revival();
                 AnimationSpecial = false;
                 animationManager.m_Animator.SetBool("IsSpecial", false);
                 if (SpecialItem != null)
@@ -654,6 +613,8 @@ public class D3Controller : MonoBehaviour {
                     SpecialItem.SetActive(false);
 
                 }
+                RestoreRunningSpeed();
+                animationManager.RecoverFromEquipment();
                 if (D3EnemyController.instance)
                 {
                     if (!D3EnemyController.instance.statusPlay)
@@ -746,12 +707,13 @@ public class D3Controller : MonoBehaviour {
 			yield return null;
 		}
 
+        ClearPowerEffects();
 		StartCoroutine(MoveBack());
 
 		Dead();
 
 
-		DisebleHoverboard();
+        DisebleHoverboard(false);
 		yield return new WaitForSeconds(TimeToShowTheWindowDeath);
 
 		D3GameController.instace.StartCoroutine(D3GameController.instace.ResetGame());
@@ -941,7 +903,7 @@ public class D3Controller : MonoBehaviour {
 
 	public void ActivateHoverboard()
 	{
-		if (!IsHoverboard)
+		if (!IsHoverboard && !IsPowerMounting && !isSprint && !IsSpecial)
 		{
 			for (int i = 0; HoverBoardList.Count > i; i++)
 			{
@@ -954,14 +916,18 @@ public class D3Controller : MonoBehaviour {
 					HoverBoardList[i].SetActive(true);
 					IsHoverboard = true;
 					animationManager.m_Animator.SetBool("IsHoverBoard", true);
+                    animationManager.m_Animator.CrossFadeInFixedTime(
+                        characterController.isGrounded?"HoverBoardRum":"HoverBoardJump",.14f,0,0f);
 				}
 
 			}
 		}
 
 	}
-	public void DisebleHoverboard()
+    public void DisebleHoverboard() => DisebleHoverboard(true);
+	void DisebleHoverboard(bool recoverPose)
 	{
+        if(!IsHoverboard) return;
 		IsHoverboard = false;
 		for (int i = 0; HoverBoardList.Count > i; i++)
 		{
@@ -976,7 +942,7 @@ public class D3Controller : MonoBehaviour {
 
 		}
 		animationManager.m_Animator.SetBool("IsHoverBoard", false);
-		animationManager.Run();
+        if(recoverPose) animationManager.RecoverFromEquipment();
 	}
 
 	private void CheckLane() {
@@ -1322,11 +1288,11 @@ public class D3Controller : MonoBehaviour {
                 D3EnemyController.instance.statusPlay = false;
 
             }
-            StopCoroutine("CancelSprint");
+            RememberRunningSpeed();
             D3GameAttribute.gameAttribute.speed = speed;
             timeSprint = time;
 			D3GUIManager.instance.pauseInSpecial();
-            StartCoroutine(CancelSprint());
+            rideTimer=StartCoroutine(CancelSprint());
         }
 	}
 
@@ -1336,9 +1302,10 @@ public class D3Controller : MonoBehaviour {
 			EnableControl = false;
 			Vector3 start = transform.position;
 			Vector3 end = new Vector3(transform.position.x, D3PatternSystem.instance.PositionYItemRocket, transform.position.z);
-			DisebleHoverboard();
+			DisebleHoverboard(false);
 			gravitysave = gravity;
 			gravity = 0;
+            moveDir.y=0;
 			float t = 0;
 
 			ForRocket = true;
@@ -1353,6 +1320,9 @@ public class D3Controller : MonoBehaviour {
 
 			ForRocket = false;
 			isSprint = true;
+            animationManager.m_Animator.SetBool("ForRocket",false);
+            animationManager.m_Animator.SetBool("isSprint",true);
+            animationManager.m_Animator.CrossFadeInFixedTime("HoverLoop",.14f,0,0f);
 			EnableControl = true;
             D3GUIManager.instance.resumeInSpecial();
             while (timeSprint > 0 || PowerPresentationPaused)
@@ -1360,23 +1330,21 @@ public class D3Controller : MonoBehaviour {
 				if (!PowerPresentationPaused) timeSprint = Mathf.Max(0,timeSprint - Time.deltaTime);
 				yield return 0;
 			}
-			int i = 0;
-			D3GameAttribute.gameAttribute.speed = D3GameAttribute.gameAttribute.starterSpeed;
-			ControlPosY = true;
-			while (i < D3GameController.instace.countAddSpeed + 1)
-			{
-				D3GameAttribute.gameAttribute.speed += D3GameController.instace.speedAdd;
-				i++;
-			}
+            isSprint=false; AniHoverBike=false; timeSprint=0;
+            animationManager.m_Animator.SetBool("isSprint",false);
+            if(EffectHover) EffectHover.Play();
+            if(HoverBike) HoverBike.SetActive(false);
+            if(D3EnemyController.instance) D3EnemyController.instance.statusPlay=true;
+            RestoreRunningSpeed();
 			if (D3PatternSystem.instance.CleanwhenFinishingRocketItem)
 			{
                 D3PatternSystem.instance.HidenObjectInPatterSystem();
             }
 			gravity = gravitysave;
-			animationManager.Floating();
+			animationManager.RecoverFromEquipment();
 
         }
-
+        rideTimer=null;
 	}
 
 	//Magnet Item
@@ -1485,13 +1453,26 @@ public class D3Controller : MonoBehaviour {
         StartCoroutine(Arrest());
     }
 
+    void RememberRunningSpeed()
+    {
+        runningSpeedBeforeRide=D3GameAttribute.gameAttribute.speed;
+        speedStepsBeforeRide=D3GameController.instace.countAddSpeed;
+    }
+
+    void RestoreRunningSpeed()
+    {
+        var game=D3GameController.instace;
+        int steps=Mathf.Max(0,game.countAddSpeed-speedStepsBeforeRide);
+        D3GameAttribute.gameAttribute.speed=Mathf.Min(game.speedMax,runningSpeedBeforeRide+steps*game.speedAdd);
+    }
+
     IEnumerator Arrest()
     {
         if (D3PatternSystem.instance)
         {
 			IsArrest = true;
             EnableControl = false;
-            DisebleHoverboard();
+            DisebleHoverboard(false);
             animationManager.IsSArrest();
 			if (D3EnemyController.instance)
 			{
@@ -1514,14 +1495,14 @@ public class D3Controller : MonoBehaviour {
                 D3EnemyController.instance.statusPlay = false;
 
             }
-            StopCoroutine("InitSpecial");
+            RememberRunningSpeed();
             D3GUIManager.instance.pauseInSpecial();
             D3GameAttribute.gameAttribute.speed = speed;
             if (SpecialItem != null)
             {
                 SpecialItem.SetActive(true);
             }
-            StartCoroutine(InitSpecial());
+            rideTimer=StartCoroutine(InitSpecial());
             timeSpecial = time;
         }
     }
@@ -1531,9 +1512,10 @@ public class D3Controller : MonoBehaviour {
         if (D3PatternSystem.instance)
         {
             EnableControl = false;
-            DisebleHoverboard();
+            DisebleHoverboard(false);
             gravitysave = gravity;
             gravity = 0;
+            moveDir.y=0;
             ForSpecial = true;
             Vector3 start = transform.position;
             Vector3 end = new Vector3(transform.position.x, D3PatternSystem.instance.PositionAnimationYItemSpecial, transform.position.z);
@@ -1547,13 +1529,16 @@ public class D3Controller : MonoBehaviour {
                 
             }
             ForSpecial = false;
-            D3GUIManager.instance.Revival();
             IsSpecial = true;
+            animationManager.m_Animator.SetBool("GetItemSpecial",false);
+            animationManager.m_Animator.SetBool("IsSpecial",true);
+            animationManager.m_Animator.CrossFadeInFixedTime("IsSpecialRum",.14f,0,0f);
             EnableControl = true;
             gravity = gravitysave;
+            D3GUIManager.instance.resumeInSpecial();
 
         }
-
+        rideTimer=null;
     }
 
 

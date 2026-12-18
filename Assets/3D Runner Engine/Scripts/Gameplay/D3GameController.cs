@@ -176,9 +176,11 @@ public class D3GameController : MonoBehaviour {
 						D3GameAttribute.gameAttribute.distance += D3GameAttribute.gameAttribute.speed * Time.deltaTime;
 						distanceCheck += D3GameAttribute.gameAttribute.speed * Time.deltaTime;
 						if(distanceCheck >= speedAddEveryDistance){
-							D3GameAttribute.gameAttribute.speed += speedAdd;
-							if(D3GameAttribute.gameAttribute.speed >= speedMax){
-								D3GameAttribute.gameAttribute.speed = speedMax;	
+                            // Count normal speed milestones while a ride owns forward speed.
+                            // The equipment exit restores the accumulated normal cadence.
+                            var player=D3Controller.instace;
+                            if(!player.isSprint && !player.IsSpecial && !player.IsPowerMounting) {
+                                D3GameAttribute.gameAttribute.speed = Mathf.Min(speedMax,D3GameAttribute.gameAttribute.speed+speedAdd);
 							}
 							countAddSpeed++;
 							distanceCheck = 0;

@@ -1,0 +1,301 @@
+{
+  "before": "d95e39c2151a0dde6ab14835eaddc2ae73b1c610c84abc731c0eb07248572490",
+  "after": "691c3acc4c8d156a7fecde540486d261ab14474aa5acd2fd23247435fd7a674f",
+  "scene": "Assets/SantaUI/Scenes/MainScene.unity",
+  "guid": "cfdaf04f9bdfe7b48b30f2494c995ad4",
+  "modeWasVisible": true,
+  "modeNowInactive": true,
+  "giftId": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-3017889234304531643-1594651116",
+  "homeControls": [
+    {
+      "action": "lives",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-898429584649095335-338978237"
+    },
+    {
+      "action": "settings",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-834990549991802955-338978237"
+    },
+    {
+      "action": "levels",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-7109670848848592538-338978237"
+    },
+    {
+      "action": "modes",
+      "argument": 0,
+      "activeSelf": false,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-5133002189757903832-338978237"
+    },
+    {
+      "action": "play",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-5358902538315011882-338978237"
+    },
+    {
+      "action": "characters",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-8422926267958781947-338978237"
+    },
+    {
+      "action": "shop",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-4805200726587402850-338978237"
+    },
+    {
+      "action": "upgrades",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-3527290704340563891-338978237"
+    },
+    {
+      "action": "giftStreet",
+      "argument": 0,
+      "activeSelf": true,
+      "id": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-3017889234304531643-1594651116"
+    }
+  ],
+  "giftSend": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-7847166037924421365-295346084",
+  "giftBuy": "GlobalObjectId_V1-2-cfdaf04f9bdfe7b48b30f2494c995ad4-2083145159-0",
+  "dirty": false,
+  "levels": [
+    {
+      "name": "LevelSelectionPanel",
+      "parent": "ContentBelow90",
+      "min": "(0.0000, 0.0000)",
+      "max": "(1.0000, 1.0000)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "panel_base",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.0250, 0.0150)",
+      "max": "(0.9750, 0.9000)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "title_banner",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.0350, 0.7900)",
+      "max": "(0.9650, 0.9300)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Heading",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.0900, 0.8350)",
+      "max": "(0.9100, 0.9050)",
+      "size": "(-4.0000, -4.0000)"
+    },
+    {
+      "name": "Subtitle",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.1000, 0.7950)",
+      "max": "(0.9000, 0.8350)",
+      "size": "(-4.0000, -4.0000)"
+    },
+    {
+      "name": "Back",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.0250, 0.9200)",
+      "max": "(0.1500, 0.9950)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "Back",
+      "min": "(0.1800, 0.1800)",
+      "max": "(0.8200, 0.8200)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "CoinsWallet",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.2000, 0.9250)",
+      "max": "(0.5700, 0.9900)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "CoinsWallet",
+      "min": "(0.0150, 0.0800)",
+      "max": "(0.2700, 0.9200)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Coins",
+      "parent": "CoinsWallet",
+      "min": "(0.2700, 0.1200)",
+      "max": "(0.9700, 0.9000)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "LivesWallet",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.6200, 0.9250)",
+      "max": "(0.9100, 0.9900)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "LivesWallet",
+      "min": "(0.0150, 0.0800)",
+      "max": "(0.2700, 0.9200)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Lives",
+      "parent": "LivesWallet",
+      "min": "(0.2700, 0.1200)",
+      "max": "(0.9700, 0.9000)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "GetLives",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.9100, 0.9300)",
+      "max": "(0.9900, 0.9900)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "GetLives",
+      "min": "(0.1800, 0.1800)",
+      "max": "(0.8200, 0.8200)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Level0",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.1200, 0.5500)",
+      "max": "(0.8800, 0.7000)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "Level0",
+      "min": "(0.0400, 0.1300)",
+      "max": "(0.2000, 0.8700)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Caption",
+      "parent": "Level0",
+      "min": "(0.0600, 0.1200)",
+      "max": "(0.9400, 0.9000)",
+      "size": "(-4.0000, -4.0000)"
+    },
+    {
+      "name": "Rating00",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.3400, 0.5050)",
+      "max": "(0.4400, 0.5550)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating01",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.4500, 0.5050)",
+      "max": "(0.5500, 0.5550)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating02",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.5600, 0.5050)",
+      "max": "(0.6600, 0.5550)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Level1",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.1200, 0.3400)",
+      "max": "(0.8800, 0.4900)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "Level1",
+      "min": "(0.0400, 0.1300)",
+      "max": "(0.2000, 0.8700)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Caption",
+      "parent": "Level1",
+      "min": "(0.0600, 0.1200)",
+      "max": "(0.9400, 0.9000)",
+      "size": "(-4.0000, -4.0000)"
+    },
+    {
+      "name": "Rating10",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.3400, 0.2950)",
+      "max": "(0.4400, 0.3450)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating11",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.4500, 0.2950)",
+      "max": "(0.5500, 0.3450)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating12",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.5600, 0.2950)",
+      "max": "(0.6600, 0.3450)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Level2",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.1200, 0.1300)",
+      "max": "(0.8800, 0.2800)",
+      "size": "(-6.0000, -6.0000)"
+    },
+    {
+      "name": "Icon",
+      "parent": "Level2",
+      "min": "(0.0400, 0.1300)",
+      "max": "(0.2000, 0.8700)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Caption",
+      "parent": "Level2",
+      "min": "(0.0600, 0.1200)",
+      "max": "(0.9400, 0.9000)",
+      "size": "(-4.0000, -4.0000)"
+    },
+    {
+      "name": "Rating20",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.3400, 0.0850)",
+      "max": "(0.4400, 0.1350)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating21",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.4500, 0.0850)",
+      "max": "(0.5500, 0.1350)",
+      "size": "(0.0000, 0.0000)"
+    },
+    {
+      "name": "Rating22",
+      "parent": "LevelSelectionPanel",
+      "min": "(0.5600, 0.0850)",
+      "max": "(0.6600, 0.1350)",
+      "size": "(0.0000, 0.0000)"
+    }
+  ]
+}

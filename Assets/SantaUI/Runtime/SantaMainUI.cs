@@ -191,7 +191,12 @@ namespace SantaEndless.UI
                 case "distancePrevious": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(-1); break;
                 case "distanceNext": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(1); break;
                 case "selectDistanceLevel": if(CurrentPanel=="LevelSelectionPanel") PlayDistanceLevel(argument); break;
-                case "play": PlayDistanceLevel(SantaDistanceLevels.Current); break;
+                case "play":
+                    if (SantaDistanceLevels.Completed < SantaDistanceLevels.Count)
+                        PlayDistanceLevel(SantaDistanceLevels.Current);
+                    else if (D3GameData.LoadLife() <= 0) { Show("GetLivesPanel"); Refresh(); }
+                    else SantaFlow.RequestGame("Infinity");
+                    break;
             }
         }
     }

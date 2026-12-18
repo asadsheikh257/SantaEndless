@@ -1,0 +1,41 @@
+{
+  "name": "Run_7_60fps",
+  "fps": 60,
+  "frames": 7200,
+  "dropped": 0,
+  "seconds": 120.0,
+  "wall": 150.12924719999137,
+  "hashIntervalFrames": 60,
+  "alsoHashFrame30": true,
+  "observedDistinctSampleHashes": 121,
+  "samples": 5760000,
+  "rate": 48000,
+  "channels": "Stereo",
+  "wasMute": true,
+  "fixedCaptureClock": true,
+  "method": "Native Unity backbuffer and offline mixer, one encoded frame per unique Unity frame. No interpolation or frame multiplication. Not a real-time performance test.",
+  "observations": {
+    "requestedHold": 7.0,
+    "minimum": 7.0,
+    "maximum": 7.0,
+    "duration": 120,
+    "failed": false,
+    "normalFrames": 5692,
+    "firstDistance": 2.40073371,
+    "endDistance": 842.2865,
+    "rootTravel": 839.959167,
+    "keys": {
+      "A": 14,
+      "D": 14,
+      "W": 16,
+      "S": 3
+    },
+    "autoBoards": 0,
+    "route": "Infinity",
+    "seed": 12345,
+    "attempt": 1,
+    "speedMismatch": 0,
+    "gameplayCamera": "Saved production camera",
+    "setup": "Test-only held gameplay speed and normal ramp disabled. All movement, collision, chaser and pickups through the production engine. Automated real key actions and board callback if a hit is imminent."
+  }
+}

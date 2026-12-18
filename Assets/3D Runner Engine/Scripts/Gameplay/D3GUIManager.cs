@@ -1125,6 +1125,8 @@ public class D3GUIManager : MonoBehaviour
 
 	public void ActivateHoverBoard()
 	{
+        var player=D3Controller.instace;
+        if(!player || player.IsHoverboard || player.isSprint || player.IsSpecial || player.IsPowerMounting) return;
 		if (D3GameAttribute.gameAttribute.HoveBoard >= 1)
 		{
 			if (SoundManager != null)

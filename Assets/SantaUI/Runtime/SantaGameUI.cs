@@ -208,14 +208,14 @@ namespace SantaEndless.UI
                 if(lastGoal != state)
                 {
                     goal.SetText(levelReached ? "LEVEL {0} PASSED" : "LEVEL {0}  /  {1:0} m",
-                        DistanceLevel, SantaDistanceLevels.Target(DistanceLevel));
+                        (float)DistanceLevel, (float)SantaDistanceLevels.Target(DistanceLevel));
                     lastGoal = state;
                 }
             }
             if(finite && lastGoal!=a.ScoreToWin) { goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4); lastGoal=a.ScoreToWin; }
             for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
             readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!gui.AutoRun&&!result);
-            boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&a.HoveBoard>0;
+            boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&!c.isSprint&&!c.IsPowerMounting&&a.HoveBoard>0;
             SetEffect(0,c.timeMagnet); SetEffect(1,c.timeJump); SetEffect(2,c.timeMultiply); SetEffect(3,c._ImmortalityTime); SetEffect(4,c.timeSprint); SetEffect(5,c.timeSpecial);
         }
         void SetEffect(int index,float value)
@@ -228,13 +228,17 @@ namespace SantaEndless.UI
         public void Pause()
         {
             if(!Ready||result||CurrentPanel!="GameplayHUD"||D3GameAttribute.gameAttribute.life<=0) return;
-            D3Controller.instace.PauseOn(); D3GameAttribute.gameAttribute.Pause(true);
+            D3Controller.instace.GetComponent<D3AnimationManager>().FreezeMenuPose();
+            D3GameAttribute.gameAttribute.Pause(true);
             Panel("PausePanel").Put("Summary",Summary()); Show("PausePanel");
         }
         public void Resume()
         {
             if(!Ready||result||SantaFlow.Busy) return;
-            D3Controller.instace.PauseOff(); D3GameAttribute.gameAttribute.Pause(false); Show("GameplayHUD"); Refresh();
+            var player=D3Controller.instace;
+            player.GetComponent<D3AnimationManager>().ResumeMenuPose();
+            D3GameAttribute.gameAttribute.Pause(player.IsPowerMounting);
+            Show("GameplayHUD"); Refresh();
         }
         string Summary()
         {
@@ -290,8 +294,8 @@ namespace SantaEndless.UI
             string caller=CurrentPanel;
             bool keepPause=caller=="PausePanel"||caller=="SettingsPanel"||caller=="UpgradesPanel";
             result=false; gui.santaSettled=false;
-            D3GameAttribute.gameAttribute.Revival(); D3Controller.instace.Revive();
-            if(keepPause) { D3GameAttribute.gameAttribute.pause=true;D3Controller.instace.PauseOn();Show(caller); }
+            D3GameAttribute.gameAttribute.Revival(); D3Controller.instace.ActivateImmortality();
+            if(keepPause) { D3GameAttribute.gameAttribute.pause=true;D3Controller.instace.GetComponent<D3AnimationManager>().FreezeMenuPose();Show(caller); }
             else Show("GameplayHUD");
             Refresh();
         }

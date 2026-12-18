@@ -56,7 +56,8 @@ namespace SantaEndless.UI
             var label = rect.gameObject.AddComponent<TextMeshProUGUI>();
             label.font = font.font; label.fontSharedMaterial = font.fontSharedMaterial;
             label.color = font.color; label.alignment = TextAlignmentOptions.Center;
-            label.enableAutoSizing = true; label.fontSizeMin = 14; label.fontSizeMax = 38;
+            label.enableAutoSizing = true; label.fontSizeMin = 12; label.fontSizeMax = 30;
+            label.lineSpacing = -4;
             label.textWrappingMode = TextWrappingModes.NoWrap; label.raycastTarget = false;
             return label;
         }
@@ -71,7 +72,7 @@ namespace SantaEndless.UI
             button.targetGraphic = image; button.colors = template.colors;
             button.transition = Selectable.Transition.ColorTint;
             var navigation = button.navigation; navigation.mode = Navigation.Mode.None; button.navigation = navigation;
-            label = Label(Rect("Caption", rect,.06f,.1f,.94f,.9f));
+            label = Label(Rect("Caption", rect,.1f,.15f,.9f,.85f));
             command = rect.gameObject.AddComponent<SantaAction>(); command.action = action;
             return button;
         }

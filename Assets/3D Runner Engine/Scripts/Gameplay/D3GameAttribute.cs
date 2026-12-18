@@ -150,20 +150,10 @@ public class D3GameAttribute : MonoBehaviour {
     }
 	public void Revival()
 	{
-        if (!D3Controller.instace.IsSpecial)
-        {
-            speed = starterSpeed;
-            speed += D3GameController.instace.countAddSpeed * D3GameController.instace.speedAdd;
-            if (speed > D3GameController.instace.speedMax)
-            {
-                speed = D3GameController.instace.speedAddEveryDistance;
-            }
-        }
-        else
-        {
-            speed = D3Controller.instace.speedMove;
-
-        }
+        // Revival clears equipment in the player reset. Recover the normal
+        // running speed even if the failure occurred while using a ride.
+        var game=D3GameController.instace;
+        speed=Mathf.Min(game.speedMax,starterSpeed+game.countAddSpeed*game.speedAdd);
         life = 1;
         pause = false;
 		deleyDetect = false;

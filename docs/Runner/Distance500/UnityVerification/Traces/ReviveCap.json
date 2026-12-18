@@ -1,0 +1,166 @@
+[
+  {
+    "what": "Start",
+    "data": null,
+    "state": {
+      "utc": "2026-12-18T11:02:06.8518695Z",
+      "frame": 1392,
+      "panel": "HomePanel",
+      "completed": 3,
+      "chosen": 0,
+      "route": null,
+      "bank": 590,
+      "lives": 98,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  },
+  {
+    "what": "Placed actual pooled trigger Obstacle",
+    "data": {
+      "name": "Item[0][4]",
+      "position": "(0.000, 0.060, 35.296)",
+      "duration": 0.0,
+      "itemEffectValue": 0.0,
+      "collision": "BoxCollider"
+    },
+    "state": {
+      "utc": "2026-12-18T11:02:10.5100996Z",
+      "frame": 1505,
+      "panel": "GameplayHUD",
+      "completed": 3,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 590,
+      "lives": 100,
+      "health": 1.0,
+      "distance": 3.39728618,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 34.1061)",
+      "state": -248335462,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch target revive",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "enabled": true,
+        "pos": "(360.00, 464.10)"
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T11:02:11.6951683Z",
+      "frame": 1576,
+      "panel": "FailPanel",
+      "completed": 3,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 590,
+      "lives": 99,
+      "health": 0.0,
+      "distance": 4.4825325,
+      "coins": 0.0,
+      "paused": true,
+      "speed": 7.0,
+      "root": "(0.0000, 0.0300, 34.7523)",
+      "state": 1293411866,
+      "playing": false,
+      "auto": true
+    }
+  },
+  {
+    "what": "Touch callback revive",
+    "data": {
+      "pass": true,
+      "data": {
+        "arg": -1,
+        "count": 1
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T11:02:11.8043599Z",
+      "frame": 1581,
+      "panel": "GameplayHUD",
+      "completed": 3,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 590,
+      "lives": 98,
+      "health": 1.0,
+      "distance": 5.43748474,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 18.0,
+      "root": "(0.0000, 0.0300, 32.9550)",
+      "state": 1293411866,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Actual revive at an injected above-cap normal-step count clamps to configured maximum",
+    "data": {
+      "pass": true,
+      "data": {
+        "speed": 18.0,
+        "speedMax": 18.0,
+        "speedAddEveryDistance": 1E+08
+      }
+    },
+    "state": {
+      "utc": "2026-12-18T11:02:11.8093763Z",
+      "frame": 1581,
+      "panel": "GameplayHUD",
+      "completed": 3,
+      "chosen": 1,
+      "route": "Infinity",
+      "bank": 590,
+      "lives": 98,
+      "health": 1.0,
+      "distance": 5.43748474,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 18.0,
+      "root": "(0.0000, 0.0300, 32.9550)",
+      "state": 1293411866,
+      "playing": true,
+      "auto": true
+    }
+  },
+  {
+    "what": "Finished",
+    "data": null,
+    "state": {
+      "utc": "2026-12-18T11:02:13.0000057Z",
+      "frame": 1624,
+      "panel": "HomePanel",
+      "completed": 3,
+      "chosen": 0,
+      "route": null,
+      "bank": 590,
+      "lives": 98,
+      "health": 0.0,
+      "distance": 0.0,
+      "coins": 0.0,
+      "paused": false,
+      "speed": 0.0,
+      "root": "",
+      "state": 0,
+      "playing": false,
+      "auto": false
+    }
+  }
+]

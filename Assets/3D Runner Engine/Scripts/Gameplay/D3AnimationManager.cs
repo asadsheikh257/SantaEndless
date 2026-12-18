@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class D3AnimationManager : MonoBehaviour {
 
@@ -24,10 +25,18 @@ public class D3AnimationManager : MonoBehaviour {
     Vector3 restPosition;
     SantaEndlessRunner.SantaAthleticRun athleticRun;
     static readonly int RunId = Animator.StringToHash("Rum");
-    bool supportsGrounded, grounded, pausedAction;
+    bool supportsGrounded, grounded, pausedAction, menuPaused;
+    float menuAnimatorSpeed;
+    struct FrozenBone
+    {
+        public Transform bone;
+        public Vector3 position;
+        public Quaternion rotation;
+    }
+    FrozenBone[] menuBones;
     int pausedState;
     float pausedTime, groundY;
-    float magnetTarget, soleLift;
+    float magnetTarget;
     bool visualAdjusted;
     static readonly int MagnetId=Animator.StringToHash("IsMagnet");
     public void MagnetPose(bool active, bool immediate=false)
@@ -45,7 +54,7 @@ public class D3AnimationManager : MonoBehaviour {
         if (controller)
         {
             santaVisual = transform.Find("SantaVisual");
-            if (m_Animator && m_Animator.isHuman)
+            if (!athleticRun && m_Animator && m_Animator.isHuman)
             {
                 leftLeg = new Leg(m_Animator, true);
                 rightLeg = new Leg(m_Animator, false);
@@ -69,6 +78,7 @@ public class D3AnimationManager : MonoBehaviour {
 
 	private void Update()
 	{
+        if(menuPaused) return;
         UpdateRunCadence();
         if(supportsMagnet && m_Animator && controller && !controller.PowerPresentationPaused)
         {
@@ -164,7 +174,10 @@ public class D3AnimationManager : MonoBehaviour {
         if(supportsGrounded){grounded=false;m_Animator.SetBool(GroundedId,false);}
     }
 
-    static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId;
+    static readonly int FloatingStateId=Animator.StringToHash("Floating");
+    static readonly int HoverLeftId=Animator.StringToHash("HoverLeft"), HoverRightId=Animator.StringToHash("HoverRight");
+    static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId ||
+        state==FloatingStateId || state==HoverLeftId || state==HoverRightId;
     // The run clip travels less than the controller at sprint speed. Solve one
     // supporting leg in world space after humanoid retargeting. Never move the
     // controller, pelvis or collision root to make up the stride difference.
@@ -225,6 +238,7 @@ public class D3AnimationManager : MonoBehaviour {
     Leg leftLeg, rightLeg;
     float lastPhase, lastZ;
     int lastRunFrame = -2;
+    int resumedRunFrame = -10;
 
     void AlignStride(AnimatorStateInfo state)
     {
@@ -232,7 +246,7 @@ public class D3AnimationManager : MonoBehaviour {
         float phase = state.normalizedTime;
         float cycles = phase - lastPhase;
         float distance = root.z - lastZ;
-        bool continuous = lastRunFrame == Time.frameCount - 1;
+        bool continuous = lastRunFrame == Time.frameCount - 1 || Time.frameCount-resumedRunFrame<=1;
         lastPhase = phase;
         lastZ = root.z;
         lastRunFrame = Time.frameCount;
@@ -251,12 +265,21 @@ public class D3AnimationManager : MonoBehaviour {
     void LateUpdate()
     {
         if (!controller || !m_Animator || !m_Animator.isActiveAndEnabled) return;
+        if(menuPaused)
+        {
+            // Animator.speed=0 retains its phase, but Humanoid evaluation can
+            // still replace the final presentation bones with the raw clip.
+            // Keep the exact last rendered pose for the duration of the menu.
+            foreach(var sample in menuBones)
+                if(sample.bone) sample.bone.SetLocalPositionAndRotation(sample.position,sample.rotation);
+            return;
+        }
         if (visualAdjusted && santaVisual) santaVisual.localPosition=restPosition;
         visualAdjusted=false;
         if (!grounded || controller.IsHoverboard || controller.isSprint || controller.IsSpecial ||
             controller.IsPowerMounting || controller.PowerPresentationPaused ||
             (D3GameAttribute.gameAttribute && D3GameAttribute.gameAttribute.pause))
-        { soleLift=0; return; }
+        { return; }
 
         var state=m_Animator.GetCurrentAnimatorStateInfo(0);
         float lift=0;
@@ -264,10 +287,7 @@ public class D3AnimationManager : MonoBehaviour {
         {
             if (athleticRun)
             {
-                float desired=athleticRun.enabled && !m_Animator.IsInTransition(0) && controller.timeMagnet<=0
-                    ? athleticRun.SoleLift() : 0;
-                soleLift=Mathf.MoveTowards(soleLift,desired,.25f*Time.deltaTime);
-                lift=soleLift;
+                if(athleticRun.enabled && !m_Animator.IsInTransition(0)) athleticRun.FitGroundContact(state);
             }
             else
             {
@@ -278,13 +298,12 @@ public class D3AnimationManager : MonoBehaviour {
         }
         else if (state.shortNameHash==SlideStateId)
         {
-            soleLift=0;
             float t=state.normalizedTime;
             lift=.015f*Contact(t,.09f,.15f,.27f,.36f)
                 +.005f*Contact(t,.26f,.32f,.45f,.5f)
                 +.027f*Contact(t,.43f,.56f,.59f,.65f);
         }
-        else { soleLift=0; return; }
+        else { return; }
         if(santaVisual && lift>0) { santaVisual.localPosition=restPosition+Vector3.up*lift; visualAdjusted=true; }
     }
 
@@ -395,6 +414,76 @@ public class D3AnimationManager : MonoBehaviour {
 	{
 		m_Animator.CrossFadeInFixedTime("Floating",.12f,0,0f);
 	}
+
+    public void RecoverFromEquipment()
+    {
+        if(!m_Animator || !controller) return;
+        m_Animator.SetBool("IsPause",false);
+        if(capsule && !capsule.isGrounded)
+        {
+            MarkNormalAction();
+            grounded=false;
+            if(supportsGrounded) m_Animator.SetBool(GroundedId,false);
+            Floating();
+        }
+        else Run();
+    }
+
+    public void FreezeMenuPose()
+    {
+        if(menuPaused || !m_Animator) return;
+        if(menuBones==null)
+        {
+            var all=new HashSet<Transform>();
+            foreach(var renderer in GetComponentsInChildren<SkinnedMeshRenderer>(true))
+                foreach(var bone in renderer.bones)
+                    if(bone&&bone.IsChildOf(transform))
+                        for(var current=bone;current&&current!=transform;current=current.parent) all.Add(current);
+            if(santaVisual) all.Add(santaVisual);
+            menuBones=new FrozenBone[all.Count];
+            int index=0;
+            foreach(var bone in all) menuBones[index++].bone=bone;
+        }
+        for(int i=0;i<menuBones.Length;i++)
+        {
+            var sample=menuBones[i];
+            if(!sample.bone) continue;
+            sample.position=sample.bone.localPosition;
+            sample.rotation=sample.bone.localRotation;
+            menuBones[i]=sample;
+        }
+        menuPaused=true;
+        menuAnimatorSpeed=m_Animator.speed;
+        m_Animator.speed=0;
+    }
+
+    public void ResumeMenuPose()
+    {
+        if(!menuPaused || !m_Animator) return;
+        var state=m_Animator.GetCurrentAnimatorStateInfo(0);
+        if(grounded && state.shortNameHash==RunId && !m_Animator.IsInTransition(0))
+        {
+            if(athleticRun) athleticRun.ResumeGroundContact(state);
+            else
+            {
+                lastPhase=state.normalizedTime;
+                lastZ=transform.position.z;
+                resumedRunFrame=Time.frameCount;
+            }
+        }
+        m_Animator.speed=menuAnimatorSpeed;
+        menuPaused=false;
+    }
+
+    public void ResetAction()
+    {
+        if(menuPaused && m_Animator) m_Animator.speed=menuAnimatorSpeed;
+        menuPaused=false;
+        IsSliding=false;
+        timesliding=1;
+        pausedAction=false;
+        if(supportsGrounded) SetNormalAction(false);
+    }
 
 	public void PauseOn()
 	{
