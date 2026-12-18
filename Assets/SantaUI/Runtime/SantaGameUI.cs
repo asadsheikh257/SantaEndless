@@ -25,6 +25,8 @@ namespace SantaEndless.UI
         public string Route { get; private set; }
         public int DistanceLevel { get; private set; }
         bool levelReached;
+        D3AnimationManager introAnimation;
+        bool turning, introCollider;
         public string RetryRoute => DistanceLevel > 0 ? "Distance" + DistanceLevel : Route;
         readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
         void SaveRunResult()
@@ -118,6 +120,13 @@ namespace SantaEndless.UI
             yield return null;
             if(DistanceLevel>0) { attributes.UseRandomScore=false; attributes.UseSpecificScore=false; attributes.ScoreToWin=0; }
             gui.ConfigureSantaTargets();
+            introAnimation=D3Controller.instace.GetComponent<D3AnimationManager>();
+            turning=introAnimation && introAnimation.PrepareRunningIntro();
+            if(turning)
+            {
+                introCollider=D3Controller.instace.ColActivate;
+                D3Controller.instace.ColActivate=false;
+            }
             Show("GameplayHUD"); Refresh(); Ready=true;
         }
         public override void Reveal()
@@ -128,7 +137,7 @@ namespace SantaEndless.UI
                 D3LevelSystemManager.Instance.EnabledLevelSystem=Route.StartsWith("Levels");
                 if(Route.StartsWith("Levels")) D3LevelSystemManager.Instance.CurrentLevel=int.Parse(Route.Substring(6))-1;
             }
-            var a=D3GameAttribute.gameAttribute; a.pause=false; a.isPlaying=true;
+            var a=D3GameAttribute.gameAttribute; a.pause=turning; a.isPlaying=!turning;
             Show("GameplayHUD"); Refresh();
         }
         public override void Suspend()
@@ -170,6 +179,14 @@ namespace SantaEndless.UI
                 else if(CurrentPanel=="PausePanel") Resume();
                 else if(CurrentPanel=="SettingsPanel") Command("settingsDone");
                 else if(CurrentPanel=="UpgradesPanel") Show("PausePanel");
+            }
+            if(turning && CurrentPanel=="GameplayHUD" && introAnimation && introAnimation.AdvanceRunningIntro())
+            {
+                introAnimation.FinishRunningIntro();
+                turning=false;
+                D3Controller.instace.ColActivate=introCollider;
+                D3Controller.instace.BeginRunningAfterIntro();
+                Refresh();
             }
             if(DistanceLevel > 0 && !levelReached && !result && a.isPlaying && !a.pause && gui.AutoRun && a.life > 0 &&
                 SantaDistanceLevels.AtTarget(DistanceLevel, a.distance))
@@ -214,7 +231,7 @@ namespace SantaEndless.UI
             }
             if(finite && lastGoal!=a.ScoreToWin) { goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4); lastGoal=a.ScoreToWin; }
             for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
-            readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!gui.AutoRun&&!result);
+            readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!turning&&!gui.AutoRun&&!result);
             boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&!c.isSprint&&!c.IsPowerMounting&&a.HoveBoard>0;
             SetEffect(0,c.timeMagnet); SetEffect(1,c.timeJump); SetEffect(2,c.timeMultiply); SetEffect(3,c._ImmortalityTime); SetEffect(4,c.timeSprint); SetEffect(5,c.timeSpecial);
         }
@@ -237,7 +254,7 @@ namespace SantaEndless.UI
             if(!Ready||result||SantaFlow.Busy) return;
             var player=D3Controller.instace;
             player.GetComponent<D3AnimationManager>().ResumeMenuPose();
-            D3GameAttribute.gameAttribute.Pause(player.IsPowerMounting);
+            D3GameAttribute.gameAttribute.Pause(turning || player.IsPowerMounting);
             Show("GameplayHUD"); Refresh();
         }
         string Summary()
@@ -313,7 +330,7 @@ namespace SantaEndless.UI
             if(Common(action)) { if(CurrentPanel=="GameplayHUD"&&!result) Resume(); return; }
             switch(action)
             {
-                case "start": if(!gui.AutoRun && CurrentPanel=="GameplayHUD" && Ready) D3Controller.instace.SendMessage("InitRunFirstTime"); break;
+                case "start": if(!turning && !gui.AutoRun && CurrentPanel=="GameplayHUD" && Ready) D3Controller.instace.SendMessage("InitRunFirstTime"); break;
                 case "pause": Pause(); break;
                 case "resume": Resume(); break;
                 case "retry": SantaFlow.RequestGame(RetryRoute); break;

@@ -34,6 +34,46 @@ public class D3AnimationManager : MonoBehaviour {
         public Quaternion rotation;
     }
     FrozenBone[] menuBones;
+    static readonly int IntroId = Animator.StringToHash("Base Layer.SantaRunIntro");
+    static readonly int FlipFullId = Animator.StringToHash("Base Layer.SantaRunningFlip");
+    static readonly int FlipId = Animator.StringToHash("SantaRunningFlip");
+    AnimationClip turnClip, flipClip;
+    bool sharedRunInstalled, useFlipNext;
+    float introOriginalSpeed=1f, introElapsed;
+    bool introActive;
+    public bool PrepareRunningIntro()
+    {
+        if (!sharedRunInstalled || !turnClip || !m_Animator || !m_Animator.HasState(0, IntroId)) return false;
+        introOriginalSpeed=m_Animator.speed;
+        introElapsed=0;
+        introActive=true;
+        m_Animator.SetBool("IsPause",false);
+        m_Animator.Play(IntroId,0,0);
+        m_Animator.Update(0);
+        m_Animator.speed=0;
+        return true;
+    }
+    public void PauseRunningIntro(bool paused)
+    {
+        if(introActive && m_Animator) m_Animator.speed=paused?0:introOriginalSpeed;
+    }
+    // Only the real route's HUD calls this while the game is visible. Zero
+    // distance and no movement are permitted until this visual state finishes.
+    public bool AdvanceRunningIntro()
+    {
+        if(!introActive || !m_Animator) return true;
+        PauseRunningIntro(false);
+        introElapsed+=Time.deltaTime;
+        var state=m_Animator.GetCurrentAnimatorStateInfo(0);
+        return (state.fullPathHash==IntroId && state.normalizedTime>=.98f)
+             || introElapsed>=turnClip.length+0.5f;
+    }
+    public void FinishRunningIntro()
+    {
+        if(!introActive) return;
+        introActive=false;
+        if(m_Animator) m_Animator.speed=introOriginalSpeed;
+    }
     int pausedState;
     float pausedTime, groundY;
     float magnetTarget;
@@ -71,6 +111,16 @@ public class D3AnimationManager : MonoBehaviour {
                 if(parameter.nameHash==GroundedId) supportsGrounded=true;
                 if(parameter.nameHash==StrideId) m_Animator.SetFloat(StrideId,normalRunStrideScale);
             }
+        if(m_Animator && m_Animator.runtimeAnimatorController)
+        {
+            sharedRunInstalled=m_Animator.HasState(0,IntroId);
+            if(sharedRunInstalled)
+                foreach(var clip in m_Animator.runtimeAnimatorController.animationClips)
+                {
+                    if(clip.name=="Shared_TurnToRun") turnClip=clip;
+                    else if(clip.name=="Shared_ForwardFlip") flipClip=clip;
+                }
+        }
         if(normalJumpMotion && D3GUIManager.instance && !D3GUIManager.instance.AutoRun)
         { m_Animator.SetBool("IsPause",true); m_Animator.Play("Idle",0,0); }
         UpdateRunCadence();
@@ -152,8 +202,20 @@ public class D3AnimationManager : MonoBehaviour {
 
 	//Jump State
 	public void Jump() {
-        FitJump(normalJumpMotion,1f);
-		m_Animator.CrossFadeInFixedTime("Jump",.035f);
+        // Keep the original jump as the first and default action. Alternate
+        // only when the optional flip asset/state is available.
+        if(sharedRunInstalled && useFlipNext && controller && controller.timeMagnet<=0 && flipClip && m_Animator.HasState(0,FlipFullId))
+        {
+            useFlipNext=false;
+            FitJump(flipClip,1f);
+            m_Animator.CrossFadeInFixedTime(FlipFullId,.065f,0,0f);
+        }
+        else
+        {
+            if(controller && controller.timeMagnet<=0) useFlipNext=sharedRunInstalled;
+            FitJump(normalJumpMotion,1f);
+            m_Animator.CrossFadeInFixedTime("Jump",.035f);
+        }
 
 	}
 
@@ -177,7 +239,7 @@ public class D3AnimationManager : MonoBehaviour {
     static readonly int FloatingStateId=Animator.StringToHash("Floating");
     static readonly int HoverLeftId=Animator.StringToHash("HoverLeft"), HoverRightId=Animator.StringToHash("HoverRight");
     static bool IsNormalAction(int state) => state==JumpStateId || state==SecondStateId || state==SlideStateId ||
-        state==FloatingStateId || state==HoverLeftId || state==HoverRightId;
+        state==FloatingStateId || state==HoverLeftId || state==HoverRightId || state==FlipId;
     // The run clip travels less than the controller at sprint speed. Solve one
     // supporting leg in world space after humanoid retargeting. Never move the
     // controller, pelvis or collision root to make up the stride difference.
@@ -285,11 +347,11 @@ public class D3AnimationManager : MonoBehaviour {
         float lift=0;
         if (state.shortNameHash==RunId)
         {
-            if (athleticRun)
+            if (athleticRun && (!sharedRunInstalled || m_Animator.GetFloat(MagnetId) >= .95f))
             {
                 if(athleticRun.enabled && !m_Animator.IsInTransition(0)) athleticRun.FitGroundContact(state);
             }
-            else
+            else if(!sharedRunInstalled)
             {
                 float phase=Mathf.Repeat(state.normalizedTime,1f);
                 lift=.022f*Contact(phase,.245f,.31f,.51f,.56f);
@@ -496,7 +558,7 @@ public class D3AnimationManager : MonoBehaviour {
 	public void PauseOff()
 	{
 		m_Animator.SetBool("IsPause", false);
-        bool aerial=pausedState==JumpStateId||pausedState==SecondStateId;
+        bool aerial=pausedState==JumpStateId||pausedState==SecondStateId||pausedState==FlipId;
         bool slide=pausedState==SlideStateId;
         if(pausedAction && ((aerial&&capsule&&!capsule.isGrounded)||(slide&&controller&&controller.isRoll)))
             m_Animator.CrossFade(pausedState,.04f,0,slide?Mathf.Clamp01(1f-timesliding):pausedTime);

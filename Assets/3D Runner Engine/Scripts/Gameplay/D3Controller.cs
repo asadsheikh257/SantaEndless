@@ -664,6 +664,19 @@ public class D3Controller : MonoBehaviour {
         }
     }
 
+    // No extra movement impulse on the intro's final frame. The existing
+    // movement coroutine resumes on the next normal gameplay tick.
+    public void BeginRunningAfterIntro()
+    {
+        if(!D3GUIManager.instance || !D3GameAttribute.gameAttribute || D3GUIManager.instance.AutoRun) return;
+        StopPlayer=false;
+        animationManager.Run();
+        D3GUIManager.instance.BeginRunning();
+        D3GameAttribute.gameAttribute.isPlaying=true;
+        D3GameAttribute.gameAttribute.pause=false;
+        if(D3GameController.instace) D3GameController.instace.InstantiateEnemy();
+    }
+
 	void InitRunFirstTime()
 	{
 		D3GUIManager.instance.BeginRunning();
