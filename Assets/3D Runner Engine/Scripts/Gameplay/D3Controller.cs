@@ -141,6 +141,12 @@ public class D3Controller : MonoBehaviour {
     bool ForSpecial = false;
     bool AnimationForSpecial = false;
     bool AnimationSpecial = false;
+    Coroutine magnetTimer,jumpTimer,multiplyTimer;
+    public bool IsPowerMounting => ForRocket || ForSpecial;
+    // Internal pauseInSpecial keeps the HUD active during mounting. A genuine
+    // menu pause or router suspension is different and must freeze effects.
+    public bool PowerPresentationPaused => D3GUIManager.instance && D3GUIManager.instance.santaUI &&
+        (SantaEndless.UI.SantaFlow.Busy || D3GUIManager.instance.santaUI.CurrentPanel!="GameplayHUD");
 	[HideInInspector]
 	public bool ControlSpecial = false;
     [HideInInspector]
@@ -404,7 +410,7 @@ public class D3Controller : MonoBehaviour {
 			D3PanelBestScore.instance.ResetPanel();
 
         }
-        animationManager.m_Animator.SetFloat("IsMagnet", 0);
+        animationManager.MagnetPose(false,true);
         animationManager.m_Animator.SetBool("isSprint", false);
         animationManager.m_Animator.SetBool("ForRocket", false);
         animationManager.m_Animator.SetBool("IsCatch", false);
@@ -443,11 +449,16 @@ public class D3Controller : MonoBehaviour {
             isSprint = false;
             ForRocket = false;
         }
-        if (ControlSpecial)
+        if (ControlSpecial || IsSpecial || ForSpecial)
         {
-            timeSpecial = 0;
-            ControlSpecial = false;
+            timeSpecial=0; ControlSpecial=false; IsSpecial=false; ForSpecial=false;
+            AnimationForSpecial=AnimationSpecial=false;
+            animationManager.m_Animator.SetBool("IsSpecial",false);
+            animationManager.m_Animator.SetBool("GetItemSpecial",false);
+            if(SpecialItem) SpecialItem.SetActive(false);
         }
+        ForRocket=AnimationForRocket=false;
+        timeSprint=0;
 
         magnetCollider.SetActive(false);
 
@@ -466,6 +477,8 @@ public class D3Controller : MonoBehaviour {
         }
 		LoadData();
         StopAllCoroutines();
+        magnetTimer=jumpTimer=multiplyTimer=null;
+        timeMagnet=timeMultiply=0;
         StartCoroutine(UpdateAction());
     }
 
@@ -507,6 +520,7 @@ public class D3Controller : MonoBehaviour {
                 }
             }
         }
+        if (PowerPresentationPaused) return;
         if (isSprint)
         {
             if (ControlPosY)
@@ -581,12 +595,12 @@ public class D3Controller : MonoBehaviour {
                 if (IsSpecial)
                 {
                     animationManager.m_Animator.SetBool("GetItemSpecial", true);
-                    animationManager.m_Animator.PlayInFixedTime("GetItemSpecial");
+                    animationManager.m_Animator.CrossFadeInFixedTime("GetItemSpecial",.12f,0,0f);
                 }
                 else
                 {
                     animationManager.m_Animator.SetBool("ForRocket", true);
-                    animationManager.m_Animator.PlayInFixedTime("TransitionForRocket");
+                    animationManager.m_Animator.CrossFadeInFixedTime("TransitionForRocket",.12f,0,0f);
 
                 }
                 AnimationForRocket = true;
@@ -656,7 +670,7 @@ public class D3Controller : MonoBehaviour {
             if (!AnimationForSpecial)
             {
                 animationManager.m_Animator.SetBool("GetItemSpecial", true);
-                animationManager.m_Animator.PlayInFixedTime("GetItemSpecial");
+                animationManager.m_Animator.CrossFadeInFixedTime("GetItemSpecial",.12f,0,0f);
                 AnimationForSpecial = true;
             }
         }
@@ -1299,7 +1313,7 @@ public class D3Controller : MonoBehaviour {
 
 	//Sprint Item
 	public void Sprint(float speed, float time) {
-		if (!isSprint)
+		if (!isSprint && !IsPowerMounting && !IsSpecial)
 		{
             if (D3EnemyController.instance)
             {
@@ -1332,17 +1346,18 @@ public class D3Controller : MonoBehaviour {
 			while (t < 1)
 			{
 				yield return null;
-				t += Time.deltaTime / D3PatternSystem.instance.TimeForTheTransitionToRocket;
-				transform.position = Vector3.Lerp(start, end, t);
+				if (PowerPresentationPaused) continue;
+                t += Time.deltaTime / Mathf.Max(.01f,D3PatternSystem.instance.TimeForTheTransitionToRocket);
+				transform.position = Vector3.Lerp(start,end,Mathf.SmoothStep(0,1,Mathf.Clamp01(t)));
 			}
 
 			ForRocket = false;
 			isSprint = true;
 			EnableControl = true;
             D3GUIManager.instance.resumeInSpecial();
-            while (timeSprint > 0)
+            while (timeSprint > 0 || PowerPresentationPaused)
 			{
-				timeSprint -= 1 * Time.deltaTime;
+				if (!PowerPresentationPaused) timeSprint = Mathf.Max(0,timeSprint - Time.deltaTime);
 				yield return 0;
 			}
 			int i = 0;
@@ -1366,8 +1381,8 @@ public class D3Controller : MonoBehaviour {
 
 	//Magnet Item
 	public void Magnet(float time) {
-		StopCoroutine("CancleMagnet");
-		animationManager.m_Animator.SetFloat("IsMagnet", 1f);
+		if (magnetTimer!=null) StopCoroutine(magnetTimer);
+		animationManager.MagnetPose(true);
         magnetCollider.SetActive(true);
 		if (magnetCollider.GetComponent<D3Magnet>() != null)
 		{
@@ -1377,7 +1392,7 @@ public class D3Controller : MonoBehaviour {
 			}
 		}
 		timeMagnet = time;
-		StartCoroutine(CancleMagnet());
+		magnetTimer=StartCoroutine(CancleMagnet());
 	}
 
 	public void ActivateImmortality()
@@ -1411,11 +1426,12 @@ public class D3Controller : MonoBehaviour {
 	}
 
 	IEnumerator CancleMagnet() {
-		while (timeMagnet > 0) {
-			timeMagnet -= 1 * Time.deltaTime;
+		while (timeMagnet > 0 || PowerPresentationPaused) {
+			if (!PowerPresentationPaused) timeMagnet = Mathf.Max(0,timeMagnet - Time.deltaTime);
 			yield return 0;
 		}
-		animationManager.m_Animator.SetFloat("IsMagnet", 0);
+		animationManager.MagnetPose(false);
+        magnetTimer=null;
         magnetCollider.SetActive(false);
 		if (magnetCollider.GetComponent<D3Magnet>() != null)
 		{
@@ -1429,34 +1445,36 @@ public class D3Controller : MonoBehaviour {
 
 	//Double jump Item
 	public void JumpDouble(float time) {
-		StopCoroutine("CancleJumpDouble");
+		if (jumpTimer!=null) StopCoroutine(jumpTimer);
 		isDoubleJump = true;
 		timeJump = time;
-		StartCoroutine(CancleJumpDouble());
+		jumpTimer=StartCoroutine(CancleJumpDouble());
 	}
 
 	IEnumerator CancleJumpDouble() {
-		while (timeJump > 0) {
-			timeJump -= 1 * Time.deltaTime;
+		while (timeJump > 0 || PowerPresentationPaused) {
+			if (!PowerPresentationPaused) timeJump = Mathf.Max(0,timeJump - Time.deltaTime);
 			yield return 0;
 		}
 		isDoubleJump = false;
+        jumpTimer=null;
 	}
 
 	//Multiply Item
 	public void Multiply(float time) {
-		StopCoroutine("CancleMultiply");
+		if (multiplyTimer!=null) StopCoroutine(multiplyTimer);
 		isMultiply = true;
 		timeMultiply = time;
-		StartCoroutine(CancleMultiply());
+		multiplyTimer=StartCoroutine(CancleMultiply());
 	}
 
 	IEnumerator CancleMultiply() {
-		while (timeMultiply > 0) {
-			timeMultiply -= 1 * Time.deltaTime;
+		while (timeMultiply > 0 || PowerPresentationPaused) {
+			if (!PowerPresentationPaused) timeMultiply = Mathf.Max(0,timeMultiply - Time.deltaTime);
 			yield return 0;
 		}
 		isMultiply = false;
+        multiplyTimer=null;
 	}
 
 
@@ -1487,7 +1505,7 @@ public class D3Controller : MonoBehaviour {
 
     public void ItemSpecial(float speed, float time)
 	{
-		if (!IsSpecial)
+		if (!IsSpecial && !IsPowerMounting && !isSprint)
 		{
             if (D3EnemyController.instance)
             {
@@ -1523,8 +1541,9 @@ public class D3Controller : MonoBehaviour {
             while (t < 1)
             {
                 yield return null;
-                t += Time.deltaTime / D3PatternSystem.instance.TimeForTheTransitionToSpecial;
-                transform.position = Vector3.Lerp(start, end, t);
+                if (PowerPresentationPaused) continue;
+                t += Time.deltaTime / Mathf.Max(.01f,D3PatternSystem.instance.TimeForTheTransitionToSpecial);
+                transform.position = Vector3.Lerp(start,end,Mathf.SmoothStep(0,1,Mathf.Clamp01(t)));
                 
             }
             ForSpecial = false;

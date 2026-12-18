@@ -6,7 +6,7 @@ public class D3AnimationManager : MonoBehaviour {
 	private D3Controller controller;
     public const string NormalRunCadenceParameter = "NormalRunCadence";
     static readonly int NormalRunCadenceId = Animator.StringToHash(NormalRunCadenceParameter);
-    bool supportsRunCadence;
+    bool supportsRunCadence, supportsMagnet;
     float appliedRunCadence = float.NaN;
     [Tooltip("Measured source-stride calibration, used only by Rum's normal locomotion branch.")]
     public float normalRunStrideScale = 1f;
@@ -27,6 +27,14 @@ public class D3AnimationManager : MonoBehaviour {
     bool supportsGrounded, grounded, pausedAction;
     int pausedState;
     float pausedTime, groundY;
+    float magnetTarget, soleLift;
+    bool visualAdjusted;
+    static readonly int MagnetId=Animator.StringToHash("IsMagnet");
+    public void MagnetPose(bool active, bool immediate=false)
+    {
+        magnetTarget=active?1f:0f;
+        if(immediate && m_Animator && supportsMagnet) m_Animator.SetFloat(MagnetId,magnetTarget);
+    }
     int actionStartedFrame = -10;
 	[HideInInspector] public float timesliding = 1f;
 	[HideInInspector] public bool IsSliding = false;
@@ -50,6 +58,7 @@ public class D3AnimationManager : MonoBehaviour {
             {
                 if (parameter.nameHash == NormalRunCadenceId && parameter.type == AnimatorControllerParameterType.Float)
                     supportsRunCadence = true;
+                if(parameter.nameHash==MagnetId && parameter.type==AnimatorControllerParameterType.Float) supportsMagnet=true;
                 if(parameter.nameHash==GroundedId) supportsGrounded=true;
                 if(parameter.nameHash==StrideId) m_Animator.SetFloat(StrideId,normalRunStrideScale);
             }
@@ -61,6 +70,13 @@ public class D3AnimationManager : MonoBehaviour {
 	private void Update()
 	{
         UpdateRunCadence();
+        if(supportsMagnet && m_Animator && controller && !controller.PowerPresentationPaused)
+        {
+            float value=m_Animator.GetFloat(MagnetId);
+            if(Mathf.Abs(value-magnetTarget)<.001f)
+            { if(value!=magnetTarget) m_Animator.SetFloat(MagnetId,magnetTarget); }
+            else m_Animator.SetFloat(MagnetId,magnetTarget,.10f,Time.deltaTime);
+        }
         if(supportsGrounded && capsule && !(D3GameAttribute.gameAttribute && D3GameAttribute.gameAttribute.pause))
         {
             bool value=capsule.isGrounded;
@@ -234,29 +250,42 @@ public class D3AnimationManager : MonoBehaviour {
     // equipment poses untouched. The other foot already clears the road.
     void LateUpdate()
     {
-        if (!controller || !grounded || !m_Animator || !m_Animator.isActiveAndEnabled ||
-            controller.IsHoverboard || controller.isSprint || controller.IsSpecial) return;
+        if (!controller || !m_Animator || !m_Animator.isActiveAndEnabled) return;
+        if (visualAdjusted && santaVisual) santaVisual.localPosition=restPosition;
+        visualAdjusted=false;
+        if (!grounded || controller.IsHoverboard || controller.isSprint || controller.IsSpecial ||
+            controller.IsPowerMounting || controller.PowerPresentationPaused ||
+            (D3GameAttribute.gameAttribute && D3GameAttribute.gameAttribute.pause))
+        { soleLift=0; return; }
 
-        var state = m_Animator.GetCurrentAnimatorStateInfo(0);
-        float lift;
-        if (state.shortNameHash == RunId)
+        var state=m_Animator.GetCurrentAnimatorStateInfo(0);
+        float lift=0;
+        if (state.shortNameHash==RunId)
         {
-            if(athleticRun && athleticRun.enabled && controller.timeMagnet<=0f) return;
-            float phase = Mathf.Repeat(state.normalizedTime, 1f);
-            lift = .022f * Contact(phase, .245f, .31f, .51f, .56f);
+            if (athleticRun)
+            {
+                float desired=athleticRun.enabled && !m_Animator.IsInTransition(0) && controller.timeMagnet<=0
+                    ? athleticRun.SoleLift() : 0;
+                soleLift=Mathf.MoveTowards(soleLift,desired,.25f*Time.deltaTime);
+                lift=soleLift;
+            }
+            else
+            {
+                float phase=Mathf.Repeat(state.normalizedTime,1f);
+                lift=.022f*Contact(phase,.245f,.31f,.51f,.56f);
+                if(!m_Animator.IsInTransition(0)&&controller.timeMagnet<=0) AlignStride(state);
+            }
         }
-        else if (state.shortNameHash == SlideStateId)
+        else if (state.shortNameHash==SlideStateId)
         {
-            // The slide has a shallow initial contact and a deeper second dip.
-            float t = state.normalizedTime;
-            lift = .015f * Contact(t, .09f, .15f, .27f, .36f)
-                 + .005f * Contact(t, .26f, .32f, .45f, .5f)
-                 + .027f * Contact(t, .43f, .56f, .59f, .65f);
+            soleLift=0;
+            float t=state.normalizedTime;
+            lift=.015f*Contact(t,.09f,.15f,.27f,.36f)
+                +.005f*Contact(t,.26f,.32f,.45f,.5f)
+                +.027f*Contact(t,.43f,.56f,.59f,.65f);
         }
-        else return;
-        if (santaVisual) santaVisual.localPosition = restPosition + Vector3.up * lift;
-        if (state.shortNameHash == RunId && !m_Animator.IsInTransition(0) && controller.timeMagnet <= 0f)
-            AlignStride(state);
+        else { soleLift=0; return; }
+        if(santaVisual && lift>0) { santaVisual.localPosition=restPosition+Vector3.up*lift; visualAdjusted=true; }
     }
 
     static float Contact(float t, float start, float planted, float release, float end)
@@ -281,35 +310,35 @@ public class D3AnimationManager : MonoBehaviour {
 
 	public void HoverLeft()
 	{
-		m_Animator.PlayInFixedTime("HoverLeft");
+		m_Animator.CrossFadeInFixedTime("HoverLeft",.08f,0,0f);
 	}
 
 	//Turn Right State
 	public void HoverRight()
 	{
-		m_Animator.PlayInFixedTime("HoverRight");
+		m_Animator.CrossFadeInFixedTime("HoverRight",.08f,0,0f);
 	}
 
 
 	public void HoverBoarLeft()
 	{
-		m_Animator.PlayInFixedTime("HoverBoardLeft");
+		m_Animator.CrossFadeInFixedTime("HoverBoardLeft",.08f,0,0f);
 	}
 
 	//Turn Right State
 	public void HoverBoarRight()
 	{
-		m_Animator.PlayInFixedTime("HoverBoardRight");
+		m_Animator.CrossFadeInFixedTime("HoverBoardRight",.08f,0,0f);
 	}
 
 	public void HoverBoarJump()
 	{
-		m_Animator.PlayInFixedTime("HoverBoardJump");
+		m_Animator.CrossFadeInFixedTime("HoverBoardJump",.07f,0,0f);
 
 	}
 	public void HoverBoarRoll()
 	{
-		m_Animator.PlayInFixedTime("HoverBoardScroll");
+		m_Animator.CrossFadeInFixedTime("HoverBoardScroll",.07f,0,0f);
 		IsSliding = true;
 		controller.isRoll = true;
 	}
@@ -355,7 +384,7 @@ public class D3AnimationManager : MonoBehaviour {
 	{
 		m_Animator.SetBool("IsHoverBoard", false);
 		m_Animator.SetBool("IsDead", false);
-		m_Animator.PlayInFixedTime("Rum");
+		m_Animator.CrossFadeInFixedTime("Rum",.10f,0,0f);
 		if (D3EnemyController.instance)
 		{
 			D3EnemyController.instance.isRum();
@@ -364,7 +393,7 @@ public class D3AnimationManager : MonoBehaviour {
 
 	public void Floating()
 	{
-		m_Animator.PlayInFixedTime("Floating");
+		m_Animator.CrossFadeInFixedTime("Floating",.12f,0,0f);
 	}
 
 	public void PauseOn()
@@ -382,32 +411,33 @@ public class D3AnimationManager : MonoBehaviour {
         bool slide=pausedState==SlideStateId;
         if(pausedAction && ((aerial&&capsule&&!capsule.isGrounded)||(slide&&controller&&controller.isRoll)))
             m_Animator.CrossFade(pausedState,.04f,0,slide?Mathf.Clamp01(1f-timesliding):pausedTime);
-        else if(pausedAction && controller && (controller.IsHoverboard||controller.IsSpecial||controller.isSprint))
-            m_Animator.Play(pausedState,0,pausedTime);
-        else m_Animator.CrossFadeInFixedTime("Rum",.06f);
+        else if(pausedAction && controller && (controller.IsHoverboard||controller.IsSpecial||controller.isSprint||controller.IsPowerMounting))
+            m_Animator.CrossFade(pausedState,.08f,0,pausedTime);
+        else if(controller && (controller.IsPowerMounting || controller.isSprint || controller.IsSpecial || controller.IsHoverboard)) { /* equipment state machine owns the ride */ }
+        else m_Animator.CrossFadeInFixedTime("Rum",.10f);
         pausedAction=false;
 	}
 
 
     public void IsSpecialLeft()
     {
-        m_Animator.PlayInFixedTime("IsSpecialLeft");
+        m_Animator.CrossFadeInFixedTime("IsSpecialLeft",.08f,0,0f);
     }
 
     //Turn Right State
     public void IsSpecialRight()
     {
-        m_Animator.PlayInFixedTime("IsSpecialRight");
+        m_Animator.CrossFadeInFixedTime("IsSpecialRight",.08f,0,0f);
     }
 
     public void IsSpecialJump()
     {
-        m_Animator.PlayInFixedTime("IsSpecialJump");
+        m_Animator.CrossFadeInFixedTime("IsSpecialJump",.07f,0,0f);
 
     }
     public void IsSpecialRoll()
     {
-        m_Animator.PlayInFixedTime("IsSpecialScroll");
+        m_Animator.CrossFadeInFixedTime("IsSpecialScroll",.07f,0,0f);
         IsSliding = true;
         controller.isRoll = true;
     }

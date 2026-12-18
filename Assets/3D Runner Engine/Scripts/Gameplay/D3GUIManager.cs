@@ -1300,7 +1300,7 @@ public class D3GUIManager : MonoBehaviour
     //restart button
     public void restart()
 	{
-        if (santaUI) { SantaEndless.UI.SantaFlow.RequestGame(santaUI.Route); return; }
+        if (santaUI) { SantaEndless.UI.SantaFlow.RequestGame(santaUI.RetryRoute); return; }
 
         if (SoundManager != null)
 			SoundManager.PlayingSound("Button");

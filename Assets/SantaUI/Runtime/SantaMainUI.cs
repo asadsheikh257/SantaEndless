@@ -22,11 +22,21 @@ namespace SantaEndless.UI
         public Button[] levelButtons;
         public TMP_Text[] levelLabels;
         int browsed;
+        SantaDistanceLevelMenu distanceMenu;
         SantaEndlessRunner.SantaPreviewCamera[] previewCameras;
         void Awake()
         {
+            HideLegacyMode();
             previewCameras = previewRoot ? previewRoot.GetComponentsInChildren<SantaEndlessRunner.SantaPreviewCamera>(true)
                 : new SantaEndlessRunner.SantaPreviewCamera[0];
+        }
+        // Runtime guard also works before the native scene is re-saved.
+        void HideLegacyMode()
+        {
+            var home = Panel("HomePanel");
+            if (!home) return;
+            foreach (var action in home.GetComponentsInChildren<SantaAction>(true))
+                if (action.action == "modes" || action.action == "selectMode") action.gameObject.SetActive(false);
         }
         void OnDestroy()
         {
@@ -39,6 +49,7 @@ namespace SantaEndless.UI
         {
             title.InitializeSantaUI(); shop.InitializeSantaUI();
             if(D3LevelSystemManager.Instance) D3LevelSystemManager.Instance.LoadDataFronMemory();
+            SantaDistanceLevels.PreserveLegacyProgress(D3LevelSystemManager.Instance);
             browsed=shop.selectPlayer; Refresh();
             Show("HomePanel");
             yield return null; Ready=true;
@@ -74,7 +85,7 @@ namespace SantaEndless.UI
             foreach(var p in panels) { p.Put("Coins",title.coin.ToString("N0")); p.Put("Lives",title.Life.ToString()); p.Put("BoardUses","USES  "+title.HoverBoard); }
             var home=Panel("HomePanel");
             home.Put("Best","BEST: "+title.BestScore.ToString("N0")+" m");
-            home.Put("Mode",SantaFlow.SelectedRoute.StartsWith("Levels")?"MODE: LEVEL "+SantaFlow.SelectedRoute.Substring(6):SantaFlow.SelectedRoute=="NoEnemy"?"MODE: NO CHASER":"MODE: ENDLESS");
+
             foreach(var r in characters) r.Refresh(shop,true);
             foreach(var r in boards) r.Refresh(shop);
             foreach(var r in offers) r.Refresh(shop);
@@ -97,14 +108,21 @@ namespace SantaEndless.UI
         }
         void RefreshLevels()
         {
-            var manager=D3LevelSystemManager.Instance;
-            if(!manager) return;
-            for(int i=0;i<3;i++)
-            {
-                var data=manager.LevelSystenData[i]; levelButtons[i].interactable=!data.LevelLocked;
-                levelLabels[i].text="LEVEL "+(i+1)+(data.LevelLocked?"  –  LOCKED":"  –  "+data.LevelRating+" / 3 STARS")+"\nGOAL  "+levelMinimum[i]+"–"+(levelMaximum[i]-1)+" m";
-                for(int j=0;j<3;j++) levelStars[i*3+j].color=j<data.LevelRating?Color.white:new Color(.2f,.4f,.45f,1);
-            }
+            if (CurrentPanel != "LevelSelectionPanel") return;
+            if (distanceMenu == null) distanceMenu = new SantaDistanceLevelMenu(this);
+            distanceMenu.Refresh();
+        }
+        void OpenLevels()
+        {
+            Show("LevelSelectionPanel");
+            if (distanceMenu == null) distanceMenu = new SantaDistanceLevelMenu(this);
+            distanceMenu.Open();
+        }
+        void PlayDistanceLevel(int level)
+        {
+            if (!SantaDistanceLevels.Unlocked(level)) return;
+            if (D3GameData.LoadLife() <= 0) { Show("GetLivesPanel"); Refresh(); return; }
+            SantaFlow.RequestDistanceLevel(level);
         }
         public void RefreshUpgrades()
         {
@@ -169,16 +187,11 @@ namespace SantaEndless.UI
                     title.UpdateText();
                     if(argument==0) hero.BuySprintTime(); else if(argument==1) hero.BuySpecialTime(); else if(argument==2) hero.BuyMultiplyTime(); else if(argument==3) hero.BuyMagnetTime(); else hero.BuyShieldTime();
                     PlayerPrefs.Save(); Refresh(); RefreshUpgrades(); break;
-                case "modes": Show("ModeSelectionPanel"); break;
-                case "levels": Show("LevelSelectionPanel"); RefreshLevels(); break;
-                case "selectMode": SantaFlow.Select(argument==0?"Infinity":"NoEnemy"); Show("HomePanel"); Refresh(); break;
-                case "selectLevel":
-                    if(!D3LevelSystemManager.Instance.LevelSystenData[argument].LevelLocked)
-                    { D3LevelSystemManager.Instance.CurrentLevel=argument; SantaFlow.Select("Levels"+(argument+1)); Show("HomePanel"); Refresh(); }
-                    break;
-                case "play":
-                    if(D3GameData.LoadLife()<=0) { Show("GetLivesPanel"); Refresh(); return; }
-                    SantaFlow.RequestGame(SantaFlow.SelectedRoute); break;
+                case "levels": OpenLevels(); break;
+                case "distancePrevious": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(-1); break;
+                case "distanceNext": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(1); break;
+                case "selectDistanceLevel": if(CurrentPanel=="LevelSelectionPanel") PlayDistanceLevel(argument); break;
+                case "play": PlayDistanceLevel(SantaDistanceLevels.Current); break;
             }
         }
     }

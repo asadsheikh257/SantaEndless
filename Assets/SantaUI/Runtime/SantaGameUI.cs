@@ -23,12 +23,20 @@ namespace SantaEndless.UI
         public D3GUIManager gui { get; private set; }
         public GameObject World { get; private set; }
         public string Route { get; private set; }
+        public int DistanceLevel { get; private set; }
+        bool levelReached;
+        public string RetryRoute => DistanceLevel > 0 ? "Distance" + DistanceLevel : Route;
         readonly SantaEndless.Gifts.GiftRun giftRun = new SantaEndless.Gifts.GiftRun();
         void SaveRunResult()
         {
             if(!World || !gui || gui!=D3GUIManager.instance || !isActiveAndEnabled || !World.activeInHierarchy) return;
             var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
             if(attributes!=D3GameAttribute.gameAttribute) return;
+            if (DistanceLevel > 0 && !levelReached && SantaDistanceLevels.AtTarget(DistanceLevel, attributes.distance))
+            {
+                SantaDistanceLevels.TryComplete(DistanceLevel, attributes.distance);
+                levelReached=true;
+            }
             SantaEndless.Gifts.GiftWallet.Result(giftRun, Route, D3GameAttribute.gameAttribute);
         }
         bool result, revived;
@@ -38,12 +46,22 @@ namespace SantaEndless.UI
         float nextRefresh;
         readonly float[] effectMaximum=new float[6];
         SantaSlicedFill[] effectViews;
+        CanvasGroup[] effectGroups;
+        readonly bool[] visibleEffects=new bool[6];
         float lastDistance=float.NaN, lastRunCoins=float.NaN, lastBank=float.NaN, lastLives=float.NaN, lastHealth=float.NaN, lastBoards=float.NaN;
         readonly float[] lastEffectTime={float.NaN,float.NaN,float.NaN,float.NaN,float.NaN,float.NaN};
         int lastGoal=int.MinValue;
         void Awake()
         {
             effectViews=new SantaSlicedFill[effectFills.Length];
+            effectGroups=new CanvasGroup[effectRoots.Length];
+            for (int i=0;i<effectRoots.Length;i++) if(effectRoots[i])
+            {
+                var group=effectRoots[i].GetComponent<CanvasGroup>();
+                if(!group) group=effectRoots[i].AddComponent<CanvasGroup>();
+                group.alpha=0; group.interactable=false; group.blocksRaycasts=false;
+                effectGroups[i]=group;
+            }
             for(int i=0;i<effectFills.Length;i++) if(effectFills[i]) effectViews[i]=effectFills[i].GetComponent<SantaSlicedFill>();
         }
         static void Number(TMP_Text label,string format,float value,ref float previous)
@@ -72,9 +90,11 @@ namespace SantaEndless.UI
         }
         public override IEnumerator Prepare(string route)
         {
-            Route=route;
+            DistanceLevel=SantaFlow.DistanceLevel(route);
+            Route=DistanceLevel>0 ? "Infinity" : route;
+            levelReached=false;
             SantaRouteConfig config=null;
-            foreach(var candidate in routes) if(candidate.id==route) config=candidate;
+            foreach(var candidate in routes) if(candidate.id==Route) config=candidate;
             if(config==null) throw new InvalidOperationException("Unknown route "+route);
             config.Apply();
             var load=Resources.LoadAsync<GameObject>(config.resource);
@@ -96,6 +116,7 @@ namespace SantaEndless.UI
                 controller.cameraFol.target!=controller.Player.transform)
             { if(Time.realtimeSinceStartup-began>90) throw new TimeoutException("Route pools/player initialization timed out"); yield return null; }
             yield return null;
+            if(DistanceLevel>0) { attributes.UseRandomScore=false; attributes.UseSpecificScore=false; attributes.ScoreToWin=0; }
             gui.ConfigureSantaTargets();
             Show("GameplayHUD"); Refresh(); Ready=true;
         }
@@ -150,12 +171,25 @@ namespace SantaEndless.UI
                 else if(CurrentPanel=="SettingsPanel") Command("settingsDone");
                 else if(CurrentPanel=="UpgradesPanel") Show("PausePanel");
             }
-            if(!result && a.isPlaying && gui.AutoRun && a.UseStartSystem && (int)a.distance>a.ScoreToWin*4)
+            if(DistanceLevel > 0 && !levelReached && !result && a.isPlaying && !a.pause && gui.AutoRun && a.life > 0 &&
+                SantaDistanceLevels.AtTarget(DistanceLevel, a.distance))
+            {
+                SantaDistanceLevels.TryComplete(DistanceLevel, a.distance);
+                levelReached=true;
+                Refresh();
+            }
+            if(DistanceLevel == 0 && !result && a.isPlaying && gui.AutoRun && a.UseStartSystem && (int)a.distance>a.ScoreToWin*4)
             {
                 a.isPlaying=false; gui.pauseInSpecial();
                 D3GameController.instace.StartCoroutine(D3GameController.instace.ResetGame());
                 D3Controller.instace.GetComponent<Animator>().PlayInFixedTime("WinGameUI");
                 if(D3EnemyController.instance) D3EnemyController.instance.GetComponent<Animator>().PlayInFixedTime("Idle");
+            }
+            for(int i=0;i<effectGroups.Length;i++) if(effectGroups[i] && CurrentPanel=="GameplayHUD")
+            {
+                var group=effectGroups[i];
+                group.alpha=Mathf.MoveTowards(group.alpha,visibleEffects[i]?1:0,Time.deltaTime/.16f);
+                if(!visibleEffects[i] && group.alpha<=0 && effectRoots[i].activeSelf) effectRoots[i].SetActive(false);
             }
             if(Time.unscaledTime>=nextRefresh) { nextRefresh=Time.unscaledTime+.15f; Refresh(); }
         }
@@ -167,7 +201,17 @@ namespace SantaEndless.UI
             Number(bankCoins,"BANK  {0}",D3GameData.LoadCoin(),ref lastBank); Number(lives,"LIFE  {0}",D3GameData.LoadLife(),ref lastLives);
             Number(health,"HEALTH  {0:0}",a.life,ref lastHealth); Number(boards,"{0}",a.HoveBoard,ref lastBoards);
             bool finite=a.UseRandomScore||a.UseSpecificScore;
-            goal.gameObject.SetActive(finite);
+            goal.gameObject.SetActive(finite || DistanceLevel > 0);
+            if(DistanceLevel > 0)
+            {
+                int state = levelReached ? -DistanceLevel : DistanceLevel;
+                if(lastGoal != state)
+                {
+                    goal.SetText(levelReached ? "LEVEL {0} PASSED" : "LEVEL {0}  /  {1:0} m",
+                        DistanceLevel, SantaDistanceLevels.Target(DistanceLevel));
+                    lastGoal = state;
+                }
+            }
             if(finite && lastGoal!=a.ScoreToWin) { goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4); lastGoal=a.ScoreToWin; }
             for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
             readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!gui.AutoRun&&!result);
@@ -176,7 +220,8 @@ namespace SantaEndless.UI
         }
         void SetEffect(int index,float value)
         {
-            bool active=value>0; if(effectRoots[index].activeSelf!=active) effectRoots[index].SetActive(active);
+            bool active=value>0; visibleEffects[index]=active;
+            if(active && !effectRoots[index].activeSelf) effectRoots[index].SetActive(true);
             if(active) { effectMaximum[index]=Mathf.Max(effectMaximum[index],value); float displayed=Mathf.Round(value*10)*.1f; Number(effectTimes[index],"{0:0.0}s",displayed,ref lastEffectTime[index]); if(effectViews[index]) effectViews[index].SetFraction(value/effectMaximum[index]); }
             else { effectMaximum[index]=0; lastEffectTime[index]=float.NaN; if(effectViews[index]) effectViews[index].SetFraction(0); }
         }
@@ -267,7 +312,7 @@ namespace SantaEndless.UI
                 case "start": if(!gui.AutoRun && CurrentPanel=="GameplayHUD" && Ready) D3Controller.instace.SendMessage("InitRunFirstTime"); break;
                 case "pause": Pause(); break;
                 case "resume": Resume(); break;
-                case "retry": SantaFlow.RequestGame(Route); break;
+                case "retry": SantaFlow.RequestGame(RetryRoute); break;
                 case "home": SantaFlow.Home(); break;
                 case "board": if(boardButton.interactable) gui.ActivateHoverBoard(); Refresh(); break;
                 case "settings": settings.Bind(gui.SoundManager); Show("SettingsPanel"); break;

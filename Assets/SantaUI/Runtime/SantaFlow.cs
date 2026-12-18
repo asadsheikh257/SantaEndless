@@ -30,6 +30,17 @@ namespace SantaEndless.UI
             var flow=Current();
             if (flow) flow.Go("GameScene", route);
         }
+        public static void RequestDistanceLevel(int level)
+        {
+            if (!SantaDistanceLevels.Unlocked(level)) return;
+            RequestGame("Distance" + level);
+        }
+        public static int DistanceLevel(string route)
+        {
+            return route != null && route.StartsWith("Distance", StringComparison.Ordinal) &&
+                int.TryParse(route.Substring(8), out int level) && SantaDistanceLevels.Valid(level)
+                ? level : 0;
+        }
         public static void Home()
         {
             if (Busy) return;
@@ -47,7 +58,7 @@ namespace SantaEndless.UI
             yield return null;
             yield return Resources.UnloadUnusedAssets();
         }
-        public static bool ValidRoute(string route) => route=="Infinity" || route=="NoEnemy" || route=="Levels1" || route=="Levels2" || route=="Levels3";
+        public static bool ValidRoute(string route) => route=="Infinity" || route=="NoEnemy" || route=="Levels1" || route=="Levels2" || route=="Levels3" || SantaDistanceLevels.Unlocked(DistanceLevel(route));
         public void Go(string scene, string route=null, bool initial=false)
         {
             if (Busy) return;
@@ -124,7 +135,7 @@ namespace SantaEndless.UI
                         if(unload!=null) yield return unload;
                         sourceScreen=null;
                         foreach(var component in suspended) if(component && component.gameObject.scene==destination) component.enabled=true;
-                        if(sceneName=="GameScene") SelectedRoute=pendingRoute;
+                        if(sceneName=="GameScene") SelectedRoute=DistanceLevel(pendingRoute)>0 ? "Infinity" : pendingRoute;
                         authorizedGame=sceneName=="GameScene";
                         target.canvas.enabled=true; if(target.events) target.events.enabled=true;
                         target.Reveal(); Time.timeScale=1;
