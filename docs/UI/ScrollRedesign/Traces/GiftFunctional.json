@@ -1,0 +1,1097 @@
+[
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 7065,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 7072,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 7074,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 7081,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Free gift confirmation is manual and non-mutating",
+    "pass": true,
+    "frame": 7081,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: cancelGiftPurchase",
+    "pass": true,
+    "frame": 7083,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(216.18, 156.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: cancelGiftPurchase",
+    "pass": true,
+    "frame": 7090,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Cancel leaves free gift and bank intact",
+    "pass": true,
+    "frame": 7090,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 7092,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 7099,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: laterGifts",
+    "pass": true,
+    "frame": 7101,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 54.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: laterGifts",
+    "pass": true,
+    "frame": 7108,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Later during confirmation has no charge or dispatch",
+    "pass": true,
+    "frame": 7108,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 7110,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 7117,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 7119,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 7126,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: confirmGiftPurchase",
+    "pass": true,
+    "frame": 7128,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(494.64, 156.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: confirmGiftPurchase",
+    "pass": true,
+    "frame": 7135,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 7135,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Actual free first delivery charges zero",
+    "pass": true,
+    "frame": 8151,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 8153,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 8160,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Real insufficient quote",
+    "pass": true,
+    "frame": 8160,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "Price": 200,
+      "Savings": 45,
+      "Due": 155,
+      "Balance": 48
+    }
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 8162,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": false
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 8169,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 0
+    }
+  },
+  {
+    "test": "Unaffordable disabled action displays exact shortfall",
+    "pass": true,
+    "frame": 8169,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftNeighborhood/1",
+    "pass": true,
+    "frame": 8171,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(520.20, 1060.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftNeighborhood/1",
+    "pass": true,
+    "frame": 8178,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Second street is visibly locked",
+    "pass": true,
+    "frame": 8178,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: sendGifts",
+    "pass": true,
+    "frame": 8180,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": false
+    }
+  },
+  {
+    "test": "Actual pointer callback: sendGifts",
+    "pass": true,
+    "frame": 8187,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 0
+    }
+  },
+  {
+    "test": "Native hit bounds: giftBack",
+    "pass": true,
+    "frame": 8189,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(64.80, 1148.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftBack",
+    "pass": true,
+    "frame": 8196,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Back and locked tab do not mutate progress",
+    "pass": true,
+    "frame": 8196,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Home live gift-ready badge",
+    "pass": true,
+    "frame": 8196,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 8198,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 8205,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: sendGifts",
+    "pass": true,
+    "frame": 8207,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(198.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: sendGifts",
+    "pass": true,
+    "frame": 8214,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 8214,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Paid ready gift sends without a new debit",
+    "pass": true,
+    "frame": 9344,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 9346,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 9353,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 9355,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 9362,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Confirmation displays exact savings and balance contribution",
+    "pass": true,
+    "frame": 9362,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Layout GiftProgressPanel_720x1280-Affordable",
+    "pass": true,
+    "frame": 9371,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "errors": [],
+      "labels": 7,
+      "controls": 4
+    }
+  },
+  {
+    "test": "Layout GiftProgressPanel_768x1024-Affordable",
+    "pass": true,
+    "frame": 9385,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "errors": [],
+      "labels": 7,
+      "controls": 4
+    }
+  },
+  {
+    "test": "Native hit bounds: cancelGiftPurchase",
+    "pass": true,
+    "frame": 9392,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(216.18, 156.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: cancelGiftPurchase",
+    "pass": true,
+    "frame": 9399,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Cancel affordable purchase leaves state unchanged",
+    "pass": true,
+    "frame": 9399,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 9401,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 9408,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: confirmGiftPurchase",
+    "pass": true,
+    "frame": 9410,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(494.64, 156.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: confirmGiftPurchase",
+    "pass": true,
+    "frame": 9417,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 9417,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Purchase uses saved 45 and charges bank 155 once",
+    "pass": true,
+    "frame": 9417,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Repeated confirmation cannot debit again",
+    "pass": true,
+    "frame": 9417,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Existing economy accepts Infinity",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Exact 50/50 with carry: Infinity",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": {
+      "earned": 101,
+      "forGifts": 50,
+      "kept": 51
+    }
+  },
+  {
+    "test": "Duplicate result is idempotent: Infinity",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Existing economy accepts NoEnemy",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Exact 50/50 with carry: NoEnemy",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": {
+      "earned": 101,
+      "forGifts": 51,
+      "kept": 50
+    }
+  },
+  {
+    "test": "Duplicate result is idempotent: NoEnemy",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Existing economy accepts Levels1",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Exact 50/50 with carry: Levels1",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": {
+      "earned": 101,
+      "forGifts": 50,
+      "kept": 51
+    }
+  },
+  {
+    "test": "Duplicate result is idempotent: Levels1",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Existing economy accepts Levels2",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Exact 50/50 with carry: Levels2",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": {
+      "earned": 101,
+      "forGifts": 51,
+      "kept": 50
+    }
+  },
+  {
+    "test": "Duplicate result is idempotent: Levels2",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Existing economy accepts Levels3",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Exact 50/50 with carry: Levels3",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": {
+      "earned": 101,
+      "forGifts": 50,
+      "kept": 51
+    }
+  },
+  {
+    "test": "Duplicate result is idempotent: Levels3",
+    "pass": true,
+    "frame": 10555,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 10557,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 10564,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: sendGifts",
+    "pass": true,
+    "frame": 10566,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: sendGifts",
+    "pass": true,
+    "frame": 10573,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 10573,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: existing Skip paid first street",
+    "pass": true,
+    "frame": 10575,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "point": "(148.00, 70.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: existing Skip paid first street",
+    "pass": true,
+    "frame": 10582,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Manual Send Santa plus approved Skip completes first neighborhood and unlocks the second",
+    "pass": true,
+    "frame": 10582,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 10584,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 10591,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Lantern Lane unlocked with real next wish",
+    "pass": true,
+    "frame": 10600,
+    "panel": "GiftProgressPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: buyAndSendGifts",
+    "pass": true,
+    "frame": 10602,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: buyAndSendGifts",
+    "pass": true,
+    "frame": 10609,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: confirmGiftPurchase",
+    "pass": true,
+    "frame": 10611,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(494.64, 156.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: confirmGiftPurchase",
+    "pass": true,
+    "frame": 10618,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 10618,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Actual second neighborhood delivery charges the real 50 coin price",
+    "pass": true,
+    "frame": 11644,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Fixture funds next existing second-street wish",
+    "pass": true,
+    "frame": 11648,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 11650,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 11657,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: sendGifts",
+    "pass": true,
+    "frame": 11659,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: sendGifts",
+    "pass": true,
+    "frame": 11666,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual local Gift Street stage loaded",
+    "pass": true,
+    "frame": 11667,
+    "panel": "GiftStreetPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: existing Skip paid second street",
+    "pass": true,
+    "frame": 11669,
+    "panel": "GiftStreetPanel",
+    "observation": {
+      "point": "(148.00, 70.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: existing Skip paid second street",
+    "pass": true,
+    "frame": 11676,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "All twenty existing homes complete with no send charge",
+    "pass": true,
+    "frame": 11676,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 11678,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 11685,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Layout GiftProgressPanel_720x1280-Complete",
+    "pass": true,
+    "frame": 11694,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "errors": [],
+      "labels": 18,
+      "controls": 5
+    }
+  },
+  {
+    "test": "Native hit bounds: sendGifts",
+    "pass": true,
+    "frame": 11696,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 134.50)",
+      "enabled": false
+    }
+  },
+  {
+    "test": "Actual pointer callback: sendGifts",
+    "pass": true,
+    "frame": 11703,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 0
+    }
+  },
+  {
+    "test": "Native hit bounds: laterGifts",
+    "pass": true,
+    "frame": 11705,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(360.00, 54.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: laterGifts",
+    "pass": true,
+    "frame": 11712,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "After twenty funded/delivered gifts, 100% goes to bank",
+    "pass": true,
+    "frame": 11712,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Completed gift ledger persisted with exact typed destination",
+    "pass": true,
+    "frame": 11712,
+    "panel": "HomePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: giftStreet",
+    "pass": true,
+    "frame": 11714,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(109.80, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftStreet",
+    "pass": true,
+    "frame": 11721,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: giftBack",
+    "pass": true,
+    "frame": 11723,
+    "panel": "GiftProgressPanel",
+    "observation": {
+      "point": "(64.80, 1148.50)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: giftBack",
+    "pass": true,
+    "frame": 11730,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Completed street navigation does not debit or auto-deliver",
+    "pass": true,
+    "frame": 11730,
+    "panel": "HomePanel",
+    "observation": null
+  }
+]

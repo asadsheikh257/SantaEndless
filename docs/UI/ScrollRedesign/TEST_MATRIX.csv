@@ -1,0 +1,267 @@
+suite,check,result,native_frame,panel,evidence,observation
+GameplayFunctional,Native hit bounds: play,PASS,1357,HomePanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 187.43)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: play,PASS,1364,HomePanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Endless ready/start with selected real level and zero-based distance,PASS,1459,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Existing production touch input is enabled,PASS,1490,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,HUD matches real engine/wallet: run start,PASS,1496,GameplayHUD,Traces/GameplayFunctional.json,"{""displayed"": 0, ""distance"": 1.63333344, ""coin"": 0.0, ""bank"": 48, ""life"": 12, ""cachedLife"": 12, ""health"": 1.0, ""boards"": 8, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.0, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+GameplayFunctional,Actual pooled trigger: Coin,PASS,1503,GameplayHUD,Traces/GameplayFunctional.json,"{""item"": ""Item[2][59]"", ""coin"": 1.0, ""life"": 1.0}"
+GameplayFunctional,HUD matches real engine/wallet: coin pickup,PASS,1510,GameplayHUD,Traces/GameplayFunctional.json,"{""displayed"": 3, ""distance"": 4.89999962, ""coin"": 1.0, ""bank"": 48, ""life"": 12, ""cachedLife"": 12, ""health"": 1.0, ""boards"": 8, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.006666667, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+GameplayFunctional,Run pickup does not prematurely change persistent bank,PASS,1510,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Gameplay gesture begins outside interactive hit bounds: left from central stat card,PASS,1510,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual gameplay swipe: left from central stat card,PASS,1523,GameplayHUD,Traces/GameplayFunctional.json,"{""root"": ""(-1.800, 0.030, 39.933)"", ""isRoll"": false}"
+GameplayFunctional,Gameplay gesture begins outside interactive hit bounds: right from central stat card,PASS,1531,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual gameplay swipe: right from central stat card,PASS,1544,GameplayHUD,Traces/GameplayFunctional.json,"{""root"": ""(0.000, 0.030, 44.833)"", ""isRoll"": false}"
+GameplayFunctional,Gameplay gesture begins outside interactive hit bounds: jump under stat cards,PASS,1544,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual gameplay swipe: jump under stat cards,PASS,1557,GameplayHUD,Traces/GameplayFunctional.json,"{""root"": ""(0.000, 1.497, 47.867)"", ""isRoll"": false}"
+GameplayFunctional,Gameplay gesture begins outside interactive hit bounds: slide beneath HUD,PASS,1570,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual gameplay swipe: slide beneath HUD,PASS,1583,GameplayHUD,Traces/GameplayFunctional.json,"{""root"": ""(0.000, 0.030, 53.933)"", ""isRoll"": true}"
+GameplayFunctional,Actual pooled trigger: ItemMagnet,PASS,1608,GameplayHUD,Traces/GameplayFunctional.json,"{""item"": ""Item[5][0]"", ""coin"": 1.0, ""life"": 1.0}"
+GameplayFunctional,Real magnet timer visible,PASS,1615,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Native hit bounds: pause,PASS,1617,GameplayHUD,Traces/GameplayFunctional.json,"{""point"": ""(658.18, 1147.00)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: pause,PASS,1624,PausePanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Pause freezes the same run and existing power timer,PASS,1646,PausePanel,Traces/GameplayFunctional.json,null
+GameplayFunctional,Native hit bounds: resume,PASS,1648,PausePanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 666.40)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: resume,PASS,1655,GameplayHUD,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,HUD matches real engine/wallet: resume,PASS,1660,GameplayHUD,Traces/GameplayFunctional.json,"{""displayed"": 31, ""distance"": 32.666687, ""coin"": 1.0, ""bank"": 48, ""life"": 12, ""cachedLife"": 12, ""health"": 1.0, ""boards"": 8, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.06888889, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+GameplayFunctional,Native hit bounds: board,PASS,1662,GameplayHUD,Traces/GameplayFunctional.json,"{""point"": ""(642.60, 110.08)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: board,PASS,1669,GameplayHUD,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Existing board hit target consumes one inventory use,PASS,1676,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual obstacle consumes board protection,PASS,1692,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Genuine obstacle collision reaches existing failure panel,PASS,1728,FailPanel,Traces/GameplayFunctional.json,null
+GameplayFunctional,Actual failure settles original coin split and life consumption,PASS,1728,FailPanel,Traces/GameplayFunctional.json,"{""finalCoins"": 1, ""kept"": 1, ""bank"": 49, ""life"": 11}"
+GameplayFunctional,Native hit bounds: retry,PASS,1742,FailPanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 279.65)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: retry,PASS,1749,FailPanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Actual retry has fresh run values and persistent settled bank,PASS,1843,GameplayHUD,Traces/GameplayFunctional.json,"{""oldDistance"": 41.30003}"
+GameplayFunctional,HUD matches real engine/wallet: after failure retry,PASS,1892,GameplayHUD,Traces/GameplayFunctional.json,"{""displayed"": 3, ""distance"": 4.4333334, ""coin"": 0.0, ""bank"": 49, ""life"": 11, ""cachedLife"": 11, ""health"": 1.0, ""boards"": 7, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.006666667, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+GameplayFunctional,Native hit bounds: pause,PASS,1894,GameplayHUD,Traces/GameplayFunctional.json,"{""point"": ""(658.18, 1147.00)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: pause,PASS,1901,PausePanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Native hit bounds: retry,PASS,1903,PausePanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 481.95)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: retry,PASS,1910,,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Retry cycle 1 retains one foreground owner/event system,PASS,2003,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Native hit bounds: pause,PASS,2048,GameplayHUD,Traces/GameplayFunctional.json,"{""point"": ""(658.18, 1147.00)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: pause,PASS,2055,PausePanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Native hit bounds: retry,PASS,2057,PausePanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 481.95)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: retry,PASS,2064,PausePanel,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,Retry cycle 2 retains one foreground owner/event system,PASS,2157,GameplayHUD,Traces/GameplayFunctional.json,null
+GameplayFunctional,Genuine obstacle collision reaches existing failure panel,PASS,2271,FailPanel,Traces/GameplayFunctional.json,null
+GameplayFunctional,Native hit bounds: revive,PASS,2273,FailPanel,Traces/GameplayFunctional.json,"{""point"": ""(360.00, 464.10)"", ""enabled"": true}"
+GameplayFunctional,Actual pointer callback: revive,PASS,2280,GameplayHUD,Traces/GameplayFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GameplayFunctional,HUD matches real engine/wallet: revive,PASS,2286,GameplayHUD,Traces/GameplayFunctional.json,"{""displayed"": 2, ""distance"": 2.301567, ""coin"": 0.0, ""bank"": 49, ""life"": 9, ""cachedLife"": 10, ""health"": 1.0, ""boards"": 7, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.00444444455, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+GameplayFunctional,"Revive preserves run, independent LIFE and HEALTH, and settled bank",PASS,2286,GameplayHUD,Traces/GameplayFunctional.json,"{""oldLife"": 10, ""actualLife"": 9, ""cachedLife"": 10, ""oldDistance"": 1.04662526, ""distance"": 2.301567, ""oldBank"": 49, ""bank"": 49}"
+GiftFunctional,Native hit bounds: giftStreet,PASS,7065,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,7072,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,7074,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,7081,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Free gift confirmation is manual and non-mutating,PASS,7081,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: cancelGiftPurchase,PASS,7083,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(216.18, 156.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: cancelGiftPurchase,PASS,7090,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Cancel leaves free gift and bank intact,PASS,7090,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,7092,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,7099,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: laterGifts,PASS,7101,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 54.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: laterGifts,PASS,7108,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Later during confirmation has no charge or dispatch,PASS,7108,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,7110,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,7117,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,7119,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,7126,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: confirmGiftPurchase,PASS,7128,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(494.64, 156.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: confirmGiftPurchase,PASS,7135,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,7135,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Actual free first delivery charges zero,PASS,8151,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,8153,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,8160,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Real insufficient quote,PASS,8160,GiftProgressPanel,Traces/GiftFunctional.json,"{""Price"": 200, ""Savings"": 45, ""Due"": 155, ""Balance"": 48}"
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,8162,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": false}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,8169,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 0}"
+GiftFunctional,Unaffordable disabled action displays exact shortfall,PASS,8169,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftNeighborhood/1,PASS,8171,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(520.20, 1060.00)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftNeighborhood/1,PASS,8178,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Second street is visibly locked,PASS,8178,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: sendGifts,PASS,8180,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": false}"
+GiftFunctional,Actual pointer callback: sendGifts,PASS,8187,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 0}"
+GiftFunctional,Native hit bounds: giftBack,PASS,8189,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(64.80, 1148.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftBack,PASS,8196,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Back and locked tab do not mutate progress,PASS,8196,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Home live gift-ready badge,PASS,8196,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,8198,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,8205,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: sendGifts,PASS,8207,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(198.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: sendGifts,PASS,8214,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,8214,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Paid ready gift sends without a new debit,PASS,9344,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,9346,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,9353,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,9355,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,9362,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Confirmation displays exact savings and balance contribution,PASS,9362,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Layout GiftProgressPanel_720x1280-Affordable,PASS,9371,GiftProgressPanel,Traces/GiftFunctional.json,"{""errors"": [], ""labels"": 7, ""controls"": 4}"
+GiftFunctional,Layout GiftProgressPanel_768x1024-Affordable,PASS,9385,GiftProgressPanel,Traces/GiftFunctional.json,"{""errors"": [], ""labels"": 7, ""controls"": 4}"
+GiftFunctional,Native hit bounds: cancelGiftPurchase,PASS,9392,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(216.18, 156.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: cancelGiftPurchase,PASS,9399,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Cancel affordable purchase leaves state unchanged,PASS,9399,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,9401,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,9408,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: confirmGiftPurchase,PASS,9410,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(494.64, 156.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: confirmGiftPurchase,PASS,9417,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,9417,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Purchase uses saved 45 and charges bank 155 once,PASS,9417,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Repeated confirmation cannot debit again,PASS,9417,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Existing economy accepts Infinity,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Exact 50/50 with carry: Infinity,PASS,10555,HomePanel,Traces/GiftFunctional.json,"{""earned"": 101, ""forGifts"": 50, ""kept"": 51}"
+GiftFunctional,Duplicate result is idempotent: Infinity,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Existing economy accepts NoEnemy,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Exact 50/50 with carry: NoEnemy,PASS,10555,HomePanel,Traces/GiftFunctional.json,"{""earned"": 101, ""forGifts"": 51, ""kept"": 50}"
+GiftFunctional,Duplicate result is idempotent: NoEnemy,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Existing economy accepts Levels1,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Exact 50/50 with carry: Levels1,PASS,10555,HomePanel,Traces/GiftFunctional.json,"{""earned"": 101, ""forGifts"": 50, ""kept"": 51}"
+GiftFunctional,Duplicate result is idempotent: Levels1,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Existing economy accepts Levels2,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Exact 50/50 with carry: Levels2,PASS,10555,HomePanel,Traces/GiftFunctional.json,"{""earned"": 101, ""forGifts"": 51, ""kept"": 50}"
+GiftFunctional,Duplicate result is idempotent: Levels2,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Existing economy accepts Levels3,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Exact 50/50 with carry: Levels3,PASS,10555,HomePanel,Traces/GiftFunctional.json,"{""earned"": 101, ""forGifts"": 50, ""kept"": 51}"
+GiftFunctional,Duplicate result is idempotent: Levels3,PASS,10555,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,10557,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,10564,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: sendGifts,PASS,10566,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: sendGifts,PASS,10573,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,10573,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: existing Skip paid first street,PASS,10575,GiftStreetPanel,Traces/GiftFunctional.json,"{""point"": ""(148.00, 70.00)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: existing Skip paid first street,PASS,10582,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Manual Send Santa plus approved Skip completes first neighborhood and unlocks the second,PASS,10582,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,10584,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,10591,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Lantern Lane unlocked with real next wish,PASS,10600,GiftProgressPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: buyAndSendGifts,PASS,10602,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: buyAndSendGifts,PASS,10609,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: confirmGiftPurchase,PASS,10611,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(494.64, 156.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: confirmGiftPurchase,PASS,10618,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,10618,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Actual second neighborhood delivery charges the real 50 coin price,PASS,11644,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Fixture funds next existing second-street wish,PASS,11648,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,11650,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,11657,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: sendGifts,PASS,11659,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: sendGifts,PASS,11666,GiftStreetPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Actual local Gift Street stage loaded,PASS,11667,GiftStreetPanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: existing Skip paid second street,PASS,11669,GiftStreetPanel,Traces/GiftFunctional.json,"{""point"": ""(148.00, 70.00)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: existing Skip paid second street,PASS,11676,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,All twenty existing homes complete with no send charge,PASS,11676,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,11678,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,11685,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Layout GiftProgressPanel_720x1280-Complete,PASS,11694,GiftProgressPanel,Traces/GiftFunctional.json,"{""errors"": [], ""labels"": 18, ""controls"": 5}"
+GiftFunctional,Native hit bounds: sendGifts,PASS,11696,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 134.50)"", ""enabled"": false}"
+GiftFunctional,Actual pointer callback: sendGifts,PASS,11703,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 0}"
+GiftFunctional,Native hit bounds: laterGifts,PASS,11705,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(360.00, 54.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: laterGifts,PASS,11712,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,"After twenty funded/delivered gifts, 100% goes to bank",PASS,11712,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Completed gift ledger persisted with exact typed destination,PASS,11712,HomePanel,Traces/GiftFunctional.json,null
+GiftFunctional,Native hit bounds: giftStreet,PASS,11714,HomePanel,Traces/GiftFunctional.json,"{""point"": ""(109.80, 577.15)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftStreet,PASS,11721,GiftProgressPanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Native hit bounds: giftBack,PASS,11723,GiftProgressPanel,Traces/GiftFunctional.json,"{""point"": ""(64.80, 1148.50)"", ""enabled"": true}"
+GiftFunctional,Actual pointer callback: giftBack,PASS,11730,HomePanel,Traces/GiftFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+GiftFunctional,Completed street navigation does not debit or auto-deliver,PASS,11730,HomePanel,Traces/GiftFunctional.json,null
+GiftSummaryStates,Locked street uses its actual status heading,PASS,8219,GiftProgressPanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Layout GiftProgressPanel_720x1280-Locked,PASS,8228,GiftProgressPanel,Traces/GiftSummaryStates.json,"{""errors"": [], ""labels"": 18, ""controls"": 5}"
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Isolated fixture funds existing second-street wish,PASS,8232,HomePanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Completion uses the funded status heading,PASS,8232,GiftProgressPanel,Traces/GiftSummaryStates.json,null
+GiftSummaryStates,Layout GiftProgressPanel_720x1280-Complete,PASS,8241,GiftProgressPanel,Traces/GiftSummaryStates.json,"{""errors"": [], ""labels"": 18, ""controls"": 5}"
+HudRefreshAllocation,Native HUD refresh control samples captured,LIMITED,8102,GameplayHUD,Traces/HudRefreshAllocation.json,"{""samples"": {""OptionBQA.StableRefresh"": 1, ""OptionBQA.ChangedRefresh"": 1}, ""totals"": {""OptionBQA.StableRefresh"": 10240, ""OptionBQA.ChangedRefresh"": 45296}, ""timings"": {""OptionBQA.StableRefresh"": 65.1766, ""OptionBQA.ChangedRefresh"": 75.4312}}"
+LayoutMatrix,Layout HomePanel_720x1280,PASS,102,HomePanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 11, ""controls"": 8}"
+LayoutMatrix,Layout LevelSelectionPanel_720x1280,PASS,111,LevelSelectionPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 51, ""controls"": 27}"
+LayoutMatrix,Layout GiftProgressPanel_720x1280,PASS,120,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 19, ""controls"": 5}"
+LayoutMatrix,Layout GameplayHUD_720x1280,PASS,459,GameplayHUD,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 12, ""controls"": 2}"
+LayoutMatrix,Layout HomePanel_360x640,PASS,516,HomePanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 11, ""controls"": 8}"
+LayoutMatrix,Layout HomePanel_360x640-InsetFixture,PASS,529,HomePanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 11, ""controls"": 8}"
+LayoutMatrix,Layout LevelSelectionPanel_360x640,PASS,542,LevelSelectionPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 49, ""controls"": 26}"
+LayoutMatrix,Layout LevelSelectionPanel_360x640-InsetFixture,PASS,555,LevelSelectionPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 43, ""controls"": 26}"
+LayoutMatrix,Layout GiftProgressPanel_360x640,PASS,568,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 19, ""controls"": 5}"
+LayoutMatrix,Layout GiftProgressPanel_360x640-InsetFixture,PASS,581,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 19, ""controls"": 5}"
+LayoutMatrix,Layout GameplayHUD_360x640,PASS,736,GameplayHUD,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 12, ""controls"": 2}"
+LayoutMatrix,Layout GameplayHUD_360x640-InsetFixture,PASS,749,GameplayHUD,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 12, ""controls"": 2}"
+LayoutMatrix,Layout HomePanel_768x1024,PASS,810,HomePanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 11, ""controls"": 8}"
+LayoutMatrix,Layout LevelSelectionPanel_768x1024,PASS,819,LevelSelectionPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 34, ""controls"": 20}"
+LayoutMatrix,Layout GiftProgressPanel_768x1024,PASS,828,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 16, ""controls"": 5}"
+LayoutMatrix,Gift content genuinely overflows tablet viewport,PASS,828,GiftProgressPanel,Traces/LayoutMatrix.json,null
+LayoutMatrix,Layout GiftProgressPanel_768x1024-Scrolled,PASS,843,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 16, ""controls"": 5}"
+LayoutMatrix,Layout GameplayHUD_768x1024,PASS,994,GameplayHUD,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 12, ""controls"": 2}"
+LayoutMatrix,Layout HomePanel_1080x2400,PASS,1053,HomePanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 11, ""controls"": 8}"
+LayoutMatrix,Layout LevelSelectionPanel_1080x2400,PASS,1062,LevelSelectionPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 64, ""controls"": 35}"
+LayoutMatrix,Layout GiftProgressPanel_1080x2400,PASS,1071,GiftProgressPanel,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 19, ""controls"": 5}"
+LayoutMatrix,Layout GameplayHUD_1080x2400,PASS,1221,GameplayHUD,Traces/LayoutMatrix.json,"{""errors"": [], ""labels"": 12, ""controls"": 2}"
+LegacyRouteSmokes,Preserved legacy route NoEnemy,PASS,5568,GameplayHUD,Traces/LegacyRouteSmokes.json,"{""finite"": false, ""ScoreToWin"": 0, ""goal"": ""FREE RUN"", ""level"": ""ENDLESS"", ""distance"": 2.330563}"
+LegacyRouteSmokes,Legacy pause/resume NoEnemy,PASS,5586,GameplayHUD,Traces/LegacyRouteSmokes.json,null
+LegacyRouteSmokes,Preserved legacy route Levels1,PASS,5786,GameplayHUD,Traces/LegacyRouteSmokes.json,"{""finite"": true, ""ScoreToWin"": 516, ""goal"": ""516 / 1,032 / 2,064 m"", ""level"": ""DISTANCE GOALS"", ""distance"": 2.38090944}"
+LegacyRouteSmokes,Legacy pause/resume Levels1,PASS,5804,GameplayHUD,Traces/LegacyRouteSmokes.json,null
+LegacyRouteSmokes,Preserved legacy route Levels2,PASS,6006,GameplayHUD,Traces/LegacyRouteSmokes.json,"{""finite"": true, ""ScoreToWin"": 1116, ""goal"": ""1,116 / 2,232 / 4,464 m"", ""level"": ""DISTANCE GOALS"", ""distance"": 2.36876249}"
+LegacyRouteSmokes,Legacy pause/resume Levels2,PASS,6024,GameplayHUD,Traces/LegacyRouteSmokes.json,null
+LegacyRouteSmokes,Preserved legacy route Levels3,PASS,6224,GameplayHUD,Traces/LegacyRouteSmokes.json,"{""finite"": true, ""ScoreToWin"": 1716, ""goal"": ""1,716 / 3,432 / 6,864 m"", ""level"": ""DISTANCE GOALS"", ""distance"": 2.321809}"
+LegacyRouteSmokes,Legacy pause/resume Levels3,PASS,6242,GameplayHUD,Traces/LegacyRouteSmokes.json,null
+LevelsFunctional,Native hit bounds: levels,PASS,6302,HomePanel,Traces/LevelsFunctional.json,"{""point"": ""(610.20, 577.15)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: levels,PASS,6309,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Single saved continuous vertical grid,PASS,6319,LevelSelectionPanel,Traces/LevelsFunctional.json,null
+LevelsFunctional,All 500 exact targets/states reachable through recycled controls,PASS,6486,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""tested"": 500, ""PooledTileCount"": 30, ""first"": 300, ""second"": 450, ""third"": 500, ""lastButOne"": 25300, ""last"": 25350}"
+LevelsFunctional,Native hit bounds: selectDistanceLevel/500,PASS,6502,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(352.08, 115.00)"", ""enabled"": false}"
+LevelsFunctional,Actual pointer callback: selectDistanceLevel/500,PASS,6509,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 0}"
+LevelsFunctional,Locked level 500 cannot launch,PASS,6509,LevelSelectionPanel,Traces/LevelsFunctional.json,null
+LevelsFunctional,Native hit bounds: distanceCurrent,PASS,6511,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(553.50, 992.00)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: distanceCurrent,PASS,6518,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Go to current row,PASS,6523,LevelSelectionPanel,Traces/LevelsFunctional.json,null
+LevelsFunctional,Actual Editor mouse wheel scrolls vertically,PASS,6531,LevelSelectionPanel,Traces/LevelsFunctional.json,null
+LevelsFunctional,Native hit bounds: distanceCurrent,PASS,6533,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(553.50, 992.00)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: distanceCurrent,PASS,6540,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Scroll drag over playable tile,PASS,6573,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touch"", ""old"": 0.0, ""offset"": 34.20831, ""clicks"": 0}"
+LevelsFunctional,Scroll drag over locked tile,PASS,6590,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touch"", ""old"": 34.20831, ""offset"": -0.0006713867, ""clicks"": 0}"
+LevelsFunctional,Drag native scrollbar to level 500,PASS,6627,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""mode"": ""synthetic touch"", ""verticalNormalizedPosition"": 0.0}"
+LevelsFunctional,Native hit bounds: selectDistanceLevel/500,PASS,6641,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(352.08, 115.00)"", ""enabled"": false}"
+LevelsFunctional,Actual pointer callback: selectDistanceLevel/500,PASS,6648,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 0}"
+LevelsFunctional,Drag native scrollbar back to level 1,PASS,6673,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""mode"": ""synthetic touch"", ""verticalNormalizedPosition"": 0.9999999}"
+LevelsFunctional,Native hit bounds: distanceCurrent,PASS,6687,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(553.50, 992.00)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: distanceCurrent,PASS,6694,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Native hit bounds: levels,PASS,6708,HomePanel,Traces/LevelsFunctional.json,"{""point"": ""(610.20, 577.15)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: levels,PASS,6715,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Reopen focuses current without pool/listener duplication,PASS,6718,LevelSelectionPanel,Traces/LevelsFunctional.json,null
+LevelsFunctional,Native hit bounds: selectDistanceLevel/2,PASS,6720,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(352.08, 885.00)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: selectDistanceLevel/2,PASS,6727,,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Selected current level launches actual Endless,PASS,6821,GameplayHUD,Traces/LevelsFunctional.json,null
+LevelsFunctional,Native hit bounds: levels,PASS,6848,HomePanel,Traces/LevelsFunctional.json,"{""point"": ""(610.20, 577.15)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: levels,PASS,6855,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Native hit bounds: selectDistanceLevel/1,PASS,6857,LevelSelectionPanel,Traces/LevelsFunctional.json,"{""point"": ""(147.60, 885.00)"", ""enabled"": true}"
+LevelsFunctional,Actual pointer callback: selectDistanceLevel/1,PASS,6864,,Traces/LevelsFunctional.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+LevelsFunctional,Passed level can replay without changing saved progress,PASS,6958,GameplayHUD,Traces/LevelsFunctional.json,null
+Milestones,Native accumulated distance immediately before target,PASS,5084,GameplayHUD,Traces/Milestones.json,296.2749
+Milestones,HUD matches real engine/wallet: target advances to 450,PASS,5119,GameplayHUD,Traces/Milestones.json,"{""displayed"": 300, ""distance"": 301.315765, ""coin"": 0.0, ""bank"": 48, ""life"": 5, ""cachedLife"": 5, ""health"": 1.0, ""boards"": 7, ""activeLevel"": 2, ""target"": 450, ""fill"": 0.6666667, ""label"": ""LEVEL 2"", ""goal"": ""450 m target""}"
+Milestones,300 m completion saves and advances in the original Endless world,PASS,5119,GameplayHUD,Traces/Milestones.json,null
+Milestones,HUD matches real engine/wallet: target advances to 500,PASS,6311,GameplayHUD,Traces/Milestones.json,"{""displayed"": 450, ""distance"": 451.338, ""coin"": 0.0, ""bank"": 48, ""life"": 5, ""cachedLife"": 5, ""health"": 1.0, ""boards"": 7, ""activeLevel"": 3, ""target"": 500, ""fill"": 0.9, ""label"": ""LEVEL 3"", ""goal"": ""500 m target""}"
+Milestones,450 m completion continues same actual run,PASS,6311,GameplayHUD,Traces/Milestones.json,null
+Milestones,HUD matches real engine/wallet: near final level,PASS,6506,GameplayHUD,Traces/Milestones.json,"{""displayed"": 25340, ""distance"": 25341.1875, ""coin"": 999999.0, ""bank"": 999999, ""life"": 12, ""cachedLife"": 12, ""health"": 1.0, ""boards"": 8, ""activeLevel"": 500, ""target"": 25350, ""fill"": 0.999605536, ""label"": ""LEVEL 500"", ""goal"": ""25,350 m target""}"
+Milestones,HUD matches real engine/wallet: final level,PASS,6585,GameplayHUD,Traces/Milestones.json,"{""displayed"": 25351, ""distance"": 25351.2676, ""coin"": 999999.0, ""bank"": 999999, ""life"": 12, ""cachedLife"": 12, ""health"": 1.0, ""boards"": 8, ""activeLevel"": 500, ""target"": 25350, ""fill"": 1.0, ""label"": ""LEVEL 500 PASSED"", ""goal"": ""25,350 m target""}"
+Milestones,Level 500 completes without level 501 or ending Endless,PASS,6615,GameplayHUD,Traces/Milestones.json,null
+Milestones,Completed campaign Home Play continues ordinary Endless,PASS,6804,GameplayHUD,Traces/Milestones.json,null
+NaturalMilestones,Native hit bounds: play,PASS,1410,HomePanel,Traces/NaturalMilestones.json,"{""point"": ""(360.00, 187.43)"", ""enabled"": true}"
+NaturalMilestones,Actual pointer callback: play,PASS,1417,,Traces/NaturalMilestones.json,"{""input"": ""synthetic touchscreen via InputSystem"", ""count"": 1}"
+NaturalMilestones,"Natural collision-enabled route accrues 300 and 450, advances two saved targets in the same world",PASS,5287,GameplayHUD,Traces/NaturalMilestones.json,"{""attempt"": 0, ""seed"": 12345, ""met"": true, ""before"": true, ""after"": true, ""second"": true, ""distance"": 451.262, ""life"": 1.0, ""automaticBoards"": 1, ""coin"": 74.0, ""collisionEnabled"": true, ""ageless"": false}"
+NaturalMilestones,Uninterrupted collision-enabled natural milestone run,PASS,5287,GameplayHUD,Traces/NaturalMilestones.json,"[{""attempt"": 0, ""seed"": 12345, ""met"": true, ""before"": true, ""after"": true, ""second"": true, ""distance"": 451.262, ""life"": 1.0, ""automaticBoards"": 1, ""coin"": 74.0, ""collisionEnabled"": true, ""ageless"": false}]"
+SavedNative,MainScene native references and missing scripts,PASS,,,NativeSavedValidation.json,"{""name"": ""MainScene"", ""pass"": true, ""missing"": [], ""menu"": ""LevelSelectionPanel"", ""prefab"": ""Assets/SantaUI/Prefabs/Panels/LevelSelectionPanel.prefab"", ""giftBound"": true, ""homeActionCount"": 1, ""panelCount"": 13, ""canvas"": ""SantaMainUI"", ""reservedTop"": 90.0}"
+SavedNative,GameScene native references and missing scripts,PASS,,,NativeSavedValidation.json,"{""name"": ""GameScene"", ""pass"": true, ""missing"": [], ""prefab"": ""Assets/SantaUI/Prefabs/Panels/GameplayHUD.prefab"", ""panelCount"": 7, ""canvas"": ""SantaGameUI"", ""reservedTop"": 90.0, ""effects"": 6, ""board"": ""Board""}"
+DecodedVideo,HUD_OptionB_Continuous.mp4 decoded frame continuity,PASS,,,VideoReview/HUD_OptionB_Continuous.json,"{""video"": ""HUD_OptionB_Continuous.mp4"", ""sha256"": ""478058839ca2ef75c5c98f67277ae495f8fe9f02406d0b5601c7f505a4e47d6d"", ""native_frames"": 545, ""decoded_frames"": 545, ""trace_frames"": 545, ""distinct_decoded_images"": 418, ""contiguous_unity_frames"": true, ""native_skipped_frames"": 0, ""fps"": 30, ""observed_panels"": ["""", ""FailPanel"", ""GameplayHUD"", ""HomePanel"", ""PausePanel""], ""pass"": true}"
+DecodedVideo,Levels_ContinuousScroll.mp4 decoded frame continuity,PASS,,,VideoReview/Levels_ContinuousScroll.json,"{""video"": ""Levels_ContinuousScroll.mp4"", ""sha256"": ""aca559e7f800918c53e08ce0323116a8882f27cbfc392d0f7b725853282bdf10"", ""native_frames"": 162, ""decoded_frames"": 162, ""trace_frames"": 162, ""distinct_decoded_images"": 162, ""contiguous_unity_frames"": true, ""native_skipped_frames"": 0, ""fps"": 30, ""observed_panels"": [""LevelSelectionPanel""], ""pass"": true}"
+Device,"Physical phone orientation, safe area, touch hardware and 30/60 FPS",UNVERIFIED,,,IMPLEMENTATION_REPORT.md,Editor-only authorized. No build or physical-device test.

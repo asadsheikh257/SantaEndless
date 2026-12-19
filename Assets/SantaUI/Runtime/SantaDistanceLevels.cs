@@ -20,7 +20,7 @@ namespace SantaEndless.UI
         public static bool AtTarget(int level, float meters) =>
             Valid(level) && !float.IsNaN(meters) && !float.IsInfinity(meters) && meters >= Target(level);
         // Idempotent, sequential, and independent of coin / gift settlement.
-        // Only the selected target counts during a run. No automatic target change.
+        // The run's presentation advances to the next absolute target once this succeeds.
         public static bool TryComplete(int level, float meters)
         {
             if (!Unlocked(level) || Passed(level) || !AtTarget(level, meters)) return false;

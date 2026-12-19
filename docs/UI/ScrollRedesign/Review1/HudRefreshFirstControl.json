@@ -1,0 +1,16 @@
+{
+  "callsPerControl": 256,
+  "samples": {
+    "OptionBQA.StableRefresh": 1,
+    "OptionBQA.ChangedRefresh": 1
+  },
+  "managedAllocationBytes": {
+    "OptionBQA.StableRefresh": 10240,
+    "OptionBQA.ChangedRefresh": 45296
+  },
+  "elapsedMs": {
+    "OptionBQA.StableRefresh": 65.1766,
+    "OptionBQA.ChangedRefresh": 75.4312
+  },
+  "scope": "Native player-thread samples under marked repeated calls to the production SantaGameUI.Refresh; values held stable or specifically changed. No frame-performance inference."
+}

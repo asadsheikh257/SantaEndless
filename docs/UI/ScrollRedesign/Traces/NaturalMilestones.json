@@ -1,0 +1,64 @@
+[
+  {
+    "test": "Native hit bounds: play",
+    "pass": true,
+    "frame": 1410,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(360.00, 187.43)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: play",
+    "pass": true,
+    "frame": 1417,
+    "panel": null,
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Natural collision-enabled route accrues 300 and 450, advances two saved targets in the same world",
+    "pass": true,
+    "frame": 5287,
+    "panel": "GameplayHUD",
+    "observation": {
+      "attempt": 0,
+      "seed": 12345,
+      "met": true,
+      "before": true,
+      "after": true,
+      "second": true,
+      "distance": 451.262,
+      "life": 1.0,
+      "automaticBoards": 1,
+      "coin": 74.0,
+      "collisionEnabled": true,
+      "ageless": false
+    }
+  },
+  {
+    "test": "Uninterrupted collision-enabled natural milestone run",
+    "pass": true,
+    "frame": 5287,
+    "panel": "GameplayHUD",
+    "observation": [
+      {
+        "attempt": 0,
+        "seed": 12345,
+        "met": true,
+        "before": true,
+        "after": true,
+        "second": true,
+        "distance": 451.262,
+        "life": 1.0,
+        "automaticBoards": 1,
+        "coin": 74.0,
+        "collisionEnabled": true,
+        "ageless": false
+      }
+    ]
+  }
+]

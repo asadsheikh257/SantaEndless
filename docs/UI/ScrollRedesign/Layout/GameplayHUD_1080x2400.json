@@ -1,0 +1,136 @@
+{
+  "panel": "GameplayHUD",
+  "frame": 1221,
+  "scale": 1.5,
+  "safe": "(x:0.00, y:0.00, width:1080.00, height:2400.00)",
+  "content": "(x:0.00, y:0.00, width:1080.00, height:2265.00)",
+  "reserve": 90.0,
+  "active": [
+    "GameplayHUD"
+  ],
+  "controls": [
+    {
+      "name": "Pause",
+      "rect": "(x:923.70, y:2137.50, width:127.14, height:126.00)",
+      "interactable": true,
+      "clipped": false
+    },
+    {
+      "name": "Board",
+      "rect": "(x:879.30, y:83.77, width:169.20, height:251.48)",
+      "interactable": false,
+      "clipped": false
+    }
+  ],
+  "textRows": [
+    {
+      "name": "RunLabel",
+      "text": "RUN",
+      "rect": "(x:107.40, y:2220.00, width:144.63, height:34.50)",
+      "ink": "(x:153.31, y:2228.16, width:52.80, height:19.31)",
+      "fontSize": 16.85,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "RunCoins",
+      "text": "999,999",
+      "rect": "(x:39.74, y:2163.00, width:209.95, height:51.00)",
+      "ink": "(x:63.34, y:2167.21, width:162.99, height:38.13)",
+      "fontSize": 29.7,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "BankLabel",
+      "text": "BANK",
+      "rect": "(x:100.40, y:2116.50, width:151.63, height:27.00)",
+      "ink": "(x:144.91, y:2121.96, width:63.41, height:17.15)",
+      "fontSize": 15.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "BankCoins",
+      "text": "999,999",
+      "rect": "(x:42.08, y:2080.50, width:200.62, height:36.00)",
+      "ink": "(x:127.24, y:2083.48, width:114.97, height:26.90)",
+      "fontSize": 20.95,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "LevelLabel",
+      "text": "LEVEL 500",
+      "rect": "(x:301.41, y:2214.00, width:473.95, height:37.50)",
+      "ink": "(x:465.20, y:2220.26, width:146.53, height:24.85)",
+      "fontSize": 21.85,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Distance",
+      "text": "25,349 m",
+      "rect": "(x:298.83, y:2134.50, width:479.10, height:82.50)",
+      "ink": "(x:395.02, y:2141.27, width:286.93, height:61.83)",
+      "fontSize": 48.1,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Goals",
+      "text": "25,350 m target",
+      "rect": "(x:298.83, y:2104.50, width:479.10, height:31.50)",
+      "ink": "(x:447.40, y:2107.30, width:183.20, height:22.71)",
+      "fontSize": 16.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Lives",
+      "text": "12",
+      "rect": "(x:866.02, y:2070.00, width:60.04, height:48.00)",
+      "ink": "(x:876.33, y:2078.45, width:38.74, height:31.44)",
+      "fontSize": 27.95,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "LifeLabel",
+      "text": "LIFE",
+      "rect": "(x:820.11, y:2038.50, width:108.30, height:27.00)",
+      "ink": "(x:853.87, y:2044.49, width:41.37, height:16.01)",
+      "fontSize": 14.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Health",
+      "text": "1",
+      "rect": "(x:983.74, y:2070.00, width:60.04, height:48.00)",
+      "ink": "(x:1005.05, y:2078.45, width:15.94, height:30.98)",
+      "fontSize": 27.95,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "HealthLabel",
+      "text": "HEALTH",
+      "rect": "(x:937.83, y:2038.50, width:108.30, height:27.00)",
+      "ink": "(x:951.28, y:2044.49, width:81.40, height:16.01)",
+      "fontSize": 14.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Boards",
+      "text": "8",
+      "rect": "(x:888.60, y:14.32, width:156.00, height:84.60)",
+      "ink": "(x:952.40, y:37.41, width:28.16, height:38.19)",
+      "fontSize": 32.0,
+      "fit": true,
+      "partOfScroll": false
+    }
+  ],
+  "errors": []
+}

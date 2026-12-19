@@ -1,0 +1,442 @@
+{
+  "panel": "LevelSelectionPanel",
+  "frame": 819,
+  "scale": 1.06666672,
+  "safe": "(x:0.00, y:0.00, width:768.00, height:1024.00)",
+  "content": "(x:0.00, y:0.00, width:768.00, height:928.00)",
+  "reserve": 90.0,
+  "active": [
+    "LevelSelectionPanel"
+  ],
+  "controls": [
+    {
+      "name": "Back",
+      "rect": "(x:26.88, y:848.00, width:84.48, height:71.47)",
+      "interactable": true,
+      "clipped": false
+    },
+    {
+      "name": "GetLives",
+      "rect": "(x:675.84, y:854.40, width:65.28, height:60.80)",
+      "interactable": true,
+      "clipped": false
+    },
+    {
+      "name": "GoToCurrent",
+      "rect": "(x:477.97, y:689.07, width:224.86, height:55.47)",
+      "interactable": true,
+      "clipped": false
+    },
+    {
+      "name": "PooledLevel4",
+      "rect": "(x:55.85, y:765.87, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel5",
+      "rect": "(x:273.96, y:765.87, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel6",
+      "rect": "(x:492.07, y:765.87, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel7",
+      "rect": "(x:55.85, y:625.07, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel8",
+      "rect": "(x:273.96, y:625.07, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel9",
+      "rect": "(x:492.07, y:625.07, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel10",
+      "rect": "(x:55.85, y:484.27, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel11",
+      "rect": "(x:273.96, y:484.27, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel12",
+      "rect": "(x:492.07, y:484.27, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel13",
+      "rect": "(x:55.85, y:343.47, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel14",
+      "rect": "(x:273.96, y:343.47, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel15",
+      "rect": "(x:492.07, y:343.47, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel16",
+      "rect": "(x:55.85, y:202.67, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel17",
+      "rect": "(x:273.96, y:202.67, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel18",
+      "rect": "(x:492.07, y:202.67, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel19",
+      "rect": "(x:55.85, y:61.87, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    },
+    {
+      "name": "PooledLevel20",
+      "rect": "(x:273.96, y:61.87, width:203.18, height:121.60)",
+      "interactable": true,
+      "clipped": true
+    }
+  ],
+  "textRows": [
+    {
+      "name": "Heading",
+      "text": "LEVELS",
+      "rect": "(x:53.76, y:764.80, width:307.20, height:60.80)",
+      "ink": "(x:54.74, y:776.91, width:144.71, height:36.39)",
+      "fontSize": 45.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Coins",
+      "text": "999,999",
+      "rect": "(x:195.46, y:861.95, width:188.16, height:49.09)",
+      "ink": "(x:210.32, y:865.19, width:158.65, height:38.32)",
+      "fontSize": 40.25,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Lives",
+      "text": "3",
+      "rect": "(x:477.24, y:861.95, width:172.03, height:49.09)",
+      "ink": "(x:551.15, y:869.35, width:23.34, height:34.16)",
+      "fontSize": 40.25,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "PassedCount",
+      "text": "499 / 500 passed",
+      "rect": "(x:368.64, y:770.13, width:345.60, height:51.20)",
+      "ink": "(x:481.82, y:780.25, width:231.31, height:28.37)",
+      "fontSize": 27.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "CurrentLabel",
+      "text": "CURRENT LEVEL",
+      "rect": "(x:65.16, y:726.40, width:372.53, height:26.67)",
+      "ink": "(x:65.76, y:732.72, width:159.05, height:14.95)",
+      "fontSize": 18.3,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "CurrentTarget",
+      "text": "500 · 25,350 m",
+      "rect": "(x:65.16, y:683.73, width:372.53, height:41.60)",
+      "ink": "(x:65.95, y:689.24, width:207.70, height:27.42)",
+      "fontSize": 30.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Caption",
+      "text": "Go to level 500",
+      "rect": "(x:491.46, y:694.61, width:197.88, height:44.37)",
+      "ink": "(x:498.66, y:707.60, width:183.83, height:19.61)",
+      "fontSize": 24.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "Target",
+      "text": "24,700 m",
+      "rect": "(x:62.96, y:637.87, width:188.96, height:37.33)",
+      "ink": "(x:99.13, y:643.59, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "24,750 m",
+      "rect": "(x:281.07, y:637.87, width:188.96, height:37.33)",
+      "ink": "(x:317.24, y:643.59, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "24,800 m",
+      "rect": "(x:499.19, y:637.87, width:188.96, height:37.33)",
+      "ink": "(x:535.35, y:643.59, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "490",
+      "rect": "(x:68.04, y:537.60, width:178.80, height:58.67)",
+      "ink": "(x:115.68, y:549.46, width:82.37, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "24,850 m",
+      "rect": "(x:62.96, y:497.07, width:188.96, height:37.33)",
+      "ink": "(x:99.13, y:502.79, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "491",
+      "rect": "(x:286.15, y:537.60, width:178.80, height:58.67)",
+      "ink": "(x:339.14, y:549.46, width:70.99, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "24,900 m",
+      "rect": "(x:281.07, y:497.07, width:188.96, height:37.33)",
+      "ink": "(x:317.24, y:502.79, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "492",
+      "rect": "(x:504.27, y:537.60, width:178.80, height:58.67)",
+      "ink": "(x:554.52, y:549.46, width:77.32, height:34.86)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "24,950 m",
+      "rect": "(x:499.19, y:497.07, width:188.96, height:37.33)",
+      "ink": "(x:535.35, y:502.79, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "493",
+      "rect": "(x:68.04, y:396.80, width:178.80, height:58.67)",
+      "ink": "(x:118.22, y:408.66, width:77.05, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,000 m",
+      "rect": "(x:62.96, y:356.27, width:188.96, height:37.33)",
+      "ink": "(x:99.13, y:361.99, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "494",
+      "rect": "(x:286.15, y:396.80, width:178.80, height:58.67)",
+      "ink": "(x:334.74, y:408.66, width:80.21, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,050 m",
+      "rect": "(x:281.07, y:356.27, width:188.96, height:37.33)",
+      "ink": "(x:317.24, y:361.99, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "495",
+      "rect": "(x:504.27, y:396.80, width:178.80, height:58.67)",
+      "ink": "(x:554.54, y:408.66, width:76.41, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,100 m",
+      "rect": "(x:499.19, y:356.27, width:188.96, height:37.33)",
+      "ink": "(x:535.35, y:361.99, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "496",
+      "rect": "(x:68.04, y:256.00, width:178.80, height:58.67)",
+      "ink": "(x:117.15, y:267.86, width:79.20, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,150 m",
+      "rect": "(x:62.96, y:215.47, width:188.96, height:37.33)",
+      "ink": "(x:99.13, y:221.19, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "497",
+      "rect": "(x:286.15, y:256.00, width:178.80, height:58.67)",
+      "ink": "(x:336.98, y:267.86, width:76.92, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,200 m",
+      "rect": "(x:281.07, y:215.47, width:188.96, height:37.33)",
+      "ink": "(x:317.24, y:221.19, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "498",
+      "rect": "(x:504.27, y:256.00, width:178.80, height:58.67)",
+      "ink": "(x:553.49, y:267.81, width:79.35, height:34.86)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,250 m",
+      "rect": "(x:499.19, y:215.47, width:188.96, height:37.33)",
+      "ink": "(x:535.35, y:221.19, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "499",
+      "rect": "(x:68.04, y:115.20, width:178.80, height:58.67)",
+      "ink": "(x:117.38, y:127.06, width:78.98, height:34.81)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,300 m",
+      "rect": "(x:62.96, y:74.67, width:188.96, height:37.33)",
+      "ink": "(x:99.13, y:80.39, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Number",
+      "text": "500",
+      "rect": "(x:286.15, y:115.20, width:178.80, height:58.67)",
+      "ink": "(x:335.35, y:127.06, width:80.82, height:34.77)",
+      "fontSize": 43.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "Target",
+      "text": "25,350 m",
+      "rect": "(x:281.07, y:74.67, width:188.96, height:37.33)",
+      "ink": "(x:317.24, y:80.39, width:116.33, height:23.79)",
+      "fontSize": 25.0,
+      "fit": true,
+      "partOfScroll": true
+    },
+    {
+      "name": "VisibleRange",
+      "text": "Levels 487–500 / 500",
+      "rect": "(x:52.99, y:26.67, width:438.53, height:33.07)",
+      "ink": "(x:54.15, y:33.87, width:223.98, height:19.36)",
+      "fontSize": 21.0,
+      "fit": true,
+      "partOfScroll": false
+    },
+    {
+      "name": "ScrollHint",
+      "text": "Swipe to scroll",
+      "rect": "(x:499.20, y:26.67, width:216.58, height:33.07)",
+      "ink": "(x:557.40, y:31.16, width:158.79, height:21.50)",
+      "fontSize": 21.0,
+      "fit": true,
+      "partOfScroll": false
+    }
+  ],
+  "errors": []
+}

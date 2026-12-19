@@ -13,6 +13,9 @@ namespace SantaEndless.UI
         public GameObject readyPrompt;
         public Button boardButton, reviveButton, nextButton;
         public TMP_Text distance, runCoins, bankCoins, lives, health, boards, goal;
+        public TMP_Text levelLabel;
+        public GameObject hudBranding, goalTrack;
+        public SantaSlicedFill goalProgress;
         public Image[] stars;
         public Image[] completeStars;
         public Sprite starOn, starOff;
@@ -24,6 +27,7 @@ namespace SantaEndless.UI
         public GameObject World { get; private set; }
         public string Route { get; private set; }
         public int DistanceLevel { get; private set; }
+        public int ActiveDistanceLevel { get; private set; }
         bool levelReached;
         D3AnimationManager introAnimation;
         bool turning, introCollider, configuredAutoRun;
@@ -34,11 +38,7 @@ namespace SantaEndless.UI
             if(!World || !gui || gui!=D3GUIManager.instance || !isActiveAndEnabled || !World.activeInHierarchy) return;
             var attributes=World.GetComponentInChildren<D3GameAttribute>(true);
             if(attributes!=D3GameAttribute.gameAttribute) return;
-            if (DistanceLevel > 0 && !levelReached && SantaDistanceLevels.AtTarget(DistanceLevel, attributes.distance))
-            {
-                SantaDistanceLevels.TryComplete(DistanceLevel, attributes.distance);
-                levelReached=true;
-            }
+            AdvanceDistanceTargets(attributes.distance);
             SantaEndless.Gifts.GiftWallet.Result(giftRun, Route, D3GameAttribute.gameAttribute);
         }
         bool result, revived;
@@ -50,7 +50,9 @@ namespace SantaEndless.UI
         SantaSlicedFill[] effectViews;
         CanvasGroup[] effectGroups;
         readonly bool[] visibleEffects=new bool[6];
-        float lastDistance=float.NaN, lastRunCoins=float.NaN, lastBank=float.NaN, lastLives=float.NaN, lastHealth=float.NaN, lastBoards=float.NaN;
+        int lastDistance=int.MinValue, lastRunCoins=int.MinValue, lastBank=int.MinValue,
+            lastLives=int.MinValue, lastHealth=int.MinValue, lastBoards=int.MinValue;
+        readonly char[] numberBuffer=new char[32];
         readonly float[] lastEffectTime={float.NaN,float.NaN,float.NaN,float.NaN,float.NaN,float.NaN};
         int lastGoal=int.MinValue;
         void Awake()
@@ -70,6 +72,32 @@ namespace SantaEndless.UI
         {
             if(previous.Equals(value)) return;
             label.SetText(format,value); previous=value;
+        }
+        void Integer(TMP_Text label,int value,ref int previous,bool meters=false)
+        {
+            if (previous==value) return;
+            if (!value.TryFormat(numberBuffer.AsSpan(),out int length,"N0")) return;
+            if (meters) { numberBuffer[length++]=' '; numberBuffer[length++]='m'; }
+            label.SetCharArray(numberBuffer,0,length);
+            previous=value;
+        }
+        bool AdvanceDistanceTargets(float meters)
+        {
+            bool changed=false;
+            while (ActiveDistanceLevel > 0 && !levelReached && SantaDistanceLevels.AtTarget(ActiveDistanceLevel,meters))
+            {
+                if (!SantaDistanceLevels.Passed(ActiveDistanceLevel) &&
+                    !SantaDistanceLevels.TryComplete(ActiveDistanceLevel,meters)) break;
+                changed=true;
+                if (ActiveDistanceLevel == SantaDistanceLevels.Count) levelReached=true;
+                else ActiveDistanceLevel++;
+            }
+            return changed;
+        }
+        public override void Show(string id)
+        {
+            base.Show(id);
+            if (hudBranding) hudBranding.SetActive(id!="GameplayHUD");
         }
         bool Owns(MonoBehaviour owner)
         {
@@ -93,6 +121,7 @@ namespace SantaEndless.UI
         public override IEnumerator Prepare(string route)
         {
             DistanceLevel=SantaFlow.DistanceLevel(route);
+            ActiveDistanceLevel=DistanceLevel;
             Route=DistanceLevel>0 ? "Infinity" : route;
             levelReached=false;
             SantaRouteConfig config=null;
@@ -199,10 +228,8 @@ namespace SantaEndless.UI
                 Refresh();
             }
             if(DistanceLevel > 0 && !levelReached && !result && a.isPlaying && !a.pause && gui.AutoRun && a.life > 0 &&
-                SantaDistanceLevels.AtTarget(DistanceLevel, a.distance))
+                AdvanceDistanceTargets(a.distance))
             {
-                SantaDistanceLevels.TryComplete(DistanceLevel, a.distance);
-                levelReached=true;
                 Refresh();
             }
             if(DistanceLevel == 0 && !result && a.isPlaying && gui.AutoRun && a.UseStartSystem && (int)a.distance>a.ScoreToWin*4)
@@ -222,25 +249,55 @@ namespace SantaEndless.UI
         }
         public void Refresh()
         {
-            if(!gui || !D3GameAttribute.gameAttribute || !D3Controller.instace) return;
+            if(CurrentPanel!="GameplayHUD" || !gui || !D3GameAttribute.gameAttribute || !D3Controller.instace) return;
             var a=D3GameAttribute.gameAttribute; var c=D3Controller.instace;
-            Number(distance,"{0:0} m",Mathf.Floor(a.distance),ref lastDistance); Number(runCoins,"RUN  {0:0}",a.coin,ref lastRunCoins);
-            Number(bankCoins,"BANK  {0}",D3GameData.LoadCoin(),ref lastBank); Number(lives,"LIFE  {0}",D3GameData.LoadLife(),ref lastLives);
-            Number(health,"HEALTH  {0:0}",a.life,ref lastHealth); Number(boards,"{0}",a.HoveBoard,ref lastBoards);
+            int meters=Mathf.FloorToInt(a.distance);
+            Integer(distance,meters,ref lastDistance,true);
+            Integer(runCoins,Mathf.RoundToInt(a.coin),ref lastRunCoins);
+            Integer(bankCoins,D3GameData.LoadCoin(),ref lastBank);
+            // The persisted wallet is the existing spendable-life authority.
+            // The kit's per-run lifeSave cache can lag after a paid revive.
+            Integer(lives,D3GameData.LoadLife(),ref lastLives);
+            Integer(health,Mathf.RoundToInt(a.life),ref lastHealth);
+            Integer(boards,a.HoveBoard,ref lastBoards);
             bool finite=a.UseRandomScore||a.UseSpecificScore;
-            goal.gameObject.SetActive(finite || DistanceLevel > 0);
-            if(DistanceLevel > 0)
+            if(ActiveDistanceLevel > 0)
             {
-                int state = levelReached ? -DistanceLevel : DistanceLevel;
+                int target=SantaDistanceLevels.Target(ActiveDistanceLevel);
+                int state=levelReached ? -ActiveDistanceLevel : ActiveDistanceLevel;
                 if(lastGoal != state)
                 {
-                    goal.SetText(levelReached ? "LEVEL {0} PASSED" : "LEVEL {0}  /  {1:0} m",
-                        (float)DistanceLevel, (float)SantaDistanceLevels.Target(DistanceLevel));
+                    levelLabel.SetText(levelReached ? "LEVEL {0} PASSED" : "LEVEL {0}",ActiveDistanceLevel);
+                    goal.text=target.ToString("N0")+" m target";
                     lastGoal = state;
                 }
+                goalProgress.SetFraction(target > 0 ? Mathf.Clamp01((float)meters/target) : 0);
+                if(!goalTrack.activeSelf) goalTrack.SetActive(true);
             }
-            if(finite && lastGoal!=a.ScoreToWin) { goal.SetText("GOALS  {0} / {1} / {2} m",a.ScoreToWin,a.ScoreToWin*2,a.ScoreToWin*4); lastGoal=a.ScoreToWin; }
-            for(int i=0;i<stars.Length;i++) { stars[i].gameObject.SetActive(finite); stars[i].sprite=(int)a.distance>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff; }
+            else if(finite)
+            {
+                if(lastGoal!=a.ScoreToWin)
+                {
+                    levelLabel.text="DISTANCE GOALS";
+                    goal.text=a.ScoreToWin.ToString("N0")+" / "+(a.ScoreToWin*2).ToString("N0")+" / "+(a.ScoreToWin*4).ToString("N0")+" m";
+                    lastGoal=a.ScoreToWin;
+                }
+                if(goalTrack.activeSelf) goalTrack.SetActive(false);
+            }
+            else if(lastGoal!=0)
+            {
+                bool completed=SantaDistanceLevels.Completed==SantaDistanceLevels.Count;
+                levelLabel.text="ENDLESS";
+                goal.text=completed?"ALL 500 LEVELS PASSED":"FREE RUN";
+                goalProgress.SetFraction(completed?1:0);
+                goalTrack.SetActive(completed);
+                lastGoal=0;
+            }
+            for(int i=0;i<stars.Length;i++)
+            {
+                if(stars[i].gameObject.activeSelf!=finite) stars[i].gameObject.SetActive(finite);
+                if(finite) stars[i].sprite=meters>a.ScoreToWin*(i==0?1:i==1?2:4)?starOn:starOff;
+            }
             readyPrompt.SetActive(CurrentPanel=="GameplayHUD"&&!turning&&!gui.AutoRun&&!result);
             boardButton.interactable=CurrentPanel=="GameplayHUD"&&gui.AutoRun&&!a.pause&&!c.IsHoverboard&&!c.IsSpecial&&!c.isSprint&&!c.IsPowerMounting&&a.HoveBoard>0;
             SetEffect(0,c.timeMagnet); SetEffect(1,c.timeJump); SetEffect(2,c.timeMultiply); SetEffect(3,c._ImmortalityTime); SetEffect(4,c.timeSprint); SetEffect(5,c.timeSpecial);

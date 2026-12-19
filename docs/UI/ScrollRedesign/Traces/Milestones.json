@@ -1,0 +1,121 @@
+[
+  {
+    "test": "Native accumulated distance immediately before target",
+    "pass": true,
+    "frame": 5084,
+    "panel": "GameplayHUD",
+    "observation": 296.2749
+  },
+  {
+    "test": "HUD matches real engine/wallet: target advances to 450",
+    "pass": true,
+    "frame": 5119,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 300,
+      "distance": 301.315765,
+      "coin": 0.0,
+      "bank": 48,
+      "life": 5,
+      "cachedLife": 5,
+      "health": 1.0,
+      "boards": 7,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.6666667,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "300 m completion saves and advances in the original Endless world",
+    "pass": true,
+    "frame": 5119,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "HUD matches real engine/wallet: target advances to 500",
+    "pass": true,
+    "frame": 6311,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 450,
+      "distance": 451.338,
+      "coin": 0.0,
+      "bank": 48,
+      "life": 5,
+      "cachedLife": 5,
+      "health": 1.0,
+      "boards": 7,
+      "activeLevel": 3,
+      "target": 500,
+      "fill": 0.9,
+      "label": "LEVEL 3",
+      "goal": "500 m target"
+    }
+  },
+  {
+    "test": "450 m completion continues same actual run",
+    "pass": true,
+    "frame": 6311,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "HUD matches real engine/wallet: near final level",
+    "pass": true,
+    "frame": 6506,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 25340,
+      "distance": 25341.1875,
+      "coin": 999999.0,
+      "bank": 999999,
+      "life": 12,
+      "cachedLife": 12,
+      "health": 1.0,
+      "boards": 8,
+      "activeLevel": 500,
+      "target": 25350,
+      "fill": 0.999605536,
+      "label": "LEVEL 500",
+      "goal": "25,350 m target"
+    }
+  },
+  {
+    "test": "HUD matches real engine/wallet: final level",
+    "pass": true,
+    "frame": 6585,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 25351,
+      "distance": 25351.2676,
+      "coin": 999999.0,
+      "bank": 999999,
+      "life": 12,
+      "cachedLife": 12,
+      "health": 1.0,
+      "boards": 8,
+      "activeLevel": 500,
+      "target": 25350,
+      "fill": 1.0,
+      "label": "LEVEL 500 PASSED",
+      "goal": "25,350 m target"
+    }
+  },
+  {
+    "test": "Level 500 completes without level 501 or ending Endless",
+    "pass": true,
+    "frame": 6615,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Completed campaign Home Play continues ordinary Endless",
+    "pass": true,
+    "frame": 6804,
+    "panel": "GameplayHUD",
+    "observation": null
+  }
+]

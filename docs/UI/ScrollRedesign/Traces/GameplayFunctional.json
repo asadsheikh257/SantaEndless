@@ -1,0 +1,510 @@
+[
+  {
+    "test": "Native hit bounds: play",
+    "pass": true,
+    "frame": 1357,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(360.00, 187.43)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: play",
+    "pass": true,
+    "frame": 1364,
+    "panel": "HomePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Endless ready/start with selected real level and zero-based distance",
+    "pass": true,
+    "frame": 1459,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Existing production touch input is enabled",
+    "pass": true,
+    "frame": 1490,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "HUD matches real engine/wallet: run start",
+    "pass": true,
+    "frame": 1496,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 0,
+      "distance": 1.63333344,
+      "coin": 0.0,
+      "bank": 48,
+      "life": 12,
+      "cachedLife": 12,
+      "health": 1.0,
+      "boards": 8,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.0,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "Actual pooled trigger: Coin",
+    "pass": true,
+    "frame": 1503,
+    "panel": "GameplayHUD",
+    "observation": {
+      "item": "Item[2][59]",
+      "coin": 1.0,
+      "life": 1.0
+    }
+  },
+  {
+    "test": "HUD matches real engine/wallet: coin pickup",
+    "pass": true,
+    "frame": 1510,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 3,
+      "distance": 4.89999962,
+      "coin": 1.0,
+      "bank": 48,
+      "life": 12,
+      "cachedLife": 12,
+      "health": 1.0,
+      "boards": 8,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.006666667,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "Run pickup does not prematurely change persistent bank",
+    "pass": true,
+    "frame": 1510,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Gameplay gesture begins outside interactive hit bounds: left from central stat card",
+    "pass": true,
+    "frame": 1510,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Actual gameplay swipe: left from central stat card",
+    "pass": true,
+    "frame": 1523,
+    "panel": "GameplayHUD",
+    "observation": {
+      "root": "(-1.800, 0.030, 39.933)",
+      "isRoll": false
+    }
+  },
+  {
+    "test": "Gameplay gesture begins outside interactive hit bounds: right from central stat card",
+    "pass": true,
+    "frame": 1531,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Actual gameplay swipe: right from central stat card",
+    "pass": true,
+    "frame": 1544,
+    "panel": "GameplayHUD",
+    "observation": {
+      "root": "(0.000, 0.030, 44.833)",
+      "isRoll": false
+    }
+  },
+  {
+    "test": "Gameplay gesture begins outside interactive hit bounds: jump under stat cards",
+    "pass": true,
+    "frame": 1544,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Actual gameplay swipe: jump under stat cards",
+    "pass": true,
+    "frame": 1557,
+    "panel": "GameplayHUD",
+    "observation": {
+      "root": "(0.000, 1.497, 47.867)",
+      "isRoll": false
+    }
+  },
+  {
+    "test": "Gameplay gesture begins outside interactive hit bounds: slide beneath HUD",
+    "pass": true,
+    "frame": 1570,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Actual gameplay swipe: slide beneath HUD",
+    "pass": true,
+    "frame": 1583,
+    "panel": "GameplayHUD",
+    "observation": {
+      "root": "(0.000, 0.030, 53.933)",
+      "isRoll": true
+    }
+  },
+  {
+    "test": "Actual pooled trigger: ItemMagnet",
+    "pass": true,
+    "frame": 1608,
+    "panel": "GameplayHUD",
+    "observation": {
+      "item": "Item[5][0]",
+      "coin": 1.0,
+      "life": 1.0
+    }
+  },
+  {
+    "test": "Real magnet timer visible",
+    "pass": true,
+    "frame": 1615,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: pause",
+    "pass": true,
+    "frame": 1617,
+    "panel": "GameplayHUD",
+    "observation": {
+      "point": "(658.18, 1147.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: pause",
+    "pass": true,
+    "frame": 1624,
+    "panel": "PausePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Pause freezes the same run and existing power timer",
+    "pass": true,
+    "frame": 1646,
+    "panel": "PausePanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: resume",
+    "pass": true,
+    "frame": 1648,
+    "panel": "PausePanel",
+    "observation": {
+      "point": "(360.00, 666.40)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: resume",
+    "pass": true,
+    "frame": 1655,
+    "panel": "GameplayHUD",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "HUD matches real engine/wallet: resume",
+    "pass": true,
+    "frame": 1660,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 31,
+      "distance": 32.666687,
+      "coin": 1.0,
+      "bank": 48,
+      "life": 12,
+      "cachedLife": 12,
+      "health": 1.0,
+      "boards": 8,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.06888889,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "Native hit bounds: board",
+    "pass": true,
+    "frame": 1662,
+    "panel": "GameplayHUD",
+    "observation": {
+      "point": "(642.60, 110.08)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: board",
+    "pass": true,
+    "frame": 1669,
+    "panel": "GameplayHUD",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Existing board hit target consumes one inventory use",
+    "pass": true,
+    "frame": 1676,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Actual obstacle consumes board protection",
+    "pass": true,
+    "frame": 1692,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Genuine obstacle collision reaches existing failure panel",
+    "pass": true,
+    "frame": 1728,
+    "panel": "FailPanel",
+    "observation": null
+  },
+  {
+    "test": "Actual failure settles original coin split and life consumption",
+    "pass": true,
+    "frame": 1728,
+    "panel": "FailPanel",
+    "observation": {
+      "finalCoins": 1,
+      "kept": 1,
+      "bank": 49,
+      "life": 11
+    }
+  },
+  {
+    "test": "Native hit bounds: retry",
+    "pass": true,
+    "frame": 1742,
+    "panel": "FailPanel",
+    "observation": {
+      "point": "(360.00, 279.65)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: retry",
+    "pass": true,
+    "frame": 1749,
+    "panel": "FailPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Actual retry has fresh run values and persistent settled bank",
+    "pass": true,
+    "frame": 1843,
+    "panel": "GameplayHUD",
+    "observation": {
+      "oldDistance": 41.30003
+    }
+  },
+  {
+    "test": "HUD matches real engine/wallet: after failure retry",
+    "pass": true,
+    "frame": 1892,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 3,
+      "distance": 4.4333334,
+      "coin": 0.0,
+      "bank": 49,
+      "life": 11,
+      "cachedLife": 11,
+      "health": 1.0,
+      "boards": 7,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.006666667,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "Native hit bounds: pause",
+    "pass": true,
+    "frame": 1894,
+    "panel": "GameplayHUD",
+    "observation": {
+      "point": "(658.18, 1147.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: pause",
+    "pass": true,
+    "frame": 1901,
+    "panel": "PausePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: retry",
+    "pass": true,
+    "frame": 1903,
+    "panel": "PausePanel",
+    "observation": {
+      "point": "(360.00, 481.95)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: retry",
+    "pass": true,
+    "frame": 1910,
+    "panel": null,
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Retry cycle 1 retains one foreground owner/event system",
+    "pass": true,
+    "frame": 2003,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: pause",
+    "pass": true,
+    "frame": 2048,
+    "panel": "GameplayHUD",
+    "observation": {
+      "point": "(658.18, 1147.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: pause",
+    "pass": true,
+    "frame": 2055,
+    "panel": "PausePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: retry",
+    "pass": true,
+    "frame": 2057,
+    "panel": "PausePanel",
+    "observation": {
+      "point": "(360.00, 481.95)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: retry",
+    "pass": true,
+    "frame": 2064,
+    "panel": "PausePanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Retry cycle 2 retains one foreground owner/event system",
+    "pass": true,
+    "frame": 2157,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Genuine obstacle collision reaches existing failure panel",
+    "pass": true,
+    "frame": 2271,
+    "panel": "FailPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: revive",
+    "pass": true,
+    "frame": 2273,
+    "panel": "FailPanel",
+    "observation": {
+      "point": "(360.00, 464.10)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: revive",
+    "pass": true,
+    "frame": 2280,
+    "panel": "GameplayHUD",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "HUD matches real engine/wallet: revive",
+    "pass": true,
+    "frame": 2286,
+    "panel": "GameplayHUD",
+    "observation": {
+      "displayed": 2,
+      "distance": 2.301567,
+      "coin": 0.0,
+      "bank": 49,
+      "life": 9,
+      "cachedLife": 10,
+      "health": 1.0,
+      "boards": 7,
+      "activeLevel": 2,
+      "target": 450,
+      "fill": 0.00444444455,
+      "label": "LEVEL 2",
+      "goal": "450 m target"
+    }
+  },
+  {
+    "test": "Revive preserves run, independent LIFE and HEALTH, and settled bank",
+    "pass": true,
+    "frame": 2286,
+    "panel": "GameplayHUD",
+    "observation": {
+      "oldLife": 10,
+      "actualLife": 9,
+      "cachedLife": 10,
+      "oldDistance": 1.04662526,
+      "distance": 2.301567,
+      "oldBank": 49,
+      "bank": 49
+    }
+  }
+]

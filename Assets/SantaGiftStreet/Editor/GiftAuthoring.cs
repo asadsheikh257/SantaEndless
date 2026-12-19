@@ -171,6 +171,16 @@ namespace SantaEndless.Gifts.Editor
                 "Remove obsolete Home purchase actions");
             Check(FindAction(host.progressPanel,"sendGifts")==host.send &&
                 FindAction(host.progressPanel,"buyAndSendGifts")==host.buyAndSend,"Bind separate confirm and ready-queue actions");
+            Check(FindAction(host.progressPanel,"confirmGiftPurchase")==host.confirmPurchase &&
+                host.confirmPurchase.transform.IsChildOf(host.purchaseConfirmation.transform) &&
+                FindAction(host.progressPanel,"cancelGiftPurchase").transform.IsChildOf(host.purchaseConfirmation.transform),
+                "Keep the quoted purchase confirmation and cancellation inside Gift Progress");
+            Check(FindAction(host.progressPanel,"giftBack") && host.progressScroll.vertical && !host.progressScroll.horizontal,
+                "Keep fixed Back and vertically scrollable Gift Progress content");
+            Check(host.homeProgress.All(i=>i && i.transform.IsChildOf(entry.transform)) &&
+                host.houseLights.All(i=>i && i.transform.IsChildOf(host.progressPanel.transform)) &&
+                host.streetLocks.All(i=>i && i.transform.IsChildOf(host.progressPanel.transform)),
+                "Bind all native house, segment and lock visual states");
             var later=FindAction(host.progressPanel,"laterGifts");
             Check(host.secondaryPurchaseSprite==later.image.sprite,"Use the existing secondary button artwork");
             foreach(var id in new[]{"SendCaption","BuyCaption"})

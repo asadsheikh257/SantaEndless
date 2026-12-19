@@ -1,0 +1,22 @@
+[
+  {
+    "test": "Native HUD refresh control samples captured",
+    "pass": true,
+    "frame": 8102,
+    "panel": "GameplayHUD",
+    "observation": {
+      "samples": {
+        "OptionBQA.StableRefresh": 1,
+        "OptionBQA.ChangedRefresh": 1
+      },
+      "totals": {
+        "OptionBQA.StableRefresh": 10240,
+        "OptionBQA.ChangedRefresh": 45296
+      },
+      "timings": {
+        "OptionBQA.StableRefresh": 65.1766,
+        "OptionBQA.ChangedRefresh": 75.4312
+      }
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "test": "Preserved legacy route NoEnemy",
+    "pass": true,
+    "frame": 5568,
+    "panel": "GameplayHUD",
+    "observation": {
+      "finite": false,
+      "ScoreToWin": 0,
+      "goal": "FREE RUN",
+      "level": "ENDLESS",
+      "distance": 2.330563
+    }
+  },
+  {
+    "test": "Legacy pause/resume NoEnemy",
+    "pass": true,
+    "frame": 5586,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Preserved legacy route Levels1",
+    "pass": true,
+    "frame": 5786,
+    "panel": "GameplayHUD",
+    "observation": {
+      "finite": true,
+      "ScoreToWin": 516,
+      "goal": "516 / 1,032 / 2,064 m",
+      "level": "DISTANCE GOALS",
+      "distance": 2.38090944
+    }
+  },
+  {
+    "test": "Legacy pause/resume Levels1",
+    "pass": true,
+    "frame": 5804,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Preserved legacy route Levels2",
+    "pass": true,
+    "frame": 6006,
+    "panel": "GameplayHUD",
+    "observation": {
+      "finite": true,
+      "ScoreToWin": 1116,
+      "goal": "1,116 / 2,232 / 4,464 m",
+      "level": "DISTANCE GOALS",
+      "distance": 2.36876249
+    }
+  },
+  {
+    "test": "Legacy pause/resume Levels2",
+    "pass": true,
+    "frame": 6024,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Preserved legacy route Levels3",
+    "pass": true,
+    "frame": 6224,
+    "panel": "GameplayHUD",
+    "observation": {
+      "finite": true,
+      "ScoreToWin": 1716,
+      "goal": "1,716 / 3,432 / 6,864 m",
+      "level": "DISTANCE GOALS",
+      "distance": 2.321809
+    }
+  },
+  {
+    "test": "Legacy pause/resume Levels3",
+    "pass": true,
+    "frame": 6242,
+    "panel": "GameplayHUD",
+    "observation": null
+  }
+]

@@ -1,96 +1,194 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace SantaEndless.UI
 {
-    // Twenty recycled controls cover all 500 levels (25 pages), with no
-    // per-frame construction or hidden 500-button layout/rebuild cost.
-    internal sealed class SantaDistanceLevelMenu
+    // The viewport, controls and template are saved uGUI objects. Only the
+    // visible rows and their overscan are instantiated as the list is opened.
+    public sealed class SantaDistanceLevelMenu : MonoBehaviour
     {
-        public const int PageSize = 20;
-        public const int PageCount = SantaDistanceLevels.Count / PageSize;
-        readonly SantaMainUI owner;
-        readonly Button[] tiles = new Button[PageSize];
-        readonly TMP_Text[] labels = new TMP_Text[PageSize];
-        readonly SantaAction[] actions = new SantaAction[PageSize];
-        readonly Button previous, next;
-        readonly TMP_Text pageLabel;
-        readonly Button template;
-        readonly TMP_Text font;
-        int page;
-        public SantaDistanceLevelMenu(SantaMainUI screen)
+        const int Columns = 3;
+        const int RowCount = (SantaDistanceLevels.Count + Columns - 1) / Columns;
+        [SerializeField] float rowHeight = 114;
+        [SerializeField] float rowSpacing = 18;
+        [SerializeField] float columnSpacing = 14;
+        public ScrollRect scroll;
+        public Button tileTemplate;
+        public TMP_Text passedCount, currentTarget, goCaption, visibleRange;
+        public Sprite passedTile, currentTile, lockedTile, check, play, locked;
+
+        sealed class Tile
         {
-            owner = screen;
-            var panel = owner.Panel("LevelSelectionPanel");
-            template = owner.levelButtons[0]; font = owner.levelLabels[0];
-            foreach(var text in panel.GetComponentsInChildren<TMP_Text>(true))
-                if(text.name=="Subtitle") text.text="Reach the target and keep running";
-            // Use the verified existing panel body, below subtitle and above
-            // bottom paging row. The header, wallets and Back stay untouched.
-            var root = Rect("DistanceLevelGrid", panel.transform, .055f, .045f, .945f, .775f);
-            for (int i = 0; i < PageSize; i++)
+            public RectTransform rect;
+            public Button button;
+            public SantaAction action;
+            public TMP_Text number, target;
+            public Image status;
+            public int level, completed = -1;
+        }
+
+        readonly List<Tile> tiles = new List<Tile>();
+        readonly string[] numbers = new string[SantaDistanceLevels.Count];
+        readonly string[] targets = new string[SantaDistanceLevels.Count];
+        static readonly Color32 Cream = new Color32(255, 240, 208, 255);
+        static readonly Color32 Muted = new Color32(183, 215, 219, 255);
+        static readonly Color32 Brown = new Color32(67, 34, 0, 255);
+        int completed = -1;
+        int firstVisible = -1, lastVisible = -1;
+        float viewportHeight = -1;
+        bool opened;
+        bool atBottom;
+
+        float Pitch => rowHeight + rowSpacing;
+        int Current => Mathf.Min(SantaDistanceLevels.Count, completed + 1);
+        public int PooledTileCount => tiles.Count;
+
+        void OnEnable()
+        {
+            scroll.onValueChanged.AddListener(OnScroll);
+            Open();
+        }
+
+        void OnDisable()
+        {
+            if (!scroll) return;
+            scroll.onValueChanged.RemoveListener(OnScroll);
+            scroll.StopMovement();
+            opened = false;
+        }
+
+        public void Open()
+        {
+            opened = true;
+            for (int i = 0; i < numbers.Length; i++)
             {
-                int col = i % 4, row = i / 4;
-                float x = col * .25f, y = .985f - row * .17f;
-                tiles[i] = Control(root, "LevelSlot" + (i + 1),
-                    x + .008f, y - .155f, x + .242f, y, "selectDistanceLevel", out labels[i], out actions[i]);
+                if (numbers[i] != null) continue;
+                numbers[i] = (i + 1).ToString();
+                targets[i] = SantaDistanceLevels.Target(i + 1).ToString("N0") + " m";
             }
-            previous = Control(root, "PreviousPage", .025f, .012f, .24f, .115f, "distancePrevious", out var prevLabel, out _);
-            prevLabel.text = "PREV";
-            next = Control(root, "NextPage", .76f, .012f, .975f, .115f, "distanceNext", out var nextLabel, out _);
-            nextLabel.text = "NEXT";
-            pageLabel = Label(Rect("Page", root, .25f, .012f, .75f, .115f));
-            foreach (var old in owner.levelButtons) if (old) old.gameObject.SetActive(false);
-            foreach (var old in owner.levelStars) if (old) old.gameObject.SetActive(false);
+            scroll.content.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, RowCount * Pitch - rowSpacing);
+            Canvas.ForceUpdateCanvases();
+            Refresh();
+            FocusCurrent();
         }
-        static RectTransform Rect(string name, Transform parent, float x0, float y0, float x1, float y1)
-        {
-            var rect = new GameObject(name, typeof(RectTransform)).GetComponent<RectTransform>();
-            rect.SetParent(parent, false); rect.anchorMin = new Vector2(x0,y0); rect.anchorMax = new Vector2(x1,y1);
-            rect.offsetMin = rect.offsetMax = Vector2.zero;
-            return rect;
-        }
-        TMP_Text Label(RectTransform rect)
-        {
-            var label = rect.gameObject.AddComponent<TextMeshProUGUI>();
-            label.font = font.font; label.fontSharedMaterial = font.fontSharedMaterial;
-            label.color = font.color; label.alignment = TextAlignmentOptions.Center;
-            label.enableAutoSizing = true; label.fontSizeMin = 12; label.fontSizeMax = 30;
-            label.lineSpacing = -4;
-            label.textWrappingMode = TextWrappingModes.NoWrap; label.raycastTarget = false;
-            return label;
-        }
-        Button Control(Transform parent, string name, float x0, float y0, float x1, float y1,
-                       string action, out TMP_Text label, out SantaAction command)
-        {
-            var rect = Rect(name, parent, x0,y0,x1,y1);
-            var image = rect.gameObject.AddComponent<Image>();
-            image.sprite = template.image.sprite; image.type = template.image.type;
-            image.color = template.image.color;
-            var button = rect.gameObject.AddComponent<Button>();
-            button.targetGraphic = image; button.colors = template.colors;
-            button.transition = Selectable.Transition.ColorTint;
-            var navigation = button.navigation; navigation.mode = Navigation.Mode.None; button.navigation = navigation;
-            label = Label(Rect("Caption", rect,.1f,.15f,.9f,.85f));
-            command = rect.gameObject.AddComponent<SantaAction>(); command.action = action;
-            return button;
-        }
-        public void Open() { page = (SantaDistanceLevels.Current - 1) / PageSize; Refresh(); }
-        public void Change(int delta) { page = Mathf.Clamp(page + delta, 0, PageCount - 1); Refresh(); }
+
         public void Refresh()
         {
-            for(int i = 0; i < PageSize; i++)
+            int next = SantaDistanceLevels.Completed;
+            if (completed != next)
             {
-                int level = page * PageSize + i + 1;
-                actions[i].argument = level;
-                tiles[i].interactable = SantaDistanceLevels.Unlocked(level);
-                string status = SantaDistanceLevels.Passed(level) ? "PASSED" : tiles[i].interactable ? "PLAY" : "LOCKED";
-                labels[i].text = level + "\n" + SantaDistanceLevels.Target(level).ToString("N0") + " m\n" + status;
-                tiles[i].gameObject.name = "DistanceLevel" + level;
+                completed = next;
+                passedCount.text = completed.ToString("N0") + " / " + SantaDistanceLevels.Count + " passed";
+                currentTarget.text = numbers[Current - 1] + " · " + targets[Current - 1];
+                goCaption.text = "Go to level " + numbers[Current - 1];
             }
-            previous.interactable = page > 0; next.interactable = page + 1 < PageCount;
-            pageLabel.text = (page + 1) + " / " + PageCount;
+            if (opened) UpdateWindow();
+        }
+
+        public void FocusCurrent()
+        {
+            if (!opened) return;
+            scroll.StopMovement();
+            float maxOffset = Mathf.Max(0, scroll.content.rect.height - scroll.viewport.rect.height);
+            float offset = Mathf.Min(maxOffset, ((Current - 1) / Columns) * Pitch);
+            scroll.verticalNormalizedPosition = maxOffset > 0 ? 1 - offset / maxOffset : 1;
+            UpdateWindow();
+        }
+
+        void LateUpdate()
+        {
+            if (opened && !Mathf.Approximately(viewportHeight, scroll.viewport.rect.height))
+                UpdateWindow();
+        }
+
+        void OnScroll(Vector2 position)
+        {
+            if (opened) UpdateWindow();
+        }
+
+        void AddTile()
+        {
+            var button = Instantiate(tileTemplate, scroll.content, false);
+            button.name = "PooledLevel" + (tiles.Count + 1);
+            tiles.Add(new Tile {
+                rect = (RectTransform)button.transform,
+                button = button,
+                action = button.GetComponent<SantaAction>(),
+                number = button.transform.Find("Number").GetComponent<TMP_Text>(),
+                target = button.transform.Find("Target").GetComponent<TMP_Text>(),
+                status = button.transform.Find("StatusIcon").GetComponent<Image>()
+            });
+        }
+
+        void UpdateWindow()
+        {
+            float height = scroll.viewport.rect.height;
+            float maxOffset = Mathf.Max(0, scroll.content.rect.height - height);
+            // Preserve the end of the continuous list if the safe area or
+            // aspect ratio changes while the player is resting at its end.
+            if (atBottom && viewportHeight > 0 && !Mathf.Approximately(viewportHeight, height))
+            {
+                scroll.StopMovement();
+                scroll.content.anchoredPosition = new Vector2(0, maxOffset);
+            }
+            viewportHeight = height;
+            float offset = Mathf.Clamp(scroll.content.anchoredPosition.y, 0, maxOffset);
+            atBottom = maxOffset > 0 && maxOffset - offset < 1;
+            int first = Mathf.Clamp(Mathf.FloorToInt(offset / Pitch), 0, RowCount - 1);
+            int last = Mathf.Clamp(Mathf.CeilToInt((offset + viewportHeight) / Pitch) - 1, first, RowCount - 1);
+            const int Overscan = 1;
+            int startRow = Mathf.Max(0, first - Overscan);
+            int endRow = Mathf.Min(RowCount - 1, last + Overscan);
+            int needed = (Mathf.CeilToInt(viewportHeight / Pitch) + 1 + Overscan * 2) * Columns;
+            needed = Mathf.Clamp(needed, Columns, RowCount * Columns);
+            while (tiles.Count < needed) AddTile();
+
+            int capacity = tiles.Count / Columns;
+            for (int i = 0; i < tiles.Count; i++)
+            {
+                int row = startRow + (i / Columns - startRow % capacity + capacity) % capacity;
+                int col = i % Columns;
+                int level = row * Columns + col + 1;
+                var tile = tiles[i];
+                bool visible = row <= endRow && level <= SantaDistanceLevels.Count;
+                if (visible) Bind(tile, level, row, col);
+                if (tile.button.gameObject.activeSelf != visible)
+                    tile.button.gameObject.SetActive(visible);
+            }
+            if (firstVisible != first || lastVisible != last)
+            {
+                firstVisible = first;
+                lastVisible = last;
+                visibleRange.text = "Levels " + (first * Columns + 1) + "–" +
+                    Mathf.Min(SantaDistanceLevels.Count, (last + 1) * Columns) + " / " + SantaDistanceLevels.Count;
+            }
+        }
+
+        void Bind(Tile tile, int level, int row, int col)
+        {
+            if (tile.level == level && tile.completed == completed) return;
+            tile.level = level;
+            tile.completed = completed;
+            // Each pooled SantaAction owns one callback for its entire lifetime.
+            // The EventSystem cancels the click when ScrollRect receives a drag.
+            tile.action.argument = level;
+            tile.rect.anchorMin = new Vector2(col / (float)Columns, 1);
+            tile.rect.anchorMax = new Vector2((col + 1) / (float)Columns, 1);
+            tile.rect.offsetMin = new Vector2(columnSpacing / 2, -row * Pitch - rowHeight);
+            tile.rect.offsetMax = new Vector2(-columnSpacing / 2, -row * Pitch);
+            bool passed = level <= completed;
+            bool current = !passed && level == Current;
+            tile.button.image.sprite = passed ? passedTile : current ? currentTile : lockedTile;
+            tile.button.image.pixelsPerUnitMultiplier = current ? 3 : 2.3f;
+            tile.button.image.color = passed || current ? Color.white : new Color32(117, 159, 172, 255);
+            tile.button.interactable = passed || current;
+            tile.number.text = numbers[level - 1];
+            tile.target.text = targets[level - 1];
+            tile.number.color = tile.target.color = current ? Brown : passed ? Cream : Muted;
+            tile.status.sprite = passed ? check : current ? play : locked;
+            tile.status.color = passed || current ? Color.white : new Color32(152, 169, 161, 255);
         }
     }
 }

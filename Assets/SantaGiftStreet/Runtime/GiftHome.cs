@@ -18,7 +18,13 @@ namespace SantaEndless.Gifts
         public Button buyAndSend;
         public Sprite secondaryPurchaseSprite;
         public TMP_Text homeBadge,homeDelivered;
-        GiftQuote displayedQuote, loadingQuote;
+        public Image[] homeProgress, houseLights, streetLocks;
+        public Sprite progressOn, progressOff, selectedTabSprite;
+        public ScrollRect progressScroll;
+        public GameObject purchaseConfirmation;
+        public GameObject wishPriceIcon;
+        public Button confirmPurchase;
+        GiftQuote displayedQuote, confirmingQuote, loadingQuote;
         public SantaSlicedFill savingsFill;
         public Button[] streetButtons;
         public bool Showing {get;private set;}
@@ -36,7 +42,10 @@ namespace SantaEndless.Gifts
             send!=buyAndSend&&send.image&&buyAndSend.image&&secondaryPurchaseSprite&&
             send.transform.IsChildOf(progressPanel.transform)&&buyAndSend.transform.IsChildOf(progressPanel.transform)&&
             skip!=speed&&speed!=run&&skip!=run&&streetButtons!=null&&streetButtons.Length==WishList.StreetCount&&
-            homeBadge&&homeDelivered&&savingsFill;
+            homeBadge&&homeDelivered&&savingsFill&&
+            homeProgress!=null&&homeProgress.Length==WishList.Count&&houseLights!=null&&houseLights.Length==WishList.Count&&
+            streetLocks!=null&&streetLocks.Length==WishList.StreetCount&&progressOn&&progressOff&&selectedTabSprite&&
+            progressScroll&&purchaseConfirmation&&confirmPurchase&&wishPriceIcon;
         void Awake(){home=GetComponent<SantaMainUI>();if(!Bound)return;skip.onClick.AddListener(Skip);speed.onClick.AddListener(Faster);run.onClick.AddListener(Play);}
         void OnDestroy(){if(skip)skip.onClick.RemoveListener(Skip);if(speed)speed.onClick.RemoveListener(Faster);if(run)run.onClick.RemoveListener(Play);}
         public void Schedule(){GiftWallet.ValidatePresentation(Bound&&home&&home.Panel(panel.id)==panel&&home.Panel(progressPanel.id)==progressPanel);Refresh();}
@@ -52,10 +61,15 @@ namespace SantaEndless.Gifts
             catch(Exception e) { GiftWallet.Fault(e); }
             Refresh();
             home.Show(progressPanel.id);
+            if(progressScroll)
+            {
+                progressScroll.StopMovement();
+                progressScroll.content.anchoredPosition=Vector2.zero;
+            }
         }
         public void Choose(int index)
         {
-            if (Showing || SantaFlow.Busy || !home || !progressPanel ||
+            if (Showing || confirmingQuote!=null || SantaFlow.Busy || !home || !progressPanel ||
                 home.CurrentPanel!=progressPanel.id || index<0 || index>=WishList.StreetCount) return;
             selected=index;
             Refresh();
@@ -63,16 +77,20 @@ namespace SantaEndless.Gifts
         public void Later()
         {
             displayedQuote=null;
+            confirmingQuote=null;
+            ShowConfirmation(false);
             if(Showing){Close();return;}
             if(home){home.Show("HomePanel");home.Refresh();}
         }
         void Unavailable()
         {
-            if(homeBadge) homeBadge.text="RETRY";
+            if(homeBadge) { homeBadge.text="RETRY"; homeBadge.transform.parent.gameObject.SetActive(true); }
             SetActionRow(true,false,false,false);
             if(!progressPanel) return;
             progressPanel.Put("StreetStatus","VISIT UNAVAILABLE");
-            progressPanel.Put("StreetSavings","Your saved gifts are protected.");
+            progressPanel.Put("StreetSavings","YOUR GIFTS ARE SAFE");
+            progressPanel.Put("WishPrice","");
+            if(wishPriceIcon) wishPriceIcon.SetActive(false);
             progressPanel.Put("SendCaption","UNAVAILABLE");
             progressPanel.Put("StreetRule",GiftWallet.Blocked?
                 "Gift progress needs recovery.\nNo purchase was started.":
@@ -93,13 +111,13 @@ namespace SantaEndless.Gifts
             bool both = showSend && showBuy;
             if (send)
             {
-                SetButtonWidth(send,both ? .07f : .13f,both ? .48f : .87f);
+                SetButtonWidth(send,.07f,both ? .48f : .93f);
                 send.interactable=enableSend&&!Showing;
                 send.gameObject.SetActive(showSend);
             }
             if (buyAndSend)
             {
-                SetButtonWidth(buyAndSend,both ? .52f : .13f,both ? .93f : .87f);
+                SetButtonWidth(buyAndSend,both ? .52f : .07f,.93f);
                 if (buyAndSend.image && send && send.image)
                     buyAndSend.image.sprite=both?secondaryPurchaseSprite:send.image.sprite;
                 buyAndSend.interactable=enableBuy&&!Showing;
@@ -109,6 +127,9 @@ namespace SantaEndless.Gifts
 
         public void Refresh()
         {
+            // Keep the exact displayed quote while the player decides. The ledger
+            // validates that same quote again before a purchase can be committed.
+            if(confirmingQuote!=null) return;
             displayedQuote=null;
             if(!Bound || GiftWallet.Blocked){Unavailable();return;}
             try
@@ -126,21 +147,35 @@ namespace SantaEndless.Gifts
                 if(homeBadge) homeBadge.text=allDone?"DONE":!canPresent?"CHECK":retry?"RETRY":
                     active.Ready>0?active.Ready+" READY":active.FinalePending?"FINALE":
                     active.NextCost==0?"FREE":"0 READY";
+                homeBadge.transform.parent.gameObject.SetActive(homeBadge.text!="0 READY");
+                for(int i=0;i<WishList.Count;i++)
+                {
+                    homeProgress[i].sprite=i<active.Delivered?progressOn:progressOff;
+                    houseLights[i].color=i<p.Delivered?Color.white:new Color32(53,80,88,255);
+                }
                 savingsFill.SetFraction(!unlocked?0:p.Purchased==WishList.Count?1:
                     p.NextCost>0?(float)p.Saved/p.NextCost:0);
-                progressPanel.Put("StreetTitle",street.Name);
-                string status=p.Delivered+" / "+WishList.Count+" HOMES LIT    |    "+
-                    p.Ready+(p.Ready==1?" GIFT READY":" GIFTS READY");
-                string savings=p.Purchased==WishList.Count?"Every wish purchased.":
-                    "NEXT   "+WishList.Name(p.Purchased)+"\n"+p.Saved+" / "+p.NextCost+" coins saved";
-                string rule="All modes split new coins equally.\nHalf goes to your balance and half to gifts.\nYou decide when Santa goes.";
+                int balance=D3GameData.LoadCoin();
+                progressPanel.Put("Coins",balance.ToString("N0"));
+                progressPanel.Put("HomesCount",p.Delivered+" / "+WishList.Count);
+                progressPanel.Put("ReadyCount",p.Ready+(p.Ready==1?" gift ready":" gifts ready"));
+                progressPanel.Put("StreetTitle",!unlocked?"NEIGHBORHOOD":p.Purchased==WishList.Count?"GIFT STATUS":"NEXT WISH");
+                progressPanel.Put("SavingsAmount",p.Purchased==WishList.Count?"FUNDED":p.Saved.ToString("N0")+" / "+p.NextCost.ToString("N0"));
+                progressPanel.Put("StillNeeded",(Mathf.Max(0,p.NextCost-p.Saved)).ToString("N0")+" coins");
+                progressPanel.Put("AvailableBank",balance.ToString("N0")+" coins");
+                string status="Homes lit";
+                string savings=p.Purchased==WishList.Count?"EVERY WISH FUNDED":WishList.Name(p.Purchased);
+                string price=p.Purchased==WishList.Count?"":p.NextCost==0?"FREE":p.NextCost.ToString("N0")+" coins";
+                string rule="50% of your run coins go toward gifts.";
                 string caption="SEND SANTA";
                 string buyCaption="BUY & SEND";
                 bool showSend=true, enableSend=false, showBuy=false, enableBuy=false;
                 if(!unlocked)
                 {
                     status="NEIGHBORHOOD LOCKED";
-                    savings="Finish the previous celebration first.";
+                    savings="NEIGHBORHOOD LOCKED";
+                    price="";
+                    rule="Finish the previous celebration to unlock this street.";
                     caption="LOCKED";
                 }
                 else if(p.FinaleSeen)
@@ -173,11 +208,8 @@ namespace SantaEndless.Gifts
                     showBuy=true;
                     enableBuy=q.Affordable;
                     if(showSend) caption="SEND SANTA\nNO CHARGE";
-                    savings=WishList.Name(q.House)+"   "+q.Price+" coins\nGift savings   "+q.Savings+
-                        (q.Savings==1?" coin":" coins");
                     if(q.Due==0)
                     {
-                        savings="FREE CHOCOLATES\nYour first gift is on us.";
                         buyCaption="SEND FREE GIFT";
                         rule="No coins needed.\nSanta delivers when you confirm.";
                     }
@@ -186,17 +218,13 @@ namespace SantaEndless.Gifts
                         int missing=q.Due-q.Balance;
                         buyCaption="NEED "+missing.ToString("N0")+(showSend?"\n":" ")+
                             (missing==1?"MORE COIN":"MORE COINS");
-                        rule="Balance   "+q.Balance.ToString("N0")+"     Needed   "+q.Due+
-                            "\nUse "+q.Savings+" saved coins first."+
-                            (showSend?"\nSend ready gifts at no charge.":"\nHalf your run coins go to gifts.");
+                        if(showSend) rule+="\nSend ready gifts at no charge.";
                     }
                     else
                     {
                         buyCaption="BUY & SEND"+(showSend?"\n":"   ")+q.Due.ToString("N0")+
                             (q.Due==1?" COIN":" COINS");
-                        rule="Balance   "+q.Balance.ToString("N0")+"   TO   "+(q.Balance-q.Due).ToString("N0")+
-                            "\nUse "+q.Savings+" saved + "+q.Due+(q.Due==1?" balance coin?":" balance coins?")+
-                            (showSend?"\nBuy & Send includes all ready gifts.":"\n50% of new run coins go to gifts.");
+                        if(showSend) rule+="\nBuy & Send includes all ready gifts.";
                     }
                 }
                 else enableSend=p.Ready>0;
@@ -209,6 +237,8 @@ namespace SantaEndless.Gifts
                 }
                 progressPanel.Put("StreetStatus",status);
                 progressPanel.Put("StreetSavings",savings);
+                progressPanel.Put("WishPrice",price);
+                wishPriceIcon.SetActive(!string.IsNullOrEmpty(price));
                 progressPanel.Put("StreetRule",rule);
                 progressPanel.Put("SendCaption",caption);
                 progressPanel.Put("BuyCaption",buyCaption);
@@ -216,18 +246,56 @@ namespace SantaEndless.Gifts
                 for(int i=0;i<streetButtons.Length;i++)
                 {
                     var t=streetButtons[i].GetComponentInChildren<TMP_Text>(true);
-                    if(t) t.text=(i==0?"GIFT STREET":"LANTERN LANE")+
-                        (book.Unlocked(WishList.Street(i).Id)?i==selected?"  – SELECTED":"":"  – LOCKED");
+                    bool open=book.Unlocked(WishList.Street(i).Id);
+                    bool activeTab=open&&i==selected;
+                    streetButtons[i].image.sprite=activeTab?selectedTabSprite:secondaryPurchaseSprite;
+                    streetButtons[i].image.color=open?Color.white:new Color32(123,161,172,255);
+                    streetLocks[i].gameObject.SetActive(!open);
+                    if(t)
+                    {
+                        t.text=i==0?"GIFT STREET":"LANTERN LANE";
+                        t.color=activeTab?new Color32(67,34,0,255):open?new Color32(255,240,208,255):new Color32(183,215,219,255);
+                    }
                 }
             }
             catch(Exception e){GiftWallet.Fault(e);Unavailable();}
         }
         public void Dispatch() => StartVisit(false);
-        public void BuyAndSend() => StartVisit(true);
+        public void BuyAndSend()
+        {
+            if(Showing||SantaFlow.Busy||confirmingQuote!=null||!Bound||!buyAndSend.isActiveAndEnabled||
+                !buyAndSend.IsInteractable()||home.CurrentPanel!=progressPanel.id||displayedQuote==null||
+                !displayedQuote.Affordable||!GiftWallet.Ready) return;
+            confirmingQuote=displayedQuote;
+            var q=confirmingQuote;
+            progressPanel.Put("PurchaseTitle",q.Price==0?"SEND FREE GIFT?":"BUY & SEND?");
+            progressPanel.Put("PurchaseDetail",WishList.Name(q.House)+"\n\nGift price    "+q.Price.ToString("N0")+" coins\n"+
+                "Gift savings    "+q.Savings.ToString("N0")+" coins\nFrom your balance    "+q.Due.ToString("N0")+" coins\n\n"+
+                "Balance after sending    "+(q.Balance-q.Due).ToString("N0")+" coins");
+            ShowConfirmation(true);
+        }
+        public void ConfirmPurchase() => StartVisit(true);
+        public void CancelPurchase()
+        {
+            confirmingQuote=null;
+            ShowConfirmation(false);
+            Refresh();
+        }
+        void ShowConfirmation(bool active)
+        {
+            if(purchaseConfirmation) purchaseConfirmation.SetActive(active);
+            if(progressScroll) progressScroll.gameObject.SetActive(!active);
+            if(streetButtons!=null) foreach(var tab in streetButtons) if(tab) tab.gameObject.SetActive(!active);
+            if(active)
+            {
+                send.gameObject.SetActive(false);
+                buyAndSend.gameObject.SetActive(false);
+            }
+        }
 
         void StartVisit(bool purchase)
         {
-            var action = purchase ? buyAndSend : send;
+            var action = purchase ? confirmPurchase : send;
             if(Showing || SantaFlow.Busy || !Bound || !action.isActiveAndEnabled || !action.IsInteractable() ||
                 !home || home.CurrentPanel!=progressPanel.id) return;
             try
@@ -235,15 +303,20 @@ namespace SantaEndless.Gifts
                 // Never silently replace a price that the player already saw.
                 var book=GiftWallet.Book;
                 var p=book.ReadStreet(WishList.Street(selected).Id);
-                if (!GiftWallet.CanPresent || p.StreetId!=book.ActiveStreetId){Refresh();return;}
+                if (!GiftWallet.CanPresent || p.StreetId!=book.ActiveStreetId)
+                {
+                    if(purchase) CancelPurchase(); else Refresh();
+                    return;
+                }
                 // The ready-queue button can never submit the purchase quote.
-                // Only a tap on the displayed priced action authorizes that quote.
-                var quote = purchase ? displayedQuote : null;
+                // Only the confirmation action authorizes its immutable displayed quote.
+                var quote = purchase ? confirmingQuote : null;
                 if(purchase && (quote==null || !GiftWallet.Ready || !quote.Affordable ||
-                    quote.StreetId!=p.StreetId)){Refresh();return;}
+                    quote.StreetId!=p.StreetId)){CancelPurchase();return;}
                 if(!purchase && !p.Pending && !GiftWallet.PresentationFailed){Refresh();return;}
                 loadingQuote=quote;
-                displayedQuote=null;
+                displayedQuote=confirmingQuote=null;
+                ShowConfirmation(false);
                 send.interactable=false;
                 buyAndSend.interactable=false;
                 ++generation;
@@ -296,7 +369,7 @@ namespace SantaEndless.Gifts
         void Skip(){if(!Showing||SantaFlow.Busy)return;try{visit?.FinishPaid();}catch(Exception e){GiftWallet.Fault(e);}Close();}
         void Play(){if(!Showing||SantaFlow.Busy)return;Skip();if(home)home.Command("play");}
         static void ReleaseCancelledLoad(AsyncOperation finished){if(!SantaFlow.Busy&&Application.isPlaying)Resources.UnloadUnusedAssets();}
-        void Release(){Showing=false;displayedQuote=loadingQuote=null;++generation;visit?.Cancel();visit=null;if(loading!=null&&!loading.isDone)loading.completed+=ReleaseCancelledLoad;loading=null;stage=null;if(instance){instance.SetActive(false);Destroy(instance);instance=null;}foreach(var b in suspended)if(b)b.enabled=true;suspended.Clear();}
+        void Release(){if(confirmingQuote!=null)ShowConfirmation(false);Showing=false;displayedQuote=confirmingQuote=loadingQuote=null;++generation;visit?.Cancel();visit=null;if(loading!=null&&!loading.isDone)loading.completed+=ReleaseCancelledLoad;loading=null;stage=null;if(instance){instance.SetActive(false);Destroy(instance);instance=null;}foreach(var b in suspended)if(b)b.enabled=true;suspended.Clear();}
         void Close(){Release();if(home&&home.isActiveAndEnabled&&!SantaFlow.Busy){home.Show("HomePanel");home.Refresh();Refresh();cleanupFrame=Time.frameCount+2;}}
         void OnDisable(){Release();}
         void OnApplicationPause(bool paused)

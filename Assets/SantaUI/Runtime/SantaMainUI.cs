@@ -8,7 +8,6 @@ namespace SantaEndless.UI
     public sealed class SantaMainUI : SantaScreen
     {
         public D3TitleCharacter title;
-        public int[] levelMinimum, levelMaximum;
         public D3ShopCharacter shop;
         public D3HeroController hero;
         public D3SoundManager sound;
@@ -18,11 +17,8 @@ namespace SantaEndless.UI
         public Button characterConfirm;
         public TMP_Text characterCaption;
         public ScrollRect characterScroll;
-        public UnityEngine.UI.Image[] levelStars;
-        public Button[] levelButtons;
-        public TMP_Text[] levelLabels;
+        public SantaDistanceLevelMenu distanceMenu;
         int browsed;
-        SantaDistanceLevelMenu distanceMenu;
         SantaEndlessRunner.SantaPreviewCamera[] previewCameras;
         void Awake()
         {
@@ -85,6 +81,8 @@ namespace SantaEndless.UI
             foreach(var p in panels) { p.Put("Coins",title.coin.ToString("N0")); p.Put("Lives",title.Life.ToString()); p.Put("BoardUses","USES  "+title.HoverBoard); }
             var home=Panel("HomePanel");
             home.Put("Best","BEST: "+title.BestScore.ToString("N0")+" m");
+            home.Put("CurrentLevel",SantaDistanceLevels.Completed == SantaDistanceLevels.Count
+                ? "ALL PASSED" : "LEVEL "+SantaDistanceLevels.Current);
 
             foreach(var r in characters) r.Refresh(shop,true);
             foreach(var r in boards) r.Refresh(shop);
@@ -108,15 +106,11 @@ namespace SantaEndless.UI
         }
         void RefreshLevels()
         {
-            if (CurrentPanel != "LevelSelectionPanel") return;
-            if (distanceMenu == null) distanceMenu = new SantaDistanceLevelMenu(this);
-            distanceMenu.Refresh();
+            if (CurrentPanel == "LevelSelectionPanel" && distanceMenu) distanceMenu.Refresh();
         }
         void OpenLevels()
         {
             Show("LevelSelectionPanel");
-            if (distanceMenu == null) distanceMenu = new SantaDistanceLevelMenu(this);
-            distanceMenu.Open();
         }
         void PlayDistanceLevel(int level)
         {
@@ -164,7 +158,10 @@ namespace SantaEndless.UI
                 case "home": Show("HomePanel"); Refresh(); break;
                 case "giftStreet": if(gifts) gifts.Open(); break;
                 case "buyAndSendGifts": if(gifts) gifts.BuyAndSend(); break;
+                case "confirmGiftPurchase": if(gifts) gifts.ConfirmPurchase(); break;
+                case "cancelGiftPurchase": if(gifts) gifts.CancelPurchase(); break;
                 case "sendGifts": if(gifts) gifts.Dispatch(); break;
+                case "giftBack": if(gifts) gifts.Later(); break;
                 case "laterGifts": if(gifts) gifts.Later(); break;
                 case "giftNeighborhood": if(gifts) gifts.Choose(argument); break;
                 case "characters": browsed=shop.selectPlayer; Show("CharacterSelectionPanel"); Refresh(); break;
@@ -188,8 +185,7 @@ namespace SantaEndless.UI
                     if(argument==0) hero.BuySprintTime(); else if(argument==1) hero.BuySpecialTime(); else if(argument==2) hero.BuyMultiplyTime(); else if(argument==3) hero.BuyMagnetTime(); else hero.BuyShieldTime();
                     PlayerPrefs.Save(); Refresh(); RefreshUpgrades(); break;
                 case "levels": OpenLevels(); break;
-                case "distancePrevious": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(-1); break;
-                case "distanceNext": if(CurrentPanel=="LevelSelectionPanel") distanceMenu?.Change(1); break;
+                case "distanceCurrent": if(CurrentPanel=="LevelSelectionPanel") distanceMenu.FocusCurrent(); break;
                 case "selectDistanceLevel": if(CurrentPanel=="LevelSelectionPanel") PlayDistanceLevel(argument); break;
                 case "play":
                     if (SantaDistanceLevels.Completed < SantaDistanceLevels.Count)

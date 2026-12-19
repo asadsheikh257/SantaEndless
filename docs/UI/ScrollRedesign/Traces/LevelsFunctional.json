@@ -1,0 +1,310 @@
+[
+  {
+    "test": "Native hit bounds: levels",
+    "pass": true,
+    "frame": 6302,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(610.20, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: levels",
+    "pass": true,
+    "frame": 6309,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Single saved continuous vertical grid",
+    "pass": true,
+    "frame": 6319,
+    "panel": "LevelSelectionPanel",
+    "observation": null
+  },
+  {
+    "test": "All 500 exact targets/states reachable through recycled controls",
+    "pass": true,
+    "frame": 6486,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "tested": 500,
+      "PooledTileCount": 30,
+      "first": 300,
+      "second": 450,
+      "third": 500,
+      "lastButOne": 25300,
+      "last": 25350
+    }
+  },
+  {
+    "test": "Native hit bounds: selectDistanceLevel/500",
+    "pass": true,
+    "frame": 6502,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(352.08, 115.00)",
+      "enabled": false
+    }
+  },
+  {
+    "test": "Actual pointer callback: selectDistanceLevel/500",
+    "pass": true,
+    "frame": 6509,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 0
+    }
+  },
+  {
+    "test": "Locked level 500 cannot launch",
+    "pass": true,
+    "frame": 6509,
+    "panel": "LevelSelectionPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: distanceCurrent",
+    "pass": true,
+    "frame": 6511,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(553.50, 992.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: distanceCurrent",
+    "pass": true,
+    "frame": 6518,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Go to current row",
+    "pass": true,
+    "frame": 6523,
+    "panel": "LevelSelectionPanel",
+    "observation": null
+  },
+  {
+    "test": "Actual Editor mouse wheel scrolls vertically",
+    "pass": true,
+    "frame": 6531,
+    "panel": "LevelSelectionPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: distanceCurrent",
+    "pass": true,
+    "frame": 6533,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(553.50, 992.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: distanceCurrent",
+    "pass": true,
+    "frame": 6540,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Scroll drag over playable tile",
+    "pass": true,
+    "frame": 6573,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touch",
+      "old": 0.0,
+      "offset": 34.20831,
+      "clicks": 0
+    }
+  },
+  {
+    "test": "Scroll drag over locked tile",
+    "pass": true,
+    "frame": 6590,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touch",
+      "old": 34.20831,
+      "offset": -0.0006713867,
+      "clicks": 0
+    }
+  },
+  {
+    "test": "Drag native scrollbar to level 500",
+    "pass": true,
+    "frame": 6627,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "mode": "synthetic touch",
+      "verticalNormalizedPosition": 0.0
+    }
+  },
+  {
+    "test": "Native hit bounds: selectDistanceLevel/500",
+    "pass": true,
+    "frame": 6641,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(352.08, 115.00)",
+      "enabled": false
+    }
+  },
+  {
+    "test": "Actual pointer callback: selectDistanceLevel/500",
+    "pass": true,
+    "frame": 6648,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 0
+    }
+  },
+  {
+    "test": "Drag native scrollbar back to level 1",
+    "pass": true,
+    "frame": 6673,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "mode": "synthetic touch",
+      "verticalNormalizedPosition": 0.9999999
+    }
+  },
+  {
+    "test": "Native hit bounds: distanceCurrent",
+    "pass": true,
+    "frame": 6687,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(553.50, 992.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: distanceCurrent",
+    "pass": true,
+    "frame": 6694,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: levels",
+    "pass": true,
+    "frame": 6708,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(610.20, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: levels",
+    "pass": true,
+    "frame": 6715,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Reopen focuses current without pool/listener duplication",
+    "pass": true,
+    "frame": 6718,
+    "panel": "LevelSelectionPanel",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: selectDistanceLevel/2",
+    "pass": true,
+    "frame": 6720,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(352.08, 885.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: selectDistanceLevel/2",
+    "pass": true,
+    "frame": 6727,
+    "panel": null,
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Selected current level launches actual Endless",
+    "pass": true,
+    "frame": 6821,
+    "panel": "GameplayHUD",
+    "observation": null
+  },
+  {
+    "test": "Native hit bounds: levels",
+    "pass": true,
+    "frame": 6848,
+    "panel": "HomePanel",
+    "observation": {
+      "point": "(610.20, 577.15)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: levels",
+    "pass": true,
+    "frame": 6855,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Native hit bounds: selectDistanceLevel/1",
+    "pass": true,
+    "frame": 6857,
+    "panel": "LevelSelectionPanel",
+    "observation": {
+      "point": "(147.60, 885.00)",
+      "enabled": true
+    }
+  },
+  {
+    "test": "Actual pointer callback: selectDistanceLevel/1",
+    "pass": true,
+    "frame": 6864,
+    "panel": null,
+    "observation": {
+      "input": "synthetic touchscreen via InputSystem",
+      "count": 1
+    }
+  },
+  {
+    "test": "Passed level can replay without changing saved progress",
+    "pass": true,
+    "frame": 6958,
+    "panel": "GameplayHUD",
+    "observation": null
+  }
+]

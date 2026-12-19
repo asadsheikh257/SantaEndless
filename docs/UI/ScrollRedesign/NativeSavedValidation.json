@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "name": "MainScene",
+      "pass": true,
+      "missing": [],
+      "menu": "LevelSelectionPanel",
+      "prefab": "Assets/SantaUI/Prefabs/Panels/LevelSelectionPanel.prefab",
+      "giftBound": true,
+      "homeActionCount": 1,
+      "panelCount": 13,
+      "canvas": "SantaMainUI",
+      "reservedTop": 90.0
+    },
+    {
+      "name": "GameScene",
+      "pass": true,
+      "missing": [],
+      "prefab": "Assets/SantaUI/Prefabs/Panels/GameplayHUD.prefab",
+      "panelCount": 7,
+      "canvas": "SantaGameUI",
+      "reservedTop": 90.0,
+      "effects": 6,
+      "board": "Board"
+    }
+  ],
+  "scenes": [
+    "Assets/SantaUI/Scenes/LoadingScene.unity",
+    "Assets/SantaUI/Scenes/MainScene.unity",
+    "Assets/SantaUI/Scenes/GameScene.unity"
+  ],
+  "loaders": [
+    {
+      "path": "Assets/SantaUI/Prefabs/InitialLoadingPanel.prefab",
+      "minimumDuration": 1.5,
+      "guid": "bd9515c13a99a754799d8ecb246edd02"
+    },
+    {
+      "path": "Assets/SantaUI/Resources/SantaUI/TransitionLoadingPanel.prefab",
+      "minimumDuration": 0.75,
+      "guid": "ecb717a7a6fc16548834312927995b74"
+    }
+  ],
+  "iconAtlasGuid": "07f05a9cc210b5c4b9e1577926468b46",
+  "iconAtlasCount": 35,
+  "parcelGuid": "85eb0119e2dc88749a23bdd62c72f96e",
+  "originalScene": "Assets/SantaUI/Scenes/LoadingScene.unity",
+  "originalDirtyPreserved": true,
+  "pass": true
+}
