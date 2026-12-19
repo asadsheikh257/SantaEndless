@@ -1,0 +1,45 @@
+{
+  "editor": "6000.6.12f1",
+  "product": "Santa Endless Runner",
+  "company": "DefaultCompany",
+  "identifier": "com.DenvzlaEstudio.InfiniteRunnerEngine3D",
+  "version": "11.5",
+  "versionCode": 19,
+  "backend": "IL2CPP",
+  "architectures": "ARM64",
+  "minSdk": "AndroidApiLevel26",
+  "targetSdk": "AndroidApiLevel36",
+  "customKeystore": false,
+  "buildAppBundle": false,
+  "exportAsGoogleAndroidProject": false,
+  "development": false,
+  "allowDebugging": false,
+  "connectProfiler": false,
+  "target": "Android",
+  "profile": "",
+  "sceneSetup": [
+    {
+      "path": "Assets/SantaUI/Scenes/LoadingScene.unity",
+      "isLoaded": true,
+      "isActive": true
+    }
+  ],
+  "sceneDirty": false,
+  "scenes": [
+    {
+      "path": "Assets/SantaUI/Scenes/LoadingScene.unity",
+      "enabled": true
+    },
+    {
+      "path": "Assets/SantaUI/Scenes/MainScene.unity",
+      "enabled": true
+    },
+    {
+      "path": "Assets/SantaUI/Scenes/GameScene.unity",
+      "enabled": true
+    }
+  ],
+  "renderPipeline": "Assets/URPDefaultResources/DefaultRenderPipeline.asset",
+  "qualityPipeline": "Assets/URPDefaultResources/Fantastic.asset",
+  "quality": 0
+}

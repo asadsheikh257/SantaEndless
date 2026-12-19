@@ -1,0 +1,142 @@
+{
+  "sourceFiles": 151,
+  "nativeAssets": 523,
+  "evidence": [
+    {
+      "package": "com.unity.ai.assistant",
+      "version": "2.23.0-pre.1",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.ai.inference",
+      "version": "2.6.1",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.ai.navigation",
+      "version": "2.0.17",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.cinemachine",
+      "version": "6.6.0",
+      "sourceHits": [
+        {
+          "path": "Assets/SantaGiftStreet/Runtime/GiftDoor.cs",
+          "line": 22,
+          "text": "[Tooltip(\"Walk, knock, exchange, thanks and wide Cinemachine shot objects\")]"
+        },
+        {
+          "path": "Assets/SantaGiftStreet/Runtime/GiftStage.cs",
+          "line": 116,
+          "text": "output.GetComponent<Unity.Cinemachine.CinemachineBrain>().IgnoreTimeScale=false;"
+        },
+        {
+          "path": "Assets/SantaGiftStreet/Runtime/GiftStage.cs",
+          "line": 140,
+          "text": "var shots=GetComponentsInChildren<Unity.Cinemachine.CinemachineCamera>(true);"
+        }
+      ],
+      "assetReferences": [
+        "Packages/com.unity.cinemachine/Runtime/Behaviours/CinemachineBrain.cs",
+        "Packages/com.unity.cinemachine/Runtime/Behaviours/CinemachineCamera.cs",
+        "Packages/com.unity.cinemachine/Editor/EditorResources/Icons/Light/CmCamera@256.png"
+      ],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.collab-proxy",
+      "version": "2.14.0",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.ide.rider",
+      "version": "3.1.0",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.learn.iet-framework",
+      "version": "6.0.8",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.microsoft.gdk",
+      "version": "1.7.1",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.microsoft.gdk.tools",
+      "version": "1.7.0",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.multiplayer.center",
+      "version": "2.1.0",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.timeline",
+      "version": "6.6.0",
+      "sourceHits": [],
+      "assetReferences": [],
+      "dependents": []
+    },
+    {
+      "package": "com.unity.visualscripting",
+      "version": "1.9.13",
+      "sourceHits": [
+        {
+          "path": "Assets/3D Runner Engine/Scripts/Ads/D3ADSManager.cs",
+          "line": 4,
+          "text": "using Unity.VisualScripting;"
+        },
+        {
+          "path": "Assets/SantaUI/Editor/SantaSharedRunningAuthoring.cs",
+          "line": 94,
+          "text": "public AnimatorStateMachine machine;"
+        },
+        {
+          "path": "Assets/SantaUI/Editor/SantaSharedRunningAuthoring.cs",
+          "line": 117,
+          "text": "static AnimatorState Find(AnimatorStateMachine machine,string name)"
+        },
+        {
+          "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3GameEditor.cs",
+          "line": 7,
+          "text": "using Unity.VisualScripting;"
+        },
+        {
+          "path": "Assets/3D Runner Engine/Scripts/Gameplay/D3GUIManager.cs",
+          "line": 7,
+          "text": "using Unity.VisualScripting;"
+        },
+        {
+          "path": "Assets/3D Runner Engine/Scripts/Editor/GameController/D3ControllerEditor.cs",
+          "line": 6,
+          "text": "using Unity.VisualScripting;"
+        }
+      ],
+      "assetReferences": [],
+      "dependents": []
+    }
+  ],
+  "utc": "2026-12-19T09:06:13.3845428Z"
+}

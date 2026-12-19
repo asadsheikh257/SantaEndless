@@ -4,7 +4,6 @@ using UnityEngine.UI;
 using System.Collections;
 using TMPro;
 using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
 
 [System.Serializable]
 public class D3GUIManager : MonoBehaviour

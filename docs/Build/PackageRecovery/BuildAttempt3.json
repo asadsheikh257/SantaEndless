@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "buildId": "build_c3518b917ef3",
+  "result": "Succeeded",
+  "failed": false,
+  "platform": "Android",
+  "outputPath": "C:/Users/Free Soul/Downloads/SantaEndless_TestBuild_20261219/SantaEndless_Test_Clean.apk",
+  "totalSizeBytes": 1152158046,
+  "buildTimeMs": 435770,
+  "totalWarnings": 6,
+  "totalErrors": 0,
+  "buildStartedAt": "2026-12-19T09:16:33.5707373Z",
+  "buildEndedAt": "2026-12-19T09:23:49.3413465Z",
+  "errors": [],
+  "warnings": [
+    "Pre-baked collision is disabled on 3 mesh(es) referenced by Mesh Collider components in this build. In future versions of Unity, the build process will no longer automatically pre-bake collision for these meshes; enable pre-baked collision in the Mesh import settings. Use Project Auditor (Window > Analysis > Project Auditor > Game Objects) to find and fix similar issues across the project. Affected meshes:\n - 'Cloud_cumulus' (triangle collision is disabled)\n - 'Cloud_cumulus_Mid' (triangle collision is disabled)\n - 'Clouds_Strato' (triangle collision is disabled)",
+    "[ServicesCore]: To use Unity's dashboard services, you need to link your Unity project to a project ID. To do this, go to Project Settings to select your organization, select your project and then link a project ID. You also need to make sure your organization has access to the required products. Visit https://dashboard.unity3d.com to sign up.",
+    "Shader warning in 'TextMeshPro/Mobile/Distance Field': #pragma enable_d3d11_debug_symbols has been deprecated, instead please use #pragma enable_debug_symbols at line 84",
+    "D:\\Projects\\SheruKiAseiTesi\\Library\\Bee\\artifacts\\Android\\il2cppOutput\\cpp: [Unity.TextMeshPro] - System.Void TMPro.TMP_TextParsingUtilities::.cctor() - Method was given it's own cpp file because it is large and costly to compile",
+    "D:\\Projects\\SheruKiAseiTesi\\Library\\Bee\\artifacts\\Android\\il2cppOutput\\cpp: [Unity.TextMeshPro] - System.Void TMPro.TextMeshPro::GenerateTextMesh() - Method was given it's own cpp file because it is large and costly to compile",
+    "D:\\Projects\\SheruKiAseiTesi\\Library\\Bee\\artifacts\\Android\\il2cppOutput\\cpp: [Unity.TextMeshPro] - System.Void TMPro.TextMeshProUGUI::GenerateTextMesh() - Method was given it's own cpp file because it is large and costly to compile"
+  ]
+}

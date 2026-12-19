@@ -1,0 +1,633 @@
+[
+  {
+    "name": "com.unity.2d.sprite",
+    "version": "1.0.0",
+    "isDirectDependency": false,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.ads",
+    "version": "4.19.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.ugui",
+      "com.unity.modules.androidjni"
+    ]
+  },
+  {
+    "name": "com.unity.ai.assistant",
+    "version": "2.23.0-pre.1",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.2d.sprite",
+      "com.unity.mathematics",
+      "com.unity.nuget.mono-cecil",
+      "com.unity.modules.uielements",
+      "com.unity.nuget.newtonsoft-json",
+      "com.unity.modules.unitywebrequest"
+    ]
+  },
+  {
+    "name": "com.unity.ai.inference",
+    "version": "2.6.1",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.burst",
+      "com.unity.dt.app-ui",
+      "com.unity.collections",
+      "com.unity.nuget.newtonsoft-json",
+      "com.unity.modules.imageconversion"
+    ]
+  },
+  {
+    "name": "com.unity.ai.navigation",
+    "version": "2.0.17",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.ai"
+    ]
+  },
+  {
+    "name": "com.unity.burst",
+    "version": "2.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.cinemachine",
+    "version": "6.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.splines",
+      "com.unity.modules.imgui"
+    ]
+  },
+  {
+    "name": "com.unity.collab-proxy",
+    "version": "2.14.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.collections",
+    "version": "6.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.burst",
+      "com.unity.nuget.mono-cecil",
+      "com.unity.test-framework",
+      "com.unity.test-framework.performance"
+    ]
+  },
+  {
+    "name": "com.unity.dt.app-ui",
+    "version": "2.3.3",
+    "isDirectDependency": false,
+    "dependencies": [
+      "com.unity.modules.physics",
+      "com.unity.modules.androidjni",
+      "com.unity.modules.uielements",
+      "com.unity.modules.screencapture"
+    ]
+  },
+  {
+    "name": "com.unity.editorcoroutines",
+    "version": "6.6.0",
+    "isDirectDependency": false,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.ext.nunit",
+    "version": "2.1.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.graph-authoring",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.ide.rider",
+    "version": "3.1.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.ide.visualstudio",
+    "version": "2.0.27",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.test-framework"
+    ]
+  },
+  {
+    "name": "com.unity.inputsystem",
+    "version": "1.20.1",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.uielements"
+    ]
+  },
+  {
+    "name": "com.unity.learn.iet-framework",
+    "version": "6.0.8",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.editorcoroutines",
+      "com.unity.settings-manager"
+    ]
+  },
+  {
+    "name": "com.unity.mathematics",
+    "version": "1.4.0",
+    "isDirectDependency": false,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.microsoft.gdk",
+    "version": "1.7.1",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.microsoft.gdk.discovery"
+    ]
+  },
+  {
+    "name": "com.unity.microsoft.gdk.discovery",
+    "version": "1.3.0",
+    "isDirectDependency": false,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.microsoft.gdk.tools",
+    "version": "1.7.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.microsoft.gdk.discovery"
+    ]
+  },
+  {
+    "name": "com.unity.modules.accessibility",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.adaptiveperformance",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.subsystems"
+    ]
+  },
+  {
+    "name": "com.unity.modules.ai",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.androidjni",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.modules.animation",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.assetbundle",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.audio",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.cloth",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physics"
+    ]
+  },
+  {
+    "name": "com.unity.modules.director",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.audio",
+      "com.unity.modules.animation"
+    ]
+  },
+  {
+    "name": "com.unity.modules.hierarchycore",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.imageconversion",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.imgui",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.jsonserialize",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.particlesystem",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.physics",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.physics2d",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physicscore2d"
+    ]
+  },
+  {
+    "name": "com.unity.modules.physicscore2d",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.screencapture",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.imageconversion"
+    ]
+  },
+  {
+    "name": "com.unity.modules.subsystems",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.modules.terrain",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.terrainphysics",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physics",
+      "com.unity.modules.terrain"
+    ]
+  },
+  {
+    "name": "com.unity.modules.tetgen",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.tilemap",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physics2d"
+    ]
+  },
+  {
+    "name": "com.unity.modules.timelinefoundation",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.modules.ui",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.uielements",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.ui",
+      "com.unity.modules.imgui",
+      "com.unity.modules.jsonserialize",
+      "com.unity.modules.hierarchycore",
+      "com.unity.modules.physics",
+      "com.unity.modules.animation"
+    ]
+  },
+  {
+    "name": "com.unity.modules.umbra",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.unityanalytics",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.unitywebrequest",
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.modules.unitywebrequest",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestassetbundle",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.assetbundle",
+      "com.unity.modules.unitywebrequest"
+    ]
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestaudio",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.unitywebrequest",
+      "com.unity.modules.audio"
+    ]
+  },
+  {
+    "name": "com.unity.modules.unitywebrequesttexture",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.unitywebrequest",
+      "com.unity.modules.imageconversion"
+    ]
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestwww",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.unitywebrequest",
+      "com.unity.modules.unitywebrequestassetbundle",
+      "com.unity.modules.unitywebrequestaudio",
+      "com.unity.modules.audio",
+      "com.unity.modules.assetbundle",
+      "com.unity.modules.imageconversion"
+    ]
+  },
+  {
+    "name": "com.unity.modules.vectorgraphics",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.uielements",
+      "com.unity.modules.imageconversion",
+      "com.unity.modules.imgui"
+    ]
+  },
+  {
+    "name": "com.unity.modules.vehicles",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physics"
+    ]
+  },
+  {
+    "name": "com.unity.modules.video",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.audio",
+      "com.unity.modules.ui",
+      "com.unity.modules.unitywebrequest"
+    ]
+  },
+  {
+    "name": "com.unity.modules.wind",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.modules.xr",
+    "version": "1.0.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.physics",
+      "com.unity.modules.jsonserialize",
+      "com.unity.modules.subsystems"
+    ]
+  },
+  {
+    "name": "com.unity.multiplayer.center",
+    "version": "2.1.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.uielements"
+    ]
+  },
+  {
+    "name": "com.unity.nuget.mono-cecil",
+    "version": "1.11.6",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.nuget.newtonsoft-json",
+    "version": "3.2.2",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.pipeline",
+    "version": "1.1.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.test-framework",
+      "com.unity.nuget.mono-cecil",
+      "com.unity.modules.uielements",
+      "com.unity.modules.jsonserialize",
+      "com.unity.modules.screencapture",
+      "com.unity.nuget.newtonsoft-json"
+    ]
+  },
+  {
+    "name": "com.unity.profiling.core",
+    "version": "1.0.3",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.purchasing",
+    "version": "5.4.2",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.ugui",
+      "com.unity.services.core",
+      "com.unity.modules.androidjni",
+      "com.unity.modules.jsonserialize",
+      "com.unity.modules.unitywebrequest"
+    ]
+  },
+  {
+    "name": "com.unity.render-pipelines.core",
+    "version": "17.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.burst",
+      "com.unity.collections",
+      "com.unity.modules.jsonserialize",
+      "com.unity.profiling.core"
+    ]
+  },
+  {
+    "name": "com.unity.render-pipelines.universal",
+    "version": "17.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.render-pipelines.core",
+      "com.unity.shadergraph",
+      "com.unity.render-pipelines.universal-config"
+    ]
+  },
+  {
+    "name": "com.unity.render-pipelines.universal-config",
+    "version": "17.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.render-pipelines.core"
+    ]
+  },
+  {
+    "name": "com.unity.searcher",
+    "version": "4.9.5",
+    "isDirectDependency": true,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.services.core",
+    "version": "1.19.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.androidjni",
+      "com.unity.nuget.newtonsoft-json",
+      "com.unity.modules.unitywebrequest"
+    ]
+  },
+  {
+    "name": "com.unity.settings-manager",
+    "version": "2.1.2",
+    "isDirectDependency": false,
+    "dependencies": []
+  },
+  {
+    "name": "com.unity.shadergraph",
+    "version": "17.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.render-pipelines.core",
+      "com.unity.searcher",
+      "com.unity.graph-authoring"
+    ]
+  },
+  {
+    "name": "com.unity.splines",
+    "version": "2.9.2",
+    "isDirectDependency": false,
+    "dependencies": [
+      "com.unity.mathematics",
+      "com.unity.modules.imgui",
+      "com.unity.settings-manager"
+    ]
+  },
+  {
+    "name": "com.unity.test-framework",
+    "version": "1.8.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.ext.nunit",
+      "com.unity.modules.imgui",
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.test-framework.performance",
+    "version": "6.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.test-framework",
+      "com.unity.modules.jsonserialize"
+    ]
+  },
+  {
+    "name": "com.unity.timeline",
+    "version": "6.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.director",
+      "com.unity.modules.animation",
+      "com.unity.modules.audio",
+      "com.unity.modules.particlesystem"
+    ]
+  },
+  {
+    "name": "com.unity.ugui",
+    "version": "2.6.0",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.modules.ui",
+      "com.unity.modules.imgui",
+      "com.unity.modules.audio",
+      "com.unity.modules.physics2d",
+      "com.unity.modules.physics"
+    ]
+  },
+  {
+    "name": "com.unity.visualscripting",
+    "version": "1.9.13",
+    "isDirectDependency": true,
+    "dependencies": [
+      "com.unity.ugui",
+      "com.unity.modules.jsonserialize"
+    ]
+  }
+]

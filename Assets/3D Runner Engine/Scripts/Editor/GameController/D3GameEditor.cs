@@ -4,7 +4,6 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.UI;
 using static D3SoundManager;
-using Unity.VisualScripting;
 using static D3ADSRandomReward;
 using System.ComponentModel;
 
@@ -18,6 +17,12 @@ using UnityEngine.Advertisements;
 [ExecuteInEditMode]
 public class D3GameEditor : Editor
 {
+    static T DraggedComponent<T>(Object candidate) where T : UnityEngine.Component
+    {
+        if (candidate is GameObject gameObject) return gameObject.GetComponent<T>();
+        if (candidate is UnityEngine.Component component) return component.GetComponent<T>();
+        return null;
+    }
     private bool ire3dAddExisting;
     private D3Controller ire3dExistingCharacter;
     private readonly InfiniteRunnerEngine3D.EditorTools.IRE3DLibraryView itemLibraryView = new InfiniteRunnerEngine3D.EditorTools.IRE3DLibraryView();
@@ -405,7 +410,7 @@ public class D3GameEditor : Editor
                     for (int i = 0; i < DragAndDrop.objectReferences.Length; i++)
                     {
 
-                        D3Controller AddGO = DragAndDrop.objectReferences[i].GetComponent<D3Controller>();
+                        D3Controller AddGO = DraggedComponent<D3Controller>(DragAndDrop.objectReferences[i]);
 
                         if (AddGO)
                         {
@@ -1343,7 +1348,7 @@ public class D3GameEditor : Editor
                     for (int i = 0; i < DragAndDrop.objectReferences.Length; i++)
                     {
 
-                        D3Building AddGO = DragAndDrop.objectReferences[i].GetComponent<D3Building>();
+                        D3Building AddGO = DraggedComponent<D3Building>(DragAndDrop.objectReferences[i]);
 
                         if (AddGO)
                         {

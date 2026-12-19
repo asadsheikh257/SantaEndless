@@ -3,7 +3,6 @@
 using UnityEngine;
 using UnityEditor;
 using UnityEditor.SceneManagement;
-using Unity.VisualScripting;
 
 [ExecuteInEditMode]
 [CustomEditor(typeof(D3Controller))]

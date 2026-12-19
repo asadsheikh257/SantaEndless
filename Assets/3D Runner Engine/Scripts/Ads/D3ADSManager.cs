@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
 
 using UnityEngine.Advertisements;
 
