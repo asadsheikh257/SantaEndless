@@ -1,0 +1,411 @@
+[
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 432,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 432,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.612)",
+      "center": "(0.000, 0.420, 34.077)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Santa-Barrier-7",
+    "frame": 438,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 1.77826512,
+      "colliderDistance": 0.166664124,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Santa-Barrier-7",
+    "frame": 491,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Santa",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.121246338,
+      "lowestSkinAboveRoad": 0.00386260264
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Santa-Barrier-7",
+    "frame": 491,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Santa-Barrier-7",
+    "frame": 491,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00386260264,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Santa-Barrier-7",
+    "frame": 491,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.6
+    }
+  },
+  {
+    "passed": true,
+    "description": "Existing revive restores live running and original Animator settings",
+    "frame": 494,
+    "panel": "GameplayHUD",
+    "observed": {
+      "distance": 1.77826512,
+      "currentDistance": 2.478265,
+      "beforeLives": 49,
+      "afterLives": 48,
+      "culling": "CullUpdateTransforms"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 673,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 12.5
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Zomebie_01",
+    "frame": 673,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[10][4]",
+      "prefab": "Zomebie_01",
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.5,
+      "root": "(0.000, 0.030, 32.793)",
+      "center": "(0.000, 0.400, 34.908)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Santa-Zombie-12_5",
+    "frame": 679,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[10][4]",
+      "life": 0.0,
+      "impactDistance": 2.87615657,
+      "colliderDistance": 0.0,
+      "tolerance": 0.983333349
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Santa-Zombie-12_5",
+    "frame": 732,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Santa",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.121246338,
+      "lowestSkinAboveRoad": 0.00386260264
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Santa-Zombie-12_5",
+    "frame": 732,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Santa-Zombie-12_5",
+    "frame": 732,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00386260264,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Santa-Zombie-12_5",
+    "frame": 732,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999943
+    }
+  },
+  {
+    "passed": true,
+    "description": "Lethal moving hazard holds at contact during the visible fall Santa-Zombie-12_5",
+    "frame": 732,
+    "panel": "FailPanel",
+    "observed": {
+      "impactHazardZ": 34.7478638,
+      "finalHazardZ": 34.7478638
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 914,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 18.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged BusMoving",
+    "frame": 914,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[12][1]",
+      "prefab": "BusMoving",
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 1.0,
+      "root": "(0.000, 0.030, 32.923)",
+      "center": "(0.000, 0.900, 35.853)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Santa-MovingVehicle-18",
+    "frame": 920,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[12][1]",
+      "life": 0.0,
+      "impactDistance": 3.922957,
+      "colliderDistance": 0.306655884,
+      "tolerance": 1.1833334
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Santa-MovingVehicle-18",
+    "frame": 973,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Santa",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.121246338,
+      "lowestSkinAboveRoad": 0.00386266224
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Santa-MovingVehicle-18",
+    "frame": 973,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Santa-MovingVehicle-18",
+    "frame": 973,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00386266224,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Santa-MovingVehicle-18",
+    "frame": 973,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.6
+    }
+  },
+  {
+    "passed": true,
+    "description": "Lethal moving hazard holds at contact during the visible fall Santa-MovingVehicle-18",
+    "frame": 973,
+    "panel": "FailPanel",
+    "observed": {
+      "impactHazardZ": 35.5329666,
+      "finalHazardZ": 35.5329666
+    }
+  },
+  {
+    "passed": true,
+    "description": "Existing revive restores live running and original Animator settings",
+    "frame": 976,
+    "panel": "GameplayHUD",
+    "observed": {
+      "distance": 3.922957,
+      "currentDistance": 4.62295628,
+      "beforeLives": 49,
+      "afterLives": 48,
+      "culling": "CullUpdateTransforms"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 1156,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Obstacle_Roll",
+    "frame": 1156,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[7][2]",
+      "prefab": "Obstacle_Roll",
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.631)",
+      "center": "(0.000, 1.200, 34.431)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Santa-OverheadBarrier",
+    "frame": 1162,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[7][2]",
+      "life": 0.0,
+      "impactDistance": 1.79717,
+      "colliderDistance": 0.3173023,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Santa-OverheadBarrier",
+    "frame": 1215,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Santa",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.121246338,
+      "lowestSkinAboveRoad": 0.00386260264
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Santa-OverheadBarrier",
+    "frame": 1215,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Santa-OverheadBarrier",
+    "frame": 1215,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00386260264,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Santa-OverheadBarrier",
+    "frame": 1215,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.6
+    }
+  },
+  {
+    "passed": true,
+    "description": "Existing retry starts a fresh playable runner.",
+    "frame": 1357,
+    "panel": "GameplayHUD",
+    "observed": null
+  }
+]

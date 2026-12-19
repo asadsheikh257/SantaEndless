@@ -25,6 +25,8 @@ public class D3EnemyController : MonoBehaviour
     int head, count, hitPlayer, reason;
     float floor, normalCamera, presentationRemaining, distance, gap, clean, cooldown, recovery, action;
     bool armed, caught, suspended, paused;
+    bool clearingFallView;
+    float fallLaneX;
     public float Opening => Mathf.Clamp(DistanceEnemy, 2.35f, 3f);
     float First => Mathf.Clamp(FirsHitPlayerDistanceEnemy, 1.5f, Opening - .2f);
     float Second => Mathf.Clamp(SecondHitPlayerDistanceEnemy, .95f, First - .2f);
@@ -104,6 +106,7 @@ public class D3EnemyController : MonoBehaviour
         if (!runner) return;
         statusPlay = true;
         caught = paused = suspended = false;
+        clearingFallView = false;
         recovery = 0;
         Seed(runner.transform.position, Opening);
         Show(true);
@@ -186,7 +189,15 @@ public class D3EnemyController : MonoBehaviour
             CentreRig();
             return;
         }
-        if (!statusPlay || game.pause || game.life <= 0 || !game.isPlaying ||
+        if (game.life <= 0)
+        {
+            // The backward fall comes toward the officer and the camera.
+            // Use the existing lane-step presentation after a fatal obstacle
+            // hit, then stand aside while the run's failure UI arrives.
+            if (mesh && !runner.IsArrest && !game.pause) ClearFallView();
+            return;
+        }
+        if (!statusPlay || game.pause || !game.isPlaying ||
             runner.isSprint || runner.IsSpecial || Time.deltaTime <= 0) return;
         Vector3 pos = runner.transform.position;
         float expectedTravel = Mathf.Max(game.speed, runner.speedMove) * Time.deltaTime;
@@ -219,6 +230,28 @@ public class D3EnemyController : MonoBehaviour
         // Boards and shields clear the obstacle on impact. Anticipating
         // that same item makes the officer flip through the arrest pose.
         else if (action <= 0 && !Protected) Avoid((z - previous) / dt);
+    }
+
+    void ClearFallView()
+    {
+        Vector3 position = transform.position;
+        if (!clearingFallView)
+        {
+            clearingFallView = true;
+            float runnerX = runner.transform.position.x;
+            // If the last lane change already cleared the sightline, stop
+            // there. Otherwise use the adjacent lane toward the street centre.
+            float side = runnerX < 0f ? 1f : -1f;
+            fallLaneX = Mathf.Abs(position.x - runnerX) >= 1.4f ? position.x : runnerX + side * 1.6f;
+            string step = fallLaneX > position.x ? "Right" : "Left";
+            animator.CrossFadeInFixedTime(Mathf.Approximately(fallLaneX, position.x) ? "Idle" : step, .055f);
+        }
+        if (Mathf.Approximately(position.x, fallLaneX)) return;
+        position.x = Mathf.MoveTowards(position.x, fallLaneX, 7f * Time.deltaTime);
+        transform.position = position;
+        CentreRig();
+        if (Mathf.Approximately(position.x, fallLaneX))
+            animator.CrossFadeInFixedTime("Idle", .08f);
     }
 
     void CentreRig()

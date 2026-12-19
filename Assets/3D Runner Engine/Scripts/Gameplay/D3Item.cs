@@ -264,10 +264,19 @@ public class D3Item : MonoBehaviour {
         count = 50;
         if (D3GameAttribute.gameAttribute.ageless == false){
 			
-			if(D3Controller.instace.timeSprint <= 0 && !D3Controller.instace.IsHoverboard && !D3Controller.instace.IsImmortality)
+            // A later overlap during the fall cannot inflict damage on a
+            // run that has already reached zero health.
+			if(D3GameAttribute.gameAttribute.life > 0 && D3Controller.instace.timeSprint <= 0 && !D3Controller.instace.IsHoverboard && !D3Controller.instace.IsImmortality)
 			{
 				D3GameAttribute.gameAttribute.life -= decreaseLife;
 				D3GameAttribute.gameAttribute.ActiveShakeCamera();
+                // The run has ended at this contact. Hold the striking
+                // moving hazard here while the runner falls backwards;
+                // otherwise it travels through the fallen player and camera
+                // during the existing failure delay. Normal movement and
+                // the pool/pause/revive lifecycle are unchanged.
+                if (typeItem == TypeItem.Moving_Obstacle && D3GameAttribute.gameAttribute.life <= 0)
+                    StopAllCoroutines();
 			}
 
 			if (D3Controller.instace.IsHoverboard && !D3Controller.instace.IsImmortality)

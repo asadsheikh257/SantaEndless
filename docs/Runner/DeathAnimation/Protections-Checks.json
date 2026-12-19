@@ -1,0 +1,154 @@
+[
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 3954,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 3954,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.634)",
+      "center": "(0.000, 0.420, 34.099)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Protected collision does not fall: board",
+    "frame": 3963,
+    "panel": "GameplayHUD",
+    "observed": {
+      "health": 1.0,
+      "IsHoverboard": false,
+      "IsImmortality": false,
+      "isSprint": false
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 4145,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Item_Shield",
+    "frame": 4145,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[17][1]",
+      "prefab": "Item_Shield",
+      "type": "ItemShield",
+      "decreaseLife": 0,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.618)",
+      "center": "(0.000, 0.500, 34.193)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 4158,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 34.158)",
+      "center": "(0.000, 0.420, 35.623)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Protected collision does not fall: shield",
+    "frame": 4171,
+    "panel": "GameplayHUD",
+    "observed": {
+      "health": 1.0,
+      "IsHoverboard": false,
+      "IsImmortality": true,
+      "isSprint": false
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 4347,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Item_Sprint",
+    "frame": 4347,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "original local prefab staged in Play Mode",
+      "item": "Item_Sprint(Clone)",
+      "prefab": "Item_Sprint",
+      "type": "ItemSprint",
+      "decreaseLife": 0,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.622)",
+      "center": "(0.000, 0.500, 34.197)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 4450,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 6.000, 34.393)",
+      "center": "(0.000, 0.420, 37.758)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Protected sprint collision does not fall",
+    "frame": 4462,
+    "panel": "GameplayHUD",
+    "observed": {
+      "life": 1.0,
+      "isSprint": true
+    }
+  }
+]

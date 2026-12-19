@@ -26,6 +26,12 @@ public class D3AnimationManager : MonoBehaviour {
     SantaEndlessRunner.SantaAthleticRun athleticRun;
     [SerializeField] public SantaEndlessRunner.SharedRunningContact sharedContact;
     static readonly int RunId = Animator.StringToHash("Rum");
+    static readonly int DeadId = Animator.StringToHash("Dead");
+    [SerializeField] AnimationCurve deathGroundCorrection;
+    Transform deathHips;
+    float deathAirborneHeight;
+    bool deathPresentation;
+    AnimatorCullingMode deathOriginalCulling;
     bool supportsGrounded, grounded, pausedAction, menuPaused;
     float menuAnimatorSpeed;
     struct FrozenBone
@@ -106,6 +112,8 @@ public class D3AnimationManager : MonoBehaviour {
         if (controller)
         {
             santaVisual = transform.Find("SantaVisual");
+            if (m_Animator && m_Animator.isHuman)
+                deathHips = m_Animator.GetBoneTransform(HumanBodyBones.Hips);
             if (!athleticRun && m_Animator && m_Animator.isHuman)
             {
                 leftLeg = new Leg(m_Animator, true);
@@ -361,6 +369,34 @@ public class D3AnimationManager : MonoBehaviour {
         }
         bool transition=m_Animator.IsInTransition(0);
         var next=transition?m_Animator.GetNextAnimatorStateInfo(0):state;
+        if (state.shortNameHash == DeadId || next.shortNameHash == DeadId)
+        {
+            // The retargeted clip drives the whole falling body. Keep normal
+            // running/jump foot solvers out of this impact and its blends.
+            if (deathHips && deathGroundCorrection != null && deathGroundCorrection.length > 0)
+            {
+                bool entering = next.shortNameHash == DeadId;
+                float phase = Mathf.Clamp01((entering ? next : state).normalizedTime);
+                float weight = 1f;
+                if (transition)
+                {
+                    float blend = Mathf.Clamp01(m_Animator.GetAnimatorTransitionInfo(0).normalizedTime);
+                    weight = entering ? blend : 1f - blend;
+                }
+                float drop = deathAirborneHeight * Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0f, .45f, phase));
+                Vector3 correction = Vector3.up * ((deathGroundCorrection.Evaluate(phase) - drop) * weight);
+                if (santaVisual)
+                {
+                    // Santa has coat vertices bound to Bip001 as well as the
+                    // Pelvis hierarchy. Shift the complete dressed visual so
+                    // airborne settling cannot stretch those vertices.
+                    santaVisual.position += correction;
+                    visualAdjusted = true;
+                }
+                else deathHips.position += correction;
+            }
+            return;
+        }
         if(sharedRunInstalled && sharedContact!=null && sharedContact.Valid &&
             (IsAerialMotion(state.shortNameHash)||IsAerialMotion(next.shortNameHash)) &&
             !controller.IsHoverboard && !controller.isSprint && !controller.IsSpecial &&
@@ -513,10 +549,17 @@ public class D3AnimationManager : MonoBehaviour {
 			IsSArrest();
 		}
 		else {
-
-            m_Animator.PlayInFixedTime("Dead");
-
+            // A real lethal obstacle hit uses the shared falling clip. The
+            // controller still owns the capsule, setback and failure clock.
+            deathAirborneHeight = Mathf.Max(0f, transform.position.y - groundY);
+            if (!deathPresentation)
+            {
+                deathPresentation = true;
+                deathOriginalCulling = m_Animator.cullingMode;
+                m_Animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
+            }
             m_Animator.SetBool("IsDead", true);
+            m_Animator.CrossFadeInFixedTime(DeadId, .05f, 0, 0f);
         }
 	}
 
@@ -600,6 +643,12 @@ public class D3AnimationManager : MonoBehaviour {
     public void ResetAction()
     {
         if(menuPaused && m_Animator) m_Animator.speed=menuAnimatorSpeed;
+        if (deathPresentation)
+        {
+            if (m_Animator) m_Animator.cullingMode = deathOriginalCulling;
+            deathPresentation = false;
+            deathAirborneHeight = 0f;
+        }
         menuPaused=false;
         IsSliding=false;
         timesliding=1;

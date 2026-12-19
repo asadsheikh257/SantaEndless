@@ -1,0 +1,625 @@
+[
+  {
+    "passed": true,
+    "description": "Production running spawn 1",
+    "frame": 2211,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Sofia",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 2211,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.619)",
+      "center": "(0.000, 0.420, 34.084)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Sofia-Barrier",
+    "frame": 2218,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 2.019141,
+      "colliderDistance": 0.0,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Sofia-Barrier",
+    "frame": 2271,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Sofia",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.189765126,
+      "lowestSkinAboveRoad": 0.00221490674
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Sofia-Barrier",
+    "frame": 2271,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Sofia-Barrier",
+    "frame": 2271,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00221490674,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Sofia-Barrier",
+    "frame": 2271,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 2",
+    "frame": 2451,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Maria",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 2451,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.642)",
+      "center": "(0.000, 0.420, 34.107)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Maria-Barrier",
+    "frame": 2458,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 2.04213953,
+      "colliderDistance": 0.0,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Maria-Barrier",
+    "frame": 2511,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Maria",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.0877352953,
+      "lowestSkinAboveRoad": -0.008055048
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Maria-Barrier",
+    "frame": 2511,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Maria-Barrier",
+    "frame": 2511,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.008055048,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Maria-Barrier",
+    "frame": 2511,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 3",
+    "frame": 2691,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Brad",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 2691,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.652)",
+      "center": "(0.000, 0.420, 34.117)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Brad-Barrier",
+    "frame": 2698,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 2.052449,
+      "colliderDistance": 0.0,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Brad-Barrier",
+    "frame": 2751,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Brad",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.07331525,
+      "lowestSkinAboveRoad": -0.00525203161
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Brad-Barrier",
+    "frame": 2751,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Brad-Barrier",
+    "frame": 2751,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.00525203161,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Brad-Barrier",
+    "frame": 2751,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 4",
+    "frame": 2932,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Ross",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 2932,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.583)",
+      "center": "(0.000, 0.420, 34.048)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Ross-Barrier",
+    "frame": 2938,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 1.75013423,
+      "colliderDistance": 0.166667938,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Ross-Barrier",
+    "frame": 2991,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Ross",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.0890655741,
+      "lowestSkinAboveRoad": -0.005442282
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Ross-Barrier",
+    "frame": 2991,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Ross-Barrier",
+    "frame": 2991,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.005442282,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Ross-Barrier",
+    "frame": 2991,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 5",
+    "frame": 3172,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Mark",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 3172,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.628)",
+      "center": "(0.000, 0.420, 34.093)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Mark-Barrier",
+    "frame": 3178,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 1.79498315,
+      "colliderDistance": 0.166664124,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Mark-Barrier",
+    "frame": 3231,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Mark",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.07502206,
+      "lowestSkinAboveRoad": -0.00737913139
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Mark-Barrier",
+    "frame": 3231,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Mark-Barrier",
+    "frame": 3231,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.00737913139,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Mark-Barrier",
+    "frame": 3231,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.6
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 6",
+    "frame": 3412,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Karen",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 3412,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.630)",
+      "center": "(0.000, 0.420, 34.095)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Karen-Barrier",
+    "frame": 3419,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 2.029662,
+      "colliderDistance": 0.0,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Karen-Barrier",
+    "frame": 3472,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Karen",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.0974646062,
+      "lowestSkinAboveRoad": -0.0171868149
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Karen-Barrier",
+    "frame": 3472,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Karen-Barrier",
+    "frame": 3472,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.0171868149,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Karen-Barrier",
+    "frame": 3472,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  },
+  {
+    "passed": true,
+    "description": "Production running spawn 7",
+    "frame": 3651,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Peter",
+      "controller": "CharacterAnimationGame",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Barrier",
+    "frame": 3651,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "live route pool",
+      "item": "Item[0][1]",
+      "prefab": "Barrier",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.030, 32.615)",
+      "center": "(0.000, 0.420, 34.080)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Peter-Barrier",
+    "frame": 3657,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Item[0][1]",
+      "life": 0.0,
+      "impactDistance": 1.78166568,
+      "colliderDistance": 0.166664124,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Peter-Barrier",
+    "frame": 3710,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Peter",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.06674597,
+      "lowestSkinAboveRoad": -0.00455122255
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Peter-Barrier",
+    "frame": 3710,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 1.0,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Peter-Barrier",
+    "frame": 3710,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": -0.00455122255,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Peter-Barrier",
+    "frame": 3710,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  }
+]

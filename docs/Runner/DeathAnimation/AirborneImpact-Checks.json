@@ -1,0 +1,100 @@
+[
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 132,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual staged Bus",
+    "frame": 134,
+    "panel": "GameplayHUD",
+    "observed": {
+      "origin": "original local prefab staged in Play Mode",
+      "item": "Bus(Clone)",
+      "prefab": "Bus(Clone)",
+      "type": "Obstacle",
+      "decreaseLife": 1,
+      "speedMove": 0.0,
+      "root": "(0.000, 0.261, 32.848)",
+      "center": "(0.000, 0.909, 33.860)",
+      "collider": "BoxCollider"
+    }
+  },
+  {
+    "passed": true,
+    "description": "Real health-consuming contact Santa-AirborneBus",
+    "frame": 137,
+    "panel": "GameplayHUD",
+    "observed": {
+      "item": "Bus(Clone)",
+      "life": 0.0,
+      "impactDistance": 1.31418324,
+      "colliderDistance": 0.0166664124,
+      "tolerance": 0.783333361
+    }
+  },
+  {
+    "passed": true,
+    "description": "Actual collider hit while above road",
+    "frame": 137,
+    "panel": "GameplayHUD",
+    "observed": {
+      "height": 0.687008858
+    }
+  },
+  {
+    "passed": true,
+    "description": "Complete non-looping fall on actual rig Santa-AirborneBus",
+    "frame": 190,
+    "panel": "FailPanel",
+    "observed": {
+      "character": "Santa",
+      "sawClip": true,
+      "maximumPhase": 1.0,
+      "lowestHead": 0.121246368,
+      "lowestSkinAboveRoad": 0.00437936
+    }
+  },
+  {
+    "passed": true,
+    "description": "Original damage, root setback, collision and fail timing Santa-AirborneBus",
+    "frame": 190,
+    "panel": "FailPanel",
+    "observed": {
+      "failureTime": 0.9999999,
+      "phaseAtFail": 0.6538462,
+      "originalLives": 50,
+      "currentLives": 49,
+      "lowestHealth": 0.0,
+      "displacement": "(0.000, 0.000, -0.419)",
+      "height": 0.9,
+      "radius": 0.24
+    }
+  },
+  {
+    "passed": true,
+    "description": "Skinned fall remains above the road Santa-AirborneBus",
+    "frame": 190,
+    "panel": "FailPanel",
+    "observed": {
+      "lowest": 0.00437936,
+      "reference": 9.126961E-08
+    }
+  },
+  {
+    "passed": true,
+    "description": "Officer has cleared the fall sightline Santa-AirborneBus",
+    "frame": 190,
+    "panel": "FailPanel",
+    "observed": {
+      "chaserSeparation": 1.59999883
+    }
+  }
+]

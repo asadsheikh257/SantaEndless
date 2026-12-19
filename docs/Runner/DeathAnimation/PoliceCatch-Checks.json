@@ -1,0 +1,24 @@
+[
+  {
+    "passed": true,
+    "description": "Production running spawn 0",
+    "frame": 4704,
+    "panel": "GameplayHUD",
+    "observed": {
+      "character": "Santa",
+      "controller": "SantaAthletic",
+      "speed": 7.0
+    }
+  },
+  {
+    "passed": true,
+    "description": "Police catch retains its original distinct animation",
+    "frame": 4798,
+    "panel": "GameplayHUD",
+    "observed": {
+      "IsArrest": true,
+      "playerCatch": true,
+      "playerDead": false
+    }
+  }
+]

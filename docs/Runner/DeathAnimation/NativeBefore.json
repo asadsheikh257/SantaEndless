@@ -1,0 +1,3898 @@
+{
+  "scene": "Assets/SantaUI/Scenes/LoadingScene.unity",
+  "sceneDirty": false,
+  "failureDelays": [
+    {
+      "route": "Infinity",
+      "seconds": 1
+    },
+    {
+      "route": "NoEnemy",
+      "seconds": 1
+    },
+    {
+      "route": "Levels1",
+      "seconds": 1
+    },
+    {
+      "route": "Levels2",
+      "seconds": 1
+    },
+    {
+      "route": "Levels3",
+      "seconds": 1
+    }
+  ],
+  "graphs": [
+    {
+      "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+      "guid": "e1a2cd11e1607524ab37991bb7c967c5",
+      "parameters": [
+        {
+          "name": "isSprint",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsHoverBoard",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsDead",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsPause",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "ForRocket",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsMagnet",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "GetItemSpecial",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsSpecial",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsUIManger",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsCatch",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "NormalRunCadence",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "GroundedRunStride",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "AnimationGrounded",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "JumpSpeed",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "NormalActionActive",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "SantaRunSpeed",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        }
+      ],
+      "defaultState": "Rum",
+      "anyState": [
+        {
+          "destination": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.75,
+          "hasFixedDuration": true,
+          "duration": 0.25,
+          "canTransitionToSelf": false,
+          "conditions": [
+            {
+              "mode": "IfNot",
+              "parameter": "isSprint",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsHoverBoard",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsDead",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsPause",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "ForRocket",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsSpecial",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "GetItemSpecial",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsUIManger",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsCatch",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "NormalActionActive",
+              "threshold": 0.0
+            },
+            {
+              "mode": "If",
+              "parameter": "AnimationGrounded",
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "destination": "HoverLoop",
+          "hasExitTime": false,
+          "exitTime": 0.75,
+          "hasFixedDuration": true,
+          "duration": 0.14,
+          "canTransitionToSelf": false,
+          "conditions": [
+            {
+              "mode": "If",
+              "parameter": "isSprint",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsCatch",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "ForRocket",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsPause",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsDead",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "NormalActionActive",
+              "threshold": 0.0
+            }
+          ]
+        }
+      ],
+      "states": [
+        {
+          "name": "Rum",
+          "speed": 1.0,
+          "speedParameter": "NormalRunCadence",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Shared_Run",
+                  "path": "Assets/Runner/Characters/SharedMotion/Shared_Run_InPlace.fbx",
+                  "length": 0.6333334,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.5
+              },
+              {
+                "motion": {
+                  "name": "Santa Magnet Speeds",
+                  "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+                  "blendParameter": "SantaRunSpeed",
+                  "children": [
+                    {
+                      "motion": {
+                        "name": "Santa_EasyRun_7_Magnet",
+                        "path": "Assets/Runner/Characters/Santa/Athletic/Santa_EasyRun_7_Magnet.anim",
+                        "length": 0.6333334,
+                        "frameRate": 30.0,
+                        "isLooping": true,
+                        "humanMotion": true
+                      },
+                      "threshold": 7.0,
+                      "timeScale": 1.58333349
+                    },
+                    {
+                      "motion": {
+                        "name": "Santa_CruiseRun_12p5_Magnet",
+                        "path": "Assets/Runner/Characters/Santa/Athletic/Santa_CruiseRun_12p5_Magnet.anim",
+                        "length": 0.6333334,
+                        "frameRate": 30.0,
+                        "isLooping": true,
+                        "humanMotion": true
+                      },
+                      "threshold": 12.5,
+                      "timeScale": 1.53809524
+                    },
+                    {
+                      "motion": {
+                        "name": "Santa_FastRun_18_Magnet",
+                        "path": "Assets/Runner/Characters/Santa/Athletic/Santa_FastRun_18_Magnet.anim",
+                        "length": 0.6333334,
+                        "frameRate": 30.0,
+                        "isLooping": true,
+                        "humanMotion": true
+                      },
+                      "threshold": 18.0,
+                      "timeScale": 1.47777784
+                    }
+                  ]
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.6319906,
+              "hasFixedDuration": true,
+              "duration": 0.156578,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "Dead",
+              "hasExitTime": true,
+              "exitTime": 9.856735E-10,
+              "hasFixedDuration": true,
+              "duration": 0.0278734639,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "Idle",
+              "hasExitTime": true,
+              "exitTime": 0.01,
+              "hasFixedDuration": true,
+              "duration": 0.218260944,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "TransitionForRocket",
+              "hasExitTime": true,
+              "exitTime": 0.0217747837,
+              "hasFixedDuration": true,
+              "duration": 0.08212252,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "GetItemSpecial",
+              "hasExitTime": true,
+              "exitTime": 0.0,
+              "hasFixedDuration": true,
+              "duration": 0.111885846,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 2.901834E-10,
+              "hasFixedDuration": true,
+              "duration": 0.025500901,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "IsCatch",
+              "hasExitTime": true,
+              "exitTime": 0.5833333,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Jump",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Santa_Running_Jump",
+                  "path": "Assets/SantaUI/Animation/Running Jump.fbx",
+                  "length": 0.900000036,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-JumpMagnetA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 1.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.11111164
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.5833334,
+              "hasFixedDuration": true,
+              "duration": 0.065,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dead",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "IsCatch",
+              "hasExitTime": true,
+              "exitTime": 0.67391336,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sliding",
+          "speed": 1.53333342,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Santa_Running_Slide",
+                  "path": "Assets/SantaUI/Animation/Running Slide.fbx",
+                  "length": 1.53333342,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-ScrollMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.933334351,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 0.6086963
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.95,
+              "hasFixedDuration": true,
+              "duration": 0.05,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Left",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxFree-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Right",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxFree-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000005,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "JumpSecond",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Running_Forward_Flip",
+            "path": "Assets/SantaUI/Animation/Running Forward Flip.fbx",
+            "length": 1.1,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.065,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverLoop",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333337,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333373,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.127268016,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5000005,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverLoop",
+              "hasExitTime": true,
+              "exitTime": 0.9166667,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverLoop",
+              "hasExitTime": true,
+              "exitTime": 0.9166667,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Floating",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxJetpack-Jump",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+            "length": 0.8333335,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 1.0,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardRum",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 2.0,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 2.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.08091316,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.500000954,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardJump",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-JumpHighA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 1.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-JumpHighMagnetA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 1.000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardScroll",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Scroll",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.8333335,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-ScrollMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.833333969,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Happy_Idle",
+            "path": "Assets/SantaUI/Animation/Happy Idle.fbx",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.001,
+              "hasFixedDuration": true,
+              "duration": 0.234130532,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TransitionForRocket",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333337,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333373,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.0,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GetItemSpecial",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxJetpack-Run",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": false,
+              "exitTime": 0.8,
+              "hasFixedDuration": true,
+              "duration": 0.14,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialRum",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.6666667,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.666666746,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.00142176426,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RightB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.50000006,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RightMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.9910088,
+              "hasFixedDuration": true,
+              "duration": 0.0738953054,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialJump",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-Jump",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+                  "length": 0.8333335,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-JumpMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+                  "length": 0.833333969,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.7500002,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialScroll",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.6666667,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.666666746,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.700000167,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-LeftB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-LeftMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "GameOverUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "WinGameUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Win",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX",
+            "length": 5.00000048,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "BestScoreUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFree-Run",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+            "length": 0.6,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "IsCatch",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "PauseUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Happy_Idle",
+            "path": "Assets/SantaUI/Animation/Happy Idle.fbx",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "SantaRunIntro",
+          "speed": 0.93,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Shared_TurnToRun",
+            "path": "Assets/Runner/Characters/SharedMotion/Shared_TurnToRun_InPlace.fbx",
+            "length": 0.966666639,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "SantaRunningFlip",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Shared_ForwardFlip",
+            "path": "Assets/Runner/Characters/SharedMotion/Shared_ForwardFlip_InPlace.fbx",
+            "length": 0.6,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.9,
+              "hasFixedDuration": true,
+              "duration": 0.1,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "guid": "b468e53677ceeeb49bcda5deb95250aa",
+      "parameters": [
+        {
+          "name": "isSprint",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsHoverBoard",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsDead",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsPause",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "ForRocket",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsMagnet",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "GetItemSpecial",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsSpecial",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsUIManger",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "IsCatch",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "NormalRunCadence",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "GroundedRunStride",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "AnimationGrounded",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "JumpSpeed",
+          "type": "Float",
+          "defaultBool": false,
+          "defaultFloat": 1.0,
+          "defaultInt": 0
+        },
+        {
+          "name": "NormalActionActive",
+          "type": "Bool",
+          "defaultBool": false,
+          "defaultFloat": 0.0,
+          "defaultInt": 0
+        }
+      ],
+      "defaultState": "Rum",
+      "anyState": [
+        {
+          "destination": "Rum",
+          "hasExitTime": true,
+          "exitTime": 0.75,
+          "hasFixedDuration": true,
+          "duration": 0.25,
+          "canTransitionToSelf": false,
+          "conditions": [
+            {
+              "mode": "IfNot",
+              "parameter": "isSprint",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsHoverBoard",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsDead",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsPause",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "ForRocket",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsSpecial",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "GetItemSpecial",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsUIManger",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsCatch",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "NormalActionActive",
+              "threshold": 0.0
+            },
+            {
+              "mode": "If",
+              "parameter": "AnimationGrounded",
+              "threshold": 0.0
+            }
+          ]
+        },
+        {
+          "destination": "HoverLoop",
+          "hasExitTime": false,
+          "exitTime": 0.75,
+          "hasFixedDuration": true,
+          "duration": 0.14,
+          "canTransitionToSelf": false,
+          "conditions": [
+            {
+              "mode": "If",
+              "parameter": "isSprint",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsCatch",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "ForRocket",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsPause",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "IsDead",
+              "threshold": 0.0
+            },
+            {
+              "mode": "IfNot",
+              "parameter": "NormalActionActive",
+              "threshold": 0.0
+            }
+          ]
+        }
+      ],
+      "states": [
+        {
+          "name": "Rum",
+          "speed": 1.0,
+          "speedParameter": "NormalRunCadence",
+          "speedParameterActive": true,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Shared_Run",
+                  "path": "Assets/Runner/Characters/SharedMotion/Shared_Run_InPlace.fbx",
+                  "length": 0.6333334,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.5
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5999999,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.6319906,
+              "hasFixedDuration": true,
+              "duration": 0.156578,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "Dead",
+              "hasExitTime": true,
+              "exitTime": 9.856735E-10,
+              "hasFixedDuration": true,
+              "duration": 0.0278734639,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "Idle",
+              "hasExitTime": true,
+              "exitTime": 0.01,
+              "hasFixedDuration": true,
+              "duration": 0.218260944,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "TransitionForRocket",
+              "hasExitTime": true,
+              "exitTime": 0.0217747837,
+              "hasFixedDuration": true,
+              "duration": 0.08212252,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "GetItemSpecial",
+              "hasExitTime": true,
+              "exitTime": 0.0,
+              "hasFixedDuration": true,
+              "duration": 0.111885846,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 2.901834E-10,
+              "hasFixedDuration": true,
+              "duration": 0.025500901,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            },
+            {
+              "destination": "IsCatch",
+              "hasExitTime": true,
+              "exitTime": 0.5833333,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Jump",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Santa_Running_Jump",
+                  "path": "Assets/SantaUI/Animation/Running Jump.fbx",
+                  "length": 0.900000036,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-JumpMagnetA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 1.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.11111164
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.5833334,
+              "hasFixedDuration": true,
+              "duration": 0.065,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dead",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "IsCatch",
+              "hasExitTime": true,
+              "exitTime": 0.67391336,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sliding",
+          "speed": 1.53333342,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "Santa_Running_Slide",
+                  "path": "Assets/SantaUI/Animation/Running Slide.fbx",
+                  "length": 1.53333342,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-ScrollMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.933334351,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 0.6086963
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.95,
+              "hasFixedDuration": true,
+              "duration": 0.05,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Left",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxFree-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Right",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxFree-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxFree-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+                  "length": 0.5000005,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "JumpSecond",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Running_Forward_Flip",
+            "path": "Assets/SantaUI/Animation/Running Forward Flip.fbx",
+            "length": 1.1,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.75,
+              "hasFixedDuration": true,
+              "duration": 0.065,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverLoop",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333337,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333373,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.127268016,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5000005,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverLoop",
+              "hasExitTime": true,
+              "exitTime": 0.9166667,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverLoop",
+              "hasExitTime": true,
+              "exitTime": 0.9166667,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Floating",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxJetpack-Jump",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+            "length": 0.8333335,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 1.0,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardRum",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 2.0,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 2.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.08091316,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Left",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-LeftMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Right",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-RightMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.500000954,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardJump",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-JumpHighA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 1.00000048,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-JumpHighMagnetA",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 1.000001,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "HoverBoardScroll",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-Scroll",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.8333335,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBoard-ScrollMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBoard.FBX",
+                  "length": 0.833333969,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "HoverBoardRum",
+              "hasExitTime": true,
+              "exitTime": 0.875,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "Idle",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Happy_Idle",
+            "path": "Assets/SantaUI/Animation/Happy Idle.fbx",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": true,
+              "exitTime": 0.001,
+              "hasFixedDuration": true,
+              "duration": 0.234130532,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TransitionForRocket",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxHoverBike-Run",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333337,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxHoverBike-RunMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/HoverBike.FBX",
+                  "length": 1.33333373,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.0,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GetItemSpecial",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxJetpack-Run",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": false,
+              "exitTime": 0.8,
+              "hasFixedDuration": true,
+              "duration": 0.14,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialRum",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.6666667,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.666666746,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.00142176426,
+              "hasFixedDuration": true,
+              "duration": 0.12,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsDead",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsCatch",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "isSprint",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsHoverBoard",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "ForRocket",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "GetItemSpecial",
+                  "threshold": 0.0
+                },
+                {
+                  "mode": "IfNot",
+                  "parameter": "IsPause",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialRight",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RightB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.50000006,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RightMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.9910088,
+              "hasFixedDuration": true,
+              "duration": 0.0738953054,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialJump",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-Jump",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+                  "length": 0.8333335,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-JumpMagnet",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPack.FBX",
+                  "length": 0.833333969,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.7500002,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialScroll",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.6666667,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-RunMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.666666746,
+                  "frameRate": 30.0,
+                  "isLooping": true,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.700000167,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "IsSpecialLeft",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Blend Tree",
+            "path": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+            "blendParameter": "IsMagnet",
+            "children": [
+              {
+                "motion": {
+                  "name": "MaxJetpack-LeftB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.5,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 0.0,
+                "timeScale": 1.0
+              },
+              {
+                "motion": {
+                  "name": "MaxJetpack-LeftMagnetB",
+                  "path": "Assets/3D Runner Engine/Model/Animations/Max/JetPackB.FBX",
+                  "length": 0.500000238,
+                  "frameRate": 30.0,
+                  "isLooping": false,
+                  "humanMotion": true
+                },
+                "threshold": 1.0,
+                "timeScale": 1.0
+              }
+            ]
+          },
+          "transitions": [
+            {
+              "destination": "IsSpecialRum",
+              "hasExitTime": true,
+              "exitTime": 0.5000001,
+              "hasFixedDuration": true,
+              "duration": 0.25,
+              "canTransitionToSelf": true,
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "name": "GameOverUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "WinGameUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Win",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxWinner.FBX",
+            "length": 5.00000048,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "BestScoreUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFree-Run",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+            "length": 0.6,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "IsCatch",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "MaxFeel-Lose",
+            "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxLoser.FBX",
+            "length": 10.000001,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "PauseUI",
+          "speed": 1.0,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": true,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Santa_Happy_Idle",
+            "path": "Assets/SantaUI/Animation/Happy Idle.fbx",
+            "length": 2.0,
+            "frameRate": 30.0,
+            "isLooping": true,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "SantaRunIntro",
+          "speed": 0.93,
+          "speedParameter": "",
+          "speedParameterActive": false,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Shared_TurnToRun",
+            "path": "Assets/Runner/Characters/SharedMotion/Shared_TurnToRun_InPlace.fbx",
+            "length": 0.966666639,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": []
+        },
+        {
+          "name": "SantaRunningFlip",
+          "speed": 1.0,
+          "speedParameter": "JumpSpeed",
+          "speedParameterActive": true,
+          "iKOnFeet": false,
+          "writeDefaultValues": true,
+          "motion": {
+            "name": "Shared_ForwardFlip",
+            "path": "Assets/Runner/Characters/SharedMotion/Shared_ForwardFlip_InPlace.fbx",
+            "length": 0.6,
+            "frameRate": 30.0,
+            "isLooping": false,
+            "humanMotion": true
+          },
+          "transitions": [
+            {
+              "destination": "Rum",
+              "hasExitTime": false,
+              "exitTime": 0.9,
+              "hasFixedDuration": true,
+              "duration": 0.1,
+              "canTransitionToSelf": true,
+              "conditions": [
+                {
+                  "mode": "If",
+                  "parameter": "AnimationGrounded",
+                  "threshold": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "roster": [
+    {
+      "id": 0,
+      "Name": "Santa",
+      "prefab": "Assets/Runner/Characters/Santa/Player(1).prefab",
+      "controller": "Assets/Runner/Characters/Santa/Athletic/SantaAthletic.controller",
+      "avatar": "Assets/Runner/Characters/Santa/SantaGameplayAvatar.asset",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 1,
+      "Name": "Sofia",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player01/Player01.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 2,
+      "Name": "Maria",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player03/Player03.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 3,
+      "Name": "Brad",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player04/Player04.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 4,
+      "Name": "Ross",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player05/Player05.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 5,
+      "Name": "Mark",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player06/Player06.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 6,
+      "Name": "Karen",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player07/Player07.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    },
+    {
+      "id": 7,
+      "Name": "Peter",
+      "prefab": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+      "controller": "Assets/3D Runner Engine/Animators/CharacterAnimationGame.controller",
+      "avatar": "Assets/3D Runner Engine/Model/Player/Player08/Player08.fbx",
+      "valid": true,
+      "human": true,
+      "applyRootMotion": false
+    }
+  ],
+  "obstacles": [
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Barrier Variant 2.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Barrier.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/BoardUp_Long 2.prefab",
+      "type": "Null",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/BoardUp_Long.prefab",
+      "type": "Null",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Bus Variant 2.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Bus.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/BusMoving Variant 2.prefab",
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/BusMoving.prefab",
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Car Variant 2.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Car.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Grave.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/GraveVariable2.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/GraveVariable3.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Obstacle_Roll.prefab",
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Obstacle_Roll_Variant_Left.prefab",
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Obstacle_Roll_Variant_Right.prefab",
+      "type": "Obstacle_Roll",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Tunnel_L 2.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Tunnel_L.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Tunnel_Long 2.prefab",
+      "type": "Null",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Tunnel_Long.prefab",
+      "type": "Null",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Tunnel_R.prefab",
+      "type": "Obstacle",
+      "decreaseLife": 1
+    },
+    {
+      "path": "Assets/3D Runner Engine/Prefabs/Item/Zomebie_01.prefab",
+      "type": "Moving_Obstacle",
+      "decreaseLife": 1
+    }
+  ]
+}
