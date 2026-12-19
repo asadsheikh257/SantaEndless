@@ -39,7 +39,7 @@ public class D3EnemyEditor : Editor
             itemTarget.DistanceEnemy = EditorGUILayout.FloatField("Player distance: ", itemTarget.DistanceEnemy);
 
             GUILayout.Space(10f);
-            EditorGUILayout.TextArea("The enemy will get closer to the player as he collides with the obstacles, here you can modify the distance that the enemy will get when the player collides, the first collision of the player the enemy gets a little closer, the third collision (Random) the enemy approaches completely and takes life away from the player.", GUI.skin.GetStyle("HelpBox"));
+            EditorGUILayout.HelpBox("Clean running lets the officer fall behind, recover and make another approach. Three unresolved mistakes at close range can arm the existing arrest.", MessageType.None);
 
             GUILayout.Space(10f);
 
@@ -65,6 +65,22 @@ public class D3EnemyEditor : Editor
             GUILayout.BeginVertical("GroupBox", GUILayout.ExpandWidth(true));
 
             GUILayout.Space(10f);
+            GUILayout.Label("Pursuit pace", style);
+            EditorGUILayout.HelpBox("Approach and retreat rates are relative to the runner's actual forward speed.", MessageType.None);
+            itemTarget.NearSeconds = Mathf.Max(.5f, EditorGUILayout.FloatField("Near duration (s)", itemTarget.NearSeconds));
+            itemTarget.RegroupSeconds = Mathf.Max(1f, EditorGUILayout.FloatField("Regroup duration (s)", itemTarget.RegroupSeconds));
+            itemTarget.RetreatRate = Mathf.Max(.2f, EditorGUILayout.FloatField("Retreat rate (m/s)", itemTarget.RetreatRate));
+            itemTarget.SurgeRate = Mathf.Max(.5f, EditorGUILayout.FloatField("Approach rate (m/s)", itemTarget.SurgeRate));
+            if (Application.isPlaying)
+            {
+                EditorGUILayout.LabelField("Phase", itemTarget.Phase.ToString());
+                EditorGUILayout.LabelField("Gap / speed", $"{itemTarget.CurrentGap:F2} m / {itemTarget.ForwardSpeed:F2} m/s");
+            }
+            GUILayout.EndVertical();
+
+            GUILayout.Space(10f);
+            GUILayout.BeginVertical("GroupBox", GUILayout.ExpandWidth(true));
+            GUILayout.Space(10f);
             GUILayout.Label("Audio", style);
             EditorGUILayout.HelpBox("Follower feedback: Far Police is the distance-related sound; ArrestPlayer is the capture sound. Assigning or previewing a clip does not run the follower or start an arrest.", MessageType.None);
 
@@ -89,6 +105,8 @@ public class D3EnemyEditor : Editor
         {
             if (!Application.isPlaying)
             {
+                EditorUtility.SetDirty(itemTarget);
+                PrefabUtility.RecordPrefabInstancePropertyModifications(itemTarget);
 
 
 

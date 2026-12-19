@@ -1,0 +1,122 @@
+{
+  "prefab": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+  "guid": "eb86a202b67b2fd428fd20f9808f2dad",
+  "model": "Assets/Runner/Characters/SheruPolice/SheruPolice_Rig.fbx",
+  "modelGuid": "abb728e867703f8499b50e88c5285bd6",
+  "avatar": "SheruPolice_RigAvatar",
+  "isHuman": true,
+  "valid": true,
+  "applyRootMotion": false,
+  "vertices": 40928,
+  "bones": 52,
+  "readable": false,
+  "material": "SheruPolice",
+  "shader": "Runner/Curved Character",
+  "collider": {
+    "radius": 0.5,
+    "height": 1.5,
+    "center": {
+      "x": 0.0,
+      "y": 0.7,
+      "z": 0.0
+    },
+    "isTrigger": true
+  },
+  "decreaseLife": 1,
+  "DistanceEnemy": 1.85,
+  "FirsHitPlayerDistanceEnemy": 1.5,
+  "SecondHitPlayerDistanceEnemy": 0.95,
+  "ThirdHitPlayerDistanceEnemy": 0.6,
+  "NearSeconds": 2.0,
+  "RegroupSeconds": 4.0,
+  "RetreatRate": 1.6,
+  "SurgeRate": 3.2,
+  "states": [
+    {
+      "state": "Run",
+      "clip": "SheruRun",
+      "asset": "Assets/Runner/Characters/SheruPolice/SheruRun.anim",
+      "speed": 1.5,
+      "cadenceParameter": true
+    },
+    {
+      "state": "Idle",
+      "clip": "Police-Idle",
+      "asset": "Assets/3D Runner Engine/Model/Animations/Police/PoliceIdle.FBX",
+      "speed": 1.0,
+      "cadenceParameter": false
+    },
+    {
+      "state": "Left",
+      "clip": "MaxFree-Left",
+      "asset": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "speed": 1.0,
+      "cadenceParameter": false
+    },
+    {
+      "state": "Right",
+      "clip": "MaxFree-Right",
+      "asset": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "speed": 1.0,
+      "cadenceParameter": false
+    },
+    {
+      "state": "Jump",
+      "clip": "SheruJump",
+      "asset": "Assets/Runner/Characters/SheruPolice/SheruJump.anim",
+      "speed": 1.38,
+      "cadenceParameter": false
+    },
+    {
+      "state": "Sliding",
+      "clip": "SheruSlide",
+      "asset": "Assets/Runner/Characters/SheruPolice/SheruSlide.anim",
+      "speed": 2.18,
+      "cadenceParameter": false
+    },
+    {
+      "state": "IsCatch",
+      "clip": "SheruArrest",
+      "asset": "Assets/Runner/Characters/SheruPolice/SheruArrest.anim",
+      "speed": 1.0,
+      "cadenceParameter": false
+    }
+  ],
+  "routes": [
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Infinity.prefab",
+      "UseEnemyFollower": true,
+      "enemy": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "speedMax": 18.0,
+      "cameraDistance": -3.6
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels1.prefab",
+      "UseEnemyFollower": true,
+      "enemy": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "speedMax": 18.0,
+      "cameraDistance": -3.5
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels2.prefab",
+      "UseEnemyFollower": true,
+      "enemy": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "speedMax": 18.0,
+      "cameraDistance": -3.5
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels3.prefab",
+      "UseEnemyFollower": false,
+      "enemy": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "speedMax": 18.0,
+      "cameraDistance": -3.5
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/NoEnemy.prefab",
+      "UseEnemyFollower": false,
+      "enemy": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "speedMax": 18.0,
+      "cameraDistance": -3.5
+    }
+  ]
+}

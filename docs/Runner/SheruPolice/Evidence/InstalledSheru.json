@@ -1,0 +1,42 @@
+{
+  "prefab": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+  "guid": "eb86a202b67b2fd428fd20f9808f2dad",
+  "controller": "Assets/Runner/Characters/SheruPolice/SheruPursuit.controller",
+  "avatar": "SheruPolice_RigAvatar",
+  "valid": true,
+  "human": true,
+  "rootMotion": false,
+  "renderer": "SheruPoliceMesh",
+  "material": "Assets/Runner/Characters/SheruPolice/SheruPolice.mat",
+  "shader": "Runner/Curved Character",
+  "vertices": 40928,
+  "triangles": 42343,
+  "bones": 52,
+  "footCalibration": {
+    "leftLength": 0.7681031,
+    "rightLength": 0.7681032,
+    "leftPhase": 0.39,
+    "rightPhase": 0.91,
+    "leftLane": -0.179072574,
+    "rightLane": 0.179072589,
+    "leftReach": 0.26,
+    "rightReach": 0.26,
+    "leftSolePoints": 36,
+    "rightSolePoints": 36
+  },
+  "collider": {
+    "radius": 0.5,
+    "height": 1.5,
+    "center": {
+      "x": 0.0,
+      "y": 0.7,
+      "z": 0.0
+    },
+    "isTrigger": true
+  },
+  "decreaseLife": 1,
+  "DistanceEnemy": 1.85,
+  "FirsHitPlayerDistanceEnemy": 1.5,
+  "SecondHitPlayerDistanceEnemy": 0.95,
+  "ThirdHitPlayerDistanceEnemy": 0.6
+}

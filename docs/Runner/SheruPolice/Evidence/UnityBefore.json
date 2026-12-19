@@ -1,0 +1,651 @@
+{
+  "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+  "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  },
+  "tag": "Item",
+  "animator": {
+    "avatar": "PoliceStartRunningAvatar",
+    "human": true,
+    "controller": "Assets/3D Runner Engine/Animators/PlayerEnemy.controller",
+    "applyRootMotion": true,
+    "culling": "CullUpdateTransforms"
+  },
+  "trigger": {
+    "radius": 0.5,
+    "height": 1.5,
+    "center": {
+      "x": 0.0,
+      "y": 0.7,
+      "z": 0.0
+    },
+    "isTrigger": true
+  },
+  "settings": {
+    "decreaseLife": 1,
+    "DistanceEnemy": 1.5,
+    "FirsHitPlayerDistanceEnemy": 1.5,
+    "SecondHitPlayerDistanceEnemy": 0.5,
+    "ThirdHitPlayerDistanceEnemy": -1.0,
+    "DistanceAnimationCamera": -5.0,
+    "ResetTime": 10.0
+  },
+  "skins": [
+    {
+      "name": "Police Man",
+      "mesh": "Police Man",
+      "vertices": 5058,
+      "triangles": 5301,
+      "center": {
+        "x": 0.04133722,
+        "y": -0.04595898,
+        "z": -0.0111953318
+      },
+      "size": {
+        "x": 0.6469242,
+        "y": 0.945139647,
+        "z": 1.82024813
+      },
+      "materials": [
+        {
+          "name": "Police texture new,all",
+          "shader": "DenvzlaEstudio/Curved/CurvedSurface",
+          "texture": "Police"
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "Run",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "clip": "MaxFree-Run",
+      "human": true,
+      "length": 0.6,
+      "speed": 1.0,
+      "transitions": []
+    },
+    {
+      "state": "Idle",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxIdle.FBX",
+      "clip": "MaxIdle-TypeA",
+      "human": true,
+      "length": 6.666667,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.0,
+          "hasExitTime": true,
+          "duration": 0.249999821
+        }
+      ]
+    },
+    {
+      "state": "Left",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "clip": "MaxFree-Left",
+      "human": true,
+      "length": 0.5000001,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.7172765,
+          "hasExitTime": true,
+          "duration": 0.162204891
+        }
+      ]
+    },
+    {
+      "state": "Right",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "clip": "MaxFree-Right",
+      "human": true,
+      "length": 0.5000001,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.7058139,
+          "hasExitTime": true,
+          "duration": 0.143151879
+        }
+      ]
+    },
+    {
+      "state": "Sliding",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxExtra.FBX",
+      "clip": "MaxExtra-Scroll1",
+      "human": true,
+      "length": 0.8333335,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.7321429,
+          "hasExitTime": true,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "state": "Jump",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxFree.FBX",
+      "clip": "MaxFree-JumpA",
+      "human": true,
+      "length": 1.00000024,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.75,
+          "hasExitTime": true,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "state": "IsCatch",
+      "path": "Assets/3D Runner Engine/Model/Animations/Max/MaxIdle.FBX",
+      "clip": "MaxIdle-TypeA",
+      "human": true,
+      "length": 6.666667,
+      "speed": 1.0,
+      "transitions": [
+        {
+          "to": "Run",
+          "exitTime": 0.00709636277,
+          "hasExitTime": true,
+          "duration": 0.250000179
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceArrest.FBX",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Police-Arrest",
+          "length": 3.00000024,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceIdle.FBX",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Police-Idle",
+          "length": 3.33333349,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceJump.FBX",
+      "importer": "Legacy",
+      "clips": [
+        {
+          "name": "Police-Jump",
+          "length": 1.66666675,
+          "frameRate": 30.0,
+          "humanMotion": false,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceRun.FBX",
+      "importer": "Legacy",
+      "clips": [
+        {
+          "name": "Police-Run",
+          "length": 0.6,
+          "frameRate": 30.0,
+          "humanMotion": false,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/3D Runner Engine/Model/Animations/Police/PoliceStartRunning.FBX",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Police-Start",
+          "length": 1.16666675,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Happy Idle.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Happy_Idle",
+          "length": 2.0,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Running Forward Flip.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Running_Forward_Flip",
+          "length": 1.1,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Running Jump.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Running_Jump",
+          "length": 0.900000036,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Running Slide.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Running_Slide",
+          "length": 1.53333342,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Running.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Running",
+          "length": 0.6333334,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Animation/Walking.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Santa_Walking",
+          "length": 1.03333342,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/Runner/Characters/SharedMotion/Falling Back Death.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Falling Back Death",
+          "length": 2.60000014,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/Runner/Characters/SharedMotion/Shared_ForwardFlip_InPlace.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Shared_ForwardFlip",
+          "length": 0.6,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    },
+    {
+      "path": "Assets/Runner/Characters/SharedMotion/Shared_Run_InPlace.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Shared_Run",
+          "length": 0.6333334,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/Runner/Characters/SharedMotion/Shared_TurnToRun_InPlace.fbx",
+      "importer": "Human",
+      "clips": [
+        {
+          "name": "Shared_TurnToRun",
+          "length": 0.966666639,
+          "frameRate": 30.0,
+          "humanMotion": true,
+          "isLooping": false
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Infinity.prefab",
+      "useEnemy": true,
+      "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "cameraDistance": -3.6,
+      "maxSpeed": 18.0,
+      "players": [
+        {
+          "name": "Player(1)",
+          "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+          "avatar": true,
+          "height": 0.9
+        },
+        {
+          "name": "Player(2)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(3)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(4)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(5)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(6)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(7)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(8)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+          "avatar": true,
+          "height": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels1.prefab",
+      "useEnemy": true,
+      "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "cameraDistance": -3.5,
+      "maxSpeed": 18.0,
+      "players": [
+        {
+          "name": "Player(1)",
+          "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+          "avatar": true,
+          "height": 0.9
+        },
+        {
+          "name": "Player(2)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(3)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(4)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(5)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(6)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(7)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(8)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+          "avatar": true,
+          "height": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels2.prefab",
+      "useEnemy": true,
+      "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "cameraDistance": -3.5,
+      "maxSpeed": 18.0,
+      "players": [
+        {
+          "name": "Player(1)",
+          "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+          "avatar": true,
+          "height": 0.9
+        },
+        {
+          "name": "Player(2)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(3)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(4)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(5)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(6)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(7)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(8)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+          "avatar": true,
+          "height": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/Levels3.prefab",
+      "useEnemy": false,
+      "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "cameraDistance": -3.5,
+      "maxSpeed": 18.0,
+      "players": [
+        {
+          "name": "Player(1)",
+          "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+          "avatar": true,
+          "height": 0.9
+        },
+        {
+          "name": "Player(2)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(3)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(4)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(5)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(6)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(7)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(8)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+          "avatar": true,
+          "height": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Assets/SantaUI/Resources/Routes/NoEnemy.prefab",
+      "useEnemy": false,
+      "enemyPath": "Assets/3D Runner Engine/Prefabs/Character/PoliceStartEnemy.prefab",
+      "cameraDistance": -3.5,
+      "maxSpeed": 18.0,
+      "players": [
+        {
+          "name": "Player(1)",
+          "path": "Assets/Runner/Characters/Santa/Player(1).prefab",
+          "avatar": true,
+          "height": 0.9
+        },
+        {
+          "name": "Player(2)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(2).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(3)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(3).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(4)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(4).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(5)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(5).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(6)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(6).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(7)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(7).prefab",
+          "avatar": true,
+          "height": 0.0
+        },
+        {
+          "name": "Player(8)",
+          "path": "Assets/3D Runner Engine/Prefabs/Character/Player(8).prefab",
+          "avatar": true,
+          "height": 0.0
+        }
+      ]
+    }
+  ]
+}
